@@ -1,0 +1,298 @@
+// Ambiente 7 — Auditorium e Stampa. Aulas 111 a 130.
+
+// Aula 111: Concordância: indicativo vs congiuntivo
+# 111
+C: A porta do auditório tem dois porteiros. O da certeza veste branco e deixa passar o INDICATIVO: so che, vedo che, è vero che, dico che. O da opinião veste cinza e só aceita o CONGIUNTIVO: penso che, temo che, è possibile che. O bilhete é o verbo da frase principal.
+A: Porteiro branco = so che è, dico che è ; Porteiro cinza = penso che sia, temo che sia ; Bilhete do NON = non dico che sia...
+R: indicativo = sapere, vedere, sentire, dire, essere certo, è vero che ; congiuntivo = pensare, credere, temere, volere, sperare, sembrare, è possibile che ; negar pode mudar = Dico che è giusto. Non dico che sia giusto. ; indicativo no passado = Sapevo che era tardi. ; congiuntivo no passado = Temevo che fosse tardi.
+P: temo = TÊ-mo ; sembra = SÊM-bra ; giusto = DJÚS-to
+X: So che il relatore è già qui. | Temo che il microfono non funzioni. | È vero che la sala è piena. | Non dico che sia facile.
+Y: Sei que o palestrante já está aqui. | Temo que o microfone não funcione. | É verdade que a sala está cheia. | Não digo que seja fácil.
+L: Sapevo che lui ___ ragione. [avere] = aveva | Sapevo che = certeza: indicativo. | Eu sabia que ele tinha razão.
+L: Temevo che lui ___ ragione. [avere] = avesse | Temevo che: congiuntivo imperfetto. | Eu temia que ele tivesse razão.
+M: È vero che lui ___ tre lingue. {parla*/parli/parlasse} | È vero che = fato: indicativo.
+E: So che lui sia un bravo oratore. => So che lui è un bravo oratore. / So che è un bravo oratore. | Certeza não pede congiuntivo. | Sei que ele é um bom orador.
+T: É possível que chova. => È possibile che piova. | Possibilidade: congiuntivo.
+F: Escreva três fatos com so che ou è vero che e três opiniões com temo che, mi sembra che ou è possibile che.
+
+// Aula 112: Congiuntivo vs indicativo (sia vs è)
+# 112
+C: Na poltrona da plateia, dois espectadores comentam a palestra. É aponta com o dedo: «È bravo!». SIA inclina a cabeça: «Penso che sia bravo...». Entre eles está a palavra CHE. Sem ela, «secondo me è bravo» volta para o dedo.
+A: Dedo que aponta = è ; Cabeça inclinada = sia ; Assento SECONDO ME = secondo me è, sem congiuntivo
+R: sia depois de = penso che, credo che, mi sembra che, spero che, benché ; è depois de = so che, secondo me, per me, perché, siccome, forse ; é bom, é pena que = è bello che, peccato che + congiuntivo ; quem procura = Cerco qualcuno che sappia il russo. ; o mais... que = il film più bello che io abbia visto
+P: sia = SÍ-a ; siccome = sik-KÔ-me ; peccato = pek-KÁ-to
+X: Secondo me è una bella conferenza. | Mi sembra che sia un po' lunga. | Peccato che tu non possa venire. | È il libro più bello che io abbia letto.
+Y: Na minha opinião é uma bela conferência. | Parece-me que é um pouco longa. | Pena que você não possa vir. | É o livro mais bonito que já li.
+L: Siccome ___ tardi, andiamo via. [essere] = è | Siccome = causa real: indicativo. | Como é tarde, vamos embora.
+L: Peccato che il film ___ finito. [essere] = sia | Peccato che + congiuntivo. | Pena que o filme acabou.
+M: Forse ___ meglio aspettare. {è*/sia/fosse} | Forse vai com indicativo.
+E: Mi sembra che è stanco. => Mi sembra che sia stanco. / Mi sembra stanco. | Mi sembra che + congiuntivo. | Parece-me que ele está cansado.
+T: É o filme mais bonito que já vi. => È il film più bello che io abbia mai visto. / È il film più bello che abbia mai visto. / È il film più bello che io abbia visto. / È il film più bello che abbia visto. | Superlativo + che pede congiuntivo.
+F: Dê a sua opinião sobre um filme em seis frases: três com secondo me è e três com penso che sia ou mi sembra che sia.
+
+// Aula 113: Periodo ipotetico (1º, 2º, 3º e misto)
+# 113
+C: No púlpito do palestrante há três copos de água. O primeiro, cheio, é REAL: se piove, resto a casa. O segundo, pela metade, é POSSÍVEL: se piovesse, resterei. O terceiro, já derramado, é IMPOSSÍVEL: se avesse piovuto, sarei restato. Uma gota do terceiro cai no segundo: é o misto.
+A: Copo cheio = se + indicativo: realidade ; Copo pela metade = se + fosse, avrei: possibilidade ; Copo derramado = se avessi saputo, avrei detto: impossível
+R: 1º tipo = se + presente ou futuro, presente ou futuro ; 2º tipo = se + congiuntivo imperfetto, condicional presente ; 3º tipo = se + congiuntivo trapassato, condicional passado ; misto = Se avessi studiato, ora parlerei bene. ; regra de ouro = nunca condicional depois de se
+P: se avessi = se a-VÊS-si ; sarei restato = sa-RÉI res-TÁ-to ; piovesse = pio-VÊS-se
+X: Se hai domande, alza la mano. | Se avessi tempo, resterei fino alla fine. | Se l'avessi saputo, sarei venuta prima. | Se avessi studiato, ora capirei tutto.
+Y: Se você tem perguntas, levante a mão. | Se eu tivesse tempo, ficaria até o fim. | Se eu tivesse sabido, teria vindo antes. | Se eu tivesse estudado, agora entenderia tudo.
+L: Se ___ più tempo, leggerei di più. [avere, eu] = avessi | 2º tipo: se + congiuntivo imperfetto. | Se eu tivesse mais tempo, leria mais.
+L: Se avessi saputo, ti ___ chiamato. [avere, eu] = avrei | 3º tipo: avrei + particípio. | Se eu tivesse sabido, teria ligado para você.
+M: Se ___ ricco, viaggerei sempre. {fossi*/sarei/sono stato} | Depois de se hipotético: fossi, nunca sarei.
+E: Se avrei tempo, verrei con te. => Se avessi tempo, verrei con te. | O condicional não entra depois de se. | Se eu tivesse tempo, iria com você.
+T: Se eu fosse você, eu ficaria. => Se fossi in te, resterei. / Se io fossi in te, resterei. / Se fossi in te, rimarrei. / Se fossi te, resterei. | A expressão é se fossi in te.
+F: Complete de três jeitos: Se piove..., Se fossi famoso..., Se fossi nato in Italia...
+
+// Aula 114: Periodo ipotetico 1º e 2º tipo
+# 114
+C: No telão de notícias passa a previsão do tempo. A apresentadora diz «Se domani piove, prendo l'ombrello» com a maior calma: é provável. Depois sorri e sonha: «Se nevicasse ad agosto, andrei in ufficio con gli sci». Mesma telinha, duas distâncias da realidade.
+A: Guarda-chuva = se piove, prendo: provável ; Esquis em agosto = se nevicasse, andrei: improvável ; Controle remoto = as duas metades trocam de lugar
+R: provável = se + presente, presente ou futuro ou imperativo: se vedi Anna, salutala ; com futuro = se pioverà, resteremo a casa ; improvável = se + imperfetto do congiuntivo, condicional ; ordem livre = Verrei, se potessi. ; conselho = Se fossi in te, parlerei con lui.
+P: nevicasse = ne-vi-KÁS-se ; andrei = an-DRÉI ; ombrello = om-BRÉL-lo
+X: Se vedi Anna, salutala da parte mia. | Se vincessi alla lotteria, comprerei una casa. | Se domani c'è il sole, andiamo al mare. | Verrei volentieri, se potessi.
+Y: Se você vir a Anna, mande um abraço meu. | Se eu ganhasse na loteria, compraria uma casa. | Se amanhã fizer sol, vamos à praia. | Eu iria com prazer, se pudesse.
+L: Se domani c'è il sole, ___ al mare. [andare, nós] = andiamo / andremo | 1º tipo: presente ou futuro. | Se amanhã fizer sol, vamos à praia.
+L: Se vincessi alla lotteria, ___ una casa. [comprare, eu] = comprerei | 2º tipo: condicional. | Se eu ganhasse na loteria, compraria uma casa.
+M: Se ___ Anna, salutala! {vedi*/vedessi/vedresti} | Situação real com imperativo: indicativo.
+E: Se posso, verrei con te domani, ma lavoro. => Se potessi, verrei con te domani, ma lavoro. | Eu não posso, então é hipótese: potessi. | Se eu pudesse, iria com você amanhã, mas trabalho.
+T: Se chover, fico em casa. => Se piove, resto a casa. / Se piove, sto a casa. / Se pioverà, resterò a casa. / Se piove, rimango a casa. | O português usa «chover»; o italiano, presente ou futuro.
+F: Escreva três planos com se + presente e três sonhos com se + congiuntivo imperfetto.
+
+// Aula 115: Periodo ipotetico 3º tipo (irrealtà)
+# 115
+C: Na cabine de imprensa, um jornalista rebobina a gravação e muda a manchete: «Se il portiere AVESSE PARATO il rigore, AVREMMO VINTO». A fita gira, mas o placar não muda. É o tempo das desculpas, dos alívios e dos arrependimentos.
+A: Fita rebobinada = se avesse parato ; Placar que não muda = avremmo vinto ; Suspiro de alívio = se non fossi arrivato tu...
+R: estrutura = se + avessi, fossi + particípio, avrei, sarei + particípio ; arrependimento = Se avessi ascoltato, non avrei sbagliato. ; alívio = Se non mi avessi aiutato, avrei perso. ; na fala = Se lo sapevo, venivo. (muito comum, informal) ; auxiliares = cada verbo com o seu: se fossi venuto, avresti visto
+P: avesse parato = a-VÊS-se pa-RÁ-to ; avremmo vinto = a-VRÊM-mo VÍN-to
+X: Se avessimo giocato meglio, avremmo vinto. | Se fossi arrivato prima, l'avresti vista. | Non sarebbe successo, se mi avessi ascoltato. | Se non avesse piovuto, saremmo usciti.
+Y: Se tivéssemos jogado melhor, teríamos vencido. | Se você tivesse chegado antes, teria visto ela. | Não teria acontecido, se você tivesse me ouvido. | Se não tivesse chovido, teríamos saído.
+L: Se ___ arrivata prima, avresti trovato posto. [você tivesse] = fossi | Arrivare com essere: fossi arrivata. | Se você tivesse chegado antes, teria achado lugar.
+L: Se avessimo giocato meglio, ___ vinto. [teríamos] = avremmo | 3º tipo: condicional passado. | Se tivéssemos jogado melhor, teríamos vencido.
+M: Se mi ___ ascoltato, non sarebbe successo. {avessi*/avresti/avevi avuto} | Se + congiuntivo trapassato: avessi ascoltato.
+E: Se avrei studiato, avrei passato l'esame. => Se avessi studiato, avrei passato l'esame. / Se avessi studiato, avrei superato l'esame. | Nunca condicional depois de se. | Se eu tivesse estudado, teria passado na prova.
+T: Se não tivesse chovido, teríamos saído. => Se non avesse piovuto, saremmo usciti. / Se non fosse piovuto, saremmo usciti. / Se non avesse piovuto, saremmo uscite. | Uscire com essere: saremmo usciti.
+F: Escreva três «ainda bem» (Se non avessi..., avrei perso...) e três arrependimentos.
+
+// Aula 116: Periodo ipotetico completo
+# 116
+C: Diante da porta do auditório há três tapetes: VERDE (real), AMARELO (possível), VERMELHO (impossível). Quem pisa no verde entra. Quem pisa no amarelo sonha. Quem pisa no vermelho só olha para trás. O porteiro pergunta: «Dá para acontecer?».
+A: Tapete verde = se vuoi, vieni ; Tapete amarelo = se volessi, verresti ; Tapete vermelho = se avessi voluto, saresti venuto
+R: pergunta-chave = acontece? pode acontecer? já não aconteceu? ; verde = se + indicativo ; amarelo = se + -ssi, -erei ; vermelho = se + avessi, fossi + particípio, avrei, sarei + particípio ; misto = passado que muda o presente: Se non avessi perso il treno, ora sarei lì. ; no lugar de se = qualora, nel caso in cui + congiuntivo
+P: volessi = vo-LÊS-si ; verresti = ver-RÉS-ti ; qualora = kua-LÔ-ra
+X: Se vuoi, ti accompagno in sala. | Se volessi, potresti farcela. | Se avessi voluto, ce l'avresti fatta. | Se non avessi perso il treno, ora sarei lì.
+Y: Se você quiser, acompanho você até a sala. | Se você quisesse, poderia conseguir. | Se você tivesse querido, teria conseguido. | Se eu não tivesse perdido o trem, agora estaria lá.
+L: Se non avessi perso il treno, ora ___ con voi. [essere, eu] = sarei | Misto: resultado no presente, condicional simples. | Se eu não tivesse perdido o trem, agora estaria com vocês.
+L: Se ___, ti accompagno io. [volere, você] = vuoi | Real: indicativo. | Se você quiser, eu acompanho você.
+M: «Se eu tivesse dinheiro, compraria» (agora): {Se avessi i soldi, lo comprerei*/Se avevo i soldi, lo comprerò/Se avessi avuto i soldi, lo comprerò} | Possível ou imaginário no presente: 2º tipo.
+E: Se io sarei il direttore, cambierei tutto. => Se io fossi il direttore, cambierei tutto. / Se fossi il direttore, cambierei tutto. | Se + fossi. | Se eu fosse o diretor, mudaria tudo.
+T: Se eu soubesse, eu diria a você. => Se lo sapessi, te lo direi. / Se sapessi, te lo direi. | 2º tipo: sapessi, direi.
+F: Escolha um tema (dinheiro, amor, trabalho) e escreva a mesma hipótese nos três tapetes.
+
+// Aula 117: Forma passiva (essere/venire/andare)
+# 117
+C: Na poltrona da plateia, a cena gira: em vez de olhar para quem faz, o holofote ilumina quem recebe. «Il premio È CONSEGNATO dal sindaco.» Três holofotes: ESSERE (serve sempre), VENIRE (a ação em movimento) e ANDARE (obrigação: va consegnato).
+A: Holofote virado = quem recebe vira sujeito ; Holofote VENIRE = viene consegnato, a ação acontece ; Holofote ANDARE = va fatto: tem que ser feito
+R: essere + particípio = è scritto da, è stato scritto da ; o tempo fica no essere = è, era, è stato, sarà ; concordância = la lettera è stata scritta ; venire = só em tempos simples: viene letto ; andare = obrigação: va pagato entro lunedì
+P: consegnato = kon-se-NHÁ-to ; è stato scritto = é STÁ-to SKRÍT-to ; viene = VIÉ-ne
+X: Il film è stato girato a Napoli. | La mostra viene inaugurata domani. | Il biglietto va conservato. | Il romanzo è stato scritto da una giornalista.
+Y: O filme foi rodado em Nápoles. | A exposição é inaugurada amanhã. | O bilhete tem que ser guardado. | O romance foi escrito por uma jornalista.
+L: La Gioconda è stata ___ da Leonardo. [dipingere] = dipinta | O particípio concorda: dipinta. | A Mona Lisa foi pintada por Leonardo.
+L: Questo modulo ___ compilato subito. [tem que ser] = va | Andare + particípio = obrigação. | Este formulário tem que ser preenchido já.
+M: O agente da passiva vem com: {da*/per/di} | Scritto da Dante. O português usa «por».
+E: Il libro è stato scritto per Umberto Eco. => Il libro è stato scritto da Umberto Eco. | Agente: da. Per seria «para». | O livro foi escrito por Umberto Eco.
+T: O bilhete foi comprado ontem. => Il biglietto è stato comprato ieri. | Foi comprado = è stato comprato.
+F: Escreva cinco frases passivas sobre livros, filmes ou monumentos (è stato scritto da, è stata costruita nel...).
+
+// Aula 118: Forma passiva com venire
+# 118
+C: No púlpito do palestrante, duas fotos da mesma porta. «La porta È chiusa»: está fechada, parada. «La porta VIENE chiusa alle otto»: alguém chega e fecha. VENIRE traz movimento para dentro da passiva.
+A: Foto parada = la porta è chiusa: estado ; Foto em movimento = la porta viene chiusa: ação ; Calendário sem passado composto = è venuto chiuso não existe
+R: estado = essere: il negozio è aperto ; ação = venire: il negozio viene aperto alle nove ; tempos possíveis = viene, veniva, verrà, verrebbe, venisse ; tempos impossíveis = os compostos: use è stato ; uso = regras, processos, notícias
+P: viene chiusa = VIÉ-ne KIÚ-za ; veniva = ve-NÍ-va ; verrà = ver-RÁ
+X: Il pane viene preparato di notte. | I risultati verranno pubblicati lunedì. | La porta è chiusa, non si entra. | Le mail venivano lette dal segretario.
+Y: O pão é preparado de noite. | Os resultados serão publicados na segunda. | A porta está fechada, não se entra. | Os e-mails eram lidos pelo secretário.
+L: I vincitori ___ annunciati stasera. [venire, futuro] = verranno | Futuro de venire: verranno. | Os vencedores serão anunciados hoje à noite.
+M: Qual frase mostra um estado, e não uma ação? {La finestra è rotta*/La finestra viene rotta/La finestra verrà rotta} | Essere pode ser só o estado; venire é sempre ação.
+E: Ieri il film è venuto premiato. => Ieri il film è stato premiato. | Em tempos compostos, só essere. | Ontem o filme foi premiado.
+T: O pão é preparado de noite. => Il pane viene preparato di notte. / Il pane è preparato di notte. / Il pane viene fatto di notte. | Processo: viene preparato.
+F: Explique como se faz um prato ou como funciona o seu trabalho em seis frases com viene ou vengono.
+
+// Aula 119: Usos da forma passiva
+# 119
+C: No telão de notícias, as manchetes escondem quem fez: «Arrestato un ladro», «Aperta la nuova stazione», «Sono stati rubati tre quadri». O jornal gosta da passiva porque o fato importa mais do que o autor, ou porque ninguém sabe quem foi.
+A: Manchete sem autor = arrestato un ladro ; Quadro sumido = sono stati rubati tre quadri ; SI no letreiro = si vendono, passiva disfarçada
+R: por que usar = autor desconhecido, óbvio ou sem importância ; manchete = particípio sozinho: Trovato il colpevole. ; passiva com si = Qui si parla italiano. ; só com objeto direto = verbos sem objeto não vão para a passiva ; andare perso, distrutto = foi perdido: Tutto è andato perso.
+P: arrestato = ar-res-TÁ-to ; rubati = ru-BÁ-ti ; distrutto = dis-TRÚT-to
+X: Sono stati rubati tre quadri. | La legge è stata approvata ieri. | Il ponte sarà costruito entro l'anno. | I documenti sono andati persi.
+Y: Foram roubados três quadros. | A lei foi aprovada ontem. | A ponte será construída até o fim do ano. | Os documentos se perderam.
+L: Ieri è stata ___ una nuova legge. [approvare] = approvata | Concorda com la legge. | Ontem foi aprovada uma nova lei.
+L: I ladri sono ___ arrestati stamattina. [foram] = stati | Sono stati arrestati, tudo no plural. | Os ladrões foram presos hoje de manhã.
+M: Passe para a passiva: «Il pubblico applaude l'attore». {L'attore è applaudito dal pubblico*/L'attore applaude il pubblico/L'attore ha applaudito dal pubblico} | O objeto vira sujeito, e o agente leva da.
+E: I quadri sono stato rubati. => I quadri sono stati rubati. | Os dois particípios concordam: stati rubati. | Os quadros foram roubados.
+T: A lei foi aprovada ontem. => La legge è stata approvata ieri. / Ieri è stata approvata la legge. | È stata approvata.
+F: Escreva cinco manchetes sobre a sua cidade, na passiva ou só com o particípio.
+
+// Aula 120: Discorso indiretto
+# 120
+C: Na cabine de imprensa, uma repórter repete ao telefone o que ouviu. Tudo muda de lugar: «Io SONO qui OGGI» vira «Ha detto che LUI ERA LÌ QUEL GIORNO». Pessoas, tempos e lugares dão um passo para trás, como em uma dança.
+A: Telefone da repórter = ha detto che... ; Passo para trás = è → era, ho visto → aveva visto ; Mapa trocado = oggi → quel giorno, qui → lì
+R: dice che (presente) = nada muda no tempo: dice che è stanco ; ha detto che (passado) = presente → imperfetto; passato → trapassato; futuro → condicional passado ; ordem = imperativo → di + infinitivo: mi ha detto di aspettare ; pergunta = se, dove, quando: mi ha chiesto se venivo ; tempo e lugar = domani → il giorno dopo; ieri → il giorno prima; questo → quello
+P: ha detto = Á DÉT-to ; il giorno dopo = il DJÓR-no DÔ-po ; chiesto = KIÉS-to
+X: Dice che è molto occupato. | Ha detto che era stanco. | Mi ha chiesto dove abitavo. | Ha detto che sarebbe tornato il giorno dopo.
+Y: Ele diz que está muito ocupado. | Ele disse que estava cansado. | Ele me perguntou onde eu morava. | Ele disse que voltaria no dia seguinte.
+L: «Sono stanco». Marco ha detto che ___ stanco. [essere] = era | Presente vira imperfetto. | O Marco disse que estava cansado.
+L: «Aspettami!». Mi ha detto ___ aspettarlo. [de] = di | Ordem: di + infinitivo. | Ele me disse para esperá-lo.
+M: «Verrò domani». Ha detto che ___ il giorno dopo. {sarebbe venuto*/verrebbe/viene} | Futuro vira condicional passado.
+E: Mi ha detto che aspetto fuori. => Mi ha detto di aspettare fuori. | Ordem relatada: di + infinitivo. | Ele me disse para esperar lá fora.
+T: Ela me perguntou se eu falava italiano. => Mi ha chiesto se parlavo italiano. / Mi ha chiesto se parlassi italiano. / Lei mi ha chiesto se parlavo italiano. | Pergunta de sim ou não: se.
+F: Escreva cinco frases que alguém disse a você esta semana e passe todas para o discurso indireto (ha detto che, mi ha chiesto se, mi ha detto di).
+
+// Aula 121: 5 erros comuns no discorso indiretto
+# 121
+C: Na porta do auditório, um fofoqueiro conta tudo errado, e a multidão corrige em coro: «Ha detto che VERRÀ? Che SAREBBE VENUTO!», «Oggi? QUEL GIORNO!», «Mi ha detto CHE aspetto? DI aspettare!». No quinto erro, a porta se fecha na cara dele.
+A: Fofoqueiro = ha detto che... ; Coro da multidão = futuro → condicional passado ; Porta na cara = trocar pessoas: mio → suo
+R: erro 1 = deixar o futuro: ha detto che sarebbe venuto ; erro 2 = esquecer as palavras de tempo: oggi → quel giorno ; erro 3 = che no lugar de di em ordens ; erro 4 = esquecer se nas perguntas ; erro 5 = não trocar mio, qui, venire: suo, lì, andare
+P: quel giorno = kuel DJÓR-no ; sarebbe venuta = sa-RÉB-be ve-NÚ-ta
+X: Ha detto che sarebbe venuta il giorno dopo. | Mi ha chiesto se avevo fame. | Ha detto che la sua macchina era rotta. | Ci ha detto di non fare rumore.
+Y: Ela disse que viria no dia seguinte. | Ele me perguntou se eu estava com fome. | Ele disse que o carro dele estava quebrado. | Ele nos disse para não fazer barulho.
+L: «Vieni?». Mi ha chiesto ___ venivo. [pergunta de sim ou não] = se | Pergunta de sim ou não: se. | Ele me perguntou se eu vinha.
+L: «Non fate rumore!». Ci ha detto di ___ fare rumore. [não] = non | Ordem negativa: di non + infinitivo. | Ele nos disse para não fazer barulho.
+M: «La mia macchina è rotta». Anna ha detto che la ___ macchina era rotta. {sua*/mia/tua} | A pessoa muda: mia vira sua.
+E: Ieri ha detto che oggi verrà, e invece non è venuto. => Ieri ha detto che oggi sarebbe venuto, e invece non è venuto. / Ieri ha detto che sarebbe venuto oggi, e invece non è venuto. | Futuro no passado: sarebbe venuto. | Ontem ele disse que hoje viria, mas não veio.
+T: Ele me disse para não esperar. => Mi ha detto di non aspettare. | Di non + infinitivo.
+F: Conte uma fofoca em seis frases indiretas e confira os cinco erros um por um.
+
+// Aula 122: Usos avançados do gerundio
+# 122
+C: Na poltrona da plateia, um espectador faz duas coisas ao mesmo tempo: ASCOLTANDO prende appunti. O gerúndio é a mão esquerda: diz como, por que, quando, se e «mesmo que». Com PUR na frente, a mão vira do avesso: PUR ESSENDO stanco, resta.
+A: Mão esquerda = imparo ascoltando: como ; Mão no relógio = tornando a casa, ho visto: quando ; Mão do avesso = pur essendo stanco: embora
+R: modo = Imparo ascoltando. ; causa = Essendo tardi, siamo andati via. ; condição = Studiando, passerai l'esame. ; concessão = Pur sapendo la verità, non ha parlato. ; passado = avendo finito, essendo partito ; mesma pessoa = o gerúndio e o verbo têm o mesmo sujeito
+P: essendo = es-SÉN-do ; avendo finito = a-VÉN-do fi-NÍ-to ; pur sapendo = pur sa-PÉN-do
+X: Si impara sbagliando. | Tornando a casa, ho incontrato Paolo. | Pur essendo stanca, è rimasta fino alla fine. | Avendo finito il lavoro, sono uscito.
+Y: É errando que se aprende. | Voltando para casa, encontrei o Paolo. | Mesmo estando cansada, ela ficou até o fim. | Tendo terminado o trabalho, saí.
+L: Pur ___ poco tempo, legge molto. [avere] = avendo | Pur + gerúndio = embora. | Mesmo tendo pouco tempo, ele lê muito.
+L: Ho visto Anna ___ a casa. [tornare, eu] = tornando | Mesmo sujeito: eu voltava. | Vi a Anna voltando para casa.
+M: «Tendo terminado o trabalho» é: {Avendo finito il lavoro*/Essendo finito il lavoro da me/Finendo stato il lavoro} | Finire algo: avere no gerúndio passado.
+E: Ho visto Marco uscendo dal cinema (era lui che usciva). => Ho visto Marco che usciva dal cinema. / Ho visto Marco uscire dal cinema. | O gerúndio fala do sujeito (eu). Para o Marco: che usciva ou uscire. | Vi o Marco saindo do cinema.
+T: É errando que se aprende. => Sbagliando si impara. / Si impara sbagliando. / Sbagliando s'impara. | Provérbio: sbagliando s'impara.
+F: Escreva uma frase para cada uso: modo, causa, quando, condição e pur + gerúndio.
+
+// Aula 123: Usos avançados do infinito
+# 123
+C: No púlpito do palestrante, o verbo aparece sem gravata: o INFINITO. Ele serve de sujeito («Viaggiare apre la mente»), de placa («Non toccare»), de sombra do passado («dopo AVER parlato») e até de espanto («Io, mentire? Mai!»).
+A: Verbo sem gravata = viaggiare apre la mente: sujeito ; Placa no púlpito = spingere, non toccare ; Sombra do verbo = dopo aver parlato, per essere arrivato
+R: sujeito = Leggere fa bene. ; depois de preposição = prima di uscire, per capire, senza parlare, invece di dormire ; passado = aver + particípio, essere + particípio: dopo essere arrivato ; com sentidos = L'ho sentito cantare. ; fare + infinitivo = mandar fazer, fazer alguém fazer: ho fatto riparare l'auto ; lasciare + infinitivo = deixar: lasciami parlare
+P: aver parlato = a-VÊR par-LÁ-to ; senza = SÉN-tsa ; invece di = in-VÊ-tche di
+X: Viaggiare apre la mente. | Prima di parlare, conta fino a dieci. | Ho fatto riparare il microfono. | È uscito senza salutare.
+Y: Viajar abre a mente. | Antes de falar, conte até dez. | Mandei consertar o microfone. | Ele saiu sem se despedir.
+L: È uscito ___ dire niente. [sem] = senza | Senza + infinitivo. | Ele saiu sem dizer nada.
+L: Mi ha fatto ___ tanto! [rir] = ridere | Fare + infinitivo = fazer alguém fazer algo. | Ele me fez rir muito!
+M: «Mandei consertar o carro» é: {Ho fatto riparare la macchina*/Ho mandato riparare la macchina/Ho riparato la macchina a lui} | Fare + infinitivo.
+E: Dopo parlare con lui, ho capito. => Dopo aver parlato con lui, ho capito. | Dopo pede o infinitivo passado. | Depois de falar com ele, entendi.
+T: Deixe-me falar! => Lasciami parlare! / Fammi parlare! / Mi lasci parlare! | Lasciare + infinitivo.
+F: Escreva seis frases com prima di, dopo aver, senza, invece di, fare + infinitivo e lasciare + infinitivo.
+
+// Aula 124: Participio presente e passato
+# 124
+C: No telão de notícias, o particípio passado corta caminho: «FINITA la conferenza, il pubblico è uscito». Uma palavra faz o trabalho de cinco. Ao lado, o particípio presente virou gente: il cantANTE, l'insegnANTE, lo studENTE.
+A: Tesoura na manchete = finita la conferenza = quando a conferência acabou ; Crachá -ANTE, -ENTE = cantante, insegnante, studente ; Etiqueta que combina = finitA la conferenzA, letti i libri
+R: absoluto = Finito il lavoro, siamo usciti. (depois de terminar) ; concordância = com o objeto ou o sujeito: letta la lettera, partiti gli ospiti ; como adjetivo = un uomo stimato, una porta chiusa ; presente = vira nome ou adjetivo: importante, interessante, abitante ; appena + particípio = appena arrivata, ha telefonato
+P: insegnante = in-se-NHÁN-te ; stimato = sti-MÁ-to ; finita = fi-NÍ-ta
+X: Finita la conferenza, siamo usciti. | Appena arrivata, ha acceso il computer. | Letta la notizia, ha chiamato il giornale. | L'insegnante parla agli studenti.
+Y: Terminada a conferência, saímos. | Assim que chegou, ela ligou o computador. | Lida a notícia, ele ligou para o jornal. | O professor fala aos estudantes.
+L: ___ i compiti, i bambini hanno giocato. [finire] = Finiti | Concorda com i compiti. | Terminadas as lições, as crianças brincaram.
+M: «Appena arrivata, ha telefonato». Quem chegou? {Ela, a mesma que telefonou*/Outra pessoa/Um homem} | Com essere, o particípio concorda com o sujeito.
+E: Finito la riunione, siamo andati a pranzo. => Finita la riunione, siamo andati a pranzo. | Riunione é feminina: finita. | Terminada a reunião, fomos almoçar.
+T: Terminado o filme, fomos para casa. => Finito il film, siamo andati a casa. / Finito il film, siamo tornati a casa. / Finito il film, siamo andate a casa. | Finito il film, com particípio absoluto.
+F: Reescreva cinco frases com «dopo aver...» usando o particípio absoluto (Finito..., Letta..., Arrivati...).
+
+// Aula 125: Passato remoto e irregulares
+# 125
+C: Na cabine de imprensa, uma máquina de escrever conta histórias de reis e guerras: NACQUE, VISSE, SCRISSE, MORÌ. Três teclas saltam sempre no mesmo ritmo: IO, LUI, LORO (scrissI, scrissE, scrissERO). As outras três seguem tranquilas: scrivesti, scrivemmo, scriveste.
+A: Máquina antiga = nacque, visse, morì ; Três teclas que saltam = io, lui, loro irregulares ; Três teclas calmas = tu, noi, voi regulares
+R: regulares = parlai, parlasti, parlò, parlammo, parlaste, parlarono ; essere, avere = fui, fosti, fu, fummo, foste, furono; ebbi, avesti, ebbe ; esquema 1-3-6 = scrissi, scrisse, scrissero ; muito lidos = nacque, disse, fece, venne, vide, prese, mise, volle ; uso = livros, história, contos; no Sul também na fala
+P: nacque = NÁK-kue ; visse = VÍS-se ; scrissero = SKRÍS-se-ro ; morì = mo-RÍ
+X: Dante nacque a Firenze nel 1265. | La strega disse: «Vieni qui». | I soldati partirono all'alba. | Leonardo visse anche in Francia.
+Y: Dante nasceu em Florença em 1265. | A bruxa disse: «Venha aqui». | Os soldados partiram ao amanhecer. | Leonardo viveu também na França.
+L: Dante ___ la Divina Commedia. [scrivere] = scrisse | Scrivere: scrissi, scrisse, scrissero. | Dante escreveu a Divina Comédia.
+L: Garibaldi ___ nel 1882. [morire] = morì | Morire é regular: morì. | Garibaldi morreu em 1882.
+M: «Eles foram» (passato remoto de essere) é: {furono*/fumo/erano} | Essere: fui, fosti, fu, fummo, foste, furono.
+E: Dante nascette a Firenze. => Dante nacque a Firenze. | Nascere é irregular: nacqui, nacque, nacquero. | Dante nasceu em Florença.
+T: O rei disse não. => Il re disse di no. / Il re disse no. | Dire: dissi, disse, dissero.
+F: Escreva a biografia de um personagem histórico em seis frases, no passato remoto.
+
+// Aula 126: 15 conectivos avançados
+# 126
+C: A porta do auditório é feita de 15 dobradiças: INOLTRE, TUTTAVIA, QUINDI, INFATTI, INVECE, PERCIÒ, ANZI... Sem elas, a porta cai em pedaços soltos. Cada uma range de um jeito: umas somam, outras contrariam, outras concluem.
+A: Dobradiça que soma = inoltre, in più, anche ; Dobradiça que contraria = tuttavia, però, invece, anzi ; Dobradiça que conclui = quindi, perciò, dunque, insomma
+R: somar = inoltre, in più, per di più ; contrariar = però, tuttavia, eppure, invece ; concluir = quindi, perciò, dunque, di conseguenza ; explicar = infatti (de fato, é que), cioè (ou seja) ; corrigir = anzi (aliás, pelo contrário) ; resumir = insomma, in conclusione
+P: inoltre = i-NÓL-tre ; tuttavia = tut-ta-VÍ-a ; perciò = per-TCHÓ ; anzi = ÁN-tsi
+X: Non è caro, anzi è economico. | Piove, quindi restiamo dentro. | È giovane, tuttavia ha molta esperienza. | Luca è simpatico, sua sorella invece no.
+Y: Não é caro, pelo contrário, é barato. | Está chovendo, então ficamos aqui dentro. | É jovem, no entanto tem muita experiência. | O Luca é simpático, já a irmã dele não.
+L: Ho perso il treno, ___ sono arrivato tardi. [por isso] = perciò / quindi / dunque / così | Consequência: perciò, quindi. | Perdi o trem, por isso cheguei tarde.
+L: È stanco, ___ ha lavorato tutta la notte. [de fato, é que] = infatti | Infatti confirma e explica. Cuidado: não é «entretanto». | Está cansado, de fato trabalhou a noite toda.
+M: «Non mi disturbi, ___ mi fa piacere!» {anzi*/quindi/cioè} | Anzi = pelo contrário.
+E: Io sono alto, infatti mio fratello è basso. => Io sono alto, invece mio fratello è basso. / Io sono alto, mio fratello invece è basso. | Contraste: invece. Infatti serve para confirmar. | Eu sou alto; já o meu irmão é baixo.
+T: Além disso, é muito caro. => Inoltre è molto caro. / Inoltre, è molto caro. / In più è molto caro. | Além disso = inoltre.
+F: Escreva um parágrafo de seis frases sobre a sua cidade com inoltre, tuttavia, quindi, infatti, invece e insomma.
+
+// Aula 127: Conectivos + congiuntivo (affinché, purché...)
+# 127
+C: Na poltrona da plateia, cinco convidados especiais só sentam ao lado do CONGIUNTIVO: BENCHÉ (embora), AFFINCHÉ (para que), PURCHÉ (desde que), PRIMA CHE (antes que), SENZA CHE (sem que). Se um indicativo tenta sentar ali, eles se levantam.
+A: Convidado BENCHÉ = benché sia tardi ; Convidado PURCHÉ = purché tu mi avvisi ; Convidado PRIMA CHE = prima che cominci
+R: embora = benché, sebbene, nonostante + congiuntivo ; para que = affinché, perché + congiuntivo ; desde que = purché, a patto che, a condizione che ; antes que, sem que = prima che, senza che ; a não ser que = a meno che non ; com indicativo = anche se: anche se è tardi
+P: benché = ben-KÊ ; affinché = af-fin-KÊ ; purché = pur-KÊ ; nonostante = no-nos-TÁN-te
+X: Benché sia tardi, restiamo ancora un po'. | Vengo, purché ci sia posto. | Parlo piano affinché tutti capiscano. | Usciamo prima che cominci a piovere.
+Y: Embora seja tarde, ficamos mais um pouco. | Eu vou, desde que haja lugar. | Falo devagar para que todos entendam. | Vamos sair antes que comece a chover.
+L: Benché ___ poco tempo, legge molto. [avere, ele] = abbia | Benché + congiuntivo. | Embora tenha pouco tempo, ele lê muito.
+L: Anche se ___ tardi, restiamo. [essere] = è | Anche se vai com indicativo. | Mesmo sendo tarde, ficamos.
+M: Ti presto il libro ___ tu me lo restituisca. {purché*/anche se/perché sì} | Purché = desde que, com congiuntivo.
+E: Prima che il film comincia, spegni il telefono. => Prima che il film cominci, spegni il telefono. | Prima che + congiuntivo. | Antes que o filme comece, desligue o telefone.
+T: Embora esteja chovendo, saímos. => Benché piova, usciamo. / Sebbene piova, usciamo. / Nonostante piova, usciamo. / Benché stia piovendo, usciamo. | Benché + congiuntivo.
+F: Escreva cinco frases, uma com cada conectivo: benché, affinché, purché, prima che, a meno che non.
+
+// Aula 128: 10 expressões idiomáticas essenciais
+# 128
+C: No púlpito, o palestrante faz mímica: põe um lobo na boca (IN BOCCA AL LUPO!), segura um tomate vermelho de vergonha, bebe um copo de água (FACILE COME BERE UN BICCHIER D'ACQUA) e tem as mãos furadas de tanto gastar (LE MANI BUCATE).
+A: Lobo na boca = in bocca al lupo! crepi! ; Copo de água = facile come bere un bicchier d'acqua ; Mãos furadas = avere le mani bucate
+R: boa sorte = in bocca al lupo! Resposta: crepi! ou viva il lupo! ; muito fácil = è un gioco da ragazzi ; gastar demais = avere le mani bucate ; não ver a hora = non vedo l'ora di partire ; custar caro = costa un occhio della testa ; dar bolo = dare buca a qualcuno ; meter-se onde não deve = ficcare il naso
+P: in bocca al lupo = in BÔK-ka al LÚ-po ; crepi = KRÉ-pi ; non vedo l'ora = non VÊ-do LÔ-ra
+X: Domani hai l'esame? In bocca al lupo! | Non vedo l'ora di andare in vacanza. | Questa borsa costa un occhio della testa. | Marco mi ha dato buca ieri sera.
+Y: Amanhã você tem prova? Boa sorte! | Não vejo a hora de sair de férias. | Esta bolsa custa os olhos da cara. | O Marco me deu bolo ontem à noite.
+L: Non vedo l'___ di partire! [hora] = ora | Não ver a hora: igual em português. | Não vejo a hora de viajar!
+M: Alguém diz «In bocca al lupo!». O que você responde? {Crepi!*/Grazie, anche a te il lupo/Buon appetito!} | Crepi (il lupo)! Hoje muita gente diz também «viva il lupo!».
+E: Questa macchina costa gli occhi della faccia. => Questa macchina costa un occhio della testa. | Em italiano é um olho só, e da cabeça. | Este carro custa os olhos da cara.
+T: É muito fácil, é brincadeira de criança. => È molto facile, è un gioco da ragazzi. / È facilissimo, è un gioco da ragazzi. | Gioco da ragazzi.
+F: Escreva uma pequena história com quatro expressões da aula.
+
+// Aula 129: Verbos pronominais (farcela, andarsene...)
+# 129
+C: No telão de notícias, verbos com mochila: FARCELA carrega CE LA, ANDARSENE carrega SE NE, CAVARSELA carrega SE LA. Sem a mochila, o verbo quer dizer outra coisa. «Ce la faccio!» grita um maratonista na chegada.
+A: Mochila CE LA = ce la faccio, avercela con ; Mochila SE NE = me ne vado ; Mochila SE LA = me la cavo, prendersela
+R: farcela = conseguir: ce la faccio, ce l'ho fatta ; andarsene = ir embora: me ne vado, me ne sono andato ; cavarsela = se virar: me la cavo in inglese ; prendersela = ficar ofendido: non te la prendere! ; avercela con = estar bravo com: ce l'ha con me ; metterci, volerci = levar tempo, ser preciso
+P: ce la faccio = tche la FÁT-tcho ; me la cavo = me la KÁ-vo ; andarsene = an-DÁR-se-ne
+X: Non ce la faccio più! | Me la cavo in italiano. | Dai, non te la prendere! | Perché ce l'hai con me?
+Y: Não aguento mais! | Eu me viro em italiano. | Vai, não fique chateado! | Por que você está bravo comigo?
+L: Brava, ce l'hai ___! [conseguiu] = fatta | Farcela no passado: ce l'ho fatta, sempre fatta. | Parabéns, você conseguiu!
+L: Parlo poco inglese, ma me ___ cavo. [cavarsela] = la | Me la cavo = eu me viro. | Falo pouco inglês, mas me viro.
+M: «Marco ce l'ha con te» quer dizer: {O Marco está bravo com você*/O Marco está com você/O Marco tem isso com ele} | Avercela con qualcuno = estar com raiva de alguém.
+E: Finalmente ho fatto! Ho passato l'esame! => Finalmente ce l'ho fatta! Ho passato l'esame! / Finalmente ce l'ho fatta! Ho superato l'esame! | Conseguir = farcela: ce l'ho fatta. | Finalmente consegui! Passei na prova!
+T: Eu consigo! => Ce la faccio! / Ce la posso fare! / Io ce la faccio! | Farcela: ce la faccio.
+F: Conte algo difícil que você conseguiu, usando ce l'ho fatta, me la cavo e non te la prendere.
+
+// Aula 130: Verbos pronominais com NE
+# 130
+C: Na cabine de imprensa, o repórter se despede quatro vezes: ME NE VADO (vou embora), ME NE FREGO (não ligo), ME NE ACCORGO (percebo), ME NE PENTO (me arrependo). Todos com a mesma dupla de microfones: ME e NE.
+A: Dupla de microfones = me ne, te ne, se ne, ce ne, ve ne, se ne ; Porta batendo = me ne vado, vattene! ; Lâmpada acesa = me ne sono accorto
+R: andarsene = me ne vado, se n'è andata, vattene! ; accorgersene = perceber: me ne sono accorto tardi ; pentirsene = arrepender-se: non te ne pentirai ; starsene = ficar quieto: se ne sta in casa ; intendersene = entender do assunto: me ne intendo ; infischiarsene, fregarsene = não ligar (fregarsene é vulgar)
+P: me ne vado = me ne VÁ-do ; accorto = ak-KÓR-to ; pentirai = pen-ti-RÁI ; vattene = VÁT-te-ne
+X: Se n'è andata senza salutare. | Non me ne sono accorto. | Provalo, non te ne pentirai! | Mio zio se ne intende di vino.
+Y: Ela foi embora sem se despedir. | Não percebi. | Experimente, você não vai se arrepender! | O meu tio entende de vinho.
+L: È tardi, ce ___ andiamo? [ir embora] = ne | Andarsene com noi: ce ne andiamo. | Está tarde, vamos embora?
+L: Ho sbagliato strada e non me ne sono ___. [percebi] = accorto / accorta | Accorgersene: me ne sono accorto. | Errei o caminho e não percebi.
+M: «Você não vai se arrepender» é: {Non te ne pentirai*/Non ti ne pentirai/Non te lo pentirai} | Ti + ne = te ne.
+E: Lei si ne è andata. => Lei se n'è andata. / Se n'è andata. / Lei se ne è andata. | Si antes de ne vira se: se n'è andata. | Ela foi embora.
+T: Vou embora. => Me ne vado. / Io me ne vado. / Vado via. | Andarsene ou andare via.
+F: Escreva uma cena de seis frases em que alguém vai embora de uma festa, usando quatro verbos com ne.

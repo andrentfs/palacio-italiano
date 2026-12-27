@@ -1,0 +1,288 @@
+// Ambiente 2 — Il Quartiere. Aulas 21 a 40. Daqui em diante os vídeos são em italiano.
+
+// Aula 21: Consoantes duplas (le doppie)
+# 21
+C: Na porta da padaria, dois pães idênticos ficam colados na vitrine: PALA e PALLA, NONO e NONNO. O padeiro só entrega o pão duplo para quem segura a consoante por um segundo a mais, como quem prende a respiração antes da mordida.
+A: Pães colados = consoante dupla ; Respiração presa = segurar o som um tempo a mais ; Vovô na fila = nonno não é nono
+R: dupla = segure a consoante e encurte a vogal anterior ; nono, nonno = nono (9º), avô ; pala, palla = pá, bola ; caro, carro = caro, carroça ; casa, cassa = casa, caixa ; penna, pena = caneta, pena (dó)
+P: nonno = NÓN-no ; palla = PÁL-la ; cassa = KÁS-sa ; penna = PÉN-na
+X: Mio nonno gioca a palla. | Pago alla cassa, grazie. | Ho perso la penna rossa. | La mamma prepara la pappa.
+Y: O meu avô joga bola. | Eu pago no caixa, obrigado. | Perdi a caneta vermelha. | A mamãe prepara a papinha.
+L: Si paga alla ___. [caixa] = cassa | Cassa, com dois S, é o caixa; casa é a moradia. | Paga-se no caixa.
+M: Qual palavra quer dizer «avô»? {nonno*/nono/nonò} | Nonno tem o N longo. Nono é «nono lugar».
+E: Mio nono ha ottant'anni. => Mio nonno ha ottant'anni. / Mio nonno ha ottanta anni. | Avô é nonno, com N duplo. | O meu avô tem oitenta anos.
+T: Perdi a caneta. => Ho perso la penna. / Io ho perso la penna. | Penna (caneta) com N duplo; pena é dó.
+F: Escreva quatro pares de palavras que só mudam na consoante dupla e uma frase com cada palavra.
+
+// Aula 22: Pronúncia de C e G
+# 22
+C: No banco da praça estão sentados dois irmãos temperamentais: C e G. Com A, O e U ao lado, eles são duros: casa, gonna. Quando E ou I se sentam, os dois amolecem e fazem TCHI e DJI: cena, gelato. Se o H chega no meio, eles endurecem de novo.
+A: Irmãos duros = ca, co, cu, ga, go, gu ; Sorvete que amolece = ce, ci, ge, gi ; H no meio do banco = che, chi, ghe, ghi voltam a ser duros
+R: ca, co, cu = K (casa, cosa, cucina) ; ce, ci = TCHE, TCHI (cena, cinema) ; ga, go, gu = G de gato (gatto, gonna) ; ge, gi = DJE, DJI (gelato, giro) ; cia, cio, ciu = TCHA, TCHO, TCHU: o I quase não soa (ciao, bacio)
+P: cena = TCHÊ-na ; gelato = dje-LÁ-to ; bacio = BÁ-tcho ; cucina = ku-TCHÍ-na
+X: Cinque gelati al cioccolato. | La cena è in cucina. | Giulia mangia una ciliegia. | Il cinema è vicino a casa.
+Y: Cinco sorvetes de chocolate. | O jantar está na cozinha. | A Giulia come uma cereja. | O cinema fica perto de casa.
+L: Vorrei un ___ al limone. [sorvete] = gelato | GE soa DJE: dje-LÁ-to. | Eu queria um sorvete de limão.
+M: Como começa a palavra «cena»? {TCHÊ*/SÊ/KÊ} | C antes de E e I soa TCH. Nunca soa S.
+E: La sena è pronta. => La cena è pronta. | O jantar é la cena; o som TCHE se escreve ce. | O jantar está pronto.
+T: O cinema fica perto de casa. => Il cinema è vicino a casa. / Il cinema è vicino casa. | Perto de = vicino a.
+F: Escreva um cardápio com dez palavras que tenham ce, ci, ge ou gi e leia em voz alta.
+
+// Aula 23: Pronúncia de SC
+# 23
+C: No balcão do mercadinho, dois potes. O pote do X tem peixe e cenas de cinema: PEsce, SCena, SCiarpa. O pote do SK tem escolas e escadas: SCuola, SCala, e, com H, SCHiena. O dono avisa: E e I moram no pote do X.
+A: Pote do X = sce, sci ; Pote do SK = sca, sco, scu ; H no rótulo = sche, schi
+R: sce, sci = XE, XI (pesce, uscita) ; scia, scio, sciu = XA, XO, XU (sciarpa, sciopero) ; sca, sco, scu = SKA, SKO, SKU (scala, scuola) ; sche, schi = SKE, SKI (schiena, maschile) ; capisco, capisci = SK com O, X com I
+P: uscita = u-XÍ-ta ; scuola = SKUÓ-la ; sciarpa = XÁR-pa ; schiena = SKIÉ-na
+X: Dov'è l'uscita? | La scuola è vicino al mercato. | Porto la sciarpa perché fa freddo. | Mi fa male la schiena.
+Y: Onde é a saída? | A escola fica perto do mercado. | Uso o cachecol porque está frio. | Estou com dor nas costas.
+L: Scusi, dov'è l'___? [saída] = uscita | SCI soa XI: u-XÍ-ta. | Com licença, onde é a saída?
+M: Em qual palavra SC soa como X? {uscita*/scuola/scarpa} | SC antes de E ou I soa X.
+E: La squola è chiusa. => La scuola è chiusa. | Scuola se escreve com C. | A escola está fechada.
+T: Estou com dor nas costas. => Mi fa male la schiena. / Ho mal di schiena. | Mi fa male + parte do corpo no singular.
+F: Escreva oito palavras com SC, quatro com som de X e quatro com som de SK, e uma frase com duas delas.
+
+// Aula 24: Gênero: masculino e feminino
+# 24
+C: Na vitrine da loja, um manequim azul veste palavras em O e uma manequim rosa veste palavras em A. No meio há um grupo confuso em E, que precisa olhar a etiqueta do artigo: IL latte, LA notte. E um manequim rebelde: IL problema, de terno, com A no final.
+A: Manequins O e A = il ragazzo, la ragazza ; Etiqueta no grupo do E = il latte, la notte ; Rebelde de terno = il problema, il cinema
+R: -o = quase sempre masculino (il libro) ; -a = quase sempre feminino (la casa) ; -e = os dois: il pane, la chiave ; -zione, -tà = femininos (la stazione, la città) ; exceções = il problema, il cinema, la mano, la foto ; mudam em relação ao português = il viaggio, il colore, il fiore, il ponte, la domenica
+P: viaggio = vi-ÁD-djo ; colore = ko-LÔ-re ; stazione = sta-TSIÔ-ne ; mano = MÁ-no
+X: Il viaggio è stato bellissimo. | La stazione è lontana. | Il problema è il colore. | Ho la mano fredda.
+Y: A viagem foi lindíssima. | A estação é longe. | O problema é a cor. | Estou com a mão fria.
+L: ___ fiore è rosso. [a flor: qual artigo?] = Il | Fiore é masculino em italiano: il fiore. | A flor é vermelha.
+M: Qual destas palavras é masculina? {viaggio*/domenica/mano} | A viagem = il viaggio. Domenica e mano são femininas.
+E: La viaggio è lunga. => Il viaggio è lungo. | Viaggio é masculino, e o adjetivo acompanha: lungo. | A viagem é longa.
+T: Eu gosto da cor azul. => Mi piace il colore blu. / Mi piace il blu. / Mi piace il colore azzurro. | Colore é masculino; blu não muda.
+F: Escreva dez palavras que mudam de gênero ou enganam o brasileiro, com artigo e um adjetivo.
+
+// Aula 25: Artigos definidos, indefinidos e partitivos
+# 25
+C: No ponto de ônibus, três passageiros esperam. O DEFINIDO aponta com o dedo: o pão, este pão. O INDEFINIDO dá de ombros: um pão qualquer. O PARTITIVO chega com uma sacola cheia pela metade: del pane, um pouco de pão.
+A: Dedo que aponta = il, lo, la, l' ; Ombros = un, uno, una ; Sacola pela metade = del, dello, della, dei, degli, delle
+R: definido = algo que a gente já conhece: il pane ; indefinido = um qualquer: un pane ; partitivo singular = um pouco de: del pane, della frutta, dell'acqua ; partitivo plural = alguns: dei libri, degli amici, delle mele ; negativa = sem partitivo: non ho soldi
+P: degli = DÊ-lhi ; delle = DÊL-le ; dell'acqua = del-LÁK-kua ; frutta = FRÚT-ta
+X: Compro del pane e della frutta. | Ho degli amici in Italia. | Vuoi dell'acqua fresca? | Non ho soldi oggi.
+Y: Eu compro pão e fruta. | Tenho alguns amigos na Itália. | Você quer água fresca? | Não tenho dinheiro hoje.
+L: Ho comprato ___ mele. [algumas] = delle | Di + le: delle mele. | Comprei algumas maçãs.
+M: Ho ___ amici a Bologna. {degli*/dei/delle} | Gli amici, degli amici.
+E: Non ho dei soldi. => Non ho soldi. | Na negativa o partitivo some. | Não tenho dinheiro.
+T: Você quer um pouco de pão? => Vuoi del pane? / Vuoi un po' di pane? | Del = di + il; un po' di diz o mesmo.
+F: Escreva uma lista de compras de oito itens usando del, dello, della, dell', dei, degli e delle.
+
+// Aula 26: Uso de c'è e ci sono
+# 26
+C: O padeiro abre a porta e grita o que tem hoje. Para uma coisa só ele levanta um dedo: C'È il pane! Para várias, levanta as duas mãos: CI SONO i cornetti! Quando acaba, vira a placa: NON C'È PIÙ.
+A: Um dedo = c'è + singular ; Duas mãos = ci sono + plural ; Placa virada = non c'è, non ci sono
+R: c'è = tem, há (singular): c'è un bar ; ci sono = tem, há (plural): ci sono due bar ; perguntar = C'è un bagno? Ci sono posti? ; negar = Non c'è. Non ci sono. ; passado = c'era, c'erano
+P: c'è = TCHÉ ; ci sono = tchi SÔ-no ; cornetti = kor-NÉT-ti ; bagno = BÁ-nho
+X: C'è un bagno qui vicino? | Ci sono due farmacie in piazza. | Nel frigo non c'è latte. | Ci sono molte persone oggi.
+Y: Tem um banheiro aqui perto? | Tem duas farmácias na praça. | Na geladeira não tem leite. | Tem muitas pessoas hoje.
+L: In piazza ___ due bar. [tem] = ci sono | Plural: ci sono. | Na praça tem dois bares.
+L: Scusi, ___ un bancomat qui vicino? [tem] = c'è | Singular: c'è. | Com licença, tem um caixa eletrônico aqui perto?
+M: Nel frigo ___ le uova. {ci sono*/c'è/hanno} | Uova é plural: ci sono.
+E: Ha un ristorante in questa via? => C'è un ristorante in questa via? | «Tem» no sentido de existir é c'è, nunca ha. | Tem um restaurante nesta rua?
+T: Não tem leite. => Non c'è latte. / Non c'è il latte. | Existir = c'è. Na negativa, sem partitivo.
+F: Descreva o seu bairro em seis frases: três com c'è, duas com ci sono e uma com non c'è.
+
+// Aula 27: Prática simples com c'è
+# 27
+C: No banco da praça, uma criança joga «o que tem aqui?». Ela aponta: c'è un cane, c'è il sole, ci sono i fiori. Quando aponta para o banco e pergunta «C'è Marco?», alguém responde: «No, non c'è». Aí c'è vira «está».
+A: Criança que aponta = c'è para mostrar o que existe ; Banco vazio = Marco non c'è (não está) ; Sol e vento na praça = c'è il sole, c'è vento
+R: existir = C'è un cane nel parco. ; estar presente = C'è Marco? No, non c'è. ; tempo = c'è il sole, c'è vento, c'è la nebbia ; problema = Che c'è? (o que foi?) ; cosa c'è = o que tem: Cosa c'è per cena?
+P: c'è il sole = tché il SÔ-le ; vento = VÉN-to ; nebbia = NÉB-bia ; cosa = KÓ-za
+X: Oggi c'è il sole. | Pronto, c'è Marta? | Cosa c'è per cena? | Che c'è? Sei triste?
+Y: Hoje está fazendo sol. | Alô, a Marta está? | O que tem para o jantar? | O que foi? Você está triste?
+L: Pronto, ___ Giulia? [está aí] = c'è | C'è também quer dizer «está presente». | Alô, a Giulia está?
+M: «Cosa c'è per cena?» quer dizer: {O que tem para o jantar?*/A que horas é o jantar?/Quem fez o jantar?} | Cosa c'è = o que tem.
+E: Oggi è sole. => Oggi c'è il sole. / Oggi c'è sole. | O tempo usa c'è: c'è il sole, c'è vento. | Hoje está fazendo sol.
+T: O Marco não está. => Marco non c'è. / Non c'è Marco. | Non c'è = não está aqui.
+F: Escreva o que tem na sua mesa, na sua geladeira e na sua rua agora, e como está o tempo.
+
+// Aula 28: Essere vs avere
+# 28
+C: No balcão do mercadinho, uma balança de dois pratos. No prato ESSERE caem adjetivos e lugares: sono stanco, sono qui. No prato AVERE caem sacos: fame, sete, anni, ragione, bisogno. Quando você põe «fame» no prato errado, a balança apita.
+A: Prato dos adjetivos = essere stanco, essere in ritardo ; Sacos da balança = avere fame, avere anni ; Apito = sono fame está errado
+R: avere ragione, torto = ter razão, estar errado ; avere bisogno di = precisar de ; avere voglia di = estar com vontade de ; avere mal di testa = estar com dor de cabeça ; essere in ritardo, d'accordo = estar atrasado, de acordo
+P: ragione = ra-DJÔ-ne ; bisogno = bi-ZÔ-nho ; voglia = VÓ-lha ; ritardo = ri-TÁR-do
+X: Hai ragione, sono in ritardo. | Ho bisogno di un caffè. | Abbiamo voglia di uscire. | Ho mal di testa.
+Y: Você tem razão, estou atrasado. | Preciso de um café. | Estamos com vontade de sair. | Estou com dor de cabeça.
+L: Ho ___ di dormire. [preciso] = bisogno | Avere bisogno di = precisar de. | Preciso dormir.
+M: Tu ___ ragione. {hai*/sei/stai} | Avere ragione = ter razão.
+E: Sono d'accordo con te, sei ragione. => Sono d'accordo con te, hai ragione. | De acordo vai com essere; razão vai com avere. | Concordo com você, você tem razão.
+T: Estou atrasado. => Sono in ritardo. | Essere in ritardo = estar atrasado (a pessoa). Tardi é a hora: è tardi.
+L: Oggi non ___ voglia di cucinare. [estou com] = ho | Avere voglia di = estar com vontade de. | Hoje não estou com vontade de cozinhar.
+F: Escreva seis frases sobre você hoje: três com essere e três com avere bisogno, voglia ou mal di.
+
+// Aula 29: Essere vs stare
+# 29
+C: Na vitrine, dois manequins trocam de roupa. O primeiro, ESSERE, usa a mesma roupa todos os dias: è alto, è a Milano, è malato. O segundo, STARE, só aparece em cenas de movimento: sta per uscire (está quase saindo), sta zitto, sta attento.
+A: Manequim fixo = essere na maioria dos casos ; Manequim com a mão na maçaneta = stare per + verbo ; Dedo nos lábios = stai zitto, stai attento
+R: stare per + verbo = estar quase: sto per uscire ; stare + gerúndio = sto mangiando ; stare attento, zitto, tranquillo = ficar atento, calado, tranquilo ; stare in piedi, seduto = ficar em pé, sentado ; sul da Itália = stare no lugar de essere é uso regional
+P: sto per uscire = STÓ per u-XÍ-re ; zitto = TSÍT-to ; attento = at-TÉN-to ; piedi = PIÉ-di
+X: Il treno sta per partire. | Stai attento alla borsa! | Sto cercando le chiavi. | La riunione è alle tre.
+Y: O trem está quase saindo. | Cuidado com a bolsa! | Estou procurando as chaves. | A reunião é às três.
+L: Il film ___ per cominciare. [está quase] = sta | Stare per + verbo = estar quase. | O filme está quase começando.
+M: «Sto per uscire» quer dizer: {Estou quase saindo*/Estou fora de casa/Quero sair} | Stare per + infinitivo mostra algo que vai acontecer já.
+E: Siamo per partire. => Stiamo per partire. | A expressão é stare per. | Estamos quase partindo.
+T: O trem está quase saindo. => Il treno sta per partire. | Partir de trem: partire.
+F: Escreva três coisas que você está quase fazendo (sto per) e três que está fazendo agora (sto + gerúndio).
+
+// Aula 30: Presente: -are e -ere
+# 30
+C: No ponto de ônibus, dois ônibus chegam juntos: a linha ARE e a linha ERE. Eles têm os mesmos assentos para IO, TU e NOI (O, I, IAMO). Só LUI e LORO mudam de lugar: A e ANO no primeiro, E e ONO no segundo.
+A: Assentos iguais = -o, -i, -iamo ; Ônibus ARE = lui parla, loro parlano ; Ônibus ERE = lui legge, loro leggono
+R: -are = -o, -i, -a, -iamo, -ate, -ano ; -ere = -o, -i, -e, -iamo, -ete, -ono ; -iare = um I só: studi, mangi ; -care, -gare = giochi, paghi ; leggere, conoscere = leggo, leggi; conosco, conosci (o som muda)
+P: leggo = LÉG-go ; leggi = LÉD-dji ; conosco = ko-NÔS-ko ; conosci = ko-NÔ-xi
+X: Leggo il giornale sull'autobus. | Tu conosci questo quartiere? | I ragazzi giocano in piazza. | Vendete anche il pane?
+Y: Leio o jornal no ônibus. | Você conhece este bairro? | Os meninos brincam na praça. | Vocês também vendem pão?
+L: Loro ___ il giornale. [leggere] = leggono | Loro em -ere: -ono. | Eles leem o jornal.
+L: Tu ___ italiano da molto? [studiare] = studi | Studiare já tem I: studi, um só. | Você estuda italiano há muito tempo?
+M: Lucia ___ in piazza. {corre*/corra/corri} | Lei em -ere: corre.
+E: Marco e Lucia parlono troppo. => Marco e Lucia parlano troppo. | Loro em -are: -ano. | O Marco e a Lucia falam demais.
+T: Você conhece este bairro? => Conosci questo quartiere? / Tu conosci questo quartiere? | Conoscere: conosco, conosci.
+F: Escreva seis frases sobre pessoas do seu bairro usando verbos em -are e -ere.
+
+// Aula 31: Presente: -ire
+# 31
+C: Na porta da padaria, a fila se divide em dois. De um lado, os que entram direto: apro, parto, sento, dormo. Do outro, os que precisam de um carimbo ISC: finisco, preferisco, pulisco. NOI e VOI passam sem carimbo.
+A: Fila direta = aprire, partire, sentire, dormire ; Carimbo ISC = finire, preferire, pulire, capire ; Noi e voi sem carimbo = preferiamo, preferite
+R: sem isc = apro, apri, apre, apriamo, aprite, aprono ; com isc = finisco, finisci, finisce, finiamo, finite, finiscono ; levam isc = capire, finire, preferire, pulire, spedire ; não levam = aprire, dormire, partire, sentire, offrire, seguire ; dica = duas consoantes antes de -ire: quase sempre sem isc (dorm-ire, part-ire)
+P: finisci = fi-NÍ-xi ; preferisco = pre-fe-RÍS-ko ; pulisce = pu-LÍ-xe ; aprono = Á-pro-no
+X: Il panificio apre alle sette. | Preferisco il pane integrale. | A che ora finisci di lavorare? | Noi puliamo la casa il sabato.
+Y: A padaria abre às sete. | Prefiro o pão integral. | A que horas você termina de trabalhar? | Nós limpamos a casa aos sábados.
+L: Io ___ il tè al caffè. [preferire] = preferisco | Preferire leva isc: preferisco. | Prefiro chá a café.
+M: Noi ___ alle sei. {finiamo*/finisciamo/finischiamo} | Noi e voi nunca levam isc.
+E: Il bar apra alle otto. => Il bar apre alle otto. | Lui em -ire: apre. | O bar abre às oito.
+T: A que horas você termina? => A che ora finisci? / A che ora finisci tu? | Finire com isc: finisci, com som de X.
+F: Escreva três frases com verbos -ire com isc e três sem isc.
+
+// Aula 32: Verbo piacere
+# 32
+C: No banco da praça, uma pessoa fica parada, e as coisas vêm agradar: um gelato chega sozinho e diz «ti piaccio?». Se vêm duas ou mais, elas chegam em coro: PIACCIONO. Quem gosta não faz nada: só recebe o MI, TI, GLI, LE.
+A: Gelato que se apresenta = mi piace + singular ou verbo ; Coro de biscoitos = mi piacciono + plural ; Pessoa que recebe = mi, ti, gli, le, ci, vi
+R: mi piace + singular = mi piace il gelato ; mi piacciono + plural = mi piacciono i biscotti ; mi piace + verbo = mi piace leggere ; quem gosta = mi, ti, gli (a ele), le (a ela), ci, vi, gli (a eles) ; negar = non mi piace ; ênfase = A me piace, e a te?
+P: mi piace = mi PIÁ-tche ; mi piacciono = mi PIÁT-tcho-no ; gli piace = lhi PIÁ-tche
+X: Mi piace camminare in centro. | Ti piacciono i film italiani? | A mia madre piace il mare. | Non ci piace il freddo.
+Y: Eu gosto de caminhar no centro. | Você gosta de filmes italianos? | A minha mãe gosta do mar. | Não gostamos do frio.
+L: Mi ___ gli spaghetti. [gosto] = piacciono | Spaghetti é plural: piacciono. | Eu gosto de espaguete.
+L: A Paolo ___ cucinare. [gosta de] = piace | Com verbo é sempre piace. | O Paolo gosta de cozinhar.
+M: «Ela gosta de cinema» é: {Le piace il cinema*/Lei piace il cinema/Gli piace il cinema} | A ela = le. Gli é «a ele».
+E: Io piaccio la pizza. => Mi piace la pizza. / A me piace la pizza. | Io piaccio = «eu agrado». A pizza é que agrada a mim. | Eu gosto de pizza.
+T: Você gosta deste bairro? => Ti piace questo quartiere? / A te piace questo quartiere? | Ti piace, sem «di».
+F: Escreva cinco coisas de que você gosta e três de que não gosta, misturando singular, plural e verbo.
+
+// Aula 33: Exercício: pronomes indiretos + piacere
+# 33
+C: No balcão do mercadinho, cada freguês tem uma etiqueta no carrinho: MI, TI, GLI, LE, CI, VI. O vendedor lê a etiqueta antes de falar: «Le piacciono le pesche? Gli piace il formaggio?». Para ser educado com alguém, ele usa LE com L grande: «Le piace, signora?».
+A: Etiqueta no carrinho = mi, ti, gli, le, ci, vi ; Etiqueta trocada = gli é ele, le é ela ; L grande = Le piace, signora? (formal)
+R: a me = mi piace ; a lui = gli piace ; a lei = le piace ; a Lei (formal) = Le piace? ; a loro = gli piace ou piace a loro
+P: le piacciono = le PIÁT-tcho-no ; formaggio = for-MÁD-djo ; pesche = PÉS-ke
+X: Le piace il vino, signora? | A mio fratello piacciono le moto. | Vi piace questa canzone? | Gli piace viaggiare da solo.
+Y: A senhora gosta de vinho? | O meu irmão gosta de motos. | Vocês gostam desta música? | Ele gosta de viajar sozinho.
+L: Anna adora i gatti: ___ piacciono molto. [a ela] = le | A lei = le. | A Anna adora gatos: ela gosta muito deles.
+M: «Vocês gostam desta música?» é: {Vi piace questa canzone?*/Ci piace questa canzone?/Voi piace questa canzone?} | A voi = vi.
+E: A Marco le piace il calcio. => A Marco piace il calcio. / Gli piace il calcio. / A lui piace il calcio. | A + nome já basta; e, para ele, o pronome é gli. | O Marco gosta de futebol.
+T: Ele gosta de queijo. => Gli piace il formaggio. / A lui piace il formaggio. | A lui = gli.
+F: Escreva do que gostam cinco pessoas que você conhece, com gli, le e a + nome.
+
+// Aula 34: Verbos modais (volere, potere, dovere)
+# 34
+C: Na vitrine, três manequins com placas: VOGLIO estica a mão para uma bolsa, POSSO segura uma chave, DEVO carrega uma pilha de contas. Atrás deles sempre vem um verbo inteiro, de infinitivo, sem nada no meio.
+A: Mão esticada = voglio, vorrei ; Chave = posso ; Pilha de contas = devo
+R: volere = voglio, vuoi, vuole, vogliamo, volete, vogliono ; potere = posso, puoi, può, possiamo, potete, possono ; dovere = devo, devi, deve, dobbiamo, dovete, devono ; modal + infinitivo = devo studiare (sem di, sem a) ; educado = vorrei, potrei, potrebbe?
+P: voglio = VÓ-lho ; può = PUÓ ; dobbiamo = dob-bi-Á-mo ; vorrei = vor-RÉI
+X: Posso entrare? | Oggi devo lavorare fino a tardi. | Vuoi venire con noi? | Vorrei provare questa giacca.
+Y: Posso entrar? | Hoje tenho que trabalhar até tarde. | Você quer vir com a gente? | Eu queria experimentar esta jaqueta.
+L: Domani ___ alzarmi presto. [tenho que] = devo | Dovere + infinitivo, sem nada no meio. | Amanhã tenho que me levantar cedo.
+L: Noi non ___ parcheggiare qui. [podemos] = possiamo | Noi possiamo. | Não podemos estacionar aqui.
+M: Na loja, qual é o pedido mais educado? {Vorrei questa giacca*/Voglio questa giacca/Devo questa giacca} | Vorrei é o condicional de volere: «eu gostaria».
+E: Devo di studiare. => Devo studiare. | Depois de dovere, potere e volere o verbo vai direto. | Tenho que estudar.
+T: Você quer vir com a gente? => Vuoi venire con noi? / Vuoi venire insieme a noi? | Vuoi + infinitivo.
+F: Escreva duas coisas que você quer, duas que pode e duas que tem que fazer esta semana.
+
+// Aula 35: Verbos reflexivos e rotina diária
+# 35
+C: No ponto de ônibus, alguém fez tudo ali mesmo: mi sveglio no banco, mi alzo, mi lavo na poça, mi vesto atrás da placa. Cada ação tem um elástico (MI, TI, SI) preso na cintura do verbo. Quando o ônibus chega, o elástico puxa: «ci sediamo!».
+A: Elástico na cintura = mi, ti, si, ci, vi, si ; Rotina no banco = mi sveglio, mi alzo, mi vesto ; Ônibus que chega = ci sediamo
+R: lavarsi = mi lavo, ti lavi, si lava, ci laviamo, vi lavate, si lavano ; o pronome vem antes = mi alzo alle sette ; com modal = devo alzarmi ou mi devo alzare ; rotina = svegliarsi, alzarsi, lavarsi, vestirsi, addormentarsi ; também reflexivos = chiamarsi, sentirsi, divertirsi, annoiarsi
+P: mi sveglio = mi ZVÊ-lho ; mi alzo = mi ÁL-tso ; ci laviamo = tchi la-vi-Á-mo ; si veste = si VÉS-te
+X: Mi sveglio sempre alle sette. | Marco si fa la doccia la sera. | A che ora vi alzate? | Ci divertiamo molto in piazza.
+Y: Sempre acordo às sete. | O Marco toma banho à noite. | A que horas vocês se levantam? | A gente se diverte muito na praça.
+L: Io ___ alzo presto. [pronome] = mi | Io: mi alzo. | Eu me levanto cedo.
+M: Come ___ senti oggi? {ti*/si/mi} | Tu: ti senti.
+E: Prendo la doccia e poi vesto. => Faccio la doccia e poi mi vesto. / Mi faccio la doccia e poi mi vesto. | Tomar banho é fare la doccia, e vestir-se precisa do mi. | Tomo banho e depois me visto.
+T: A que horas você acorda? => A che ora ti svegli? | Svegliarsi = acordar; alzarsi = levantar.
+F: Conte a sua manhã em seis frases com verbos reflexivos.
+
+// Aula 36: Guia completo de verbos reflexivos
+# 36
+C: Na porta da padaria há um espelho. Quem olha para si mesmo se arruma: si pettina, si trucca. Dois namorados olham um para o outro: si baciano. E um padeiro nervoso só muda de humor: si arrabbia. O mesmo SI, três histórias.
+A: Espelho = reflexivo de verdade: si pettina ; Namorados = recíproco: si baciano, ci vediamo ; Padeiro vermelho = mudança: si arrabbia, si annoia
+R: reflexivo = a ação volta para a pessoa: mi lavo ; recíproco = um ao outro: ci vediamo domani ; pronominal = arrabbiarsi, annoiarsi, accorgersi ; com parte do corpo = mi lavo le mani (sem possessivo) ; no passado = com essere: mi sono alzato, mi sono alzata
+P: si arrabbia = si ar-RÁB-bia ; mi pettino = mi PÉT-ti-no ; accorgersi = ak-KÓR-djer-si
+X: Ci vediamo domani in piazza. | Mi lavo le mani prima di mangiare. | Perché ti arrabbi? | Stamattina mi sono alzata tardi.
+Y: A gente se vê amanhã na praça. | Lavo as mãos antes de comer. | Por que você fica bravo? | Hoje de manhã me levantei tarde.
+L: Mi lavo ___ mani. [as] = le | Parte do corpo com artigo, sem possessivo. | Eu lavo as mãos.
+M: «Ci vediamo domani» quer dizer: {A gente se vê amanhã*/Vocês nos veem amanhã/Vemos tudo amanhã} | Ci recíproco: um ao outro.
+E: Mi lavo le mie mani. => Mi lavo le mani. | O mi já diz de quem são as mãos. | Eu lavo as mãos.
+T: A gente se vê amanhã. => Ci vediamo domani. / Ci vediamo domani! | Verbo recíproco com ci.
+F: Escreva três frases reflexivas, duas recíprocas e uma com arrabbiarsi ou annoiarsi.
+
+// Aula 37: Verbos reflexivos (parte 1)
+# 37
+C: No banco da praça, o pronome é um pássaro. Com o verbo conjugado, ele pousa na frente: MI riposo. Com o infinitivo, ele pousa no rabo da palavra e derruba o E: riposarE vira riposarMI. Se houver um modal, o pássaro escolhe um dos dois galhos.
+A: Pássaro na frente = mi riposo ; Pássaro no rabo = riposarmi, sem o E final ; Dois galhos = voglio riposarmi ou mi voglio riposare
+R: verbo conjugado = pronome antes: ti riposi ; infinitivo = pronome no fim: riposarti ; com modal = posso sedermi? ou mi posso sedere? ; negativa = non mi ricordo ; ricordarsi di, dimenticarsi di = lembrar-se, esquecer-se de
+P: riposarmi = ri-po-ZÁR-mi ; sedermi = se-DÊR-mi ; mi ricordo = mi ri-KÓR-do
+X: Posso sedermi qui? | Non mi ricordo il tuo nome. | Vogliamo riposarci un po'. | Ti devi sbrigare!
+Y: Posso me sentar aqui? | Não me lembro do seu nome. | Queremos descansar um pouco. | Você tem que se apressar!
+L: Scusi, posso seder___? [me] = mi | No infinitivo o pronome cola no fim: sedermi. | Com licença, posso me sentar?
+M: Qual frase está certa? {Voglio riposarmi*/Voglio mi riposare/Voglio riposaremi} | O pronome vai antes do modal ou colado no infinitivo, sem o E.
+E: Non ricordo mi il tuo nome. => Non mi ricordo il tuo nome. / Non ricordo il tuo nome. | Com verbo conjugado, o pronome vem antes. | Não me lembro do seu nome.
+T: Preciso descansar. => Devo riposarmi. / Mi devo riposare. / Ho bisogno di riposarmi. / Ho bisogno di riposare. | Descansar = riposarsi.
+F: Escreva quatro frases com modal + verbo reflexivo e reescreva cada uma mudando o pronome de lugar.
+
+// Aula 38: Adjetivos possessivos
+# 38
+C: No balcão do mercadinho, cada produto tem dono e artigo: IL mio pane, LA mia frutta. Mas quando chega um parente sozinho (mio padre, mia sorella), ele entra sem crachá. Se vêm vários parentes juntos, o segurança exige o crachá de volta: I miei fratelli.
+A: Crachá com artigo = il mio, la mia, i miei, le mie ; Parente sozinho = mio padre, sem artigo ; Parentes em grupo = i miei fratelli
+R: com artigo = il mio libro, la tua casa, i suoi amici ; parente no singular = sem artigo: mia madre, tuo fratello ; parente no plural = com artigo: le mie sorelle ; loro = sempre com artigo e nunca muda: la loro madre ; suo, sua = dele, dela ou do senhor; concorda com a coisa
+P: miei = MIÉI ; tuoi = TUÓI ; suoi = SUÓI ; figlio = FÍ-lho
+X: Mia sorella abita a Napoli. | I miei genitori sono in pensione. | Dov'è la tua borsa? | Anna ama il suo lavoro.
+Y: A minha irmã mora em Nápoles. | Os meus pais são aposentados. | Onde está a sua bolsa? | A Anna ama o trabalho dela.
+L: ___ amici arrivano stasera. [os meus] = I miei | Artigo + possessivo no plural: i miei. | Os meus amigos chegam hoje à noite.
+M: Qual está certo? {Mio padre è medico*/Il mio padre è medico/Mio il padre è medico} | Parente no singular não leva artigo.
+E: La mia madre cucina bene. => Mia madre cucina bene. | Com um parente só, tire o artigo. | A minha mãe cozinha bem.
+T: O trabalho dela é interessante. => Il suo lavoro è interessante. | Dela e dele = suo, que concorda com lavoro.
+L: ___ sorelle studiano a Roma. [as minhas] = Le mie | Parente no plural volta a ter artigo. | As minhas irmãs estudam em Roma.
+F: Apresente a sua família em seis frases, com e sem artigo.
+
+// Aula 39: Possessivos: mio, tuo, suo...
+# 39
+C: Na vitrine, uma prateleira de etiquetas com nomes de donos. A etiqueta não olha para o dono, olha para o objeto: a bolsa do Marco é LA SUA borsa, e a bolsa da Anna também é LA SUA borsa. Uma etiqueta só, LORO, é dura como pedra e nunca muda.
+A: Etiqueta que olha o objeto = la sua borsa (dele ou dela) ; Etiqueta de pedra = il loro, la loro, i loro ; Pergunta na caixa = Di chi è?
+R: nostro, vostro = o nosso, o de vocês ; loro = o deles, o delas: la loro casa ; perguntar = Di chi è questa borsa? ; responder = È mia. È di Marco. ; sem artigo = casa mia (minha casa, o lar), a casa mia, amore mio
+P: nostro = NÓS-tro ; loro = LÔ-ro ; di chi è = di ki É ; casa mia = KÁ-za MÍ-a
+X: Di chi è questa giacca? | La loro casa è in centro. | Il nostro cane si chiama Pippo. | Stasera ceniamo a casa mia.
+Y: De quem é esta jaqueta? | A casa deles fica no centro. | O nosso cachorro se chama Pippo. | Hoje à noite jantamos na minha casa.
+L: ___ chi è questo ombrello? [de] = Di | Di chi è? = de quem é? | De quem é este guarda-chuva?
+M: «A casa deles» é: {la loro casa*/la lora casa/la sua casa} | Loro nunca muda e sempre tem artigo.
+E: Questa è la macchina loro madre. => Questa è la macchina della loro madre. | Posse entre dois nomes é di + artigo, e loro mantém o artigo. | Este é o carro da mãe deles.
+T: De quem é esta bolsa? => Di chi è questa borsa? | Resposta curta: è mia.
+F: Escolha seis objetos da casa e diga de quem são, com È mio, È di... e la loro.
+
+// Aula 40: Preposições articuladas
+# 40
+C: No ponto de ônibus, preposições e artigos se beijam e viram uma palavra só: DI + IL = DEL, A + LA = ALLA, IN + I = NEI. O casal mais apaixonado, SU + LO, vira SULLO. PER e TRA ficam solteiros, olhando a placa.
+A: Beijo no ponto = di + il vira del ; Cinco casais = di, a, da, in, su ; Solteiros = per il, tra i
+R: di = del, dello, della, dell', dei, degli, delle ; a = al, allo, alla, all', ai, agli, alle ; da = dal, dallo, dalla, dall', dai, dagli, dalle ; in = nel, nello, nella, nell', nei, negli, nelle ; su = sul, sullo, sulla, sull', sui, sugli, sulle ; con = quase sempre separado: con il, con la
+P: nello = NÊL-lo ; dell'amico = del-la-MÍ-ko ; negli = NÊ-lhi ; sugli = SÚ-lhi
+X: L'autobus arriva alla stazione. | Le chiavi sono nella borsa. | Scendo alla fermata dell'ospedale. | Il gatto è sul tetto.
+Y: O ônibus chega à estação. | As chaves estão na bolsa. | Eu desço no ponto do hospital. | O gato está no telhado.
+L: Le chiavi sono ___ borsa. [na] = nella | In + la = nella. | As chaves estão na bolsa.
+L: Il libro è ___ zaino. [na] = nello | In + lo = nello (lo zaino). | O livro está na mochila.
+M: Vengo ___ ufficio adesso. {dall'*/dal/dallo} | Da + l' = dall'ufficio.
+E: Vado in la cucina. => Vado nella cucina. / Vado in cucina. | In + la vira nella; com cômodos da casa também se diz só in cucina. | Vou à cozinha.
+T: O gato está em cima da mesa. => Il gatto è sul tavolo. / Il gatto sta sul tavolo. | Su + il = sul.
+F: Escreva dez combinações diferentes de preposição + artigo, cada uma em uma frase sobre o seu dia.

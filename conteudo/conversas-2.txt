@@ -1,0 +1,179 @@
+# 11 | La mia famiglia
+P: Isabella | mãe de uma amiga | f
+S: Você janta na casa de uma amiga, e a mãe dela quer conhecer você.
+O: falar da minha família
+N: Hai una famiglia grande? | Você tem uma família grande?
+T: Diga que tem dois irmãos. | ho/siamo ; due/fratell*/sorell* | Ho due fratelli. || Sì, ho due fratelli.
+N: Sono più grandi o più piccoli di te? | São mais velhos ou mais novos que você?
+T: Diga que são mais velhos. | grandi/vecchi/maggiori | Sono più grandi di me. || Più grandi.
+N: E i tuoi genitori dove abitano? | E os seus pais, onde moram?
+T: Diga que moram no Brasil. | abitano/vivono/in ; brasile | Abitano in Brasile. || I miei genitori vivono in Brasile.
+N: Ti mancano molto? | Você sente muita falta deles?
+T: Diga que sim, sente falta. | si/mancano/molto/tanto | Sì, mi mancano molto. || Sì, tanto.
+N: Tesoro! E che lavoro fa tua madre? | Querido! E o que a sua mãe faz?
+T: Diga que ela é professora. | insegnante/professoressa/maestra | Mia madre è insegnante. || Fa l'insegnante.
+N: Che bello. Ti assomiglia? | Que bom. Ela se parece com você?
+T: Diga que sim, vocês têm os mesmos olhos. | occhi | Sì, abbiamo gli stessi occhi. || Sì, ho i suoi occhi.
+N: Prendi ancora un po' di lasagne! | Pegue mais um pouco de lasanha!
+T: Agradeça e elogie a comida. | grazie ; buon*/squisit*/delizios* | Grazie, sono buonissime! || Volentieri, grazie, sono squisite.
+
+# 12 | Il primo giorno di lavoro
+P: Stefano | seu novo chefe | m
+S: É o seu primeiro dia em uma empresa em Milão.
+O: falar do meu trabalho
+N: Benvenuto! Come ti senti? | Bem-vindo! Como você está se sentindo?
+T: Diga que está um pouco nervoso(a), mas contente. | nervos*/emozionat* ; content*/felice | Sono un po' nervoso, ma contento. || Un po' emozionata, ma felice.
+N: È normale. Dove lavoravi prima? | É normal. Onde você trabalhava antes?
+T: Diga que trabalhava em um banco. | lavoravo/in ; banca | Lavoravo in una banca. || Prima lavoravo in banca.
+N: E di cosa ti occupavi? | E com o que você trabalhava?
+T: Diga que cuidava dos servidores. | occupavo/gestivo/servizi/lavoravo ; server/sistemi | Mi occupavo dei server. || Gestivo i server.
+N: Ottimo, ci serve proprio questo. Hai domande? | Ótimo, é bem isso que precisamos. Tem perguntas?
+T: Pergunte a que horas começa o expediente. | che ora ; comincia*/inizia* | A che ora si comincia? || A che ora iniziamo?
+N: Alle nove, ma siamo flessibili. | Às nove, mas somos flexíveis.
+T: Pergunte onde fica a sua mesa. | dov*/qual ; scrivania/posto | Dov'è la mia scrivania? || Qual è il mio posto?
+N: Vicino alla finestra. Pranziamo insieme? | Perto da janela. Almoçamos juntos?
+T: Aceite com prazer. | volentieri/si/certo/con piacere | Volentieri, grazie! || Sì, con piacere.
+
+# 13 | In trattoria
+P: Cameriera | garçonete | f
+S: Você entra em uma trattoria com um amigo, sem reserva.
+O: pedir mesa, comida e a conta
+N: Buonasera! Avete prenotato? | Boa noite! Vocês reservaram?
+T: Diga que não e peça uma mesa para dois. | tavolo ; due | No, un tavolo per due, per favore. || No. C'è un tavolo per due?
+N: Prego, da questa parte. Cosa bevete? | Por favor, por aqui. O que vão beber?
+T: Peça água com gás. | acqua ; frizzante/gassata | Una bottiglia d'acqua frizzante. || Acqua frizzante, grazie.
+N: E da mangiare? | E para comer?
+T: Pergunte o que ela recomenda. | consigli* | Cosa ci consiglia? || Che cosa mi consiglia?
+N: Oggi le tagliatelle al ragù sono speciali. | Hoje o tagliatelle ao ragu está especial.
+T: Peça o tagliatelle. | tagliatelle | Allora prendo le tagliatelle. || Per me le tagliatelle, grazie.
+N: E come secondo? | E como segundo prato?
+T: Diga que não quer, só uma salada. | insalata | No, solo un'insalata. || Niente secondo, solo un'insalata mista.
+N: ... Tutto bene? Un dolce? | ... Tudo bem? Uma sobremesa?
+T: Diga que estava tudo ótimo e peça um tiramisù. | tiramisu | Tutto buonissimo. Un tiramisù, per favore. || Sì, un tiramisù, grazie.
+N: Ecco a voi. | Aqui está.
+T: Peça a conta. | conto | Ci porta il conto, per favore? || Il conto, per favore.
+
+# 14 | In aeroporto
+P: Impiegato | atendente da companhia aérea | m
+S: Você está no check-in do aeroporto de Roma.
+O: fazer o check-in no aeroporto
+N: Buongiorno, passaporto e prenotazione, prego. | Bom dia, passaporte e reserva, por favor.
+T: Entregue os documentos. | ecco*/tenga/prego | Ecco a Lei. || Eccoli, buongiorno.
+N: Ha bagagli da imbarcare? | Tem bagagem para despachar?
+T: Diga que tem uma mala. | valigia/bagaglio | Sì, una valigia. || Ho solo una valigia.
+N: Preferisce finestrino o corridoio? | Prefere janela ou corredor?
+T: Peça a janela. | finestrino | Finestrino, per favore. || Vorrei il finestrino.
+N: Ha oggetti fragili nella valigia? | Tem objetos frágeis na mala?
+T: Diga que não. | no/niente/nessun* | No, niente. || No, nessuno.
+N: Il volo è in ritardo di mezz'ora. | O voo está meia hora atrasado.
+T: Pergunte de que portão sai. | che/qual* ; uscita/gate | Da che uscita parte? || Qual è il gate?
+N: Uscita quindici. L'imbarco è alle dieci. | Portão quinze. O embarque é às dez.
+T: Confirme o portão e a hora. | quindici ; dieci | Uscita quindici, alle dieci. Grazie! || Quindici alle dieci, perfetto.
+
+# 15 | In albergo
+P: Receptionist | recepcionista | f
+S: Você chega ao hotel em Nápoles com uma reserva.
+O: fazer o check-in no hotel e pedir informações
+N: Buonasera, benvenuto! | Boa noite, bem-vindo!
+T: Diga que tem uma reserva em seu nome. | prenotazione/prenotato | Buonasera, ho una prenotazione a nome Souza. || Ho prenotato una camera a nome Lima.
+N: Sì, una camera per tre notti, giusto? | Sim, um quarto por três noites, certo?
+T: Confirme: três noites. | si/giusto/tre/esatto | Sì, tre notti. || Esatto, grazie.
+N: La camera è la duecentoquattro. | O quarto é o duzentos e quatro.
+T: Pergunte se o café da manhã está incluído. | colazione ; compres*/inclus* | La colazione è compresa? || La colazione è inclusa?
+N: Sì, dalle sette alle dieci. | Sim, das sete às dez.
+T: Pergunte a senha do wi-fi. | password/codice ; wifi/wi fi | Qual è la password del wi-fi? || Mi dà la password del wi-fi?
+N: È scritta sulla chiave. Altro? | Está escrita na chave. Mais alguma coisa?
+T: Pergunte se tem um bom restaurante aqui perto. | ristorante/pizzeria/trattoria ; vicino/zona | C'è un buon ristorante qui vicino? || Conosce una buona pizzeria in zona?
+N: Sì, la pizzeria all'angolo è ottima. | Sim, a pizzaria da esquina é ótima.
+T: Agradeça e deseje boa noite. | grazie ; buona serata/buonasera/buonanotte | Grazie mille, buona serata! || Grazie, buonanotte.
+
+# 16 | Com'è andato il fine settimana?
+P: Marta | sua amiga | f
+S: É segunda, e a Marta quer saber do seu fim de semana.
+O: contar o que fiz (passado)
+N: Allora, com'è andato il fine settimana? | E aí, como foi o fim de semana?
+T: Diga que foi muito bom. | bene/benissimo/bello | Benissimo, grazie! || È andato molto bene.
+N: Cosa hai fatto sabato? | O que você fez no sábado?
+T: Diga que foi à praia (essere!). | sono andat*/siamo andat* ; mare/spiaggia | Sono andato al mare. || Sono andata al mare.
+N: Che bello! Con chi? | Que bom! Com quem?
+T: Diga que com uns amigos. | con ; amic* | Con degli amici. || Con due amiche.
+N: E avete fatto il bagno? | E vocês entraram na água?
+T: Diga que não, a água estava fria. | acqua/fredd* ; fredd* | No, l'acqua era fredda. || No, era troppo fredda l'acqua.
+N: E domenica? | E no domingo?
+T: Diga que dormiu até tarde. | ho dormito/mi sono alzat*/mi sono svegliat* ; tardi | Ho dormito fino a tardi. || Mi sono alzata tardi.
+N: Fai bene! La sera sei uscito? | Faz bem! À noite você saiu?
+T: Diga que viu um filme em casa. | ho visto/ho guardato/abbiamo visto ; film | No, ho visto un film a casa. || Ho guardato un film.
+N: Io invece ho lavorato, che noia! | Já eu trabalhei, que chato!
+T: Lamente por ela e sugira sair juntos no próximo sábado. | sabato/fine settimana/insieme | Mi dispiace! Sabato usciamo insieme? || Poverina! Il prossimo sabato usciamo.
+
+# 17 | In taxi
+P: Tassista | taxista | m
+S: Você pega um táxi na estação de Turim.
+O: ir a um lugar de táxi e conversar
+N: Buonasera, dove La porto? | Boa noite, para onde o levo?
+T: Diga que quer ir à rua Garibaldi, número dez. | via/garibaldi ; dieci | In via Garibaldi, numero dieci. || Devo andare in via Garibaldi dieci.
+N: Va bene. È la prima volta a Torino? | Tudo bem. É a primeira vez em Turim?
+T: Diga que sim, é a primeira vez. | prima volta/si | Sì, è la prima volta. || Sì, non ci sono mai stato.
+N: Le piacerà! Di dov'è Lei? | Vai gostar! De onde o senhor é?
+T: Diga que é brasileiro(a). | brasil* | Sono brasiliano. || Vengo dal Brasile.
+N: Parla bene italiano! Da quanto lo studia? | Fala bem italiano! Há quanto tempo estuda?
+T: Diga que estuda há seis meses. | da ; sei mesi | Da sei mesi. || Lo studio da sei mesi.
+N: Complimenti! C'è traffico, abbia pazienza. | Parabéns! Tem trânsito, tenha paciência.
+T: Pergunte quanto tempo leva. | quanto ; vuole/manca/tempo/mettiamo | Quanto ci vuole? || Quanto tempo ci mettiamo?
+N: Dieci minuti. ... Eccoci arrivati. Sono quindici euro. | Dez minutos. ... Chegamos. São quinze euros.
+T: Pergunte se pode pagar com cartão. | carta | Posso pagare con la carta? || Accetta la carta?
+N: Certo. Buona permanenza! | Claro. Boa estadia!
+T: Agradeça e despeça-se. | grazie/arrivederci/buona serata | Grazie, buona serata! || Grazie mille, arrivederci!
+
+# 18 | In farmacia
+P: Farmacista | farmacêutica | f
+S: Você acordou com dor de garganta e vai à farmácia.
+O: comprar um remédio e entender como tomar
+N: Buongiorno, mi dica. | Bom dia, pode falar.
+T: Diga que está com dor de garganta. | gola | Ho mal di gola. || Mi fa male la gola.
+N: Da quanto tempo? | Há quanto tempo?
+T: Diga que desde ontem. | ieri | Da ieri. || Da ieri sera.
+N: Ha anche la febbre? | Está com febre também?
+T: Diga que não, mas está com tosse. | toss* | No, ma ho la tosse. || Niente febbre, ma ho un po' di tosse.
+N: È allergico a qualche medicina? | É alérgico a algum remédio?
+T: Diga que não é alérgico(a). | no/non | No, non sono allergico. || No, a niente.
+N: Allora Le do queste pastiglie. | Então vou lhe dar estas pastilhas.
+T: Pergunte quantas vezes por dia deve tomar. | quant* ; volte/giorno | Quante volte al giorno? || Quante ne devo prendere al giorno?
+N: Tre volte al giorno, dopo i pasti. | Três vezes por dia, depois das refeições.
+T: Repita a instrução para confirmar. | tre ; pasti/mangiato/giorno | Tre volte al giorno, dopo i pasti. || Va bene, tre al giorno dopo i pasti.
+N: Esatto. Sono nove euro. | Isso. São nove euros.
+T: Pague e agradeça. | ecco/grazie | Ecco, grazie mille. || Ecco a Lei, grazie.
+
+# 19 | Dal medico
+P: La dottoressa Verdi | médica | f
+S: Você está no consultório porque não se sente bem.
+O: explicar o que sinto ao médico
+N: Buongiorno, si accomodi. Che cosa si sente? | Bom dia, sente-se. O que o senhor está sentindo?
+T: Diga que está com dor nas costas. | schiena | Mi fa male la schiena. || Ho mal di schiena.
+N: Da quando? | Desde quando?
+T: Diga que há uma semana. | settimana | Da una settimana. || Da circa una settimana.
+N: Ha fatto sforzi, sport? | Fez esforço, esporte?
+T: Diga que mudou de casa (levou caixas). | trasloco/scatole/portat*/casa | Sì, ho fatto un trasloco. || Ho portato molte scatole.
+N: Capisco. Le fa male quando si muove? | Entendo. Dói quando o senhor se mexe?
+T: Diga que sim, principalmente de manhã. | mattina | Sì, soprattutto la mattina. || Sì, di mattina molto.
+N: Prenda questa crema e riposi qualche giorno. | Use esta pomada e descanse alguns dias.
+T: Pergunte se pode trabalhar. | posso ; lavor* | Posso lavorare? || Posso andare al lavoro?
+N: Sì, ma non sollevi pesi. | Sim, mas não levante peso.
+T: Agradeça à médica. | grazie | Grazie, dottoressa. || La ringrazio, grazie mille.
+
+# 20 | Una telefonata
+P: Segretario | secretário | m
+S: Você liga para um escritório para falar com a doutora Conti.
+O: falar ao telefone e deixar um recado
+N: Pronto, studio Conti, buongiorno. | Alô, escritório Conti, bom dia.
+T: Diga que quer falar com a doutora Conti. | parlare ; conti/dottoressa | Buongiorno, vorrei parlare con la dottoressa Conti. || Posso parlare con la dottoressa Conti?
+N: Chi parla? | Quem fala?
+T: Diga o seu nome. | sono/mi chiamo/parla | Sono Ana Souza. || Mi chiamo Pedro Lima.
+N: Mi dispiace, ora non c'è. | Sinto muito, ela não está agora.
+T: Pergunte quando ela volta. | quando/che ora ; torna/arriva/c e | Quando torna? || A che ora torna?
+N: Verso le quattro. Vuole lasciare un messaggio? | Lá pelas quatro. Quer deixar um recado?
+T: Diga que sim: peça para ela ligar para você. | richiam*/chiam*/telefon* | Sì, può richiamarmi, per favore? || Sì, le dica di chiamarmi.
+N: Certo. Mi dà il Suo numero? | Claro. Pode me dar o seu número?
+T: Diga o seu número (ao menos seis algarismos). | num:6 | Tre tre tre, quattro cinque sei, sette otto nove. || 333 456 789.
+N: Perfetto, riferisco. | Perfeito, dou o recado.
+T: Agradeça e despeça-se. | grazie/arrivederci/buona giornata | Grazie, arrivederci. || Grazie mille, buona giornata!

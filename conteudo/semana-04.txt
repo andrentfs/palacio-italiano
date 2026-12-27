@@ -1,0 +1,294 @@
+// Ambiente 4 — Clinica e Palestra. Aulas 61 a 80.
+
+// Aula 61: Futuro semplice e condizionale
+# 61
+C: Na porta da clínica, dois letreiros quase iguais piscam. PARLERÒ (vou falar) tem um acento firme, como promessa de médico. PARLEREI (eu falaria) termina em EI, com voz de quem pede com jeitinho. Um Ò decidido e um EI educado.
+A: Ò firme = parlerò: vou falar ; EI educado = parlerei: falaria ; Mesmo radical = andr-ò, andr-ei
+R: futuro = parlerò, parlerai, parlerà ; condicional = parlerei, parleresti, parlerebbe ; nós = parleremo (futuro, um M), parleremmo (condicional, dois M) ; mesmo radical = sarò, sarei; avrò, avrei; potrò, potrei ; função = futuro promete; condicional deseja, pede, aconselha
+P: parlerei = par-le-RÉI ; parleremmo = par-le-RÊM-mo ; andrebbe = an-DRÉB-be
+X: Domani parlerò con il dottore. | Parlerei con il dottore, ma non c'è. | Con più tempo faremmo sport. | Un giorno faremo una maratona.
+Y: Amanhã vou falar com o médico. | Eu falaria com o médico, mas ele não está. | Com mais tempo faríamos esporte. | Um dia faremos uma maratona.
+L: Io ___ in palestra, ma sono stanca. [andare, eu iria] = andrei | Condicional: andrei. | Eu iria à academia, mas estou cansada.
+M: «Nós falaríamos» é: {parleremmo*/parleremo/parlaremmo} | Condicional tem dois M; futuro tem um só.
+E: Mi piacerà un caffè adesso. => Mi piacerebbe un caffè adesso. | Desejo agora: condicional, piacerebbe. | Eu gostaria de um café agora.
+T: Eu iria com você, mas tenho que trabalhar. => Verrei con te, ma devo lavorare. / Andrei con te, ma devo lavorare. | Ir junto com alguém costuma ser venire: verrei con te.
+F: Escreva três frases com «vou fazer» (futuro) e três com «eu faria, mas...» (condicional).
+
+// Aula 62: Condizionale presente e passato
+# 62
+C: Você está deitado na maca, e dois médicos falam com você. O do presente dá conselhos: «Dovresti riposare». O do passado só lamenta: «Avresti dovuto riposare!». O segundo sempre carrega uma mala com o particípio dentro.
+A: Médico do conselho = dovresti riposare ; Médico do lamento = avresti dovuto riposare ; Mala do particípio = avrei + mangiato, sarei + andato
+R: presente = mangerei, prenderei, dormirei ; passado = avrei mangiato, sarei andato ; lamento = Avrei dovuto studiare. ; oportunidade perdida = Avrei potuto venire. ; auxiliar = o mesmo do passato prossimo: sarei andata, avrei visto
+P: avrei = a-VRÉI ; sarei = sa-RÉI ; dovresti = do-VRÉS-ti ; avremmo = a-VRÊM-mo
+X: Dovresti bere più acqua. | Avrei dormito di più, ma avevo un esame. | Saremmo venuti volentieri. | Potresti chiudere la porta?
+Y: Você deveria beber mais água. | Eu teria dormido mais, mas tinha uma prova. | Teríamos vindo com prazer. | Você poderia fechar a porta?
+L: ___ dovuto chiamarti prima, scusa. [eu deveria ter] = Avrei | Avrei dovuto + infinitivo = eu deveria ter... | Eu deveria ter ligado antes, desculpe.
+M: «Você deveria descansar» é: {Dovresti riposare*/Dovrai riposare/Avresti riposato} | Conselho: condicional presente de dovere.
+E: Avrei andato al mare, ma pioveva. => Sarei andato al mare, ma pioveva. / Sarei andata al mare, ma pioveva. | Andare continua com essere no condicional. | Eu teria ido à praia, mas chovia.
+T: Você poderia abrir a janela? => Potresti aprire la finestra? / Potrebbe aprire la finestra? | Tu: potresti. Lei: potrebbe.
+F: Dê três conselhos com dovresti e conte três arrependimentos com avrei dovuto.
+
+// Aula 63: Condizionale presente (formação)
+# 63
+C: Na mesa do médico, uma receita de seis linhas: -EI, -ESTI, -EBBE, -EMMO, -ESTE, -EBBERO. O médico cola as seis terminações no mesmo frasco do futuro: PARLER-, PRENDER-, DORMIR-. Remédio novo, frasco velho.
+A: Frasco do futuro = parler-, prender-, dormir- ; Receita de seis linhas = -ei, -esti, -ebbe, -emmo, -este, -ebbero ; Frascos quebrados = sar-, avr-, far-, vorr-, verr-
+R: parlare = parlerei, parleresti, parlerebbe, parleremmo, parlereste, parlerebbero ; dormire = dormirei, dormiresti, dormirebbe ; essere, avere = sarei, avrei ; fare, stare, dare = farei, starei, darei ; volere, venire, tenere = vorrei, verrei, terrei
+P: farebbero = fa-RÉB-be-ro ; verrei = ver-RÉI ; vorremmo = vor-RÊM-mo
+X: Vorrei prenotare una visita. | Loro verrebbero volentieri. | Tu cosa faresti al mio posto? | Noi preferiremmo il mattino.
+Y: Eu gostaria de marcar uma consulta. | Eles viriam com prazer. | O que você faria no meu lugar? | Nós preferiríamos a parte da manhã.
+L: Tu cosa ___ al mio posto? [fare] = faresti | Fare: farei, faresti, farebbe. | O que você faria no meu lugar?
+L: Loro ___ volentieri. [venire] = verrebbero | Venire: verrei, com dois R; loro: -ebbero. | Eles viriam com prazer.
+M: Noi ___ un appuntamento per lunedì. {vorremmo*/vorremo/voleremmo} | Condicional: vorremmo, com MM. Vorremo é futuro.
+E: Io vorrebbe un'informazione. => Io vorrei un'informazione. / Vorrei un'informazione. | Io: -ei. Vorrebbe é lui, lei. | Eu gostaria de uma informação.
+T: O que você faria? => Cosa faresti? / Che cosa faresti? / Tu cosa faresti? / Che faresti? | Fare no condicional: faresti.
+F: Conjugue vorrei, farei e potrei nas seis pessoas e escreva uma frase com cada verbo.
+
+// Aula 64: Condizionale presente (usos)
+# 64
+C: Diante do espelho da academia, o seu reflexo é mais educado do que você. Você pensa «quero», ele diz VORREI. Você pensa «abra», ele diz POTREBBE aprire? E às vezes ele fofoca, sem certeza: «Il direttore SAREBBE malato».
+A: Reflexo educado = vorrei, potrebbe ; Dedo de conselho = dovresti, al tuo posto farei ; Fofoca no espelho = sarebbe malato (dizem que está)
+R: pedido gentil = Potrebbe aiutarmi? Mi darebbe...? ; desejo = Mi piacerebbe viaggiare. ; conselho = Al tuo posto, andrei dal medico. ; notícia não confirmada = Il ministro sarebbe a Parigi. ; dúvida = Non saprei. (eu não saberia dizer)
+P: potrebbe = po-TRÉB-be ; saprei = sa-PRÉI ; piacerebbe = pia-tche-RÉB-be
+X: Mi darebbe una mano, per favore? | Mi piacerebbe imparare a nuotare. | Al tuo posto, dormirei di più. | Non saprei cosa dire.
+Y: O senhor me daria uma ajuda, por favor? | Eu gostaria de aprender a nadar. | No seu lugar, eu dormiria mais. | Não sei bem o que dizer.
+L: Scusi, ___ aiutarmi? [poderia, formal] = potrebbe | Com Lei: potrebbe. | Com licença, o senhor poderia me ajudar?
+M: No jornal: «Il cantante sarebbe a Roma». O que isso significa? {Dizem que ele está em Roma, sem confirmação*/Ele com certeza está em Roma/Ele estava em Roma} | O condicional marca notícia não confirmada.
+E: Mi piacerebbe di imparare a nuotare. => Mi piacerebbe imparare a nuotare. | Depois de piacere, o verbo vai direto. | Eu gostaria de aprender a nadar.
+T: No seu lugar, eu iria ao médico. => Al tuo posto, andrei dal medico. / Al posto tuo, andrei dal medico. / Io al tuo posto andrei dal medico. | Conselho: al tuo posto + condicional.
+F: Escreva quatro pedidos educados para uma clínica e dois conselhos para um amigo.
+
+// Aula 65: Pronomes diretos e indiretos
+# 65
+C: Pela janela do spa você vê duas massagistas. A DIRETA pega a pessoa ou a coisa com a mão: LO, LA, LI, LE vedo. A INDIRETA entrega algo A alguém: GLI, LE dou uma toalha. Antes de escolher, pergunte ao verbo: «o quê?» ou «a quem?».
+A: Mão que pega = lo, la, li, le: o quê? ; Toalha entregue = gli, le: a quem? ; Porta comum = mi, ti, ci, vi servem para os dois
+R: direto = mi, ti, lo, la, ci, vi, li, le ; indireto = mi, ti, gli, le, ci, vi, gli ; verbos com a = telefonare a, scrivere a, dire a, chiedere a ; verbos sem a = aiutare, ascoltare, aspettare, ringraziare qualcuno ; no passado = lo, la, li, le concordam: l'ho vista, li ho visti
+P: li = LI ; gli = LHI ; l'ho vista = LÓ VÍS-ta ; aiutarla = a-iu-TÁR-la
+X: Vedi Laura? Sì, la vedo. | Telefono a Marco e gli chiedo un favore. | Li ho visti ieri in piscina. | Signora, La posso aiutare?
+Y: Você está vendo a Laura? Sim, estou vendo. | Ligo para o Marco e peço um favor a ele. | Eu os vi ontem na piscina. | Senhora, posso ajudá-la?
+L: Le chiavi? ___ ho perse. [as] = Le | Direto, feminino plural: le ho perse, com concordância. | As chaves? Eu perdi.
+L: Scrivo a Giulia e ___ chiedo un consiglio. [a ela] = le | A lei = le. | Escrevo para a Giulia e peço um conselho a ela.
+M: Ascolti la radio? Sì, ___ ascolto. {la*/le/gli} | Ascoltare algo é direto: la.
+E: Ho telefonato Maria ieri. => Ho telefonato a Maria ieri. / Ieri ho telefonato a Maria. | Telefonare pede a. | Liguei para a Maria ontem.
+T: Eu o vi ontem. => L'ho visto ieri. / Ieri l'ho visto. | Lo + ho vira l'ho.
+F: Responda por escrito com pronomes: Vedi spesso i tuoi amici? Scrivi a tua madre? Ascolti la musica? Aiuti tuo fratello?
+
+// Aula 66: LO vs GLI (direto vs indireto)
+# 66
+C: Na porta da clínica, dois recepcionistas gêmeos. LO recebe a pessoa inteira: «Lo conosco, lo aiuto, lo aspetto». GLI só recebe recados para ele: «Gli dico, gli telefono, gli do». Se o recado pode ser aberto com «para quem?», vá ao guichê do GLI.
+A: Gêmeo LO = conosco lui: lo conosco ; Gêmeo GLI = dico a lui: gli dico ; Envelope = para quem? gli
+R: lo = lo vedo, lo aiuto, lo chiamo, lo ringrazio ; gli = gli parlo, gli scrivo, gli telefono, gli do, gli piace ; armadilha = chiamare é direto (lo chiamo), telefonare é indireto (gli telefono) ; também = lo per uma ideia inteira: lo so, lo dico ; aos dois = gli serve para «a eles» e «a elas»
+P: lo chiamo = lo KIÁ-mo ; gli telefono = lhi te-LÉ-fo-no ; lo so = lo SÓ
+X: Conosci Paolo? Sì, lo conosco bene. | Gli ho dato il mio numero. | Lo chiamo stasera. | Domani gli scrivo una mail.
+Y: Você conhece o Paolo? Sim, conheço bem. | Dei o meu número a ele. | Ligo para ele hoje à noite. | Amanhã escrevo um e-mail para ele.
+L: Marco è simpatico: ___ conosco da anni. [o] = lo | Conoscere é direto. | O Marco é simpático: eu o conheço há anos.
+L: È il compleanno di Luca: ___ regalo un libro. [a ele] = gli | Dar algo a alguém: gli. | É aniversário do Luca: vou dar um livro para ele.
+M: Vedo Paolo e ___ dico tutto. {gli*/lo/la} | Dire a qualcuno: gli.
+E: Lo telefono domani. => Gli telefono domani. / Lo chiamo domani. | Telefonare a: gli. Chiamare: lo. | Ligo para ele amanhã.
+T: Eu o ajudo sempre. => Lo aiuto sempre. / L'aiuto sempre. / Io lo aiuto sempre. | Aiutare é direto em italiano.
+F: Escreva oito frases sobre um amigo: quatro com lo e quatro com gli.
+
+// Aula 67: Pronomes indiretos
+# 67
+C: Você está na maca, e o enfermeiro distribui recados em bilhetinhos: MI fa male la testa, TI serve riposo, GLI manca il figlio, LE sembra strano. Em todos, a pessoa só recebe: quem manda na frase é a dor, o descanso, a saudade.
+A: Bilhete da dor = mi fa male ; Bilhete da falta = mi manca, mi serve ; Bilhete da opinião = mi sembra, mi interessa
+R: mi fa male, mi fanno male = dói em mim, doem em mim ; mi serve, mi servono = preciso de ; mi manca, mi mancano = sinto falta de ; mi sembra, mi interessa = me parece, me interessa ; forma forte = a me, a te, a lui: A me non interessa.
+P: mi serve = mi SÉR-ve ; mi manca = mi MÁN-ka ; mi sembra = mi SÊM-bra
+X: Mi fanno male le gambe. | Ti serve una mano? | Mi manchi molto. | A lei non interessa lo sport.
+Y: Estou com dor nas pernas. | Você precisa de uma ajuda? | Sinto muito a sua falta. | Ela não se interessa por esporte.
+L: Mi ___ male i piedi. [doem] = fanno | Piedi é plural: fanno. | Estou com dor nos pés.
+M: «Sinto a sua falta» é: {Mi manchi*/Ti manco/Mi mancano} | Quem falta é o sujeito: (tu) mi manchi. Ti manco seria «você sente a minha falta».
+E: Mi serve due giorni di riposo. => Mi servono due giorni di riposo. / Ho bisogno di due giorni di riposo. | Due giorni é plural: servono. | Preciso de dois dias de descanso.
+T: Estou com saudade do Brasil. => Mi manca il Brasile. | O Brasil é que «falta» a mim.
+F: Escreva do que você sente falta, do que precisa, o que dói e o que interessa a você: duas frases de cada.
+
+// Aula 68: Quiz: pronomes diretos vs indiretos
+# 68
+C: Na mesa do médico, duas gavetas de fichas: «O QUÊ?» e «A QUEM?». A cada paciente, o médico abre a gaveta certa antes de escrever o pronome. Quando erra, um sininho toca, e ele olha o verbo de novo.
+A: Gaveta O QUÊ? = lo, la, li, le ; Gaveta A QUEM? = gli, le ; Sininho = olhe o verbo, não a pessoa
+R: aspettare, cercare, guardare, ascoltare = diretos: ti aspetto, lo cerco ; telefonare, rispondere, credere, piacere = indiretos: gli rispondo, le credo ; chiedere, dire, dare = a coisa é direta, a pessoa é indireta ; posição = antes do verbo; colado no infinitivo: vederlo, dirgli ; formal = La ringrazio. Le telefono.
+P: rispondo = ris-PÔN-do ; ringrazio = rin-GRÁ-tsio ; dirgli = DÍR-lhi
+X: Dottore, La ringrazio molto. | Non gli credo più. | Cerco Anna ma non la trovo. | Devo dirgli la verità.
+Y: Doutor, eu lhe agradeço muito. | Não acredito mais nele. | Procuro a Anna, mas não a encontro. | Preciso dizer a verdade a ele.
+L: Cerco gli occhiali e non ___ trovo. [os] = li | Direto, masculino plural: li. | Procuro os óculos e não os encontro.
+L: Quando Marta scrive, io ___ rispondo subito. [a ela] = le | Rispondere a: le. | Quando a Marta escreve, eu respondo na hora.
+M: Il professore? ___ ascolto sempre. {Lo*/Gli/Le} | Ascoltare é direto em italiano.
+E: Le aspetto Laura alla fermata. => Aspetto Laura alla fermata. / La aspetto alla fermata. / L'aspetto alla fermata. | Aspettare é direto e não repete o nome. | Espero a Laura no ponto.
+T: Preciso dizer a verdade a ela. => Devo dirle la verità. / Le devo dire la verità. | Dire a: le, colado ou antes do modal.
+F: Escreva dez frases curtas sobre a sua família e troque o complemento por um pronome em cada uma.
+
+// Aula 69: Imperativo (tu, Lei, noi, voi)
+# 69
+C: No espelho da academia, a personal dá ordens. Para o amigo (TU): «Corri! Respira!». Para o cliente idoso (LEI), a mesma ordem troca de vogal: «Corra! Respiri!». Para a turma (VOI): «Correte!». E para animar todo mundo: «Andiamo!».
+A: Ordem ao amigo = respira! corri! dormi! ; Ordem ao senhor = respiri! corra! dorma! ; Grito para a turma = andiamo! correte!
+R: -are = tu parla, Lei parli, noi parliamo, voi parlate ; -ere = tu prendi, Lei prenda, voi prendete ; -ire = tu senti, Lei senta; finisci, finisca ; negativo com tu = non + infinitivo: non parlare! ; negativo com os outros = non parli, non parlate
+P: respira = res-PÍ-ra ; prenda = PRÉN-da ; senta = SÉN-ta ; correte = kor-RÊ-te
+X: Respira e non parlare! | Signora, prenda questa medicina. | Ragazzi, correte più piano! | Senta, dov'è lo spogliatoio?
+Y: Respire e não fale! | Senhora, tome este remédio. | Pessoal, corram mais devagar! | Por favor, onde fica o vestiário?
+L: Marco, non ___ così veloce! [correre] = correre | Tu na negativa: non + infinitivo. | Marco, não corra tão rápido!
+L: Signore, ___ a destra. [girare, formal] = giri | Lei em -are termina em -i: giri. | Senhor, vire à direita.
+M: Para um amigo: «___ questa mela!» {Mangia*/Mangi/Mangiare} | Tu em -are: mangia. Mangi é o formal.
+E: Paolo, non mangia troppo! => Paolo, non mangiare troppo! | Tu na negativa usa o infinitivo. | Paolo, não coma demais!
+T: Senhora, sente-se. => Signora, si sieda. / Signora, si accomodi. / Si sieda, signora. / Si accomodi, signora. | Formal: si sieda ou si accomodi.
+F: Escreva cinco instruções de treino para um amigo (tu) e as mesmas para um senhor (Lei).
+
+// Aula 70: Uso do imperativo
+# 70
+C: Pela janela do spa, cartazes pedem com calma: «Spegnete il cellulare», «Fate silenzio», «Non correte». Cinco verbos encolhem tanto que viram um sopro: VA', DA', FA', STA', DI'. São tão curtinhos que cabem numa toalha.
+A: Cartaz do spa = spegnete, fate, non correte ; Sopro na toalha = va', da', fa', sta', di' ; Chinelo e gravata = abbi e sii (tu), abbia e sia (Lei)
+R: curtos com tu = va' (vai), da' (dai), fa' (fai), sta' (stai), di' ; Lei = vada, dia, faccia, stia, dica ; essere, avere = tu sii, abbi; Lei sia, abbia; voi siate, abbiate ; muito usados = Senti! Guarda! Aspetta! Dai! ; suavizar = pure, un attimo, per favore: Entri pure!
+P: faccia = FÁT-tcha ; dica = DÍ-ka ; abbi = ÁB-bi ; aspetta = as-PÉT-ta
+X: Dai, aspetta un attimo! | Prego, entri pure. | Abbi pazienza, arrivo subito. | Mi dica, che cosa sente?
+Y: Vai, espera um momento! | Por favor, pode entrar. | Tenha paciência, já chego. | Diga-me, o que a senhora está sentindo?
+L: Signora, ___ pazienza. [avere, formal] = abbia | Lei de avere: abbia. | Senhora, tenha paciência.
+L: Giulia, ___ attenzione! [fare, tu] = fai / fa' | Fare com tu: fai ou fa'. | Giulia, preste atenção!
+M: O médico diz «Mi dica». Ele está falando: {com Lei, formal*/com tu/com voi} | Dica é o imperativo formal de dire; com tu é dimmi.
+E: Signore, va' dritto e gira a destra. => Signore, vada dritto e giri a destra. | Com signore, tudo no formal: vada, giri. | Senhor, vá reto e vire à direita.
+T: Espera um momento! => Aspetta un attimo! / Aspetta un momento! / Aspetta un secondo! | Tu em -are: aspetta.
+F: Escreva um cartaz com seis regras para uma academia, usando voi, e um bilhete para um amigo com três pedidos.
+
+// Aula 71: Guia definitivo do imperativo
+# 71
+C: Na porta da clínica há um painel com quatro botões. TU: tire o -RE de parlare e fale (parla!). LEI: aperte o botão do congiuntivo (parli!). NOI: convide (parliamo!). VOI: igual ao presente (parlate!). Um botão vermelho, NON, só funciona com TU se vier com o verbo inteiro.
+A: Quatro botões = tu, Lei, noi, voi ; Botão do convite = andiamo! facciamo! ; Botão vermelho = non fumare! (tu)
+R: tu = parla, prendi, dormi, finisci ; Lei = parli, prenda, dorma, finisca ; noi = parliamo, prendiamo: convite ; voi = parlate, prendete, dormite ; placas públicas = infinitivo: Spingere, Tirare, Non fumare
+P: finisca = fi-NÍS-ka ; spingere = SPÍN-dje-re ; tirare = ti-RÁ-re
+X: Facciamo una pausa! | Finisci la terapia e riposa. | Non toccate gli attrezzi. | Sulla porta c'è scritto «Tirare».
+Y: Vamos fazer uma pausa! | Termine o tratamento e descanse. | Não toquem nos aparelhos. | Na porta está escrito «Puxe».
+L: Ragazzi, ___ silenzio! [fare, vocês] = fate | Voi de fare: fate. | Pessoal, façam silêncio!
+M: Na porta está escrito «Tirare». O que você faz? {Puxa*/Empurra/Tira uma foto} | Tirare = puxar. Spingere = empurrar.
+M: «Não fume!» para um amigo: {Non fumare!*/Non fuma!/Non fumi!} | Tu negativo = infinitivo. Non fumi é o formal.
+E: Dottore, senti, ho una domanda. => Dottore, senta, ho una domanda. | Com o médico, o formal: senta. | Doutor, por favor, tenho uma pergunta.
+T: Vamos fazer uma pausa! => Facciamo una pausa! / Facciamo pausa! | Convite: noi no presente.
+F: Faça uma tabela com cinco verbos (guardare, bere, aprire, venire, finire) em tu, Lei, voi e tu negativo.
+
+// Aula 72: Imperativo com pronomes
+# 72
+C: Deitado na maca, você ouve ordens com um adesivo grudado no rabo: ascoltaMI, prendiLO, alzaTI. Quando o verbo é curtinho, a pancada dobra a letra: DIMMI, FALLO, DACCI, VACCI. Mas se falam com o senhor (Lei), o adesivo pula para a frente: MI ascolti, LO prenda.
+A: Adesivo no rabo = ascoltami, prendilo ; Pancada dupla = dimmi, fallo, dammi, vacci ; Adesivo na frente = mi dica, lo prenda
+R: tu, noi, voi = pronome colado: chiamami, chiamiamolo, chiamatemi ; curtos dobram = dimmi, dammi, fammi, stammi, vacci (menos gli: digli) ; Lei = pronome antes: mi chiami, si sieda ; negativo com tu = non lo fare ou non farlo ; reflexivos = alzati, vestitevi, si alzi
+P: dimmi = DÍM-mi ; chiamami = KIÁ-ma-mi ; siediti = SIÉ-di-ti ; vacci = VÁT-tchi
+X: Dimmi la verità! | Siediti e raccontami tutto. | Signora, mi dia la mano. | Non preoccuparti, va tutto bene.
+Y: Diga-me a verdade! | Sente-se e me conte tudo. | Senhora, me dê a mão. | Não se preocupe, está tudo bem.
+L: Marco, ___ l'acqua, per favore. [me dá] = dammi | Da' + mi = dammi, com MM. | Marco, me dá a água, por favor.
+L: Alza___, è tardi! [reflexivo, tu] = ti | Reflexivo com tu: alzati. | Levanta, está tarde!
+M: Ao médico, você diz: {Mi scusi*/Scusami/Scusatemi} | Lei: pronome antes, mi scusi.
+E: Signora, siediti qui. => Signora, si sieda qui. / Signora, si accomodi qui. | Com signora, formal: si sieda. | Senhora, sente-se aqui.
+T: Me diz tudo! => Dimmi tutto! | Di' + mi = dimmi.
+F: Escreva seis pedidos com dimmi, dammi, fammi, aiutami, siediti e chiamami, e depois passe três deles para o formal.
+
+// Aula 73: Comparativos
+# 73
+C: Na mesa do médico há uma balança antiga com três pesos: PIÙ, MENO e COME. Se de cada lado há um nome, o fiel da balança é DI: Marco è più alto DI Luca. Se os dois lados falam da mesma pessoa ou são dois verbos, o fiel vira CHE: più furbo CHE intelligente.
+A: Três pesos = più, meno, come ; Fiel DI = entre dois nomes ou pronomes ; Fiel CHE = entre duas qualidades, verbos ou lugares
+R: più, meno... di = più alto di Marco, più alto di me ; di + artigo = più caro del treno ; più, meno... che = più bello che comodo; è meglio camminare che correre ; igual = alto come te, tanto quanto ; irregulares = migliore, peggiore, maggiore, minore; meglio, peggio (advérbios)
+P: più = PIÚ ; meno = MÊ-no ; migliore = mi-LHÔ-re ; peggio = PÉD-djo
+X: Anna è più alta di me. | Il treno è meno caro dell'aereo. | È meglio prevenire che curare. | Oggi sto meglio di ieri.
+Y: A Anna é mais alta do que eu. | O trem é menos caro que o avião. | É melhor prevenir do que remediar. | Hoje estou melhor do que ontem.
+L: Marta è più giovane ___ Paolo. [do que] = di | Entre dois nomes: di. | A Marta é mais nova do que o Paolo.
+L: Mi piace più nuotare ___ correre. [do que] = che | Entre dois verbos: che. | Gosto mais de nadar do que de correr.
+M: Oggi mi sento ___. {meglio*/migliore/più bene} | Com verbo, o advérbio: meglio. Migliore é adjetivo.
+E: Questo medico è più meglio. => Questo medico è migliore. / Questo medico è meglio. | Migliore e meglio já dizem «mais bom». | Este médico é melhor.
+T: Ela é mais alta do que eu. => È più alta di me. / Lei è più alta di me. | Depois de di, o pronome é me, te, lui, lei.
+F: Compare duas cidades, duas pessoas e dois esportes, usando più, meno, come, di e che.
+
+// Aula 74: Superlativos
+# 74
+C: No espelho da academia, dois campeões. O primeiro se compara com o grupo e segura uma medalha: IL PIÙ FORTE della palestra. O segundo não se compara com ninguém, só estica o peito e o nome: fortISSIMO!
+A: Medalha do grupo = il più forte della palestra ; Peito esticado = fortissimo, bellissima ; Pódio sem número = ottimo, pessimo, massimo
+R: relativo = il più alto della classe, la meno cara di tutte ; absoluto = -issimo: bellissimo, carissima, pochissimi ; também = molto bello, davvero bello ; irregulares = ottimo, pessimo, massimo, minimo ; não repetir = nunca molto bellissimo
+P: bellissimo = bel-LÍS-si-mo ; ottimo = ÓT-ti-mo ; pessimo = PÉS-si-mo
+X: È la palestra più economica della città. | Sono stanchissimo dopo la corsa. | Questo allenamento è ottimo. | Il mio peggiore difetto è la pigrizia.
+Y: É a academia mais barata da cidade. | Estou cansadíssimo depois da corrida. | Este treino é ótimo. | O meu pior defeito é a preguiça.
+L: È il ragazzo più simpatico ___ gruppo. [do] = del | O grupo vem com di + artigo. | É o rapaz mais simpático do grupo.
+L: Dopo la corsa sono stanch___. [cansadíssimo: complete] = issimo / issima | Stanco → stanchissimo, com H para guardar o K. | Depois da corrida estou cansadíssimo.
+M: Qual está certo? {Il film è bellissimo*/Il film è molto bellissimo/Il film è più bellissimo} | -issimo já é o máximo.
+E: È la città più bella nel mondo. => È la città più bella del mondo. | O superlativo pede di: del mondo. | É a cidade mais bonita do mundo.
+T: É o melhor restaurante da cidade. => È il miglior ristorante della città. / È il ristorante migliore della città. | Il migliore + della.
+F: Fale do melhor, do pior e do mais bonito: um filme, um lugar, uma comida, uma pessoa.
+
+// Aula 75: Formação dos advérbios
+# 75
+C: Pela janela do spa, uma nadadora lenta (LENTA) desliza e deixa um rastro: MENTE. LentaMENTE. O adjetivo sempre entra no feminino antes de mergulhar. Os terminados em -LE e -RE perdem o E na água: facilMENTE, regolarMENTE.
+A: Nadadora lenta = lenta + mente ; E que cai na água = facile → facilmente ; Boia BENE = bene e male não são buono e cattivo
+R: feminino + mente = lenta → lentamente, vera → veramente ; -le, -re = facile → facilmente, regolare → regolarmente ; bom e mau = bene, male ; sem -mente = piano, forte, spesso, presto, tardi ; lugar = depois do verbo: parla lentamente, mangio spesso fuori
+P: lentamente = len-ta-MÉN-te ; facilmente = fa-tchil-MÉN-te ; spesso = SPÊS-so
+X: Respiri lentamente, per favore. | Vado regolarmente in piscina. | Hai dormito bene? | Finalmente è venerdì!
+Y: Respire lentamente, por favor. | Vou regularmente à piscina. | Você dormiu bem? | Finalmente é sexta!
+L: Parla ___, non ho fretta. [devagar, a partir de lento] = lentamente / piano | Lenta + mente. | Fale devagar, não estou com pressa.
+M: Qual é o advérbio de «facile»? {facilmente*/facilemente/facilamente} | -le perde o E: facilmente.
+E: Lui canta molto buono. => Lui canta molto bene. / Canta molto bene. | Com verbo, bene. Buono é para coisas. | Ele canta muito bem.
+T: Eu vou sempre à academia. => Vado sempre in palestra. / Io vado sempre in palestra. | Sempre depois do verbo; in palestra sem artigo.
+F: Escreva como você faz cinco coisas (dormir, dirigir, cozinhar...) com cinco advérbios diferentes.
+
+// Aula 76: Stare + gerundio e quiz
+# 76
+C: Na porta da clínica, uma câmera transmite ao vivo com a luz vermelha acesa: STO parlando, STAI correndo, STA dormendo. Se desligam a câmera, volta o presente comum. Se colocam a fita antiga, vira STAVO parlando.
+A: Luz vermelha = sto + gerúndio, agora mesmo ; Fita antiga = stavo parlando ; Dois rolos = -ando para -are, -endo para o resto
+R: formar = -are → -ando; -ere, -ire → -endo ; presente = sto, stai, sta, stiamo, state, stanno + gerúndio ; passado = stavo leggendo ; irregulares = facendo, dicendo, bevendo ; não usar para = estados e futuro: «estou indo amanhã» = domani vado
+P: facendo = fa-TCHÉN-do ; dicendo = di-TCHÉN-do ; stiamo = STIÁ-mo
+X: Che cosa stai facendo? | Il dottore sta visitando un paziente. | Stavamo parlando di te. | Sto cercando la mia tessera.
+Y: O que você está fazendo? | O médico está examinando um paciente. | A gente estava falando de você. | Estou procurando a minha carteirinha.
+L: Aspetta, ___ parlando al telefono. [estou] = sto | Ação deste momento: sto + gerúndio. | Espera, estou falando no telefone.
+L: Che cosa stai ___? [dire] = dicendo | Dire: dicendo. | O que você está dizendo?
+M: «Estou viajando amanhã» é: {Parto domani*/Sto partendo domani/Sono partendo domani} | Para o futuro o italiano não usa sto + gerúndio, e sim o presente.
+E: Sono leggendo un libro. => Sto leggendo un libro. | O auxiliar é stare, nunca essere. | Estou lendo um livro.
+T: Estávamos falando de você. => Stavamo parlando di te. / Parlavamo di te. | Passado: stavamo + gerúndio.
+F: Olhe em volta e escreva o que seis pessoas (ou bichos) estão fazendo agora.
+
+// Aula 77: Futuro anteriore
+# 77
+C: Na maca, você imagina dois degraus no futuro. O de cima é o plano: «uscirò». O de baixo vem antes e já estará pronto: «quando AVRÒ FINITO la terapia». Só se sobe ao segundo degrau depois de pisar no primeiro.
+A: Degrau de baixo = avrò finito, sarò guarito ; Degrau de cima = uscirò ; Corrimão = quando, appena, dopo che
+R: formar = avrò, sarò + particípio: avrò mangiato, sarò arrivato ; usar = futuro antes de outro futuro ; com = quando, appena, dopo che ; suposição sobre o passado = Sarà uscito. (deve ter saído) ; na fala = muitas vezes vira passato prossimo + futuro
+P: avrò finito = a-VRÓ fi-NÍ-to ; sarà uscito = sa-RÁ u-XÍ-to ; appena = ap-PÊ-na
+X: Quando avrò finito la terapia, partirò. | Appena sarete arrivati, chiamateci. | Dopo che avremo cenato, usciremo. | Marco non risponde: sarà uscito.
+Y: Quando eu tiver terminado o tratamento, viajarei. | Assim que vocês tiverem chegado, liguem para nós. | Depois que tivermos jantado, sairemos. | O Marco não atende: deve ter saído.
+L: Quando ___ finito, ti chiamerò. [eu tiver] = avrò | Avrò + particípio = eu tiver terminado. | Quando eu tiver terminado, ligo para você.
+M: «Ele deve ter saído» é: {Sarà uscito*/Avrà uscito/Uscirà} | Uscire pede essere; o futuro anteriore supõe algo do passado.
+E: Appena avrò arrivato, ti scriverò. => Appena sarò arrivato, ti scriverò. / Appena sarò arrivata, ti scriverò. | Arrivare pede essere. | Assim que eu tiver chegado, escrevo para você.
+T: Quando eu tiver terminado, vou descansar. => Quando avrò finito, mi riposerò. / Quando avrò finito, riposerò. / Quando ho finito, mi riposo. | Primeiro termina (avrò finito), depois descansa.
+F: Escreva cinco planos com «quando avrò...» ou «appena sarò...» seguidos do futuro simples.
+
+// Aula 78: Futuro anteriore (prática)
+# 78
+C: Na mesa do médico, um calendário com um X em cada tarefa futura já imaginada como pronta: «Tra un mese AVRÒ PERSO due chili», «Entro venerdì AVREMO FINITO». Ao lado, uma lupa de detetive usa o mesmo tempo para adivinhar o passado: «AVRÀ DIMENTICATO l'appuntamento».
+A: X no calendário = entro venerdì avrò finito ; Lupa de detetive = avrà dimenticato ; Relógio de areia = tra un mese
+R: prazo = entro venerdì, tra un mese + futuro anteriore ; suposição = Avrà perso il treno. ; reflexivos = mi sarò alzato ; concordância com essere = Anna sarà arrivata ; pergunta de dúvida = Dove sarà andato?
+P: entro = ÊN-tro ; avrà perso = a-VRÁ PÉR-so ; saranno = sa-RÁN-no
+X: Entro venerdì avrò finito il corso. | Tra un anno avremo imparato l'italiano. | Non c'è nessuno: saranno già partiti. | Avrà perso il treno, come sempre.
+Y: Até sexta terei terminado o curso. | Daqui a um ano teremos aprendido italiano. | Não tem ninguém: já devem ter partido. | Deve ter perdido o trem, como sempre.
+L: ___ venerdì avrò finito tutto. [até, prazo] = Entro | Prazo final: entro. | Até sexta terei terminado tudo.
+L: Non risponde: ___ dimenticato il telefono. [deve ter] = avrà | Suposição sobre o passado: avrà + particípio. | Não atende: deve ter esquecido o telefone.
+M: Anna sarà già ___. {arrivata*/arrivato/arrivare} | Com essere, concorda com Anna.
+E: Fino a venerdì avrò finito il libro. => Entro venerdì avrò finito il libro. | Prazo é entro; fino a é duração. | Até sexta terei terminado o livro.
+T: Eles já devem ter chegado. => Saranno già arrivati. / Saranno già arrivate. | Suposição: saranno + arrivati.
+F: Escreva o que você terá feito daqui a um mês, a um ano e a cinco anos, e duas suposições sobre um amigo que sumiu.
+
+// Aula 79: Trapassato prossimo
+# 79
+C: No espelho da academia há um espelho menor, e dentro dele outro. O passado que você conta está no primeiro: «sono arrivato». O que já tinha acontecido antes está no espelho de dentro: «la lezione ERA già COMINCIATA». Um passado dentro do outro.
+A: Espelho de fora = sono arrivato ; Espelho de dentro = era già cominciata ; Moldura do GIÀ = avevo già mangiato
+R: formar = avevo, ero + particípio: avevo mangiato, ero andato ; usar = um passado antes de outro passado ; palavras = già, appena, mai, non ancora ; motivo = Ero stanco perché avevo dormito poco. ; dopo che = dopo che avevamo cenato, siamo usciti
+P: avevo mangiato = a-VÊ-vo man-DJÁ-to ; era partito = É-ra par-TÍ-to ; avevano = a-VÊ-va-no
+X: Quando sono arrivato, la lezione era già cominciata. | Avevo dimenticato la tessera a casa. | Non avevo mai visto il mare. | Era stanca perché aveva lavorato tanto.
+Y: Quando cheguei, a aula já tinha começado. | Eu tinha esquecido a carteirinha em casa. | Eu nunca tinha visto o mar. | Ela estava cansada porque tinha trabalhado muito.
+L: Non ___ mai provato lo yoga prima. [eu tinha] = avevo | Avevo + particípio = eu tinha. | Eu nunca tinha experimentado ioga antes.
+L: Quando siamo arrivati, il treno ___ già partito. [tinha] = era | Partire pede essere: era partito. | Quando chegamos, o trem já tinha partido.
+M: Qual frase mostra o que aconteceu primeiro? {Avevo già mangiato*/Ho mangiato dopo/Mangerò} | Trapassato = antes de outro passado.
+E: Quando sono arrivato, Anna ha già uscito. => Quando sono arrivato, Anna era già uscita. | Aconteceu antes: trapassato, com essere. | Quando cheguei, a Anna já tinha saído.
+T: Eu já tinha comido. => Avevo già mangiato. / Io avevo già mangiato. | Già fica entre o auxiliar e o particípio.
+F: Escreva cinco frases com «quando sono arrivato/a...» e o que já tinha acontecido.
+
+// Aula 80: Trapassato prossimo (uso)
+# 80
+C: Pela janela do spa, você vê pegadas na areia de duas idades. As frescas são o que aconteceu hoje. As mais fundas, já quase apagadas, são o que veio antes delas: AVEVO CHIUSO, ERO USCITO, AVEVO PERSO. Quem lê as pegadas conta a história na ordem certa.
+A: Pegada fresca = ho trovato la porta aperta ; Pegada funda = qualcuno era entrato ; Detetive na areia = conta a história de trás para frente
+R: explicar um fato = Ho perso il treno perché mi ero svegliato tardi. ; reflexivos = mi ero alzato, si era dimenticata ; com pronome = l'avevo già visto ; mai + trapassato = primeira vez: non ero mai stato in Italia ; discurso indireto = Ha detto che aveva capito.
+P: mi ero svegliato = mi É-ro zve-LHÁ-to ; era entrata = É-ra en-TRÁ-ta ; dimenticata = di-men-ti-KÁ-ta
+X: Ho perso il treno perché mi ero svegliato tardi. | Non ero mai stata in una spa. | Ha detto che aveva già pagato. | Avevamo prenotato, ma l'hotel era chiuso.
+Y: Perdi o trem porque tinha acordado tarde. | Eu nunca tinha ido a um spa. | Ele disse que já tinha pago. | Tínhamos reservado, mas o hotel estava fechado.
+L: Mi ___ alzata presto, ma ho perso l'autobus. [eu tinha] = ero | Reflexivo com essere: mi ero alzata. | Eu tinha me levantado cedo, mas perdi o ônibus.
+M: Ha detto che ___ già pagato. {aveva*/era/avrà} | Pagare com avere: aveva pagato.
+E: Non avevo mai stato a Roma. => Non ero mai stato a Roma. / Non ero mai stata a Roma. | Essere e stare pedem essere. | Eu nunca tinha ido a Roma.
+T: Ela tinha esquecido as chaves. => Aveva dimenticato le chiavi. / Si era dimenticata le chiavi. / Lei aveva dimenticato le chiavi. / Aveva dimenticato le sue chiavi. | Dimenticare com avere; dimenticarsi com essere.
+F: Conte um dia em que tudo deu errado e explique as causas com o trapassato (perché avevo..., perché ero...).

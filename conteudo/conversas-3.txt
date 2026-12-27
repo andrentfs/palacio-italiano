@@ -1,0 +1,177 @@
+# 21 | In banca
+P: Impiegata | funcionária do banco | f
+S: Você quer abrir uma conta em um banco na Itália.
+O: abrir uma conta e resolver algo no banco
+N: Buongiorno, come posso aiutarLa? | Bom dia, como posso ajudar?
+T: Diga que quer abrir uma conta. | aprire ; conto | Vorrei aprire un conto. || Buongiorno, voglio aprire un conto corrente.
+N: Benissimo. Ha un documento? | Ótimo. Tem um documento?
+T: Diga que tem o passaporte. | passaporto | Sì, ho il passaporto. || Ecco il passaporto.
+N: E il codice fiscale? | E o código fiscal?
+T: Diga que sim, está aqui. | si/ecco*/qui | Sì, eccolo. || Sì, è qui.
+N: Lavora in Italia? | O senhor trabalha na Itália?
+T: Diga que trabalha há dois meses. | da ; due mesi | Sì, da due mesi. || Lavoro qui da due mesi.
+N: Bene. Le interessa anche la carta di credito? | Bem. Tem interesse no cartão de crédito também?
+T: Pergunte quanto custa. | quant* | Quanto costa? || Quanto si paga?
+N: È gratuita il primo anno. | É grátis no primeiro ano.
+T: Aceite e pergunte quando chega. | quando | Va bene. Quando arriva? || La prendo. Quando arriva la carta?
+N: Tra dieci giorni, per posta. | Em dez dias, pelo correio.
+T: Agradeça e despeça-se. | grazie | Grazie mille, arrivederci. || Perfetto, grazie.
+
+# 22 | Il condizionatore non funziona
+P: Receptionist | recepcionista do hotel | m
+S: Está muito calor, e o ar-condicionado do seu quarto não funciona.
+O: reclamar com educação e pedir solução
+N: Reception, mi dica. | Recepção, pode falar.
+T: Diga que tem um problema no quarto. | problema ; camera/stanza | Buonasera, ho un problema in camera. || C'è un problema nella mia stanza.
+N: Mi dispiace. Che cosa è successo? | Sinto muito. O que aconteceu?
+T: Diga que o ar-condicionado não funciona. | condizionatore/aria condizionata ; non funziona/rott* | Il condizionatore non funziona. || L'aria condizionata è rotta.
+N: Ha provato a riaccenderlo? | Tentou ligar de novo?
+T: Diga que sim, tentou duas vezes. | si/provato ; due volte | Sì, ho provato due volte. || Sì, due volte.
+N: Mando subito un tecnico. | Mando já um técnico.
+T: Pergunte quanto tempo vai levar. | quanto ; tempo/vuole/metter* | Quanto tempo ci vuole? || Quanto ci metterà?
+N: Circa un'ora. | Mais ou menos uma hora.
+T: Pergunte se pode trocar de quarto. | cambiare ; camera/stanza | Potrei cambiare camera? || È possibile cambiare stanza?
+N: Sì, è libera la trecentodue. | Sim, o trezentos e dois está livre.
+T: Aceite e agradeça pela ajuda. | grazie | Perfetto, grazie per l'aiuto. || Va benissimo, grazie mille.
+
+# 23 | Quando ero piccolo
+P: Tommaso | um amigo | m
+S: Vendo fotos antigas, vocês falam da infância.
+O: contar como era a minha infância
+N: Dove abitavi da piccolo? | Onde você morava quando criança?
+T: Diga que morava em uma cidade pequena. | abitavo/vivevo ; piccol*/paese/citta | Abitavo in una città piccola. || Vivevo in un piccolo paese.
+N: E com'era la tua casa? | E como era a sua casa?
+T: Diga que era grande e tinha um jardim. | era/aveva/c era ; giardino | Era grande e aveva un giardino. || Era grande, c'era un giardino.
+N: A cosa giocavi? | Do que você brincava?
+T: Diga que jogava bola na rua. | giocavo ; calcio/palla/pallone | Giocavo a calcio per strada. || Giocavo a pallone.
+N: Com'eri a scuola? | Como você era na escola?
+T: Diga que era tímido(a), mas estudava muito. | ero ; timid*/studiavo | Ero timido, ma studiavo molto. || Ero timida, però studiavo tanto.
+N: E in estate? | E no verão?
+T: Diga que ia para a casa dos avós. | andavo/andavamo ; nonni/nonna | Andavo dai nonni. || Andavamo a casa dei nonni.
+N: Che bei ricordi! Che cosa cucinava tua nonna? | Que lembranças boas! O que a sua avó cozinhava?
+T: Diga que ela fazia bolos deliciosos. | faceva/cucinava/preparava ; tort*/dolc* | Faceva delle torte buonissime. || Preparava dolci squisiti.
+N: Mi hai fatto venire fame! | Você me deu fome!
+T: Convide-o para comer algo. | andiamo/mangiamo/mangiare | Andiamo a mangiare qualcosa! || Allora mangiamo un dolce!
+
+# 24 | Progetti per il futuro
+P: Noemi | colega do curso | f
+S: No fim do curso, vocês falam dos planos para o ano que vem.
+O: falar dos meus planos
+N: Cosa farai l'anno prossimo? | O que você vai fazer no ano que vem?
+T: Diga que vai viajar para a Itália. | andro/viaggero/vado/faro/verro ; italia | Andrò in Italia. || L'anno prossimo farò un viaggio in Italia.
+N: Che bello! Per quanto tempo? | Que bom! Por quanto tempo?
+T: Diga que por um mês. | mese | Per un mese. || Resterò un mese.
+N: Dove andrai? | Aonde você vai?
+T: Diga que vai visitar Roma e Nápoles. | roma ; napoli | Visiterò Roma e Napoli. || Andrò a Roma e a Napoli.
+N: E continuerai a studiare? | E vai continuar estudando?
+T: Diga que sim, vai estudar todo dia. | studiero/si/continuero ; giorn* | Sì, studierò ogni giorno. || Certo, continuerò tutti i giorni.
+N: Se avessi più soldi, cosa faresti? | Se você tivesse mais dinheiro, o que faria?
+T: Diga que compraria uma casa na praia. | comprerei ; mare/casa | Comprerei una casa al mare. || Mi comprerei una casa al mare.
+N: Mi inviterai, vero? | Você vai me convidar, né?
+T: Prometa que sim. | certo/si/promett*/invitero | Certo, te lo prometto! || Sì, ti inviterò!
+
+# 25 | Un consiglio
+P: Riccardo | amigo com um problema | m
+S: O Riccardo não dorme bem por causa do trabalho e pede a sua opinião.
+O: dar conselhos e animar alguém
+N: Non dormo più, lavoro troppo. | Não durmo mais, trabalho demais.
+T: Mostre que sente muito. | dispiace/poverino/capisco | Mi dispiace molto. || Ti capisco, mi dispiace.
+N: Che cosa faresti al mio posto? | O que você faria no meu lugar?
+T: Diga que falaria com o chefe. | parlerei ; capo | Al tuo posto parlerei con il capo. || Io parlerei con il tuo capo.
+N: Ho paura di dirglielo. | Tenho medo de dizer isso a ele.
+T: Diga que ele deveria ser sincero. | dovresti ; sincer*/dir*/verita | Dovresti essere sincero. || Dovresti dirgli la verità.
+N: Forse hai ragione. E per dormire? | Talvez você tenha razão. E para dormir?
+T: Aconselhe a desligar o telefone à noite. | spegn* ; telefono/cellulare | Spegni il telefono la sera. || Dovresti spegnere il cellulare.
+N: Ci provo. Grazie! | Vou tentar. Obrigado!
+T: Diga que não é nada e que vai dar tudo certo. | figurati/niente/andra/bene | Figurati, andrà tutto bene! || Di niente, vedrai che andrà bene.
+
+# 26 | Ho perso la valigia
+P: Agente | atendente de bagagens | f
+S: A sua mala não chegou no voo de São Paulo.
+O: explicar um problema e descrever um objeto
+N: Buongiorno, che problema c'è? | Bom dia, qual é o problema?
+T: Diga que a sua mala não chegou. | valigia ; non e arrivata/persa/perso/perduto | La mia valigia non è arrivata. || Avete perso la mia valigia.
+N: Mi dispiace. Da dove arriva? | Sinto muito. De onde o senhor vem?
+T: Diga que de São Paulo. | san paolo/sao paulo/brasile | Da San Paolo. || Arrivo da San Paolo, in Brasile.
+N: Com'è la valigia? | Como é a mala?
+T: Diga que é preta e grande. | nera/nero ; grande | È nera e grande. || È una valigia grande, nera.
+N: C'è il Suo nome sopra? | Tem o seu nome nela?
+T: Diga que sim, tem uma etiqueta vermelha. | etichetta/nome ; rossa/rosso | Sì, c'è un'etichetta rossa. || Sì, ha un'etichetta rossa con il mio nome.
+N: Bene, compili questo modulo. Dove alloggia? | Bem, preencha este formulário. Onde está hospedado?
+T: Diga que está no hotel Roma. | hotel/albergo | All'hotel Roma. || Sono all'albergo Roma.
+N: La portiamo lì appena arriva. | Levamos para lá assim que chegar.
+T: Pergunte quando vai chegar. | quando | Quando arriverà? || Quando pensate che arrivi?
+N: Domani, speriamo. | Amanhã, esperamos.
+T: Deixe o seu telefone e agradeça. | numero/telefono/grazie | Le lascio il mio numero, grazie. || Va bene, ecco il mio telefono. Grazie.
+
+# 27 | Tu che ne pensi?
+P: Chiara | amiga que adora discutir | f
+S: A Chiara acha que é melhor morar no campo do que na cidade.
+O: dar a minha opinião e discordar com educação
+N: Secondo me in campagna si vive meglio. | Na minha opinião, vive-se melhor no campo.
+T: Discorde com educação. | non sono d accordo/non credo/secondo me/dipende | Non sono d'accordo. || Secondo me dipende.
+N: Ma dai! In città c'è solo rumore. | Que isso! Na cidade só tem barulho.
+T: Diga que é verdade, mas na cidade há mais trabalho. | lavoro | È vero, ma in città c'è più lavoro. || Sì, però in città c'è più lavoro.
+N: Oggi si può lavorare da casa. | Hoje se pode trabalhar de casa.
+T: Concorde em parte. | ragione/vero/certo/giusto | In parte hai ragione. || Questo è vero.
+N: E l'aria pulita? Non ti manca? | E o ar puro? Não sente falta?
+T: Diga que sim, mas não saberia viver sem cinema e teatro. | cinema/teatro/amici | Sì, ma mi mancherebbe il cinema. || Forse, però senza teatro no!
+N: Allora qual è la soluzione? | Então qual é a solução?
+T: Proponha: trabalhar na cidade e o fim de semana no campo. | fine settimana/weekend ; campagna | Lavorare in città e passare il fine settimana in campagna. || In città in settimana e in campagna il weekend.
+N: Questa mi piace! | Dessa eu gostei!
+T: Diga que está contente por concordarem. | d accordo/content*/felice/bene | Finalmente siamo d'accordo! || Bene, sono contento!
+
+# 28 | La riunione
+P: Beatrice | chefe de projeto | f
+S: Reunião semanal de projeto em uma empresa italiana.
+O: participar de uma reunião de trabalho
+N: Buongiorno a tutti. A che punto siamo? | Bom dia a todos. Em que pé estamos?
+T: Diga que a primeira parte está pronta. | prima parte/pront*/finit* | La prima parte è pronta. || Abbiamo finito la prima parte.
+N: Ottimo. E la seconda? | Ótimo. E a segunda?
+T: Diga que precisa de mais uma semana. | settimana | Ci serve ancora una settimana. || Ho bisogno di un'altra settimana.
+N: La scadenza è venerdì. Qual è il problema? | O prazo é sexta. Qual é o problema?
+T: Diga que o cliente mudou de ideia. | cliente ; cambiat* | Il cliente ha cambiato idea. || Il cliente ha cambiato il progetto.
+N: Capisco. Come possiamo risolvere? | Entendo. Como podemos resolver?
+T: Sugira ligar para o cliente hoje. | chiam*/telefon*/parlare | Potremmo chiamare il cliente oggi. || Propongo di telefonare al cliente.
+N: Buona idea. Te ne occupi tu? | Boa ideia. Você cuida disso?
+T: Diga que sim, você cuida disso. | si/occupo/penso/certo | Sì, me ne occupo io. || Certo, ci penso io.
+N: Perfetto. Ci aggiorniamo domani. | Perfeito. Voltamos a falar amanhã.
+T: Confirme que vai escrever um e-mail com o resumo. | mail/email/scriv*/mand* | Va bene, vi mando una mail. || Perfetto, scrivo una mail a tutti.
+
+# 29 | Il colloquio di lavoro
+P: La signora Moretti | recrutadora | f
+S: Você está em uma entrevista de emprego em Milão. Trate por Lei.
+O: passar por uma entrevista de emprego
+N: Buongiorno, si accomodi. Mi parli di Lei. | Bom dia, sente-se. Fale-me sobre o senhor.
+T: Apresente-se: nome e profissão. | mi chiamo/sono ; sono/lavoro/faccio | Mi chiamo Ana e sono ingegnere. || Sono Pedro e lavoro come tecnico.
+N: Che esperienza ha? | Que experiência o senhor tem?
+T: Diga que trabalha na área há cinco anos. | da/per ; cinque anni | Lavoro in questo settore da cinque anni. || Ho lavorato per cinque anni in questo settore.
+N: Perché vuole lavorare con noi? | Por que quer trabalhar conosco?
+T: Diga que gosta da empresa e quer crescer. | azienda/crescere/impar*/piace | Mi piace la vostra azienda e vorrei crescere. || Vorrei imparare e crescere con voi.
+N: Qual è il Suo punto di forza? | Qual é o seu ponto forte?
+T: Diga que sabe trabalhar em equipe. | gruppo/squadra/team | So lavorare in gruppo. || Lavoro bene in squadra.
+N: E un difetto? | E um defeito?
+T: Diga que às vezes é preciso demais. | a volte/troppo/precis* | A volte sono troppo preciso. || Sono troppo precisa, a volte.
+N: Ha domande per noi? | Tem perguntas para nós?
+T: Pergunte quando poderia começar. | quando ; cominciare/iniziare/comincerei | Quando potrei cominciare? || Quando si potrebbe iniziare?
+N: A settembre. Le faremo sapere entro venerdì. | Em setembro. Daremos uma resposta até sexta.
+T: Agradeça pelo tempo dela. | grazie/ringrazio | La ringrazio per il Suo tempo. || Grazie mille, arrivederci.
+
+# 30 | Un caffè per festeggiare
+P: Lucia | sua vizinha e amiga | f
+S: Você terminou o curso. A Lucia, que você conheceu na escada, convida para um café.
+O: manter uma conversa e contar a minha evolução
+N: Complimenti! Ti ricordi quando ci siamo conosciuti? | Parabéns! Você se lembra de quando nos conhecemos?
+T: Diga que sim, você quase não falava italiano. | parlavo/capivo/sapevo | Sì, non parlavo quasi italiano! || Certo, non capivo niente!
+N: E guarda adesso! Come hai fatto? | E olha agora! Como você fez?
+T: Diga que estudou um pouco todo dia. | studiat* ; giorn* | Ho studiato un po' ogni giorno. || Ho studiato tutti i giorni.
+N: Qual è stata la cosa più difficile? | O que foi mais difícil?
+T: Diga que foi o congiuntivo ou os pronomes. | congiuntivo/pronomi/verbi | Il congiuntivo! || I pronomi, senza dubbio.
+N: Anche per noi italiani! E la più bella? | Para nós italianos também! E a mais bonita?
+T: Diga que foi conhecer pessoas novas. | conosc*/persone/amici | Conoscere persone nuove. || Aver conosciuto tanti amici.
+N: Che dolce! E adesso, che progetti hai? | Que fofo! E agora, quais são os seus planos?
+T: Diga que gostaria de viajar pela Itália. | vorrei/mi piacerebbe ; italia/viagg* | Vorrei viaggiare in tutta Italia. || Mi piacerebbe girare l'Italia.
+N: Allora ci vieni a trovare in Sicilia? | Então você vem nos visitar na Sicília?
+T: Aceite com entusiasmo. | certo/volentieri/non vedo l ora/si | Certo, non vedo l'ora! || Volentieri!
+N: Offro io, oggi si festeggia! | Eu pago, hoje é dia de festa!
+T: Agradeça por tudo. | grazie | Grazie di tutto, Lucia! || Grazie mille, sei un'amica!

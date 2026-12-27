@@ -1,0 +1,289 @@
+// Ambiente 3 — Bar e Trattoria. Aulas 41 a 60.
+
+// Aula 41: Revisão: todas as preposições
+# 41
+C: A porta do bar tem três fechaduras. A primeira abre com preposições simples (DI, A, DA...), a segunda com as articuladas (DEL, ALLA...) e a terceira com chaves compridas de duas peças: VICINO A, DAVANTI A, DENTRO, SOTTO, LONTANO DA.
+A: Fechadura simples = di, a, da, in, con, su, per, tra ; Fechadura articulada = del, alla, nel, sul ; Chave de duas peças = vicino a, davanti a, lontano da
+R: vicino a, davanti a, accanto a = perto de, em frente a, ao lado de ; lontano da = longe de ; sopra, sotto, dentro, dietro = em cima, embaixo, dentro, atrás (sem preposição) ; fino a, prima di, dopo = até, antes de, depois ; in + lugar comum = in banca, in centro, in ufficio (sem artigo)
+P: vicino = vi-TCHÍ-no ; davanti = da-VÁN-ti ; dietro = DIÉ-tro ; accanto = ak-KÁN-to
+X: Il bar è vicino alla stazione. | Ti aspetto davanti al cinema. | Il cane dorme sotto il tavolo. | Abito lontano dal centro.
+Y: O bar fica perto da estação. | Espero você em frente ao cinema. | O cachorro dorme embaixo da mesa. | Moro longe do centro.
+L: Il bar è accanto ___ banca. [ao] = alla | Accanto a + la banca = accanto alla banca. | O bar fica ao lado do banco.
+L: Lavoro fino ___ sei. [às] = alle | Fino a + le sei = fino alle sei. | Trabalho até as seis.
+M: Abito lontano ___ centro. {dal*/del/al} | Lontano pede da: lontano dal centro.
+E: Ti aspetto davanti del bar. => Ti aspetto davanti al bar. | Davanti pede a: davanti al bar. | Espero você em frente ao bar.
+T: O cachorro está embaixo da mesa. => Il cane è sotto il tavolo. / Il cane sta sotto il tavolo. | Sotto vai sem preposição.
+F: Explique onde fica a sua casa usando cinco expressões de lugar, como vicino a, davanti a e lontano da.
+
+// Aula 42: Pedir café/comida no bar
+# 42
+C: Você sobe na banqueta do balcão e o barista já olha para você: «Dimmi!». No bar italiano o café é rápido, em pé, e «un caffè» é sempre um espresso. O leite só aparece se você pedir: CAPPUCCINO de manhã, MACCHIATO a qualquer hora. «Un latte» seria só um copo de leite.
+A: Barista apressado = Dimmi! Prego! ; Xicrinha = un caffè é um espresso ; Copo de leite = un latte não é café com leite
+R: pedir = Vorrei un caffè. Per me un cappuccino. Prendo un cornetto. ; tipos = caffè macchiato, lungo, ristretto, decaffeinato ; café da manhã = fare colazione: cappuccino e cornetto ; pagar = Quant'è? Pago io. ; no balcão ou sentado = al banco, al tavolo
+P: cappuccino = kap-put-TCHÍ-no ; macchiato = mak-KIÁ-to ; cornetto = kor-NÉT-to ; quant'è = kuan-TÉ
+X: Buongiorno, un caffè e un cornetto, per favore. | Per me un cappuccino senza zucchero. | Quant'è? Pago io. | Facciamo colazione al bar.
+Y: Bom dia, um café e um croissant, por favor. | Para mim, um cappuccino sem açúcar. | Quanto é? Eu pago. | Tomamos café da manhã no bar.
+L: ___ me un caffè macchiato. [para] = Per | Per me = para mim: jeito curto e natural de pedir. | Para mim, um café pingado.
+M: O que chega se você pedir só «un latte»? {Um copo de leite*/Um café com leite/Um sorvete} | Latte é leite. Café com leite é caffelatte ou cappuccino.
+E: Voglio prendere un caffè, quanto è costa? => Vorrei un caffè, quanto costa? / Vorrei prendere un caffè, quanto costa? / Voglio prendere un caffè, quanto costa? | Quanto costa já tem o verbo; e vorrei é mais gentil. | Eu queria um café, quanto custa?
+T: Eu pago! => Pago io! / Offro io! | Io no fim dá ênfase: sou eu que pago.
+F: Escreva o seu pedido em um bar italiano às nove da manhã, do «buongiorno» até pagar.
+
+// Aula 43: Diálogo: no café
+# 43
+C: Na mesa do jantar, ainda posta para o lanche, a garçonete anota: «Cosa prende?». Você responde com PRENDO, ela pergunta «Altro?», e a frase vai e volta como uma bolinha de pingue-pongue até o «Ecco a Lei!».
+A: Bloquinho da garçonete = Cosa prende? Desidera? ; Pingue-pongue = Altro? Basta così, grazie. ; Bandeja que chega = Ecco a Lei!
+R: a garçonete = Cosa prende? Cosa desidera? ; você = Prendo... Vorrei... Per me... ; mais alguma coisa = Altro? ; encerrar = Basta così, grazie. ; entregar = Ecco! Ecco a Lei! ; água = naturale (sem gás), frizzante (com gás)
+P: desidera = de-ZÍ-de-ra ; ecco = ÉK-ko ; altro = ÁL-tro ; frizzante = frid-DZÁN-te
+X: Cosa prende, signora? | Prendo un panino al prosciutto. | Vorrei una bottiglia d'acqua naturale. | Basta così, grazie.
+Y: O que a senhora vai querer? | Vou querer um sanduíche de presunto. | Eu queria uma garrafa de água sem gás. | É só isso, obrigado.
+L: Altro? No, ___ così, grazie. [chega, é só] = basta | Basta così = é só isso. | Mais alguma coisa? Não, é só isso, obrigado.
+M: O garçom diz «Ecco a Lei!». O que ele está fazendo? {Entregando o pedido*/Perguntando o preço/Pedindo desculpas} | Ecco = aqui está.
+E: Per io un tè freddo. => Per me un tè freddo. | Depois de preposição: me, te, lui, lei. | Para mim, um chá gelado.
+T: Eu queria uma água com gás. => Vorrei un'acqua frizzante. / Vorrei dell'acqua frizzante. / Vorrei un'acqua gassata. | Com gás = frizzante ou gassata.
+F: Escreva um diálogo de oito falas entre você e a garçonete, do «Buongiorno» ao «Arrivederci».
+
+// Aula 44: Pedir e dar direções
+# 44
+C: Atrás do balcão dos presuntos, o dono corta uma fatia para cada pedaço do caminho: SEMPRE DRITTO é uma fatia comprida, GIRA A DESTRA é uma dobra, ATTRAVERSA é um corte no meio. No fim ele aponta com o garfo: «È lì, di fronte alla chiesa!».
+A: Fatia comprida = sempre dritto ; Dobra na fatia = gira a destra, a sinistra ; Garfo que aponta = è lì, di fronte a
+R: perguntar = Scusi, dov'è la stazione? Come arrivo a...? ; ir reto = vada sempre dritto (formal), vai sempre dritto (tu) ; virar = giri a destra, a sinistra (formal); gira (tu) ; referências = al semaforo, all'incrocio, in fondo alla via ; distância = È a due passi. È lontano.
+P: dritto = DRÍT-to ; sinistra = si-NÍS-tra ; incrocio = in-KRÓ-tcho ; semaforo = se-MÁ-fo-ro
+X: Scusi, dov'è la farmacia? | Vada sempre dritto fino al semaforo. | Poi giri a sinistra. | È in fondo alla via, sulla destra.
+Y: Com licença, onde fica a farmácia? | Vá sempre reto até o semáforo. | Depois vire à esquerda. | Fica no fim da rua, à direita.
+L: Giri a ___ al semaforo. [esquerda] = sinistra | A sinistra, a destra: sem artigo. | Vire à esquerda no semáforo.
+M: Você fala com um desconhecido mais velho. Como pede atenção? {Scusi*/Scusa/Ehi} | Scusi é formal (Lei). Scusa é para tu.
+E: Scusi, dove è la stazione di treno? => Scusi, dov'è la stazione dei treni? / Scusi, dov'è la stazione? / Scusi, dove è la stazione? | Basta la stazione; dove + è se escreve dov'è. | Com licença, onde fica a estação de trem?
+T: Vá reto e depois vire à direita. => Vada dritto e poi giri a destra. / Vai dritto e poi gira a destra. / Vada sempre dritto e poi giri a destra. | Formal: vada, giri. Com tu: vai, gira.
+F: Explique a um turista (Lei) como ir da sua casa até a padaria mais próxima.
+
+// Aula 45: Entender direções na rua
+# 45
+C: Da varanda com vista, a cidade parece um mapa. Você ouve pedaços de instrução subindo da rua: «alla rotonda», «la seconda a sinistra», «subito dopo il ponte». Não precisa entender tudo: basta pescar com uma vara os números, os lados e as referências.
+A: Vara de pescar = números, lados, referências ; Rotatória vista de cima = la rotonda, la seconda uscita ; Ponte = subito dopo il ponte
+R: ordem = la prima, la seconda, la terza a destra ; referência = dopo il ponte, prima della chiesa ; confirmar = Quindi giro a destra, giusto? ; pedir para repetir = Può ripetere, per favore? Più piano, per favore. ; meios = a piedi, in macchina, in autobus
+P: seconda = se-KÔN-da ; subito = SÚ-bi-to ; ripetere = ri-PÉ-te-re ; giusto = DJÚS-to
+X: Prenda la seconda a sinistra. | Il museo è subito dopo il ponte. | Può ripetere più piano, per favore? | Quindi giro a destra, giusto?
+Y: Pegue a segunda à esquerda. | O museu fica logo depois da ponte. | Pode repetir mais devagar, por favor? | Então eu viro à direita, certo?
+L: Può ripetere più ___, per favore? [devagar] = piano / lentamente | Più piano = mais devagar (ou mais baixo). | Pode repetir mais devagar, por favor?
+M: «Subito dopo il ponte» quer dizer: {Logo depois da ponte*/Em cima da ponte/Bem antes da ponte} | Subito = logo, já.
+E: Prendi la secondo a destra. => Prendi la seconda a destra. / Prenda la seconda a destra. | La seconda (via) é feminino. | Pegue a segunda à direita.
+T: Dá para ir a pé? => Si può andare a piedi? / Ci si può andare a piedi? / Posso andare a piedi? | A pé = a piedi.
+F: Ouça um caminho em italiano (ou invente um) e anote só três coisas: número, lado e referência.
+
+// Aula 46: Palavras interrogativas
+# 46
+C: Você empurra a porta do bar e sete garçons falam ao mesmo tempo: CHI? COSA? DOVE? QUANDO? COME? PERCHÉ? QUANTO? Cada um segura uma bandeja com a sua resposta. O mais curioso, PERCHÉ, faz a pergunta e também dá a resposta.
+A: Sete garçons = chi, cosa, dove, quando, come, perché, quanto ; Garçom curioso = perché pergunta e responde ; Bandeja dividida = quale, quali
+R: chi = quem ; che, cosa, che cosa = o que ; dove, quando, come = onde, quando, como ; perché = por que e porque ; quanto, quanta, quanti, quante = concorda com o nome ; quale, quali = qual, quais: qual è (sem apóstrofo)
+P: perché = per-KÊ ; quale = KUÁ-le ; quanti = KUÁN-ti ; che cosa = ke KÓ-za
+X: Dove abiti? | Perché studi l'italiano? | Quanti fratelli hai? | Qual è il tuo numero di telefono?
+Y: Onde você mora? | Por que você estuda italiano? | Quantos irmãos você tem? | Qual é o seu número de telefone?
+L: ___ anni hai? [quantos] = Quanti | Anni é masculino plural: quanti anni. | Quantos anos você tem?
+M: Como se escreve «qual é»? {qual è*/qual'è/quale è} | Qual è vai sem apóstrofo.
+E: Per che non vieni? => Perché non vieni? | Perché é uma palavra só, com acento. | Por que você não vem?
+T: O que você faz? => Cosa fai? / Che cosa fai? / Che fai? | Cosa, che ou che cosa: os três servem.
+F: Escreva sete perguntas para um italiano que você acabou de conhecer, uma com cada interrogativo.
+
+// Aula 47: Quiz de gramática A1-A2
+# 47
+C: Na banqueta do balcão começa um jogo de perguntas. A cada acerto, o barista empurra um biscoito. As pegadinhas são sempre as mesmas: artigo antes de S + consoante, plural de -ca, piacere no plural e avere com idade.
+A: Biscoito por acerto = regras do A1 ; Pegadinha do artigo = lo studente, gli zaini ; Pegadinha do verbo = mi piacciono, ho vent'anni
+R: artigo = lo studente, gli amici, l'amica ; plural = amiche, medici, caffè ; piacere = mi piacciono i dolci ; avere = ho vent'anni, ho fame ; reflexivo = si alza, ci vediamo
+P: medici = MÉ-di-tchi ; dolci = DÔL-tchi ; vent'anni = ven-TÁN-ni
+X: Gli studenti hanno molta fame. | Mi piacciono i dolci italiani. | I medici lavorano di notte. | Mia nonna ha novant'anni.
+Y: Os estudantes estão com muita fome. | Eu gosto dos doces italianos. | Os médicos trabalham à noite. | A minha avó tem noventa anos.
+L: ___ zaini sono pesanti. [as mochilas: artigo] = Gli | Lo zaino, gli zaini. | As mochilas são pesadas.
+L: Mia nonna ___ novant'anni. [tem] = ha | Idade com avere. | A minha avó tem noventa anos.
+M: Qual é o plural de «medico»? {medici*/medichi/medicos} | Medico, amico e greco fazem o plural em -ci. Já cuoco faz cuochi.
+E: Mi piace i dolci. => Mi piacciono i dolci. | Nome no plural pede piacciono. | Eu gosto de doces.
+T: A gente se vê às oito. => Ci vediamo alle otto. / Ci vediamo alle otto! | Recíproco + alle.
+F: Invente um quiz de cinco perguntas sobre o A1 com as respostas no fim.
+
+// Aula 48: Quiz geral nível A1
+# 48
+C: Na mesa do jantar, cinco pratos cobertos por tampas. Embaixo de cada uma, uma escolha: C'È ou CI SONO? È ou HA? A ou IN? DEL ou DELLO? SUO ou SUA? Quem acerta come, e quem erra levanta a tampa de novo.
+A: Tampa de prata = c'è ou ci sono ; Garfo na dúvida = a Roma, in Italia ; Prato repetido = errar e tentar de novo
+R: existir = c'è uma coisa, ci sono várias ; lugar = a Roma, in Italia, da Marco ; posse = la sua casa (dele ou dela) ; negar = non + verbo ; perguntar = mesma ordem, outra entonação
+P: piatto = PIÁT-to ; forchetta = for-KÉT-ta ; coperto = ko-PÉR-to
+X: In questa città ci sono molti turisti. | Paolo non è a casa, è da Marco. | Vivo in Brasile, a Goiânia. | Anna parla con la sua amica.
+Y: Nesta cidade tem muitos turistas. | O Paolo não está em casa, está na casa do Marco. | Moro no Brasil, em Goiânia. | A Anna fala com a amiga dela.
+L: Paolo è ___ Marco. [na casa de] = da | Da + pessoa = na casa de. | O Paolo está na casa do Marco.
+M: Vivo ___ Brasile. {in*/a/nel} | País no singular: in, sem artigo.
+E: In questa città c'è molti turisti. => In questa città ci sono molti turisti. | Turisti é plural: ci sono. | Nesta cidade tem muitos turistas.
+T: Eu não falo italiano muito bem. => Non parlo italiano molto bene. / Io non parlo italiano molto bene. / Non parlo molto bene italiano. / Non parlo molto bene l'italiano. | Non antes do verbo; molto bene = muito bem.
+F: Escreva dez frases simples sobre você e confira uma por uma: artigo, verbo, preposição.
+
+// Aula 49: Passato prossimo: essere vs avere
+# 49
+C: No balcão dos presuntos, dois fatiadores do passado. AVERE corta quase tudo: ho mangiato, ho visto. ESSERE só atende quem se mexeu ou mudou: sono andato, è nata, siamo rimasti. E cada fatia de ESSERE sai com etiqueta de gênero: andatO, andatA, andatI, andatE.
+A: Fatiador AVERE = ho mangiato, ho bevuto ; Fatiador ESSERE = sono andato, è nata ; Etiqueta de gênero = andato, andata, andati, andate
+R: particípio regular = -are → -ato, -ere → -uto, -ire → -ito ; com avere = verbos com objeto: ho mangiato la pizza ; com essere = movimento e mudança: andare, venire, arrivare, partire, nascere, diventare, restare ; reflexivos e piacere = com essere: mi sono alzato, mi è piaciuto ; concordância = Maria è andata, loro sono andati
+P: mangiato = man-DJÁ-to ; andata = an-DÁ-ta ; bevuto = be-VÚ-to ; piaciuto = pia-TCHÚ-to
+X: Ieri ho mangiato in trattoria. | Maria è andata al mercato. | Siamo tornati a mezzanotte. | Il film mi è piaciuto molto.
+Y: Ontem comi na trattoria. | A Maria foi ao mercado. | Voltamos à meia-noite. | Gostei muito do filme.
+L: Laura ___ partita stamattina. [auxiliar] = è | Partire pede essere: è partita. | A Laura partiu hoje de manhã.
+L: Noi ___ mangiato una pizza. [auxiliar] = abbiamo | Mangiare tem objeto: avere. | Nós comemos uma pizza.
+M: Le ragazze sono ___ tardi. {arrivate*/arrivato/arrivati} | Com essere, o particípio concorda: arrivate.
+E: Ho andato al cinema. => Sono andato al cinema. / Sono andata al cinema. | Andare pede essere. | Fui ao cinema.
+T: Ontem comi uma pizza. => Ieri ho mangiato una pizza. | O «comi» do português vira ho mangiato.
+F: Conte o seu dia de ontem em seis frases: três com avere e três com essere.
+
+// Aula 50: Passato prossimo: auxiliares
+# 50
+C: Na varanda com vista, a mesma pessoa faz a mesma ação duas vezes. «Ho finito il lavoro» (terminei algo) sai com AVERE. «Il film è finito» (acabou sozinho) sai com ESSERE. Se há alguém recebendo a ação, AVERE; se a coisa acontece por si, ESSERE.
+A: Alguém recebe a ação = ho finito il lavoro ; Acontece por si = il film è finito ; Vento da varanda = ha piovuto ou è piovuto, os dois valem
+R: finire, cominciare = ho cominciato il corso; il corso è cominciato ; cambiare = ho cambiato casa; la città è cambiata ; salire, scendere = ho salito le scale; sono salito sul treno ; com modais = segue o verbo seguinte: sono dovuto andare (ou ho dovuto andare) ; tempo = ha piovuto ou è piovuto
+P: finito = fi-NÍ-to ; cominciato = ko-min-TCHÁ-to ; cambiata = kam-BIÁ-ta ; piovuto = pio-VÚ-to
+X: Il concerto è cominciato alle nove. | Ho cominciato un corso di italiano. | Roma è cambiata molto. | Sono dovuta tornare a casa.
+Y: O show começou às nove. | Comecei um curso de italiano. | Roma mudou muito. | Tive que voltar para casa.
+L: Il film ___ finito tardi. [auxiliar] = è | O filme acabou por si: essere. | O filme terminou tarde.
+M: ___ cambiato lavoro l'anno scorso. {Ho*/Sono/Mi sono} | Mudei alguma coisa (o trabalho): avere.
+E: La lezione ha cominciato alle otto. => La lezione è cominciata alle otto. | A aula começou por si: essere, e o particípio concorda. | A aula começou às oito.
+T: Terminei o trabalho. => Ho finito il lavoro. / Ho finito di lavorare. | Há um objeto: avere.
+F: Escreva três pares de frases com finire, cominciare e cambiare, uma com avere e uma com essere.
+
+// Aula 51: Particípios passados irregulares
+# 51
+C: Na porta do bar, os particípios regulares entram em fila. De repente chega um grupo barulhento, sem ingresso: FATTO, DETTO, SCRITTO, LETTO, VISTO, PRESO, MESSO, APERTO. O porteiro desiste de cobrar e decora o rosto de cada um.
+A: Grupo do TT = fatto, detto, scritto, letto ; Grupo do S = preso, messo, chiuso ; Porteiro que decora = particípios irregulares
+R: em -tto = fare fatto, dire detto, scrivere scritto, leggere letto, rompere rotto ; em -so = prendere preso, chiudere chiuso, decidere deciso, perdere perso ; em -sto = vedere visto, chiedere chiesto, rispondere risposto, rimanere rimasto ; em -rto = aprire aperto, offrire offerto, morire morto ; mettere, bere, venire = messo, bevuto, venuto
+P: fatto = FÁT-to ; scritto = SKRÍT-to ; chiesto = KIÉS-to ; messo = MÊS-so
+X: Cosa hai fatto ieri? | Ho scritto una mail lunghissima. | Marco ha perso le chiavi. | Ho chiesto il conto.
+Y: O que você fez ontem? | Escrevi um e-mail longuíssimo. | O Marco perdeu as chaves. | Pedi a conta.
+L: Hai ___ il nuovo film? [vedere] = visto / veduto | Vedere: visto. | Você viu o filme novo?
+L: Ho ___ un libro in due giorni. [leggere] = letto | Leggere: letto. | Li um livro em dois dias.
+M: Qual é o particípio de «prendere»? {preso*/prenduto/prenso} | Prendere: preso. Muitos verbos em -ndere fazem -so.
+E: Ho aprito la finestra. => Ho aperto la finestra. | Aprire é irregular: aperto. | Abri a janela.
+T: O que você disse? => Cosa hai detto? / Che cosa hai detto? / Che hai detto? | Dire: detto.
+F: Conte uma história de seis frases com seis particípios irregulares diferentes.
+
+// Aula 52: 47 particípios irregulares
+# 52
+C: Na banqueta do balcão, um barman monta coquetéis por família. Copo TTO: cotto, tradotto, corretto. Copo SO: speso, acceso, deciso, corso. Copo STO: visto, rimasto, proposto. Copo LTO: scelto, tolto, risolto. Decorar por copo é mais fácil do que decorar 47 nomes.
+A: Copo TTO = cotto, corretto, tradotto ; Copo SO = speso, acceso, corso ; Copo LTO = scelto, tolto, risolto
+R: família -tto = cuocere cotto, correggere corretto, tradurre tradotto ; família -so = spendere speso, accendere acceso, correre corso, scendere sceso ; família -lto = scegliere scelto, togliere tolto, risolvere risolto ; família -nto = vincere vinto, spegnere spento, piangere pianto ; família -sto e -sso = rimanere rimasto, succedere successo, vivere vissuto
+P: scelto = XÉL-to ; speso = SPÊ-zo ; spento = SPÉN-to ; vissuto = vis-SÚ-to
+X: Quanto hai speso al mercato? | Abbiamo scelto un tavolo fuori. | Hai spento la luce? | Che cosa è successo?
+Y: Quanto você gastou no mercado? | Escolhemos uma mesa do lado de fora. | Você apagou a luz? | O que aconteceu?
+L: Chi ha ___ la partita? [vincere] = vinto | Vincere: vinto. | Quem ganhou o jogo?
+L: Siamo ___ a casa tutto il giorno. [rimanere] = rimasti / rimaste | Rimanere: rimasto, com essere e concordância. | Ficamos em casa o dia todo.
+M: Qual é o particípio de «scegliere»? {scelto*/scegliuto/sceso} | Scegliere: scelto. Sceso é de scendere.
+E: Che cosa ha successo? => Che cosa è successo? / Cosa è successo? / Che è successo? | Succedere pede essere. | O que aconteceu?
+T: Você apagou a luz? => Hai spento la luce? / Tu hai spento la luce? | Spegnere: spento.
+F: Escreva dez perguntas curtas com hai ou sei + um particípio irregular.
+
+// Aula 53: Imperfetto
+# 53
+C: Na mesa do jantar, a avó abre um álbum de fotos em preto e branco e conta: «Quando ero piccola, abitavamo in campagna, mangiavamo sempre insieme...». Todas as fotos têm um V no meio: mangiaVo, leggeVo, dormiVo. Só ERO foge do álbum.
+A: Álbum em preto e branco = passado de hábito e descrição ; V no meio da foto = mangiavo, leggevo, dormivo ; Foto que foge = ero, eri, era
+R: formar = parla-vo, -vi, -va, -vamo, -vate, -vano ; essere = ero, eri, era, eravamo, eravate, erano ; radical diferente = fare facevo, dire dicevo, bere bevevo ; usar para = hábitos, descrições, idade e hora no passado ; sinais = da bambino, di solito, sempre, ogni estate
+P: ero = É-ro ; mangiavo = man-DJÁ-vo ; facevano = fa-TCHÊ-va-no ; eravamo = e-ra-VÁ-mo
+X: Da bambino abitavo in campagna. | Mia nonna faceva la pasta ogni domenica. | Avevo sei anni e avevo paura del buio. | Faceva freddo e pioveva.
+Y: Quando criança eu morava no campo. | A minha avó fazia massa todo domingo. | Eu tinha seis anos e tinha medo do escuro. | Fazia frio e chovia.
+L: Da piccola Anna ___ molti libri. [leggere] = leggeva | Hábito no passado: imperfetto. | Quando pequena, a Anna lia muitos livros.
+L: Noi ___ sempre al mare. [andare] = andavamo | Andare: andavo... andavamo. | A gente sempre ia à praia.
+M: Quando ero piccolo, mia madre ___ il pane. {faceva*/fava/ha fatto} | Fare usa o radical face-: faceva.
+E: Quando sono stato bambino, giocavo fuori. => Quando ero bambino, giocavo fuori. / Quando ero un bambino, giocavo fuori. | Descrição e idade no passado: ero. | Quando era criança, eu brincava na rua.
+T: Fazia frio. => Faceva freddo. | Tempo no passado: faceva freddo, c'era il sole.
+F: Escreva oito frases sobre a sua infância: onde morava, o que comia, do que brincava.
+
+// Aula 54: Passato prossimo vs imperfetto
+# 54
+C: No balcão dos presuntos toca um filme. O IMPERFETTO é o cenário: chovia, eu lia, a cidade dormia. O PASSATO PROSSIMO é o raio que cai no meio: è arrivata, ha telefonato. Cenário contínuo de um lado, acontecimento do outro.
+A: Cenário do filme = imperfetto: pioveva, dormivo ; Raio na cena = passato prossimo: è arrivato ; Duas cenas juntas = mentre cucinavo, lui leggeva
+R: imperfetto = como estava, o que costumava ser ; passato prossimo = o que aconteceu, uma vez, com começo e fim ; juntos = Dormivo quando hai chiamato. ; mentre = quase sempre com imperfetto ; quantas vezes, por quanto tempo = passato prossimo: ho vissuto lì tre anni
+P: mentre = MÉN-tre ; dormivo = dor-MÍ-vo ; telefonato = te-le-fo-NÁ-to
+X: Dormivo quando hai telefonato. | Mentre cenavamo, è andata via la luce. | Ho vissuto a Roma per tre anni. | Era tardi e siamo tornati a casa.
+Y: Eu estava dormindo quando você ligou. | Enquanto jantávamos, acabou a luz. | Morei em Roma por três anos. | Era tarde e voltamos para casa.
+L: Mentre ___, è arrivato Paolo. [cucinare, eu] = cucinavo | Cenário em andamento: imperfetto. | Enquanto eu cozinhava, o Paolo chegou.
+M: Ieri ___ un vecchio amico. {ho incontrato*/incontravo/ho incontrare} | Aconteceu uma vez: passato prossimo.
+E: Vivevo a Roma per tre anni. => Ho vissuto a Roma per tre anni. | Tempo fechado (três anos): passato prossimo. | Morei em Roma por três anos.
+T: Eu estava dormindo quando você chegou. => Dormivo quando sei arrivato. / Dormivo quando sei arrivata. / Stavo dormendo quando sei arrivato. / Stavo dormendo quando sei arrivata. | Fundo no imperfetto, acontecimento no passato prossimo.
+F: Conte um imprevisto: três frases de cenário (imperfetto) e três de acontecimentos (passato prossimo).
+
+// Aula 55: Passato prossimo vs imperfetto (uso)
+# 55
+C: Na varanda com vista, dois binóculos. Um mostra a cidade inteira, sem começo nem fim: IMPERFETTO. O outro dá zoom em um instante: PASSATO PROSSIMO. Alguns verbos mudam de cara conforme o binóculo: SAPEVO (eu sabia) e HO SAPUTO (fiquei sabendo).
+A: Binóculo aberto = imperfetto ; Binóculo com zoom = passato prossimo ; Verbo de duas caras = sapevo, ho saputo
+R: sapere = sapevo (sabia), ho saputo (fiquei sabendo) ; conoscere = conoscevo (já conhecia), ho conosciuto (conheci) ; dovere = dovevo studiare (devia), ho dovuto studiare (tive que) ; sinais de imperfetto = di solito, sempre, ogni giorno ; sinais de passato prossimo = ieri, una volta, all'improvviso
+P: sapevo = sa-PÊ-vo ; saputo = sa-PÚ-to ; conosciuto = ko-no-XÚ-to ; improvviso = im-prov-VÍ-zo
+X: Ho conosciuto mia moglie a Milano. | Non sapevo la verità. | Ieri ho saputo la notizia. | Di solito andavamo al mare ad agosto.
+Y: Conheci a minha esposa em Milão. | Eu não sabia a verdade. | Ontem fiquei sabendo da notícia. | Normalmente íamos à praia em agosto.
+L: Ieri ___ una ragazza simpatica. [conoscere, eu] = ho conosciuto | Conhecer alguém pela primeira vez: ho conosciuto. | Ontem conheci uma moça simpática.
+M: «Fiquei sabendo ontem» é: {L'ho saputo ieri*/Lo sapevo ieri/Lo so ieri} | Ho saputo = recebi a informação.
+E: Di solito siamo andati al mare ogni estate. => Di solito andavamo al mare ogni estate. | Hábito repetido: imperfetto. | Normalmente íamos à praia todo verão.
+T: Eu não sabia. => Non lo sapevo. / Non sapevo. / Io non lo sapevo. | Sabia = sapevo, quase sempre com lo.
+F: Escreva como você conheceu três pessoas importantes (ho conosciuto) e como elas eram (era, aveva).
+
+// Aula 56: Podcast: passato prossimo vs imperfetto
+# 56
+C: Na porta do bar, um rádio antigo conta uma história sem mostrar nada. Você fecha os olhos e separa os sons: o fundo contínuo (chuva, conversa, passos) é IMPERFETTO; as batidas na porta são PASSATO PROSSIMO.
+A: Rádio antigo = escuta sem imagem ; Som de fundo = imperfetto ; Batida na porta = passato prossimo
+R: começar uma história = C'era una volta... Era una sera di... ; ligar = poi, allora, dopo un po', alla fine ; virada = all'improvviso, a un certo punto ; ouvir = pesque os verbos, não cada palavra ; -avo, -evo, -ivo = fundo; ho, sono + particípio = fato
+P: c'era una volta = TCHÊ-ra ú-na VÓL-ta ; allora = al-LÔ-ra ; alla fine = al-la FÍ-ne
+X: Era una sera d'inverno e nevicava. | All'improvviso qualcuno ha bussato. | A un certo punto ho capito tutto. | Alla fine siamo diventati amici.
+Y: Era uma noite de inverno e nevava. | De repente alguém bateu à porta. | Em certo momento entendi tudo. | No fim viramos amigos.
+L: All'improvviso qualcuno ___ alla porta. [bussare] = ha bussato | De repente = fato: passato prossimo. | De repente alguém bateu à porta.
+M: Qual expressão anuncia um fato que muda a história? {All'improvviso*/Di solito/Ogni sera} | All'improvviso = de repente.
+E: Era tardi e tutti hanno dormito. => Era tardi e tutti dormivano. | Cenário, sem começo nem fim: dormivano. | Era tarde e todos dormiam.
+T: No fim entendi tudo. => Alla fine ho capito tutto. | Alla fine = no fim das contas; capire: ho capito.
+F: Conte em voz alta, por um minuto, algo engraçado que aconteceu com você, usando poi, all'improvviso e alla fine.
+
+// Aula 57: Prática: passato prossimo vs imperfetto
+# 57
+C: Na banqueta do balcão, um cliente treina com duas moedas. Cara: pergunto «como era?» e uso imperfetto. Coroa: pergunto «o que aconteceu?» e uso passato prossimo. Antes de cada verbo, ele joga a moeda certa.
+A: Moeda «como era?» = imperfetto ; Moeda «o que aconteceu?» = passato prossimo ; Cofrinho de porquês = perché + imperfetto
+R: como era? = imperfetto ; o que aconteceu? = passato prossimo ; o motivo = quase sempre imperfetto: Non sono uscito perché ero stanco. ; ação interrompida = imperfetto + quando + passato prossimo ; lista de ações = passato prossimo: sono uscito, ho preso l'autobus, sono arrivato
+P: uscito = u-XÍ-to ; stanco = STÁN-ko ; perché ero = per-KÊ É-ro
+X: Non sono uscito perché ero stanco. | Mi sono alzata, ho fatto colazione e sono uscita. | Che tempo faceva ieri? | Aspettavo l'autobus quando ti ho visto.
+Y: Não saí porque estava cansado. | Levantei, tomei café da manhã e saí. | Como estava o tempo ontem? | Eu esperava o ônibus quando vi você.
+L: Non ho mangiato perché non ___ fame. [avere] = avevo | Motivo no passado: imperfetto. | Não comi porque não estava com fome.
+L: Mi sono alzato e ___ colazione. [fare] = ho fatto | Sequência de ações: passato prossimo. | Levantei e tomei café da manhã.
+M: Che tempo ___ ieri? {faceva*/ha fatto freddo/fare} | «Como estava?» pede imperfetto.
+E: Non sono venuto perché sono stato malato ieri sera e ho avuto sonno. => Non sono venuto perché ieri sera ero malato e avevo sonno. / Non sono venuto perché ero malato ieri sera e avevo sonno. | Motivos e estados: ero, avevo. | Não vim porque ontem à noite estava doente e com sono.
+T: Não saí porque chovia. => Non sono uscito perché pioveva. / Non sono uscita perché pioveva. | Fato + motivo.
+F: Escreva cinco frases «não fiz X porque Y» sobre a sua semana.
+
+// Aula 58: Combinar imperfetto e passato prossimo
+# 58
+C: Na mesa do jantar, um garçom serve em camadas, como lasanha. Uma folha de imperfetto (como estava), um recheio de passato prossimo (o que aconteceu), outra folha. MENTRE gruda as folhas; QUANDO coloca o recheio.
+A: Folha de massa = imperfetto ; Recheio = passato prossimo ; Queijo que gruda = mentre, quando
+R: mentre + imperfetto + imperfetto = duas coisas ao mesmo tempo ; mentre + imperfetto + passato prossimo = uma interrompe a outra ; stavo + gerúndio = estava fazendo naquele instante ; quando + passato prossimo = depois que aconteceu ; ancora, già = ainda, já: dormivo ancora quando...
+P: stavo = STÁ-vo ; ancora = an-KÔ-ra ; già = DJÁ
+X: Mentre io cucinavo, lui apparecchiava la tavola. | Stavo uscendo quando è arrivata. | Dormivano ancora quando siamo partiti. | Mentre camminavo ho perso il telefono.
+Y: Enquanto eu cozinhava, ele punha a mesa. | Eu estava saindo quando ela chegou. | Eles ainda dormiam quando partimos. | Enquanto caminhava, perdi o telefone.
+L: ___ uscendo quando ha telefonato Luca. [eu estava] = Stavo | Stavo + gerúndio = estava fazendo. | Eu estava saindo quando o Luca ligou.
+M: Mentre lei leggeva, lui ___. {dormiva*/ha dormito/è dormito} | Duas ações paralelas: imperfetto nas duas.
+E: Mentre ho mangiato, è suonato il telefono. => Mentre mangiavo, è suonato il telefono. / Mentre mangiavo, ha suonato il telefono. | Depois de mentre, imperfetto. | Enquanto eu comia, o telefone tocou.
+T: Eu estava lendo quando você ligou. => Leggevo quando hai chiamato. / Stavo leggendo quando hai chiamato. / Leggevo quando hai telefonato. / Stavo leggendo quando hai telefonato. | Fundo + acontecimento.
+F: Conte a sua última viagem em oito frases, usando mentre, quando e stavo.
+
+// Aula 59: Futuro semplice
+# 59
+C: No balcão dos presuntos, o dono lê o futuro nas fatias. Cada previsão termina com acento, como um golpe de faca: parlerÒ, partirÀ. E ele também chuta sobre o presente: «Chi è alla porta? SARÀ Marco».
+A: Golpe de faca = parlerò, partirà ; Fatia sem E = avrò, andrò, potrò, dovrò ; Chute do dono = sarà Marco (deve ser)
+R: formar = -erò, -erai, -erà, -eremo, -erete, -eranno (-are também usa E: parlerò) ; -ire = -irò, -irai, -irà... ; essere, avere = sarò, avrò ; encurtam = andrò, potrò, dovrò, vedrò, saprò ; duplo R = verrò, vorrò, rimarrò, berrò ; suposição = Saranno le otto (devem ser oito horas)
+P: parlerò = par-le-RÓ ; sarà = sa-RÁ ; verremo = ver-RÊ-mo ; avranno = a-VRÁN-no
+X: Domani parlerò con il direttore. | L'anno prossimo andremo in Italia. | Che ore sono? Saranno le otto. | Un giorno avrò una casa al mare.
+Y: Amanhã vou falar com o diretor. | No ano que vem iremos à Itália. | Que horas são? Devem ser oito. | Um dia terei uma casa na praia.
+L: Domani ___ con il medico. [parlare, eu] = parlerò | -are troca o A por E: parlerò. | Amanhã vou falar com o médico.
+L: L'anno prossimo noi ___ in Italia. [andare] = andremo | Andare encurta: andrò, andremo. | No ano que vem iremos à Itália.
+M: «Deve ser o Marco» é: {Sarà Marco*/È Marco domani/Essere Marco} | O futuro também serve para supor.
+E: Domani parlarò con Anna. => Domani parlerò con Anna. | No futuro, -are vira -er-: parlerò. | Amanhã vou falar com a Anna.
+T: No ano que vem terei mais tempo. => L'anno prossimo avrò più tempo. | Avere: avrò.
+F: Faça seis previsões para o seu próximo ano, usando pelo menos três verbos irregulares.
+
+// Aula 60: Formação e uso do futuro semplice
+# 60
+C: Na varanda com vista, você olha o horizonte. O que já está combinado fica perto, no PRESENTE: domani parto. O que ainda é nuvem fica longe, no FUTURO: un giorno partirò. E as nuvens de SE e QUANDO levam futuro nos dois lados: quando avrò tempo, verrò.
+A: Barco no porto = presente para o combinado: domani parto ; Nuvem no horizonte = futuro para promessas e previsões ; Duas nuvens iguais = quando avrò tempo, verrò
+R: combinado = presente: stasera ceno da Luca ; promessa, previsão, decisão distante = futuro ; se, quando, appena = futuro + futuro: appena arriverò, ti chiamerò ; -care, -gare = cercherò, pagherò (com H) ; -ciare, -giare = comincerò, mangerò (sem I)
+P: pagherò = pa-gue-RÓ ; comincerò = ko-min-tche-RÓ ; appena = ap-PÊ-na ; chiamerò = kia-me-RÓ
+X: Appena arriverò, ti chiamerò. | Stasera ceno da mia sorella. | Quando avrò i soldi, comprerò una moto. | Ti prometto che non pagherai niente.
+Y: Assim que eu chegar, ligo para você. | Hoje à noite janto na casa da minha irmã. | Quando eu tiver dinheiro, comprarei uma moto. | Prometo que você não vai pagar nada.
+L: Quando ___ tempo, verrò a trovarti. [avere, eu] = avrò | Quando + futuro: avrò. O português usa «tiver». | Quando eu tiver tempo, vou visitar você.
+M: Domani ___ il conto io. {pagherò*/pagarò/pagerò} | -gare ganha H para guardar o som: pagherò.
+E: Quando ho avuto tempo, ti chiamerò. => Quando avrò tempo, ti chiamerò. | Futuro nos dois lados. | Quando eu tiver tempo, ligo para você.
+T: Assim que eu chegar, ligo para você. => Appena arriverò, ti chiamerò. / Appena arrivo, ti chiamo. / Ti chiamerò appena arriverò. / Ti chiamo appena arrivo. | Appena = assim que; na fala, o presente também serve.
+F: Escreva três planos combinados (presente) e três sonhos (futuro com quando ou se).

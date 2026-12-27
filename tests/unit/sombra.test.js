@@ -1,0 +1,68 @@
+// ADR 0042: comparar a fala com a frase, escolher os trechos do professor e registrar o que foi dito.
+const test = require('node:test');
+const assert = require('node:assert');
+const fs = require('node:fs');
+const path = require('node:path');
+const S = require('../../assets/core/sombra.js');
+const H = require('../../assets/core/habito.js');
+const E = require('../../assets/core/estado.js');
+
+const ler = f => JSON.parse(fs.readFileSync(path.join(__dirname, '../../data', f), 'utf8'));
+const CURSO = ler('curso.json').aulas, DITADOS = ler('ditados.json').aulas;
+const legenda = a => { try { return ler(`legendas/${a.video.id}.json`); } catch (e) { return []; } };
+
+test('comparar: número, hora, acento e som igual não contam como erro', () => {
+  for (const [alvo, ouvido] of [['Sono le 8:15.', 'sono le otto e un quarto'], ['Ci sono 42 libri.', 'ci sono quarantadue libri'], ['Ho una casa.', 'o una casa'], ['Un’ora e mezza.', 'un ora e mezza'], ['Costa 205 euro.', 'costa duecentocinque euro']]) assert.strictEqual(S.comparar(alvo, ouvido).score, 100, alvo);
+});
+test('comparar: marca a palavra que faltou e a quase certa, na palavra original', () => {
+  const r = S.comparar('Lei lavora in un ufficio.', 'lei lavoro in ufficio');
+  assert.deepStrictEqual(r.palavras.map(x => [x.w, x.r]), [['Lei', 2], ['lavora', 1], ['in', 2], ['un', 0], ['ufficio.', 2]]);
+  assert.ok(r.score > 50 && r.score < 100);
+  assert.strictEqual(S.comparar('Buongiorno.', '').score, 0);
+});
+test('melhor: vale a melhor hipótese do reconhecedor, e nada ouvido não quebra', () => {
+  assert.strictEqual(S.melhor('I like tea.', ['I like tee', 'I like tea']).ouvido, 'I like tea');
+  const v = S.melhor('I like tea.', []); assert.strictEqual(v.score, 0); assert.strictEqual(v.palavras.length, 3);
+});
+test('trechos: todas as aulas têm frases, dentro do vídeo certo, inteiras e na ordem', () => {
+  let doVideo = 0;
+  for (const a of CURSO) {
+    const ts = S.trechos(a, DITADOS[a.id], legenda(a));
+    assert.ok(ts.length >= 1 && ts.length <= S.POR_AULA, `aula ${a.num}`);
+    if (!ts[0].vid) { assert.deepStrictEqual(ts.map(t => t.en), a.exemplos); continue; }
+    doVideo++;
+    ts.forEach((t, i) => { assert.strictEqual(t.vid, a.video.id); assert.ok(t.fim > t.ini && t.ini >= 0); if (i) assert.ok(t.ini >= ts[i - 1].ini); assert.ok(!/www\.|\.com\b/.test(t.en)); });
+    assert.strictEqual(new Set(ts.map(t => S.norm(t.en))).size, ts.length, `aula ${a.num}: frase repetida`);
+  }
+  const comLegenda = CURSO.filter(a => a.video.lingua === 'it' && legenda(a).length).length;      // sem legenda, valem os exemplos com a voz do navegador
+  assert.ok(doVideo >= comLegenda * .8, `só ${doVideo} de ${comLegenda} aulas com a voz do professor`);
+  assert.ok(CURSO.filter(a => a.video.lingua === 'pt').every(a => !S.trechos(a, DITADOS[a.id], legenda(a))[0].vid), 'aula em português não oferece a voz do professor');
+});
+test('trechos: legenda cortada no meio, música e resto de frase ficam de fora', () => {
+  const a = { video: { id: 'v' }, exemplos: ['Sono qui.'], regra: [] };
+  const l = (it, pt, i) => [i * 20, i * 20, i * 20 + 3, it, pt];
+  const ts = S.trechos(a, [], [l('e allora andiamo alla', 'e então', 0), l('[Musica] Mi piace questa canzone.', 'Música', 1), l('"Vorrei un tè, per favore.', '"Eu quero', 2), l('Lavora in un ufficio.', 'trabalha num banco', 3), l('Lei lavora in un ufficio?', 'Ela trabalha num banco?', 4)]);
+  assert.deepStrictEqual(ts.map(t => t.en), ['Lei lavora in un ufficio?']);
+});
+test('trechos: a fala nunca é cortada: todo trecho começa e termina em limite conhecido da legenda', () => {
+  for (const a of CURSO) {
+    const ls = legenda(a), de = ls.map(l => l[5] ? l[5][0] : l[1]), ate = ls.flatMap(l => l[5] ? [l[5][1], ...(l[5][1] <= l[2] + .06 ? [l[2]] : [])] : [l[2]]);
+    for (const t of S.trechos(a, DITADOS[a.id], ls)) {
+      if (!t.vid) continue;
+      assert.ok(de.some(x => Math.abs(Math.max(0, x - .25) - t.ini) < .02), `${a.num}: começo de "${t.en}"`);
+      assert.ok(ate.some(x => Math.abs(x + .4 - t.fim) < .02), `${a.num}: fim de "${t.en}"`);
+    }
+  }
+});
+test('registro: conta por dia e por aula, guarda o melhor resultado e passa na validação do progresso', () => {
+  const st = E.vazio();
+  for (let i = 0; i < 5; i++) S.registrar(st, { dia: '2026-12-06', aula: 3, score: [40, 90, 70, null, 10][i] }, '2026-12-06T13:00:00.000Z');
+  assert.strictEqual(S.doDia(st, '2026-12-06'), 5); assert.strictEqual(S.total(st), 5);
+  assert.deepStrictEqual(st.sombra.aulas[3], { n: 5, melhor: 90, t: '2026-12-06T13:00:00.000Z' });
+  assert.ok(S.valido(st.sombra)); assert.ok(S.valido(JSON.parse(JSON.stringify(st.sombra))));
+  for (const ruim of [{ v: 1, dias: { hoje: 1 }, aulas: {} }, { v: 1, dias: { '2026-12-06': -1 }, aulas: {} }, { v: 1, dias: {}, aulas: { 3: { n: 1, melhor: 101, t: '2026-12-06T13:00:00.000Z' } } }, { v: 2, dias: {}, aulas: {} }, []]) assert.ok(!S.valido(ruim));
+});
+test('sequência: 5 frases ditas valem o dia; 4, não', () => {
+  const st = { sombra: { v: 1, dias: { '2026-12-05': 4, '2026-12-06': 5 }, aulas: {} } };
+  assert.deepStrictEqual([...H.dias(st)], ['2026-12-06']);
+});

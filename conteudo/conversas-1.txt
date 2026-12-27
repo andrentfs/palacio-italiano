@@ -1,0 +1,179 @@
+# 1 | La vicina di casa
+P: Lucia | sua vizinha | f
+S: Você acabou de se mudar para um prédio em Bolonha. Na escada, encontra uma vizinha.
+O: me apresentar e dizer de onde sou
+N: Ciao! Sei appena arrivato nel palazzo, vero? | Oi! Você acabou de chegar ao prédio, né?
+T: Cumprimente e diga que sim. | ciao/buongiorno/buonasera/salve ; si | Ciao, sì, sono appena arrivato. || Buongiorno, sì, sono nuovo qui.
+N: Che bello! Io sono Lucia. Come ti chiami? | Que bom! Eu sou a Lucia. Como você se chama?
+T: Diga o seu nome. | mi chiamo/sono/il mio nome | Mi chiamo Ana. || Sono Pedro.
+N: Piacere! Di dove sei? | Prazer! De onde você é?
+T: Diga que é do Brasil. | sono/vengo ; brasile/brasilian* | Sono brasiliana. || Sono brasiliano. || Vengo dal Brasile.
+N: Adoro il Brasile! E a che piano abiti? | Adoro o Brasil! E em que andar você mora?
+T: Diga que mora no segundo andar. | abito/al/sto ; secondo | Abito al secondo piano. || Al secondo.
+N: Io abito al terzo. Se hai bisogno, chiamami. | Eu moro no terceiro. Se precisar, me chame.
+T: Agradeça e diga que foi um prazer. | grazie ; piacere/molto lieto/molto lieta | Grazie mille, piacere! || Grazie, è stato un piacere.
+N: A presto, allora! | Até logo, então!
+T: Despeça-se. | ciao/a presto/arrivederci/a dopo/buona giornata | A presto! || Ciao Lucia, buona giornata!
+
+# 2 | Al bar
+P: Barista | atendente do bar | m
+S: São nove da manhã. Você entra em um bar para tomar café.
+O: pedir um café e pagar
+N: Buongiorno, dimmi! | Bom dia, pode falar!
+T: Peça um cappuccino. | cappuccino | Un cappuccino, per favore. || Buongiorno, vorrei un cappuccino.
+N: Certo. Qualcosa da mangiare? | Claro. Alguma coisa para comer?
+T: Peça um cornetto. | cornetto/brioche | Sì, un cornetto alla crema. || Un cornetto, grazie.
+N: Al banco o al tavolo? | No balcão ou na mesa?
+T: Diga que é no balcão. | banco | Al banco, grazie. || Al banco va bene.
+N: Perfetto, arriva subito. | Perfeito, já vai.
+T: Pergunte onde fica o banheiro. | dov* ; bagno/toilette | Scusi, dov'è il bagno? || Dove si trova il bagno?
+N: In fondo a destra. Ecco il cappuccino. | No fundo à direita. Aqui está o cappuccino.
+T: Pergunte quanto é. | quant*/costa/pago | Quant'è? || Quanto pago?
+N: Sono tre euro e venti. | São três euros e vinte.
+T: Entregue o dinheiro e agradeça. | ecco/grazie/tenga | Ecco a Lei, grazie. || Ecco, grazie mille.
+
+# 3 | Il coinquilino
+P: Matteo | colega de apartamento | m
+S: Você divide apartamento com o Matteo. Hoje vocês conversam pela primeira vez com calma.
+O: dizer como sou e como estou
+N: Ciao! Come stai dopo il viaggio? | Oi! Como você está depois da viagem?
+T: Diga que está bem, mas cansado(a). | bene/sto ; stanc* | Sto bene, ma sono stanco. || Bene, ma sono un po' stanca.
+N: Normale! Quanti anni hai? | Normal! Quantos anos você tem?
+T: Diga a sua idade (use avere). | ho | Ho trent'anni. || Ho venticinque anni.
+N: Come mia sorella! E che lavoro fai? | Como a minha irmã! E o que você faz?
+T: Diga a sua profissão. | sono/faccio/lavoro/studio | Sono informatico. || Faccio l'insegnante. || Lavoro in banca.
+N: Interessante. E di carattere, come sei? | Interessante. E de jeito, como você é?
+T: Diga como você é. | sono | Sono una persona tranquilla. || Sono abbastanza allegro.
+N: Allora andremo d'accordo! | Então vamos nos dar bem!
+T: Pergunte onde está a chave de casa. | dov* ; chiav* | Dov'è la chiave di casa? || Dove sono le chiavi?
+N: È sul tavolo, all'ingresso. | Está em cima da mesa, na entrada.
+T: Agradeça e diga boa noite (vai dormir). | grazie ; buonanotte/buona notte | Grazie, buonanotte! || Grazie mille, buona notte.
+
+# 4 | Ci vediamo sabato?
+P: Marta | uma amiga | f
+S: A Marta liga para combinar de sair com você esta semana.
+O: combinar dia e hora
+N: Ciao! Ti va di andare al cinema questa settimana? | Oi! Está a fim de ir ao cinema esta semana?
+T: Diga que sim, com vontade. | si/certo/volentieri/mi va/con piacere | Sì, volentieri! || Certo, mi va molto.
+N: Che giorno puoi? | Que dia você pode?
+T: Sugira sexta-feira. | venerdi | Venerdì va bene. || Che ne dici di venerdì?
+N: Perfetto. A che ora ci vediamo? | Perfeito. A que horas a gente se vê?
+T: Sugira às oito. | otto | Alle otto. || Ci vediamo alle otto?
+N: Le otto è un po' presto per me. | Oito é um pouco cedo para mim.
+T: Sugira oito e meia. | otto e mezza/otto e trenta | Allora alle otto e mezza. || Va bene alle otto e mezza?
+N: Va benissimo. Dove ci troviamo? | Está ótimo. Onde a gente se encontra?
+T: Diga em frente ao cinema. | davanti ; cinema | Davanti al cinema. || Ci troviamo davanti al cinema.
+N: Perfetto, a venerdì! | Perfeito, até sexta!
+T: Despeça-se até sexta. | a venerdi/ci vediamo/ciao | A venerdì, ciao! || Ci vediamo venerdì!
+
+# 5 | Dal fruttivendolo
+P: Carmela | vendedora de frutas | f
+S: Você está no mercado e quer comprar frutas.
+O: comprar por quilo e perguntar o preço
+N: Buongiorno! A chi tocca? | Bom dia! De quem é a vez?
+T: Diga que é a sua vez. | me/io | Tocca a me. || A me, grazie.
+N: Mi dica, cosa Le do? | Diga, o que vai levar?
+T: Peça um quilo de maçãs. | chilo ; mel* | Vorrei un chilo di mele. || Un chilo di mele, per favore.
+N: Rosse o verdi? | Vermelhas ou verdes?
+T: Escolha as vermelhas. | rosse | Rosse, grazie. || Quelle rosse.
+N: Ecco. Altro? | Aqui está. Mais alguma coisa?
+T: Pergunte quanto custam os morangos. | quant* ; fragole | Quanto costano le fragole? || Quanto vengono le fragole?
+N: Tre euro al cestino. Sono dolcissime! | Três euros a cestinha. São docíssimos!
+T: Diga que vai levar duas. | due | Allora ne prendo due. || Va bene, due cestini.
+N: Benissimo. Basta così? | Ótimo. É só isso?
+T: Diga que é só isso e pergunte quanto é. | basta/tutto/altro/quant* | Basta così, grazie. Quant'è? || Sì, è tutto. Quanto pago?
+N: Otto euro e cinquanta. | Oito euros e cinquenta.
+T: Pague e despeça-se. | ecco/grazie/arrivederci | Ecco a Lei, arrivederci! || Grazie, buona giornata!
+
+# 6 | La mia giornata
+P: Andrea | colega de trabalho | m
+S: No café do escritório, o Andrea quer saber como é o seu dia.
+O: contar a minha rotina
+N: Ti vedo sempre qui presto! A che ora ti svegli? | Sempre vejo você aqui cedo! A que horas você acorda?
+T: Diga que acorda às seis. | sveglio/alzo ; sei | Mi sveglio alle sei. || Mi alzo alle sei.
+N: Mamma mia! E fai colazione a casa? | Nossa! E você toma café em casa?
+T: Diga que sim, toma café em casa. | colazione/casa/si | Sì, faccio colazione a casa. || Sì, bevo un caffè a casa.
+N: Come vieni al lavoro? | Como você vem para o trabalho?
+T: Diga que vem de ônibus. | autobus | Vengo in autobus. || Prendo l'autobus.
+N: E dopo il lavoro cosa fai? | E depois do trabalho o que você faz?
+T: Diga que vai à academia. | palestra | Vado in palestra. || Dopo il lavoro vado in palestra.
+N: Bravo! E la sera? | Muito bem! E à noite?
+T: Diga que estuda italiano. | studi* ; italian* | La sera studio italiano. || Studio un po' d'italiano.
+N: Ecco perché parli così bene! A che ora vai a letto? | Por isso você fala tão bem! A que horas vai dormir?
+T: Diga que às onze. | undici | Vado a letto alle undici. || Alle undici.
+N: Io a mezzanotte! Dai, torniamo al lavoro. | Eu à meia-noite! Vamos, de volta ao trabalho.
+T: Concorde e diga até mais tarde. | andiamo/a dopo/va bene/certo/ok | Va bene, a dopo! || Certo, andiamo!
+
+# 7 | Che cosa ti piace?
+P: Elena | nova amiga | f
+S: Você e a Elena se conhecem em um curso e conversam sobre gostos.
+O: falar do que gosto e do que não gosto
+N: Che musica ti piace? | De que música você gosta?
+T: Diga que gosta de música italiana. | mi piace/adoro/amo ; musica/italian* | Mi piace la musica italiana. || Adoro la musica italiana.
+N: Anche a me! E i film? | Eu também! E filmes?
+T: Diga que gosta de filmes de terror (plural!). | mi piacciono/adoro/amo ; horror/paura/film | Mi piacciono i film horror. || Adoro i film horror.
+N: A me no, ho paura! Ti piace cucinare? | Eu não, tenho medo! Você gosta de cozinhar?
+T: Diga que não gosta muito. | non ; piace/molto/tanto | No, non mi piace molto. || Non mi piace tanto cucinare.
+N: E che sport fai? | E que esporte você pratica?
+T: Diga que gosta de nadar. | nuot* | Mi piace nuotare. || Faccio nuoto.
+N: Il sabato andiamo in piscina, vieni? | No sábado vamos à piscina, você vem?
+T: Aceite o convite. | si/volentieri/certo/vengo/con piacere | Volentieri! || Sì, vengo con piacere.
+N: E il caffè, ti piace? | E de café, você gosta?
+T: Diga que adora. | adoro/mi piace/moltissimo/amo | Lo adoro! || Sì, mi piace moltissimo.
+N: Allora andiamo, offro io! | Então vamos, eu pago!
+T: Agradeça e aceite. | grazie/andiamo/volentieri | Grazie, andiamo! || Volentieri, grazie!
+
+# 8 | Scusi, dov'è la stazione?
+P: Una signora | uma senhora na rua | f
+S: Você está perdido no centro de Florença e pede ajuda a uma senhora.
+O: pedir e entender um caminho
+N: Buongiorno, ha bisogno di aiuto? | Bom dia, precisa de ajuda?
+T: Peça licença e pergunte onde fica a estação. | dov* ; stazione | Sì, scusi, dov'è la stazione? || Mi scusi, dove si trova la stazione?
+N: Vada sempre dritto fino al semaforo. | Vá sempre reto até o semáforo.
+T: Confirme: reto até o semáforo. | dritto ; semaforo | Dritto fino al semaforo, va bene. || Allora, sempre dritto fino al semaforo.
+N: Poi giri a sinistra. | Depois vire à esquerda.
+T: Peça para repetir mais devagar. | ripet*/piano/lentamente | Può ripetere più piano, per favore? || Più piano, per favore.
+N: Certo: al semaforo, a sinistra. | Claro: no semáforo, à esquerda.
+T: Pergunte se é longe. | lontan*/quanto | È lontano? || È molto lontana?
+N: No, sono dieci minuti a piedi. | Não, são dez minutos a pé.
+T: Pergunte se tem um ônibus. | c e/passa ; autobus | C'è un autobus? || C'è anche un autobus?
+N: Sì, il numero sei, la fermata è lì. | Sim, o número seis, o ponto é ali.
+T: Agradeça muito. | grazie | Grazie mille, è molto gentile! || Grazie, buona giornata!
+
+# 9 | Cerco casa
+P: Il signor Riva | corretor | m
+S: Você liga para uma imobiliária sobre um apartamento anunciado.
+O: perguntar sobre um apartamento
+N: Agenzia Riva, buongiorno. | Imobiliária Riva, bom dia.
+T: Cumprimente e diga que procura um apartamento. | cerco/chiamo/vorrei ; appartamento/casa/bilocale | Buongiorno, cerco un appartamento. || Buongiorno, chiamo per l'appartamento.
+N: Bene. Quante stanze Le servono? | Bem. De quantos quartos o senhor precisa?
+T: Diga que quer dois quartos. | due | Due camere da letto. || Vorrei due camere.
+N: Ne ho uno in centro, al terzo piano. | Tenho um no centro, no terceiro andar.
+T: Pergunte se tem elevador. | c e/ascensore ; ascensore | C'è l'ascensore? || Ha l'ascensore?
+N: Sì, ed è anche arredato. | Sim, e também é mobiliado.
+T: Pergunte quanto é o aluguel. | quant* ; affitto/costa/mese | Quant'è l'affitto? || Quanto costa al mese?
+N: Settecento euro al mese. | Setecentos euros por mês.
+T: Pergunte se as despesas estão incluídas. | spese ; compres*/inclus* | Le spese sono comprese? || Le spese sono incluse?
+N: L'acqua sì, la luce no. | A água sim, a luz não.
+T: Peça para ver o apartamento amanhã. | ved*/visit* ; domani | Posso vederlo domani? || Vorrei visitarlo domani.
+N: Certo, alle undici? | Claro, às onze?
+T: Confirme e agradeça. | bene/perfetto/si/certo ; grazie/a domani | Perfetto, grazie. || Va bene, a domani!
+
+# 10 | In un negozio di vestiti
+P: Commessa | vendedora | f
+S: Você está em uma loja e quer comprar uma jaqueta.
+O: comprar roupa e pedir para provar
+N: Buongiorno, posso aiutarLa? | Bom dia, posso ajudar?
+T: Diga que procura uma jaqueta. | cerco/vorrei ; giacca/giubbotto | Sì, cerco una giacca. || Buongiorno, vorrei una giacca.
+N: Che taglia porta? | Que tamanho você usa?
+T: Diga que é M (média). | media/emme/m | La media. || Porto la emme.
+N: Questa è appena arrivata. Le piace? | Esta acabou de chegar. O senhor gosta?
+T: Diga que gosta, mas prefere azul. | blu/azzurr* | Sì, ma la preferisco blu. || Mi piace, ma c'è in blu?
+N: Sì, eccola in blu. | Sim, aqui está em azul.
+T: Pergunte se pode provar. | posso ; provar* | Posso provarla? || La posso provare?
+N: Certo, i camerini sono in fondo. ... Come Le sta? | Claro, os provadores são no fundo. ... Como ficou?
+T: Diga que está um pouco grande. | grande/larga | È un po' grande. || Mi sta un po' larga.
+N: Le porto una taglia più piccola. | Trago um tamanho menor.
+T: Diga que essa está perfeita e pergunte o preço. | quant* | Questa è perfetta. Quanto costa? || Mi sta benissimo, quant'è?
+N: Ottanta euro, ma c'è lo sconto del venti per cento. | Oitenta euros, mas tem vinte por cento de desconto.
+T: Diga que vai levar e pergunte se pode pagar com cartão. | carta | La prendo. Posso pagare con la carta? || Va bene, pago con la carta.

@@ -1,0 +1,97 @@
+# doppie | As consoantes duplas | Pala e palla, nono e nonno viram a mesma palavra.
+C: Na consoante dupla, segure o som um tempo a mais e encurte a vogal de antes. Em «palla», a língua encosta no L e espera; em «gatto», o ar para por um instante antes do T. É o som mais importante do italiano: ele muda o sentido.
+D: pala / palla ; nono / nonno ; caro / carro ; casa / cassa ; pena / penna
+P: nonno = avô ; palla = bola ; gatto = gato ; anno = ano ; mamma = mamãe
+F: Mio nonno ha tredici gatti e una palla rossa. = O meu avô tem treze gatos e uma bola vermelha.
+L: Apelle, figlio di Apollo, fece una palla di pelle di pollo.
+
+# ceci | CE e CI: «tch» | Cena sai «sena» e cinema sai «sinema».
+C: C antes de E e I soa «tch», como em «tchau». Cena é «TCHÊ-na». Em CIA, CIO e CIU o I quase some: ciao é «TCHÁ-o», cioccolato é «tchok-ko-LÁ-to». Nunca é som de S.
+D: cera / sera ; cento / sento ; cervo / servo ; cena / scena ; faccia / fascia
+P: cena = jantar ; cinema = cinema ; città = cidade ; bacio = beijo ; arancia = laranja
+F: A cena c'è una ciambella con le ciliegie. = No jantar tem uma rosca com cerejas.
+L: Ciò che è, è; ciò che non è, non è; ciò che è, non è ciò che non è.
+
+# chghi | CHE, CHI, GHE, GHI: o H endurece | Chiave sai «xiave» e spaghetti sai «spajeti».
+C: O H não fala, só protege: CHE e CHI soam KE e KI; GHE e GHI soam GUE e GUI. Chiesa é «KIÉ-za», funghi é «FÚN-gui». É o contrário do português, em que CH soa como X.
+D: chi / ci ; ghiro / giro ; bachi / baci ; cuochi / cuoci ; occhi / oggi
+P: chiave = chave ; perché = por que ; chiesa = igreja ; funghi = cogumelos ; spaghetti = espaguete
+F: Chi ha le chiavi della chiesa vecchia? = Quem está com as chaves da igreja velha?
+L: Chi troppo in alto sal, cade sovente precipitevolissimevolmente.
+
+# gegi | GE e GI: «dj» | Gelato sai «jelato», com J de «janela».
+C: G antes de E e I soa «dj», como em «Djavan»: a língua encosta no céu da boca antes de soltar. Gelato é «dje-LÁ-to», giorno é «DJÓR-no». Em GIA, GIO e GIU o I some.
+D: giallo / gallo ; giro / ghiro ; oggi / occhi ; gente / dente ; fugge / fughe
+P: gelato = sorvete ; giorno = dia ; oggi = hoje ; giallo = amarelo ; valigia = mala
+F: Oggi Giulia mangia un gelato gigante. = Hoje a Giulia come um sorvete gigante.
+L: Giovanni gioca con un gioco giallo in un giardino giapponese.
+
+# gli | GLI: o nosso LH | Figlio sai «figlio», com G e L separados.
+C: GLI antes de vogal soa como o nosso LH, e dentro da palavra é bem longo: figlio é «FÍ-lho», famiglia é «fa-MÍ-lha». O artigo gli sozinho é «lhi». Exceção rara: em glicine e anglicano, G e L soam separados.
+D: figlio / filo ; paglia / pala ; voglio / volo ; tagli / tali ; moglie / mole
+P: figlio = filho ; famiglia = família ; aglio = alho ; bottiglia = garrafa ; moglie = esposa
+F: Mia moglie taglia l'aglio per la famiglia. = A minha esposa corta o alho para a família.
+L: Sul tagliere l'aglio taglia, non tagliare la tovaglia: la tovaglia non è aglio.
+
+# gn | GN: o nosso NH | Signora sai «siguinora».
+C: GN é o NH do português, um pouco mais longo: bagno é «BÁ-nho», signora é «si-NHÔ-ra», gnocchi é «NHÓK-ki». O G nunca aparece sozinho.
+D: sogno / sono ; campagna / campana ; agnello / anello ; segno / seno
+P: bagno = banheiro ; signora = senhora ; montagna = montanha ; sogno = sonho ; lasagne = lasanha
+F: La signora sogna una lasagna in montagna. = A senhora sonha com uma lasanha na montanha.
+L: Ogni ragno bagnato nel bagno sogna una castagna.
+
+# sc | SCE, SCI e SCA, SCO | Pesce sai «pessi» e scuola sai «escuola».
+C: SCE e SCI soam «xe» e «xi»: pesce é «PÊ-xe». SCA, SCO, SCU, SCHE e SCHI soam «ska, sko, sku, ske, ski», sem o «i» ou «e» que o brasileiro põe na frente: scuola é «SKUÓ-la», e não «iscuola».
+D: pesce / pesche ; sciarpa / scarpa ; lascio / lasso ; cuscino / cugino ; scienza / senza
+P: pesce = peixe ; uscita = saída ; scuola = escola ; sciarpa = cachecol ; scarpe = sapatos
+F: All'uscita della scuola piove, prendi la sciarpa. = Na saída da escola está chovendo, pegue o cachecol.
+L: Scendo le scale, esco di scena e lascio la sciarpa sulla sedia.
+
+# ti-di | TI e DI sem chiado | Ti amo sai «tchi amo» e di sai «dji».
+C: A ponta da língua toca nos dentes, e pronto: «ti», «di», secos. Em italiano «tchi» é outra palavra (ci). Vale também no fim: gatti é «GÁT-ti», verdi é «VÉR-di».
+D: ti / ci ; tinta / cinta ; dita / gita ; dirò / girò
+P: ti = te ; di = de ; dito = dedo ; dentista = dentista ; vestiti = roupas
+F: Ti dico di partire martedì. = Eu digo para você viajar na terça.
+L: Trentatré trentini entrarono a Trento, tutti e trentatré trotterellando.
+
+# vogais | A última vogal não some | Bene vira «beni» e gatto vira «gatu».
+C: No fim da palavra, E continua E e O continua O. Isso importa: a última letra diz se é masculino, feminino, singular ou plural. Notte é uma noite, notti são várias.
+D: notte / notti ; bello / belli ; casa / case ; cane / cani ; amico / amici
+P: bene = bem ; gatto = gato ; notte = noite ; sole = sol ; quattro = quatro
+F: Il cane e il gatto dormono bene di notte. = O cachorro e o gato dormem bem à noite.
+L: Sopra la panca la capra campa, sotto la panca la capra crepa.
+
+# nasal | Vogal sem som pelo nariz | Canto sai «cãto» e bambino sai «bãbinu».
+C: Em português, a vogal antes de N e M sai pelo nariz. Em italiano ela fica limpa, e o N ou M se ouve de verdade: canto é «KAN-to», com a língua encostando no N. Tampe o nariz para testar: a vogal não pode mudar.
+D: mondo / modo ; campo / capo ; vento / veto ; cento / ceto
+P: bambino = criança ; quando = quando ; tempo = tempo ; mondo = mundo ; bianco = branco
+F: Quando il bambino canta, tutto il mondo sorride. = Quando a criança canta, o mundo todo sorri.
+L: Un ambiente con cento bambini contenti che cantano canzoni.
+
+# r | O R na ponta da língua | Rosa sai com som de garganta.
+C: O R italiano vibra na ponta da língua, atrás dos dentes, em qualquer posição: Roma, porta, birra. Um R só é uma batidinha, como em «cara»; RR é uma vibração longa. Nunca use o som da garganta de «rato».
+D: caro / carro ; sera / serra ; tori / torri ; coro / corro ; era / erra
+P: Roma = Roma ; birra = cerveja ; porta = porta ; terra = terra ; verde = verde
+F: Roberto porta la birra rossa sul carro. = O Roberto leva a cerveja vermelha na carroça.
+L: Tre tigri contro tre tigri, tre tigri contro tre tigri.
+
+# l | O L no fim e no meio | Italia sai certo, mas al, il e volta viram «au», «iu» e «vouta».
+C: Encoste a ponta da língua atrás dos dentes de cima e deixe ela lá até acabar: il, al, molto, volta. Os lábios não fazem bico.
+D: alto / auto ; calda / cauda ; volta / vota ; il / io ; salto / santo
+P: il = o ; molto = muito ; volta = vez ; alto = alto ; dolce = doce
+F: Il dolce al limone è molto buono. = O doce de limão é muito bom.
+L: Al pozzo dei pazzi c'era una pazza che lavava le pezze.
+
+# z | O Z: «ts» e «dz» | Pizza sai certo, mas grazie sai «grazi», com Z de «zero».
+C: O Z italiano é sempre um som duplo. Em pizza, grazie e stazione é «ts»; em zero, zaino e mezzo é «dz». Nunca é o Z liso do português. E o S entre vogais costuma soar como o nosso Z: rosa, casa.
+D: pazzo / passo ; pozzo / posso ; mezzo / messo ; tazza / tassa ; pezzo / peso
+P: grazie = obrigado ; pizza = pizza ; stazione = estação ; mezzo = meio ; zucchero = açúcar
+F: Grazie per la pizza senza zucchero in piazza. = Obrigado pela pizza sem açúcar na praça.
+L: In piazza un pazzo puzza di pezzi di pizza.
+
+# tonica | A sílaba forte | Telefono, abitano e facile saem com a força no lugar errado.
+C: Muitas palavras têm a força na antepenúltima sílaba, sem acento escrito: te-LÉ-fo-no, FÁ-tchi-le, Á-bi-ta-no. Nos verbos com «loro», a força fica no mesmo lugar do singular: PÁR-la, PÁR-la-no. O acento só se escreve quando a força está na última: città, perché.
+D: ancora / àncora ; parlo / parlò ; papa / papà ; meta / metà ; pero / però
+P: telefono = telefone ; facile = fácil ; parlano = falam ; abitano = moram ; tavolo = mesa
+F: I miei amici abitano a Napoli e parlano al telefono. = Os meus amigos moram em Nápoles e falam ao telefone.
+L: Pelè partì parà per il Perù, però perì per il purè.

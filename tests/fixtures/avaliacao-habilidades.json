@@ -1,0 +1,21 @@
+{
+  "schema": "palacio/avaliacao-ia",
+  "versao": 1,
+  "sessao": {"id": "ia-treino000001", "modalidade": "revisao", "estado": "concluida", "aulas": [1]},
+  "exercicios": [
+    {"ordem": 1, "aula": 1, "tipo": "lacuna", "resultado": "independente", "enunciado": "Il treno ___ presto. (partire)", "resposta": "parte"},
+    {"ordem": 2, "aula": 1, "tipo": "traduzir", "resultado": "erro", "resposta": "Leggo in venerdì.", "evidencia": "Preposição temporal incorreta."},
+    {"ordem": 3, "aula": 1, "tipo": "escolha", "resultado": "erro", "resposta": "Ho andato a casa.", "evidencia": "Auxiliar incorreto para verbo de movimento."},
+    {"ordem": 4, "aula": 1, "tipo": "erro", "resultado": "erro", "resposta": "I libro è nuovo.", "evidencia": "Concordância incorreta entre artigo e singular."},
+    {"ordem": 5, "aula": 1, "tipo": "ditado", "resultado": "erro", "resposta": "Mangio la piza.", "evidencia": "Erro de ortografia em pizza."},
+    {"ordem": 6, "aula": 1, "tipo": "traduzir", "resultado": "erro", "resposta": "La squadra corre.", "evidencia": "Erro de interpretação do enunciado."},
+    {"ordem": 7, "aula": 1, "tipo": "lacuna", "resultado": "erro", "resposta": "salire", "evidencia": "Erro de vocabulário na escolha entre salire e uscire."},
+    {"ordem": 8, "aula": 1, "tipo": "ordem", "resultado": "erro", "resposta": "È mangiato la mela.", "evidencia": "Auxiliar incorreto para verbo com objeto."}
+  ],
+  "dificuldades": [
+    {"aula": 1, "descricao": "Distinguir essere e avere no passado."},
+    {"aula": 1, "descricao": "Escolher preposições de tempo."}
+  ],
+  "recuperacoes": [{"aula": 1, "descricao": "Usou o auxiliar certo após uma explicação."}],
+  "resumo": "Sessão fictícia para experimentar o mapa de habilidades."
+}

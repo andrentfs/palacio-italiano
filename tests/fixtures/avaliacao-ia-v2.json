@@ -1,0 +1,27 @@
+{
+  "schema": "palacio/avaliacao-ia",
+  "versao": 2,
+  "sessao": {
+    "id": "ia-exemplov2001",
+    "modalidade": "revisao",
+    "estado": "concluida",
+    "aulas": [
+      1
+    ]
+  },
+  "exercicios": [
+    {
+      "ordem": 1,
+      "aula": 1,
+      "tipo": "traduzir",
+      "resultado": "erro",
+      "enunciado": "Tenho vinte e um anos.",
+      "resposta": "Sono ventuno anni.",
+      "esperada": "Ho ventuno anni.",
+      "habilidade": "Essere e avere",
+      "tipoErro": "Gramática",
+      "explicacao": "Idade vai com avere: ho ventuno anni.",
+      "acertoParcial": "Você escreveu ventuno corretamente."
+    }
+  ]
+}
