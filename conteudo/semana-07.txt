@@ -37,7 +37,7 @@ A: Copo cheio = se + indicativo: realidade ; Copo pela metade = se + fosse, avre
 R: 1º tipo = se + presente ou futuro, presente ou futuro ; 2º tipo = se + congiuntivo imperfetto, condicional presente ; 3º tipo = se + congiuntivo trapassato, condicional passado ; misto = Se avessi studiato, ora parlerei bene. ; regra de ouro = nunca condicional depois de se
 P: se avessi = se a-VÊS-si ; sarei restato = sa-RÉI res-TÁ-to ; piovesse = pio-VÊS-se
 X: Se hai domande, alza la mano. | Se avessi tempo, resterei fino alla fine. | Se l'avessi saputo, sarei venuta prima. | Se avessi studiato, ora capirei tutto.
-Y: Se você tem perguntas, levante a mão. | Se eu tivesse tempo, ficaria até o fim. | Se eu soubesse antes, teria vindo mais cedo. | Se eu tivesse estudado, agora entenderia tudo.
+Y: Se você tem perguntas, levante a mão. | Se eu tivesse tempo, ficaria até o fim. | Se eu tivesse sabido, teria vindo antes. | Se eu tivesse estudado, agora entenderia tudo.
 L: Se ___ più tempo, leggerei di più. [avere, eu] = avessi | 2º tipo: se + congiuntivo imperfetto. | Se eu tivesse mais tempo, leria mais.
 L: Se avessi saputo, ti ___ chiamato. [avere, eu] = avrei | 3º tipo: avrei + particípio. | Se eu tivesse sabido, teria ligado para você.
 M: Se ___ ricco, viaggerei sempre. {fossi*/sarei/sono stato} | Depois de se hipotético: fossi, nunca sarei.

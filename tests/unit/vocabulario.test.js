@@ -20,10 +20,14 @@ test('procurar acha a forma base das flexões comuns', () => {
   for (const p of ['constructor', 'toString', '__proto__']) assert.equal(V.procurar(DIC, p), null, p);
 });
 
-test('o dicionário cobre pelo menos 95% das palavras ditas nas aulas', () => {
-  const dir = path.join(__dirname, '../../data/legendas'); let t = 0, ok = 0;
-  for (const f of fs.readdirSync(dir)) for (const l of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))) for (const x of V.dividir(l[3])) if (x.palavra) { t++; if (V.procurar(DIC, x.t)) ok++; }
-  assert.ok(!t || ok / t >= .95, `${(ok / t * 100).toFixed(1)}%`);
+test('o dicionário cobre pelo menos 95% das palavras das aulas, das conversas e das legendas em italiano', () => {
+  const curso = require('../../data/curso.json').aulas, fala = require('../../data/fala.json');
+  const textos = curso.flatMap(a => a.exemplos).concat(fala.conversas.flatMap(c => c.turnos.flatMap(x => [x.it, ...x.modelos])));
+  for (const a of curso.filter(x => x.video.lingua === 'it' && x.video.legenda))      // as 20 primeiras são em português
+    for (const l of JSON.parse(fs.readFileSync(path.join(__dirname, `../../data/legendas/${a.video.id}.json`), 'utf8'))) textos.push(l[3]);
+  let t = 0, ok = 0;
+  for (const s of textos) for (const x of V.dividir(s)) if (x.palavra) { t++; if (V.procurar(DIC, x.t)) ok++; }
+  assert.ok(t > 3000 && ok / t >= .95, `${ok} de ${t}`);
 });
 
 const novo = (e, base, forma, en, dia = '21') => V.guardar(e, { base, forma, traducao: 'x', en, enPt: 'y', aula: 3, vid: 'abc', ini: 1, fim: 3 }, `2026-12-${dia}T15:00:00.000Z`);

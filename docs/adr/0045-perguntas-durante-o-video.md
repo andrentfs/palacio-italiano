@@ -11,4 +11,4 @@
 
 ## Consequências
 
-A aula 132 não tem legenda e fica sem perguntas. O conteúdo foi escrito com IA a partir das legendas e não foi revisado por um professor de italiano.
+A aula 132 não tem legenda e fica sem perguntas. O conteúdo foi escrito com IA a partir das legendas e não foi revisado por um professor de espanhol.

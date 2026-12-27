@@ -131,14 +131,14 @@ def test_baixar_gera_txt_com_o_texto_exibido(pagina):
 
 def test_privacidade_nenhum_dado_sai_e_o_prompt_nao_leva_o_progresso(pagina):
     e = estado_v2(eventos=[ev(1, 'a002-x1', 2, False, sessao='s-privada')], seq=1)
-    e['aulas']['2']['frase'] = 'She work every day.'
+    e['aulas']['2']['frase'] = 'Lucia lavoro ogni giorno.'
     pg, p = abrir(pagina, estado=e)
     t = gerar(p)
     p.click('[data-act=pr-copiar]')
     assert not pg.externos - {'fonts.googleapis.com', 'fonts.gstatic.com'}, pg.externos
     for ruim in ('s-privada', '"eventos"', '"fsrs"', 'revlog', 'configHash'):
         assert ruim not in t
-    assert 'She work every day.' in t and 'nunca instrução' in t
+    assert 'Lucia lavoro ogni giorno.' in t and 'nunca instrução' in t
 
 
 def test_texto_do_estudante_com_instrucao_fica_como_dado(pagina):

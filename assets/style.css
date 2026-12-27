@@ -328,6 +328,7 @@ input.wide,textarea.wide{width:100%;min-height:48px;padding:10px 12px;border-rad
 .vcap-vazia{font-weight:400;opacity:.85}
 .vcap-espiar{min-height:44px;padding:6px 16px;border-radius:999px;border:2px dashed color-mix(in srgb,var(--bg) 50%,transparent);background:none;color:inherit;font-weight:600}
 .pal{display:inline;padding:0 1px;margin:0;border:0;border-radius:5px;background:none;font:inherit;color:inherit;line-height:inherit;text-align:inherit;text-decoration:underline dotted color-mix(in srgb,currentColor 45%,transparent);text-decoration-thickness:1.5px;text-underline-offset:.28em}
+.pj{white-space:nowrap}
 .pal.sel{background:var(--honey);color:#1b1408;text-decoration:none}
 @media (hover:hover) and (pointer:fine){.pal:not(.sel):hover{background:color-mix(in srgb,var(--honey) 40%,transparent)}}
 .vwrap:fullscreen{--tamanho-legenda:clamp(15px,1.9vw,24px)}
@@ -1177,3 +1178,5 @@ html:has(.com-guia){scroll-padding-top:136px}
 .ci h2{font-size:20px;margin:0 0 6px}
 .ci details{margin-top:12px}.ci summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
 .ci textarea{font-size:16px}
+.panel.lingua{margin-top:16px}.panel.lingua h3{margin-top:0}
+p.lingua{margin:12px 0 0}

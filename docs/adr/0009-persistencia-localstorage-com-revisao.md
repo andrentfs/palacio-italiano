@@ -15,15 +15,15 @@ substituído por um estado vazio. O app é estático (GitHub Pages), sem servido
 navegador do aluno.
 
 ## Decisão
-- **Chaves.** O documento atual fica em `palacio-italiano-v2`, num envelope
+- **Chaves.** O documento atual fica em `palacio-espanhol-v2`, num envelope
   `{formato: 'palacio/2', rev, autor, gravadoEm, v1Visto, estado}`. A chave
-  `palacio-italiano-v1` passa a ser só lida pela versão nova; uma aba antiga continua
+  `palacio-espanhol-v1` passa a ser só lida pela versão nova; uma aba antiga continua
   gravando lá sem apagar nada da v2, e a versão nova avisa quando o v1 mudar depois da
   migração (baixar, usar ou ignorar).
 - **Gravação síncrona com revisão.** Cada gravação relê o documento, confere se a revisão é
   a que a aba conhece e grava `rev + 1` com o identificador da aba, tudo na mesma tarefa.
   Revisão diferente: não grava e a aba entra em modo de conflito (guarda o que só ela tinha
-  em `palacio-it-nao-gravado-*` e oferece recarregar e baixar).
+  em `palacio-es-nao-gravado-*` e oferece recarregar e baixar).
 - **Detecção depois do fato.** O localStorage não é transacional entre processos: duas abas
   ainda podem gravar a mesma revisão quase juntas. O evento `storage` mostra a gravação da
   outra aba; mesma revisão com outro autor = a gravação desta aba foi coberta, e ela entra
@@ -31,11 +31,11 @@ navegador do aluno.
 - **Os oito casos de leitura e gravação** são distintos (chave ausente, falha de leitura,
   documento inválido, parcialmente recuperável, versão incompatível, falha de escrita,
   falha de backup, limite de espaço). Em todos que não são "ausente" ou "ok", o texto
-  original é preservado (`palacio-it-corrompido-*`) e pode ser baixado como arquivo; a página
+  original é preservado (`palacio-es-corrompido-*`) e pode ser baixado como arquivo; a página
   entra em modo bloqueado e não grava por cima. Itens inválidos de um documento legível vão
   para `quarentena`, sem descarte.
 - **Importar, restaurar e apagar** validam tudo antes, fazem backup do estado atual
-  (`palacio-it-backup-anterior`) e só trocam o estado na memória depois de a gravação ser
+  (`palacio-es-backup-anterior`) e só trocam o estado na memória depois de a gravação ser
   confirmada. Falha de backup cancela a operação.
 - **Operações assíncronas** (FSRS, carregamento) carregam a "época" do progresso e o
   identificador da sessão; se o progresso foi trocado no meio, o resultado é descartado.
@@ -70,7 +70,7 @@ chave v2 do localStorage, grava no IndexedDB e mantém a chave antiga como backu
 ## Consequências
 - O aluno pode ver um aviso de conflito ao usar duas abas ao mesmo tempo; nenhum dado é
   descartado sem ele decidir.
-- As cópias guardadas (`palacio-it-corrompido-*`, `palacio-it-nao-gravado-*`) ocupam espaço até o
+- As cópias guardadas (`palacio-es-corrompido-*`, `palacio-es-nao-gravado-*`) ocupam espaço até o
   aluno descartá-las na página de revisão.
 - Não houve validação em aparelho físico: os testes usam Chromium com Playwright.
   Firefox e WebKit não puderam ser instalados no ambiente de teste.

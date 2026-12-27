@@ -9,7 +9,7 @@ R: alfabeto = 21 letras ; letras estrangeiras = j, k, w, x, y (jeans, yogurt, ta
 P: acca = ÁK-ka ; ci = TCHI ; gi = DJI ; zeta = DZÉ-ta
 X: L'alfabeto italiano ha ventuno lettere. | Come si scrive il tuo nome? | La lettera acca è muta. | Mi chiamo Anna, con due enne.
 Y: O alfabeto italiano tem vinte e uma letras. | Como se escreve o seu nome? | A letra H é muda. | Eu me chamo Anna, com dois enes.
-L: L'alfabeto italiano ha ___ lettere. [21] = ventuno / 21 | São 21 letras próprias; J, K, W, X e Y só aparecem em palavras estrangeiras. | O alfabeto italiano tem vinte e uma letras.
+L: L'alfabeto italiano ha ___ lettere. [21, por extenso] = ventuno | São 21 letras próprias; J, K, W, X e Y só aparecem em palavras estrangeiras. | O alfabeto italiano tem vinte e uma letras.
 M: Qual destas letras NÃO faz parte do alfabeto italiano tradicional? {K*/Q/Z} | K, J, W, X e Y só aparecem em palavras de fora: ketchup, jeans, taxi.
 E: Come se scrive il tuo nome? => Come si scrive il tuo nome? | O «se» do português aqui é si: come si scrive, come si dice. | Como se escreve o seu nome?
 T: O H é mudo. => L'acca è muta. / La lettera acca è muta. / La acca è muta. / L'h è muta. | O nome da letra é acca, e as letras são femininas: la acca, l'acca.

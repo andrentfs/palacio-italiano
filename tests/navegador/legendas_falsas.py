@@ -56,6 +56,7 @@ def montar():
             outras = [o for o in dict.fromkeys(ultima(x[3]) for x in ls[k + 1:]) if o != certa][:2]
             a['paradas'].append({'t': round(ls[k][1] - .3, 2), 'fim': ls[k][2], 'frase': f'Pergunta {n}: com que palavra a frase termina?', 'opcoes': [outras[0], certa, outras[1]],
                                  'resposta': certa, 'explica': f'«{ls[k][3]}»', 'id': f"a{a['id']:03}-p{n}", 'v': 1, 'h': f'falsa{n}'})
+            curso['legado'][f"P:{a['id']}:{n - 1}"] = a['paradas'][-1]['id']      # como o build faz com as pausas de verdade
         if a['video']['lingua'] == 'it':
             ditados[str(a['id'])] = [{'id': f"D:{a['id']}:{int(x[1] * 10)}", 'vid': a['video']['id'], 'ini': x[1] - .25, 'fim': x[2] + .4, 'en': x[3], 'pt': x[4], 'v': hash32(x[3])}
                                      for x in ls[::3][:6] if x[3][0].isupper() and 4 <= len(x[3].split()) <= 12]

@@ -17,7 +17,7 @@ substitui o anterior; o antigo fica, com o status "Substituído por NNNN".
 | [0009](0009-persistencia-localstorage-com-revisao.md) | localStorage com revisão, autor e conflito entre abas | Substituído pelo 0010 |
 | [0010](0010-persistencia-indexeddb-transacional.md) | Progresso no IndexedDB, transações e controle de concorrência | Aceito |
 | [0011](0011-gerador-adaptativo-de-prompts.md) | Gerador adaptativo de prompts (F2) | Aceito |
-| [0012](0012-avaliacoes-externas-de-ia.md) | Avaliações de sessões externas de IA (F3) | Aceito · [segunda auditoria local](../f3-auditoria-2-antes-e-depois.md) |
+| [0012](0012-avaliacoes-externas-de-ia.md) | Avaliações de sessões externas de IA (F3) | Aceito |
 | [0013](0013-painel-de-aprendizagem.md) | Painel de aprendizagem (F4) | Aceito |
 | [0014](0014-mapa-de-habilidades.md) | Mapa de habilidades e categorias de erro (F4) | Aceito |
 | [0015](0015-duracoes-e-tempo-ativo.md) | Duração dos vídeos e tempo de estudo ativo | Publicado |
@@ -37,15 +37,15 @@ substitui o anterior; o antigo fica, com o status "Substituído por NNNN".
 | [0029](0029-passeio-pelo-palacio.md) | Passeio pelo palácio | Aceito |
 | [0030](0030-ditado-com-trechos-do-video.md) | Ditado com trechos dos vídeos | Aceito |
 | [0031](0031-frases-do-aluno-na-revisao.md) | Frases do aluno na revisão | Aceito |
-| [0032](0032-origem-do-palacio-do-italiano.md) | Origem do Palácio do Italiano a partir do Palácio do Inglês | Aceito |
-| [0033](0033-lista-de-148-aulas-e-id-permanente.md) | Lista de 148 aulas e id permanente da aula | Aceito |
-| [0034](0034-traducao-na-tela.md) | Tradução na tela: ligada no começo, opcional depois | Aceito |
+| [0032](0032-origem-do-palacio-do-italiano.md) | Origem do Palácio do Italiano | Aceito |
+| [0033](0033-lista-de-144-aulas-e-lingua-do-video.md) | Lista de 144 aulas e língua do vídeo | Aceito |
+| [0034](0034-traducao-na-tela.md) | Tradução na tela: ligada até o fim do A1 | Aceito |
 | [0035](0035-area-falar.md) | Área Falar: conversas, frases de memória, sombra, sons e um minuto falando | Aceito |
 | [0036](0036-palacio-vivo.md) | Palácio vivo: o cômodo mostra a memória | Aceito |
 | [0037](0037-treino-dos-erros-e-sequencia.md) | Treino dos erros e sequência que conta revisão | Aceito |
 | [0038](0038-palavras-e-legenda-interativa.md) | Palavras da legenda e repetição de frase | Aceito |
 | [0039](0039-nivelamento.md) | Por onde começar | Aceito |
-| [0040](0040-horas-de-escuta.md) | Horas de italiano ouvido | Aceito |
+| [0040](0040-horas-de-escuta.md) | Horas de escuta | Aceito |
 | [0041](0041-player-dentro-das-regras.md) | Player do YouTube sem nada por cima | Aceito |
 | [0042](0042-sombra.md) | Sombra: repetir com o professor | Aceito |
 | [0043](0043-versao-dos-arquivos.md) | Versão no endereço dos arquivos | Aceito |
@@ -53,8 +53,7 @@ substitui o anterior; o antigo fica, com o status "Substituído por NNNN".
 | [0045](0045-perguntas-durante-o-video.md) | Perguntas durante o vídeo | Aceito |
 | [0046](0046-o-comodo-como-pagina.md) | O cômodo como página: cor por ambiente e móvel a lápis | Aceito |
 | [0047](0047-plano-no-estudar-agora.md) | O plano dentro do Estudar agora | Aceito |
+| [0048](0048-conversa-com-ia-no-plano.md) | A conversa com IA dentro do plano | Aceito |
 
-Os ADRs 0003, 0004, 0006 e 0007 foram revistos depois da primeira auditoria independente de F0/F1,
-e os ADRs 0003, 0004 e 0007 de novo depois da segunda (que também levou ao 0010);
-os ADRs 0003 e 0010 foram revistos outra vez depois da terceira;
-cada trecho revisto diz qual achado o motivou.
+Os ADRs 0001 a 0031 e 0035 a 0047 vieram do Palácio do Espanhol e do Palácio do Inglês, sem mudança. A decisão vale aqui;
+os exemplos, os números medidos e os links para relatórios de auditoria são dos projetos de origem. Os escritos para este curso são 0032, 0033, 0034 e 0048.

@@ -731,7 +731,7 @@ function promptsAcao(act, b) {
   else if (act === 'pr-baixar') promptsBaixar();
 }
 
-/* ---------- conversar com a IA (ADR 0045) ----------
+/* ---------- conversar com a IA (ADR 0048) ----------
    O prompt sai do mesmo motor da seção Prompts. O tempo é uma estimativa do site: soma quando a pessoa diz que terminou ou importa a avaliação. */
 const CI = { texto: null, chave: '' };
 function conversaIaTexto() {
@@ -1021,7 +1021,7 @@ function renderPalace(dia) {
   app.innerHTML = `
   <section class="band hero casa"><div class="wrap hero-grid">
     <div class="casa-topo">
-      <div class="kicker">Semana ${sem} · ${esc(env.nome)} · Dia ${dia}</div>
+      <div class="kicker">Ambiente ${sem} · ${esc(env.nome)} · Dia ${dia}</div>
       <h1>${titulo}</h1>
       <p class="lead">${esc(lead)}</p>
     </div>
@@ -1049,7 +1049,7 @@ function renderPalace(dia) {
         <span class="lsimb${d ? '' : ' fraco'}" aria-hidden="true">${simbolosDe(l).map(esc).join(' ')}</span>
         <span class="status">Aula ${l.num} · ${d ? P.forca.NOME[forcaDe(l.id).nivel === 'vazia' ? 'firme' : forcaDe(l.id).nivel] : s.viu ? 'em andamento' : 'pendente'}</span>
       </a>`; }).join('')}</div>
-    <h2 style="margin-top:28px">Semana ${sem}</h2>
+    <h2 style="margin-top:28px">Ambiente ${sem}</h2>
     <div class="days">${semDays.map(d => { const dl = dayLessons(d), f = dl.filter(l => done(l.id)).length; return `<a href="#dia-${d}" class="dchip${d === dia ? ' on' : ''}${f === dl.length ? ' full' : ''}"><b>Dia ${d}</b><span>${f}/${dl.length}</span></a>`; }).join('')}</div>
     <h2 style="margin-top:28px">Os 8 ambientes do palácio</h2>
     <div class="envs">${DATA.ambientes.map(a => { const al = LESSONS.filter(l => l.semana === a.n), f = al.filter(l => done(l.id)).length; const d0 = al.length ? al[0].dia : 1; return `<a href="#dia-${d0}" class="env${a.n === sem ? ' on' : ''}" style="${P.sala.cores(a)}">${P.sala.miniSVG(a, f ? Math.max(.25, f / al.length) : 0)}<b>${a.n}. ${esc(a.nome)}</b><span class="muted small">Dias ${al.length ? al[0].dia + '–' + al[al.length - 1].dia : '—'} · ${f}/${al.length}</span><i style="width:${al.length ? f / al.length * 100 : 0}%"></i></a>`; }).join('')}</div>
@@ -2138,7 +2138,17 @@ function traduzirFrase(l) {
 function fecharTraducao() { ptFrase = null; const l = currentLesson(); if (l) pintarTraducao(l, textoPt(l)); $('#ptbtn')?.setAttribute('aria-expanded', 'false'); }
 
 /* Texto em italiano com cada palavra tocável. */
-const palavrasHTML = txt => P.vocabulario.dividir(txt).map(x => x.palavra ? `<button class="pal" data-act="palavra" data-p="${esc(x.t)}">${esc(x.t)}</button>` : esc(x.t)).join('');
+/* Palavra e pontuação grudada nela ficam na mesma linha: sem isso, um ponto pode cair sozinho na linha de baixo. */
+const palavrasHTML = txt => {
+  const out = []; let grupo = [];
+  const fecha = () => { if (grupo.length) out.push(grupo.length > 1 ? `<span class="pj">${grupo.join('')}</span>` : grupo[0]); grupo = []; };
+  for (const x of P.vocabulario.dividir(txt)) {
+    if (x.palavra) { grupo.push(`<button class="pal" data-act="palavra" data-p="${esc(x.t)}">${esc(x.t)}</button>`); continue; }
+    for (const pedaco of x.t.split(/(\s+)/)) { if (!pedaco) continue; if (/^\s/.test(pedaco)) { fecha(); out.push(pedaco); } else grupo.push(esc(pedaco)); }
+  }
+  fecha();
+  return out.join('');
+};
 function tocar() { parar(null); PAR.livre = true; if (player && player.playVideo) player.playVideo(); }
 /* Repetir a frase: o trecho entre o começo e o fim da linha toca em círculo até desligar. */
 function lacoPintar() { const b = $('#lin-rep'); if (b) { b.classList.toggle('sel', !!LOOP); b.setAttribute('aria-pressed', !!LOOP); b.innerHTML = `${ICON.rep} ${LOOP ? 'Parar de repetir' : 'Repetir a frase'}`; } }

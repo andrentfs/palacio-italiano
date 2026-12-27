@@ -1,5 +1,5 @@
 id	aula	tipo	legado	versao	hash	chave	estado
-a001-x1	1	lacuna	1:0	1	h2:05699cb8adb4	l'alfabeto italiano ha ___ lettere	ativo
+a001-x1	1	lacuna	1:0	2	h2:659e718d69bc	l'alfabeto italiano ha ___ lettere	ativo
 a001-x2	1	escolha	1:1	1	h2:d190f546af2e	qual destas letras não faz parte do alfabeto italiano tradicional	ativo
 a001-x3	1	ordem	1:2	1	h2:5980bdc970aa	come si scrive il tuo nome	ativo
 a001-x4	1	erro	1:3	1	h2:0b5bfce9b1a9	come se scrive il tuo nome	ativo
@@ -218,7 +218,7 @@ a034-x1	34	lacuna	34:0	1	h2:d7d3c2c1358e	domani ___ alzarmi presto	ativo
 a034-x2	34	escolha	34:1	1	h2:ddb4f9c97e52	na loja qual é o pedido mais educado	ativo
 a034-x3	34	ordem	34:2	1	h2:997a90f02d2b	oggi devo lavorare fino a tardi	ativo
 a034-x4	34	erro	34:3	1	h2:ee1f3eaf592c	devo di studiare	ativo
-a034-x5	34	traduzir	34:4	1	h2:aa8717fb56d1	você quer vir com a gente	ativo
+a034-x5	34	traduzir	34:4	2	h2:d27cfb2cc16b	você quer vir com a gente	ativo
 a034-x6	34	ditado	34:5	1	h2:d55eaf56a365	vorrei provare questa giacca	ativo
 a034-x7	34	lacuna	34:6	1	h2:89ac30ab6d21	noi non ___ parcheggiare qui	ativo
 a035-x1	35	lacuna	35:0	1	h2:48a73ee92105	io ___ alzo presto	ativo
@@ -416,7 +416,7 @@ a065-x1	65	lacuna	65:0	1	h2:58561b39a881	le chiavi ___ ho perse	ativo
 a065-x2	65	escolha	65:1	1	h2:cbfbd41a025a	ascolti la radio sì ___ ascolto	ativo
 a065-x3	65	ordem	65:2	1	h2:83bb9585b69f	telefono a marco e gli chiedo un favore	ativo
 a065-x4	65	erro	65:3	1	h2:9d65645d0829	ho telefonato maria ieri	ativo
-a065-x5	65	traduzir	65:4	1	h2:588a3c21e6a6	eu o vi ontem	ativo
+a065-x5	65	traduzir	65:4	2	h2:4b8d5c0ad7b3	eu o vi ontem	ativo
 a065-x6	65	ditado	65:5	1	h2:d04ecc23f484	signora la posso aiutare	ativo
 a065-x7	65	lacuna	65:6	1	h2:4670313fea30	scrivo a giulia e ___ chiedo un consiglio	ativo
 a066-x1	66	lacuna	66:0	1	h2:5b4ecb39722e	marco è simpatico ___ conosco da anni	ativo
@@ -481,7 +481,7 @@ a074-x4	74	erro	74:3	1	h2:77f06caf7e92	è la città più bella nel mondo	ativo
 a074-x5	74	traduzir	74:4	1	h2:a653d5f0201b	é o melhor restaurante da cidade	ativo
 a074-x6	74	ditado	74:5	1	h2:55c9d0b0ad1b	il mio peggiore difetto è la pigrizia	ativo
 a074-x7	74	lacuna	74:6	1	h2:bf9cc76c6d09	dopo la corsa sono stanch___	ativo
-a075-x1	75	lacuna	75:0	1	h2:f36382127124	parla ___ non ho fretta	ativo
+a075-x1	75	lacuna	75:0	2	h2:88219cd6828d	parla ___ non ho fretta	ativo
 a075-x2	75	escolha	75:1	1	h2:1d97b0b03f5e	qual é o advérbio de facile	ativo
 a075-x3	75	ordem	75:2	1	h2:14724ee89ce7	vado regolarmente in piscina	ativo
 a075-x4	75	erro	75:3	1	h2:f5f760d9fe15	lui canta molto buono	ativo

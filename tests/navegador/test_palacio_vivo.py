@@ -205,13 +205,13 @@ def test_nivelamento_muda_o_ponto_de_partida_sem_criar_evidencia(pagina):
     for _ in range(2):
         p.click('[data-act=nv-opt][data-v=""]')
     p.wait_for_selector('#nv-fim')
-    assert '5. Aeroporto' in p.inner_text('#nivelamento')
+    assert '5. Ufficio a Milano' in p.inner_text('#nivelamento')
     p.click('[data-act=nv-usar] >> nth=0')
-    p.wait_for_function("location.hash === '#dia-16'")
+    p.wait_for_function("location.hash === '#dia-17'")
     e = pg.estado()
-    assert e['nivelamento']['comeco'] == 88 and e['eventos'] == [] and e['erros'] == {}
+    assert e['nivelamento']['comeco'] == 81 and e['eventos'] == [] and e['erros'] == {}
     pg.abrir('palacio')
-    assert 'Dia 16' in p.inner_text('.casa')
+    assert 'Dia 17' in p.inner_text('.casa')
 
 
 def test_comodo_pinta_o_que_foi_aprendido_e_o_movel_leva_a_aula(pagina):
@@ -293,7 +293,7 @@ def test_todas_as_telas_cabem_na_largura(pagina, largura):
 def test_progresso_exportado_com_as_novidades_volta_inteiro(pagina):
     e = estado((1,)); e['aulas']['1'].update(minhaCena='x', simbolos=['🐘'])
     e.update(escuta={'v': 1, 'dias': {'2026-12-05': [600, 0]}}, nivelamento={'v': 1, 't': '2026-12-01T10:00:00Z', 'comeco': 36},
-             vocab={'v': 1, 'itens': {'go': {'forma': 'went', 'pt': 'ir', 'en': 'She went.', 'enPt': 'Ela foi.', 'aula': 1, 'vid': None, 'ini': None, 'fim': None, 'criada': '2026-12-05T10:00:00.000Z', 'cartao': None, 'n': 0, 'erros': 0, 'ultima': None}}})
+             vocab={'v': 1, 'itens': {'andare': {'forma': 'andata', 'pt': 'ir', 'en': 'È andata via.', 'enPt': 'Ela foi embora.', 'aula': 1, 'vid': None, 'ini': None, 'fim': None, 'criada': '2026-12-05T10:00:00.000Z', 'cartao': None, 'n': 0, 'erros': 0, 'ultima': None}}})
     pg = pagina(estado=e, relogio=MANHA)
     p = pg.abrir('revisao')
     salvo = pg.estado()
@@ -302,7 +302,7 @@ def test_progresso_exportado_com_as_novidades_volta_inteiro(pagina):
     p.fill('#importbox', json.dumps(salvo)); p.click('[data-act=import]')
     p.wait_for_function("/importado/.test(document.querySelector('#toast').textContent)")
     assert pg.estado() == salvo
-    ruim = json.loads(json.dumps(salvo)); ruim['vocab']['itens']['go']['n'] = -1
+    ruim = json.loads(json.dumps(salvo)); ruim['vocab']['itens']['andare']['n'] = -1
     p.fill('#importbox', json.dumps(ruim)); p.click('[data-act=import]')
     p.wait_for_function("/problemas/.test(document.querySelector('#toast').textContent)")
     assert pg.estado() == salvo

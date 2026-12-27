@@ -80,7 +80,7 @@ def test_sessao_inteira_conduz_resume_e_oferece_copia_e_lembrete(estudar):
     assert p.locator('#guia').is_hidden()
     txt = p.inner_text('.est-fim')
     assert all(AULAS[int(i)]['titulo'] in txt for i in salvo(p)['fsrs']['cartoes'] if 'cartao' in salvo(p)['fsrs']['cartoes'][i])
-    assert 'falas em voz alta' in txt and f'Ficou para depois: Aula 2: {AULAS[3]["titulo"]}' in txt and 'Amanhã:' in txt
+    assert 'falas em voz alta' in txt and f'Ficou para depois: Aula 4: {AULAS[4]["titulo"]}' in txt and 'Amanhã:' in txt
     s = salvo(p)
     assert s['estudo']['atual'] is None and sum(d['n'] for d in s['estudo']['dias'].values()) == 1
     assert s['fala']['minutos'][0]['tema'] == 1003 and len(s['fsrs']['revlog']) == 2

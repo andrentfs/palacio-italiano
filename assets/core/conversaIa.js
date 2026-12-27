@@ -1,4 +1,4 @@
-/* Palácio do Italiano — conversaIa: a conversa com ChatGPT ou Claude dentro do plano (ADR 0045). Funções puras.
+/* Palácio do Italiano — conversaIa: a conversa com ChatGPT ou Claude dentro do plano (ADR 0048). Funções puras.
    O site não vê a conversa: usa uma ESTIMATIVA de minutos, que cresce com a prática, e a soma quando a pessoa diz que terminou
    ou importa a avaliação. Só vale para quem marcou a opção no Meu plano. Conta uma vez por dia. */
 (function (raiz, nome, fabrica) {

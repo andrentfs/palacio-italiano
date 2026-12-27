@@ -583,7 +583,7 @@ def test_v2_previa_e_detalhe_preservam_parciais_sem_alterar_fsrs(pagina):
     antes = nativo(pg.estado())
     doc = retorno(versao=2)
     doc['exercicios'][0].update(habilidade='Terceira pessoa', tipoErro='Gramática',
-        esperada='She works at a bank.', explicacao='Use works com she.', acertoParcial='Escolha do verbo.')
+        esperada='Lucia lavora in banca.', explicacao='Use lavora com lei.', acertoParcial='Escolha do verbo.')
     conferir(p, json.dumps(doc))
     assert 'Escolha do verbo.' in p.inner_text('#ai-previa')
     assert 'importada' in confirmar(p)
@@ -591,7 +591,7 @@ def test_v2_previa_e_detalhe_preservam_parciais_sem_alterar_fsrs(pagina):
     p.click('[data-act=ai-ver]')
     p.wait_for_selector('#ai-detalhe .av-exercicios')
     detalhe = p.inner_text('#ai-detalhe')
-    for valor in ['She works at a bank.', 'Use works com she.', 'Escolha do verbo.', 'Gramática']:
+    for valor in ['Lucia lavora in banca.', 'Use lavora com lei.', 'Escolha do verbo.', 'Gramática']:
         assert valor in detalhe
     assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
     assert nativo(pg.estado()) == antes
@@ -605,4 +605,4 @@ def test_v2_previa_e_detalhe_preservam_parciais_sem_alterar_fsrs(pagina):
     p.click('[data-act=import]')
     p.wait_for_function("document.querySelector('#toast').textContent.includes('importado')")
     assert set(sessoes(pg)) == {ID, ID2}
-    assert sessoes(pg)[ID]['dados']['exercicios'][0]['esperada'] == 'She works at a bank.'
+    assert sessoes(pg)[ID]['dados']['exercicios'][0]['esperada'] == 'Lucia lavora in banca.'

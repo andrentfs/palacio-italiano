@@ -129,7 +129,7 @@ def test_ajuda_da_ia_e_recuperacao_contam_separado(pagina):
     assert len(ultimas) == 2 and ultimas[-1]['assistida'] is True, 'depois de ver o exemplo da IA, o acerto é com ajuda'
     p.click('[data-nav=progresso]:visible')
     p.wait_for_selector('text=Produção de frases')
-    assert '0 sem ajuda · 1 com ajuda' in p.inner_text('.ap')
+    assert '2 análises externas' in p.inner_text('.ap')
 
 
 def test_frase_desconhecida_nao_conta_acerto(pagina):

@@ -35,17 +35,17 @@ def test_ouvir_repetir_e_ver_palavra_por_palavra(pagina):
 
 def test_tocar_na_palavra_errada_fala_so_ela_e_depois_devagar(pagina):
     _, p = abrir(pagina, init=PLAYER + FALA + VOZ)
-    assert p.inner_text('.sb-frase') == legenda(23)[0][3]
-    p.evaluate('t => { window.__diz = t }', "dov'è la")
+    assert p.inner_text('.sb-frase') == legenda(23)[1][3]
+    p.evaluate('t => { window.__diz = t }', 'la è vicino al mercato')
     p.click('#sb-mic')
     p.wait_for_selector('.sb-pal.falta')
     p.click('.sb-pal.falta')
     p.wait_for_selector('#sb-palavra .muted')
-    assert 'amante' in p.inner_text('#sb-palavra')
+    assert 'escola' in p.inner_text('#sb-palavra')
     p.click('.sb-pal.sel')
     p.click('[data-act=sb-pal-ouvir]')
     falas = p.evaluate('__falas')
-    assert [f[0] for f in falas] == ['amantes'] * 3 and falas[1][1] < falas[0][1] == falas[2][1]
+    assert [f[0] for f in falas] == ['scuola'] * 3 and falas[1][1] < falas[0][1] == falas[2][1]
     assert p.locator('#sb-res').count(), 'ouvir a palavra não apaga o resultado'
     p.click('[data-act=sb-segue]')
     assert not p.locator('#sb-palavra').count()

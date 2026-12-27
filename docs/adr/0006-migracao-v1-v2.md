@@ -6,10 +6,10 @@
 Há alunos com progresso v1 no navegador e em exportações copiadas.
 
 ## Decisão
-- O progresso migrado vai para uma chave nova, `palacio-italiano-v2` (revisto pelo ADR 0009
+- O progresso migrado vai para uma chave nova, `palacio-espanhol-v2` (revisto pelo ADR 0009
   depois da auditoria: gravar v2 na chave v1 apagava o que uma aba antiga gravasse depois).
-  A chave `palacio-italiano-v1` passa a ser só lida.
-- Antes de migrar, o texto v1 vai para `palacio-it-backup-v1`, gravado uma vez só.
+  A chave `palacio-espanhol-v1` passa a ser só lida.
+- Antes de migrar, o texto v1 vai para `palacio-es-backup-v1`, gravado uma vez só.
   Sem espaço para esse backup: migra em memória, não grava e avisa.
 - Se o v1 mudar depois da migração (aba antiga ainda aberta), o app avisa e oferece baixar,
   usar o v1 novo (com backup do atual) ou ignorar.

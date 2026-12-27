@@ -84,7 +84,7 @@ def test_ditado_toca_so_o_trecho_limita_ouvidas_e_registra_com_origem_video(pagi
 
 def test_ditado_nao_corta_a_fala_e_diz_que_parte_escrever(pagina):
     # aula 42: a frase divide a linha da legenda com outra; o trecho tem de tocar até o fim da linha
-    t = DITADOS['aulas']['42'][0]; ws = t['en'].split()
+    t = DITADOS['aulas']['42'][0]; ws = [w.strip('.,!?') for w in t['en'].split()]
     pg = pagina(estado={**ESTADO, 'aulas': {'42': ESTADO['aulas']['22']}}, relogio=MANHA, init=YT_FALSO, legendas=True)
     p = pg.abrir('ditado')
     p.wait_for_selector('#dv-ouvir:not([disabled])')

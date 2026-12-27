@@ -16,7 +16,7 @@ O curso ensina regras, mas não dava como guardar uma palavra nova ouvida no ví
 4. **Cartão FSRS por palavra, separado das aulas.** A pergunta é a frase com a palavra escondida. Certa de primeira é Bom, na
    segunda é Difícil, senão Errei. Ouvir o trecho antes de responder conta como ajuda e limita a nota a Difícil. A palavra
    nova entra no dia seguinte. O treino livre não muda datas.
-5. **Repetir a frase:** anterior, próxima e repetição em círculo. A legenda em italiano fica sempre à vista ([ADR 0034](0034-traducao-na-tela.md)).
+5. **Repetir a frase:** anterior, próxima e repetição em círculo. A legenda em espanhol fica sempre à vista ([ADR 0034](0034-traducao-na-tela.md)).
 6. **Não entendi** continua: pausa e mostra a tradução da frase inteira.
 
 ## Alternativas

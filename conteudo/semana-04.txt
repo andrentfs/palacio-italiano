@@ -69,7 +69,7 @@ L: Le chiavi? ___ ho perse. [as] = Le | Direto, feminino plural: le ho perse, co
 L: Scrivo a Giulia e ___ chiedo un consiglio. [a ela] = le | A lei = le. | Escrevo para a Giulia e peço um conselho a ela.
 M: Ascolti la radio? Sì, ___ ascolto. {la*/le/gli} | Ascoltare algo é direto: la.
 E: Ho telefonato Maria ieri. => Ho telefonato a Maria ieri. / Ieri ho telefonato a Maria. | Telefonare pede a. | Liguei para a Maria ontem.
-T: Eu o vi ontem. => L'ho visto ieri. / Ieri l'ho visto. / Lo ho visto ieri. | Lo + ho vira l'ho.
+T: Eu o vi ontem. => L'ho visto ieri. / Ieri l'ho visto. | Lo + ho vira l'ho.
 F: Responda por escrito com pronomes: Vedi spesso i tuoi amici? Scrivi a tua madre? Ascolti la musica? Aiuti tuo fratello?
 
 // Aula 66: LO vs GLI (direto vs indireto)
@@ -214,7 +214,7 @@ R: feminino + mente = lenta → lentamente, vera → veramente ; -le, -re = faci
 P: lentamente = len-ta-MÉN-te ; facilmente = fa-tchil-MÉN-te ; spesso = SPÊS-so
 X: Respiri lentamente, per favore. | Vado regolarmente in piscina. | Hai dormito bene? | Finalmente è venerdì!
 Y: Respire lentamente, por favor. | Vou regularmente à piscina. | Você dormiu bem? | Finalmente é sexta!
-L: Parla ___, non ho fretta. [lentamente] = lentamente / piano | Lenta + mente. | Fale devagar, não estou com pressa.
+L: Parla ___, non ho fretta. [devagar, a partir de lento] = lentamente / piano | Lenta + mente. | Fale devagar, não estou com pressa.
 M: Qual é o advérbio de «facile»? {facilmente*/facilemente/facilamente} | -le perde o E: facilmente.
 E: Lui canta molto buono. => Lui canta molto bene. / Canta molto bene. | Com verbo, bene. Buono é para coisas. | Ele canta muito bem.
 T: Eu vou sempre à academia. => Vado sempre in palestra. / Io vado sempre in palestra. | Sempre depois do verbo; in palestra sem artigo.

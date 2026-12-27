@@ -198,7 +198,7 @@ L: Domani ___ alzarmi presto. [tenho que] = devo | Dovere + infinitivo, sem nada
 L: Noi non ___ parcheggiare qui. [podemos] = possiamo | Noi possiamo. | Não podemos estacionar aqui.
 M: Na loja, qual é o pedido mais educado? {Vorrei questa giacca*/Voglio questa giacca/Devo questa giacca} | Vorrei é o condicional de volere: «eu gostaria».
 E: Devo di studiare. => Devo studiare. | Depois de dovere, potere e volere o verbo vai direto. | Tenho que estudar.
-T: Você quer vir com a gente? => Vuoi venire con noi? / Vuoi venire da noi? | Vuoi + infinitivo.
+T: Você quer vir com a gente? => Vuoi venire con noi? / Vuoi venire insieme a noi? | Vuoi + infinitivo.
 F: Escreva duas coisas que você quer, duas que pode e duas que tem que fazer esta semana.
 
 // Aula 35: Verbos reflexivos e rotina diária

@@ -201,9 +201,9 @@ PLAYER_TOCANDO = PLAYER.replace('getPlayerState() {return 2;}', """getPlayerStat
 def test_nao_entendi_traduz_so_a_frase(pagina):
     """A legenda em italiano não desliga; a tradução pausa o vídeo, vale para uma frase e some depois."""
     pg = pagina(init=PLAYER_TOCANDO, legendas=True)
-    p = pg.abrir('aula-31')
+    p = pg.abrir('aula-61')
     p.wait_for_function('window.videoTeste')
-    frase = legenda(31)[5]
+    frase = legenda(61)[5]
     p.evaluate('f => { videoTeste.t = f[1] + 0.2; videoTeste.st = 1; }', frase)
     p.wait_for_function("t => document.querySelector('#vcap').textContent === t", arg=frase[3])
     assert not p.locator('[data-act=cc]').count()

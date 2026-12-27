@@ -22,7 +22,7 @@ O localStorage não tem transações. Nenhuma ordem de gravações resolve os do
 **IndexedDB nativo do navegador**, sem biblioteca, como única fonte de verdade do progresso.
 
 ### Abordagem escolhida: A (um object store, documento inteiro)
-Banco `palacio-italiano`, versão 1, object store `registros` com chaves de texto:
+Banco `palacio-espanhol`, versão 1, object store `registros` com chaves de texto:
 
 | Chave | Conteúdo |
 | --- | --- |
@@ -86,9 +86,9 @@ Tipos de cópia: `nao-gravado` (conflito), `corrompido`, `legado-v1`, `legado-v2
 ### Migração das versões anteriores
 - Na primeira abertura, se o banco não tem `principal`, o app lê o localStorage sem
   escrever nele:
-  - `palacio-italiano-v1` e o envelope `palacio-italiano-v2`;
-  - `palacio-it-backup-v1` e `palacio-it-backup-anterior`;
-  - as cópias `palacio-it-corrompido-*` e `palacio-it-nao-gravado-*`.
+  - `palacio-espanhol-v1` e o envelope `palacio-espanhol-v2`;
+  - `palacio-es-backup-v1` e `palacio-es-backup-anterior`;
+  - as cópias `palacio-es-corrompido-*` e `palacio-es-nao-gravado-*`.
 - Valida tudo com o mesmo leitor e as mesmas regras de antes (`armazem.carregar`), migra o
   estado e grava numa única transação: o principal, uma cópia exata de cada texto original,
   o backup anterior e os hashes dos legados.
@@ -110,8 +110,8 @@ Tipos de cópia: `nao-gravado` (conflito), `corrompido`, `legado-v1`, `legado-v2
 - **Inventário antes de decidir:** a migração lê todas as fontes legadas antes de concluir
   que não há progresso:
   - v1 e envelope v2;
-  - `palacio-it-backup-v1` e `palacio-it-backup-anterior`;
-  - `palacio-it-corrompido-*` e `palacio-it-nao-gravado-*`.
+  - `palacio-es-backup-v1` e `palacio-es-backup-anterior`;
+  - `palacio-es-corrompido-*` e `palacio-es-nao-gravado-*`.
 
   Uma leitura que falha bloqueia a migração sem gravar nada. Ela não é tratada como
   "não existe".

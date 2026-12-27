@@ -15,7 +15,7 @@ T: Diga que ela é professora. | insegnante/professoressa/maestra | Mia madre è
 N: Che bello. Ti assomiglia? | Que bom. Ela se parece com você?
 T: Diga que sim, vocês têm os mesmos olhos. | occhi | Sì, abbiamo gli stessi occhi. || Sì, ho i suoi occhi.
 N: Prendi ancora un po' di lasagne! | Pegue mais um pouco de lasanha!
-T: Agradeça e elogie a comida. | grazie ; buon*/squisit*/deliziosa | Grazie, sono buonissime! || Volentieri, grazie, è squisita.
+T: Agradeça e elogie a comida. | grazie ; buon*/squisit*/delizios* | Grazie, sono buonissime! || Volentieri, grazie, sono squisite.
 
 # 12 | Il primo giorno di lavoro
 P: Stefano | seu novo chefe | m
@@ -30,7 +30,7 @@ T: Diga que cuidava dos servidores. | occupavo/gestivo/servizi/lavoravo ; server
 N: Ottimo, ci serve proprio questo. Hai domande? | Ótimo, é bem isso que precisamos. Tem perguntas?
 T: Pergunte a que horas começa o expediente. | che ora ; comincia*/inizia* | A che ora si comincia? || A che ora iniziamo?
 N: Alle nove, ma siamo flessibili. | Às nove, mas somos flexíveis.
-T: Pergunte onde fica a sua mesa. | dov* ; scrivania/posto | Dov'è la mia scrivania? || Qual è e dov'è il mio posto?
+T: Pergunte onde fica a sua mesa. | dov*/qual ; scrivania/posto | Dov'è la mia scrivania? || Qual è il mio posto?
 N: Vicino alla finestra. Pranziamo insieme? | Perto da janela. Almoçamos juntos?
 T: Aceite com prazer. | volentieri/si/certo/con piacere | Volentieri, grazie! || Sì, con piacere.
 

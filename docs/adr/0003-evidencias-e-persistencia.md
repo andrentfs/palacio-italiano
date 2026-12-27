@@ -42,7 +42,7 @@ Antes, o app guardava só um contador de erros que diminuía a cada acerto e a �
   concorrência (ADR 0010). `assets/core/armazem.js` passou a ser só o leitor do formato
   antigo no localStorage, usado na migração.
 - Falha de escrita nunca é silenciosa: o app mostra um aviso fixo e pede para exportar.
-  Antes de importar ou apagar, o estado atual vai para uma cópia (`palacio-it-backup-anterior`).
+  Antes de importar ou apagar, o estado atual vai para uma cópia (`palacio-es-backup-anterior`).
 
 ## Alternativas descartadas
 Guardar um "perfil" consolidado (duas verdades); cortar eventos antigos ao chegar num limite.
