@@ -35,7 +35,7 @@ function estadoVazio() { return estado.vazio(); }
 function estadoComHistorico() {
   const e = estado.vazio();
   for (const i of [1, 2, 3, 4]) concluir(e, i);
-  e.aulas[2].frase = 'She work at a bank every day.'; e.aulas[3].voz = { 0: 70, 1: 90 };
+  e.aulas[2].frase = 'Lei lavoro in banca ogni giorno.'; e.aulas[3].voz = { 0: 70, 1: 90 };
   const l2 = Q(2, 'lacuna')[0]; tent(e, 2, l2, false); tent(e, 2, l2, false); tent(e, 2, l2, true, { n: 2 });
   const l1 = Q(1)[0]; tent(e, 1, l1, true); tent(e, 1, l1, false);
   tent(e, 3, Q(3)[0], true, { assist: true, ajuda: 'traducao' });
@@ -46,7 +46,7 @@ function estadoComHistorico() {
 function estadoGrande() {
   const e = estado.vazio();
   for (const a of CURSO.aulas.slice(0, 30)) {
-    concluir(e, a.id, { voz: { 0: 80 }, frase: 'She work every day. '.repeat(30), veredito: 'incorreta' });
+    concluir(e, a.id, { voz: { 0: 80 }, frase: 'Lei lavoro ogni giorno. '.repeat(30), veredito: 'incorreta' });
     a.exercicios.forEach(x => tent(e, a.id, x, false));
     e.fsrs.cartoes[a.id] = { cartao: { dueAt: '2026-12-05T10:00:00.000Z', lastReviewAt: '2026-12-01T10:00:00.000Z', stability: 3, difficulty: 5, state: 2, reps: 2, lapses: 1 } };
   }

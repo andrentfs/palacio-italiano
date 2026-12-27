@@ -1,0 +1,6 @@
+Ciao, buongiorno, buonasera.
+"Buongiorno".
+"Buon pomeriggio".
+"Buonasera".
+"Arrivederci", "arrivederci", o "arrivederla", "arrivederla".
+"Arrivederci, buona serata", "arrivederci, buona serata".

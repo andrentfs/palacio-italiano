@@ -13,7 +13,8 @@ import argparse, json, pathlib, shutil, subprocess, sys, time, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PASTA = ROOT / "legendas"
-LINGUAS = {"it": ("it,it-IT", "it-orig,it"), "pt": ("pt-BR,pt,pt-PT", "pt-orig,pt")}
+# Uma faixa automática "it" pode ser tradução de áudio inglês. Só aceitamos ASR original.
+LINGUAS = {"it": ("it,it-IT", "it-orig"), "pt": ("pt-BR,pt,pt-PT", "pt-orig,pt-BR-orig,pt-PT-orig")}
 ESPERA, MAX_429 = 4, 5
 
 
@@ -31,7 +32,7 @@ def baixar(cmd, vid, lingua, cookies):
     """Devolve 'manual', 'automática', 'sem legenda' ou 'bloqueado'."""
     for tipo, op, langs in (("manual", "--write-subs", LINGUAS[lingua][0]), ("automática", "--write-auto-subs", LINGUAS[lingua][1])):
         for antigo in PASTA.glob(f"{vid}.*.vtt"): antigo.unlink()
-        r = subprocess.run([*cmd, "--skip-download", op, "--sub-langs", langs, "--sub-format", "vtt", "--no-warnings", "--sleep-requests", "1",
+        r = subprocess.run([*cmd, "--ignore-config", "--no-playlist", "--skip-download", op, "--sub-langs", langs, "--sub-format", "vtt", "--no-warnings", "--sleep-requests", "1",
                             *(["--cookies-from-browser", cookies] if cookies else []), "-o", str(PASTA / "%(id)s.%(ext)s"), f"https://www.youtube.com/watch?v={vid}"],
                            capture_output=True, text=True, encoding="utf-8", errors="replace")
         achados = {f.name[len(vid) + 1:-4]: f for f in PASTA.glob(f"{vid}.*.vtt")}

@@ -14,6 +14,8 @@ M: Um senhor no banco pergunta as horas. Você responde: {Prego, sono le tre*/Ci
 E: Scusa signore, hai un minuto? => Scusi signore, ha un minuto? / Mi scusi signore, ha un minuto? | Com signore: scusi, ha. | Com licença, o senhor tem um minuto?
 T: Podemos nos tratar por «tu»? => Possiamo darci del tu? / Ci diamo del tu? | Dare del tu = tratar por tu.
 F: Escreva o mesmo pedido de informação em duas versões: a um senhor no banco e a um estudante na praça.
+Q: ~7:09.6 > 7:43.3 | Como o adulto do exemplo se dirige a um adolescente? {Com tu*/Com Lei/Com Loro} | O falante usa “tu” com o adolescente nessa situação informal.
+Q: ~20:28.8 > 21:07.7 | Como algumas pessoas já tratavam o falante aos 21 ou 22 anos? {Com Lei*/Com Loro/Só pelo apelido} | “Mi davano del Lei” significa que se dirigiam a ele de maneira formal.
 
 // Aula 132: Falsos amigos mais comuns
 # 132
@@ -29,6 +31,8 @@ M: «Prego» pode querer dizer: {De nada*/Prego de metal/Obrigado} | Prego: de n
 E: Ho guardato i soldi in banca. => Ho messo i soldi in banca. / Ho depositato i soldi in banca. | Guardare é olhar. Guardar dinheiro: mettere ou depositare. | Guardei o dinheiro no banco.
 T: Eu saio às oito. => Esco alle otto. / Io esco alle otto. | Uscire: esco, esci, esce.
 F: Escreva oito frases com falsos amigos (burro, salire, guardare, caldo, morbido, topo, prego, subire) no sentido certo.
+Q: ~9:38.1 > 9:54.4 | No exemplo em inglês, o que significa “sensible”? {Sensível/Razoável*/Sensacional} | “Ragionevole” descreve alguém que usa a razão.
+Q: ~18:24.2 > 18:41.6 | Como é a comida descrita como “squisita” em italiano? {Deliciosa*/Estranha/Salgada} | “Squisita” é um elogio ao sabor.
 
 // Aula 133: Pedir no restaurante/trattoria
 # 133
@@ -44,6 +48,8 @@ M: O que é o «contorno»? {O acompanhamento, como salada ou batata*/A borda da
 E: Io voglio un tavolo per due per stasera. => Vorrei un tavolo per due per stasera. / Vorrei prenotare un tavolo per due per stasera. | Vorrei soa educado; voglio soa como ordem. | Eu gostaria de uma mesa para dois para hoje à noite.
 T: O que o senhor nos recomenda? => Cosa ci consiglia? / Che cosa ci consiglia? / Cosa ci consiglia Lei? | Consigliare, com Lei: consiglia.
 F: Escreva o jantar completo: reservar, chegar, pedir primo, secondo e água, elogiar e pagar.
+Q: ~0:53.0 > 1:02.8 | Como chamar educadamente um garçom desconhecido? {Scusa/Scusi*/Senti} | “Scusi” é a forma de cortesia usada no exemplo.
+Q: ~1:31.0 > 1:42.0 | Em “ci porta il conto?”, o que significa “ci”? {a noi*/a me/qui} | O pedido é para mais de uma pessoa.
 
 // Aula 134: Pedir café no bar italiano
 # 134
@@ -58,6 +64,8 @@ M: Um «caffè corretto» é um café: {com um pouco de bebida alcoólica*/sem e
 E: Mi dai un bicchiere d'acqua, signore? => Mi dà un bicchiere d'acqua, signore? / Mi dà un bicchiere d'acqua, per favore? | Com signore: dà, com acento. | O senhor me dá um copo de água?
 T: Primeiro se paga e depois se toma o café. => Prima si paga e poi si prende il caffè. / Prima si paga e poi si beve il caffè. | Prima... e poi..., com si impessoal.
 F: Descreva a um amigo brasileiro as «leis» do café na Itália, com seis frases.
+Q: ~3:16.3 > 3:32.4 | O que a pessoa pede para não filmar enquanto come? {A si mesma comendo a brioche*/O caixa/O cardápio} | “Non mi inquadrare” é um pedido para que a pessoa fique fora da imagem.
+Q: ~9:41.3 > 10:05.6 | O que se acrescenta ao “macchiato freddo”? {Latte freddo*/Panna calda/Acqua frizzante} | O leite frio vem em uma jarrinha, “un bricco”.
 
 // Aula 135: Entrevista de trabalho e business
 # 135
@@ -73,6 +81,8 @@ M: «Lo stipendio» é: {o salário*/o estágio/o prédio} | Estágio = tirocini
 E: Lavoro come ingegnere per dieci anni e lavoro ancora. => Lavoro come ingegnere da dieci anni. / Faccio l'ingegnere da dieci anni. | Algo que continua: presente + da. | Trabalho como engenheiro há dez anos.
 T: Sei trabalhar em equipe. => So lavorare in gruppo. / So lavorare in squadra. / So lavorare in team. | Saber fazer: sapere + infinitivo.
 F: Escreva a sua apresentação profissional em seis frases, como se fosse o começo de um colloquio.
+Q: ~2:33.3 > 2:58.8 | Em qual cidade pretendem começar o projeto? {Milano/Bologna*/Torino} | “Cominciamo a Bologna” indica o ponto de partida.
+Q: ~8:27.0 > 8:55.3 | O que significa o gesto mostrado no trecho? {Dinheiro*/Tempo/Sorte} | O gesto se refere a “denaro” ou “soldi”.
 
 // Aula 136: Entrevista: perguntas e respostas
 # 136
@@ -88,6 +98,8 @@ M: Perguntam «Ha domande per noi?». A melhor resposta é: {Sì, com'è organiz
 E: Mio punto debole è che sono troppo perfezionista. => Il mio punto debole è che sono troppo perfezionista. | Possessivo com artigo: il mio punto debole. | O meu ponto fraco é que sou perfeccionista demais.
 T: Quais são os próximos passos? => Quali sono i prossimi passi? | Quali, no plural.
 F: Escreva as suas respostas para quatro perguntas: mi parli di Lei, punti di forza, punto debole, perché noi.
+Q: ~8:41.5 > 8:50.8 | Quais dois aspectos da carreira aparecem na resposta? {Técnico e relacional*/Financeiro e jurídico/Acadêmico e esportivo} | A pessoa descreve uma parte “relazionale” e outra “tecnica”.
+Q: ~16:51.7 > 17:10.4 | O que o exemplo associa à motivação pessoal? {Apenas o salário/Valores e missão*/Distância até o escritório} | A primeira motivação inclui os valores e a missão da pessoa.
 
 // Aula 137: Expressões de escritório/trabalho
 # 137
@@ -103,6 +115,8 @@ M: «Ti giro la mail» quer dizer: {Encaminho o e-mail para você*/Apago o e-mai
 E: Il termine è fino a venerdì, dobbiamo consegnare per venerdì. => La scadenza è venerdì, dobbiamo consegnare entro venerdì. | Prazo = la scadenza; até o prazo = entro. | O prazo é sexta, temos que entregar até sexta.
 T: O prazo é amanhã. => La scadenza è domani. / Scade domani. | Prazo = scadenza.
 F: Escreva um e-mail curto a um colega com quatro expressões da aula, de «Ciao...» a «A domani».
+Q: ~4:08.6 > 4:29.7 | Que resultado indica “colpire nel segno” no exemplo do produto? {Acertar em cheio*/Perder o prazo/Aumentar custos} | A expressão indica que a iniciativa atingiu seu objetivo.
+Q: ~12:31.9 > 12:53.6 | O que significa “far fronte alle spese”? {Arcar com as despesas*/Cancelar pedidos/Adiar a reunião} | “Sostenere le spese” é pagar ou cobrir as despesas.
 
 // Aula 138: Alugar apartamento na Itália
 # 138
@@ -118,6 +132,8 @@ M: Um apartamento «arredato» é: {mobiliado*/redondo/alugado} | Arredare = mob
 E: Voglio affittare un appartamento per mese, quanto costa per mese? => Vorrei affittare un appartamento, quanto costa al mese? / Voglio affittare un appartamento, quanto costa al mese? | Por mês = al mese. | Eu gostaria de alugar um apartamento, quanto custa por mês?
 T: As despesas estão incluídas? => Le spese sono comprese? / Le spese sono incluse? / Sono comprese le spese? | Spese é feminino plural.
 F: Escreva uma mensagem ao proprietário: apresente-se, diga o que procura e faça quatro perguntas.
+Q: ~1:37.3 > 2:02.8 | Como dizer “bairro tranquilo”? {zona centrale/quartiere tranquillo*/piano terra} | “Quartiere” significa bairro, e “tranquillo” indica tranquilidade.
+Q: ~3:28.8 > 3:52.3 | Qual expressão indica o andar térreo? {ultimo piano/primo piano/piano terra*} | “Piano terra” é o andar no nível da rua.
 
 // Aula 139: Aeroporto na Itália
 # 139
@@ -133,6 +149,8 @@ M: «Ho perso la coincidenza» quer dizer: {Perdi a conexão*/Que coincidência!
 E: Mia valigia non ha arrivato. => La mia valigia non è arrivata. | Possessivo com artigo, e arrivare com essere. | A minha mala não chegou.
 T: Onde fica a retirada de bagagem? => Dov'è il ritiro bagagli? / Dove si ritirano i bagagli? / Dov'è il ritiro dei bagagli? | Ritiro bagagli.
 F: Escreva o diálogo no balcão de bagagem perdida: descreva a mala, o voo e onde entregar.
+Q: ~6:16.0 > 6:31.0 | O que o passageiro deve fazer na escala descrita? {Trocar de avião*/Retirar o passaporte/Voltar para casa} | “Prendere un secondo aereo” significa embarcar em outro avião.
+Q: ~18:37.6 > 18:49.0 | Qual lanche o passageiro escolhe? {Un cornetto/Un muffin al cioccolato*/Una barretta} | “Prenderò” indica a escolha do passageiro.
 
 // Aula 140: Estação de trem (diálogo real)
 # 140
@@ -148,6 +166,8 @@ M: O painel diz «soppresso». O trem: {foi cancelado*/está lotado/é expresso}
 E: Il treno parte del binario tre. => Il treno parte dal binario tre. | Partire da: dal binario. | O trem sai da plataforma três.
 T: Preciso trocar de trem? => Devo cambiare treno? / Devo cambiare? / Bisogna cambiare treno? | Cambiare treno, sem «de».
 F: Escreva o diálogo na bilheteria para ir a uma cidade que você quer conhecer: horário, preço, troca e plataforma.
+Q: ~2:17.8 > 2:39.9 | Como o atendente descreve os trens de alta velocidade no diálogo? {Sempre pontuais*/Sempre atrasados/Cancelados} | A resposta é “sono sempre puntuali”.
+Q: ~6:41.6 > 7:01.9 | O que se pergunta com “da quale binario parte il treno”? {De qual plataforma sai o trem*/Quanto custa a passagem/Qual é o destino} | Na estação, “binario” identifica a via de onde parte o trem.
 
 // Aula 141: Supermercado (diálogo real)
 # 141
@@ -163,6 +183,8 @@ M: A caixa pergunta «Ha la tessera?». Ela quer saber se você tem: {o cartão 
 E: Vorrei duecento grammi di prosciutto, due etto. => Vorrei duecento grammi di prosciutto, due etti. / Vorrei due etti di prosciutto. | Plural: due etti. | Eu queria duzentos gramas de presunto.
 T: Onde encontro o arroz? => Dove trovo il riso? / Scusi, dove trovo il riso? / Dove si trova il riso? | Trovare = encontrar.
 F: Escreva a sua conversa no balcão dos frios e no caixa, com três quantidades diferentes.
+Q: ~1:39.2 > 2:02.9 | Quanto custa o iogurte por quilo? {Cinco euros*/Um euro/Dez euros} | “Cinque euro al chilo” indica o preço por quilo.
+Q: ~4:23.8 > 4:36.9 | Qual é o total da compra? {15,20 euros*/12,50 euros/20,15 euros} | “Il tutto viene” introduz o valor total.
 
 // Aula 142: Farmácia (diálogo real)
 # 142
@@ -178,6 +200,8 @@ M: «La ricetta» na farmácia é: {a receita médica*/a conta/o remédio} | Ric
 E: Ho dolore di testa. => Ho mal di testa. / Mi fa male la testa. | A expressão é ho mal di testa. | Estou com dor de cabeça.
 T: Estou com febre desde ontem. => Ho la febbre da ieri. / Da ieri ho la febbre. | Avere la febbre, com artigo; da ieri.
 F: Escreva um diálogo com a farmacista: sintoma, desde quando, alergias e como tomar o remédio.
+Q: ~7:30.2 > 7:43.9 | Que parte do corpo dói quando a pessoa diz “la mia caviglia”? {O tornozelo*/O joelho/O ombro} | “Caviglia” significa tornozelo.
+Q: ~9:31.3 > 9:44.3 | O que a atendente menciona ao olhar a pele? {Un’eruzione cutanea*/Un mal di testa/Un raffreddore} | “Eruzione cutanea” significa erupção na pele.
 
 // Aula 143: Conversa espontânea entre nativos
 # 143
@@ -193,6 +217,8 @@ M: Você diz «Grazie» e a pessoa responde «Figurati!». É: {Imagina, de nada
 E: Vuoi un milione di euro? Speriamo! => Vuoi un milione di euro? Magari! | Desejo de algo bom e difícil: magari! | Quer um milhão de euros? Quem me dera!
 T: Então, o que a gente faz? => Allora, che facciamo? / Allora, cosa facciamo? / Allora, che cosa facciamo? | Allora abre quase toda conversa.
 F: Grave uma conversa de um minuto com você mesmo usando allora, cioè, boh, magari e ma dai.
+Q: ~12:15.0 > 12:31.8 | O que os dois faziam quando se encontravam nessa fase? {Jogavam futebol/Tomavam sorvete e conversavam*/Estudavam matemática} | A expressão “fare due chiacchiere” significa bater um papo.
+Q: ~26:33.6 > 26:49.9 | O que a pessoa diz que desliga para reduzir as distrações? {Il telefono*/La televisione/La radio} | “Spengo il telefono” significa “desligo o telefone”.
 
 // Aula 144: Entrevistas de rua naturais na Itália
 # 144
@@ -208,3 +234,5 @@ M: Qual destas é outra forma de perguntar a profissão? {Di che cosa ti occupi?
 E: Io sono un informatico e lavoro per conto mio di tre anni. => Sono informatico e lavoro in proprio da tre anni. / Faccio l'informatico e lavoro in proprio da tre anni. / Io sono un informatico e lavoro per conto mio da tre anni. / Io sono un informatico e lavoro in proprio da tre anni. | Tempo que continua: da tre anni. | Sou da informática e trabalho por conta própria há três anos.
 T: O que você faz da vida? => Che fai nella vita? / Cosa fai nella vita? / Che cosa fai nella vita? / Che lavoro fai? | Che fai nella vita?
 F: Responda em um minuto, falando: che lavoro fai, da quanto tempo, ti piace e perché, che cosa vorresti fare tra cinque anni.
+Q: ~5:27.6 > 5:33.4 | Qual profissão a pessoa exerce no hospital? {Infermiere*/Cuoco/Avvocato} | “Sono infermiere in ospedale” significa “sou enfermeiro em um hospital”.
+Q: ~10:34.1 > 10:42.9 | Que tipo de leitura a pessoa menciona? {Giornali sportivi/Manga giapponesi*/Romanzi storici} | A resposta é “principalmente manga giapponesi”.

@@ -27,7 +27,11 @@ Cada aula fica em um móvel do cômodo, com uma cena para lembrar da regra, e te
 - **Palavras, Sombra, Passeio, Treino dos erros e Por onde começar:** ver os [registros de decisão](docs/adr/README.md).
 - **Prompts e avaliações:** gera o pedido para o ChatGPT ou o Claude a partir do seu progresso e importa o resultado. Nada é enviado sem o seu clique.
 
-Não há conta nem servidor. O progresso fica no navegador: baixe uma cópia de vez em quando na tela **Revisão**.
+O progresso fica neste navegador. Em **Revisão**, use **Baixar arquivo** para guardar uma cópia. Para recuperar o progresso, escolha o arquivo JSON ou cole o conteúdo, confira o resumo e toque em **Importar**. A versão anterior fica guardada. Se houver dados danificados, confira quais itens ficariam de fora antes de aceitar uma importação parcial.
+
+Na prática, você pode recarregar a página depois de responder e retomar pelo resultado. Acertar com tradução ou logo após ver a solução mantém a questão no treino de erros. Um acerto de primeira, sem ajuda, em outra rodada reduz a pendência.
+
+Em **Falar**, repita quantas vezes quiser. Repetir a mesma frase antes do vencimento mantém a data prevista. Se o microfone errar, você pode contestar a transcrição e rever a frase no dia seguinte.
 
 ## Rodar no computador
 
@@ -40,7 +44,13 @@ Sem Docker: `python3 -m http.server 8083` na raiz. Não abra o `index.html` dire
 
 ## Legendas
 
-O repositório ainda não tem as legendas dos vídeos. Sem elas, vale a legenda do próprio YouTube, e ficam desligados: tradução na tela, palavra tocável no vídeo, perguntas durante o vídeo, e ditado e Sombra com a voz do professor.
+Das 144 aulas, 128 têm uma faixa de legendas ou anotações ao longo do vídeo. As outras 16 oferecem apenas trechos selecionados, identificados como “Legenda parcial”. Nelas, o controle de legendas do YouTube continua disponível. Em “Só trechos em italiano”, o vídeo salta entre os exemplos selecionados. Os tempos e as transcrições automáticas podem conter erros.
+
+Para consultar as listas de aulas com cobertura parcial e traduções pendentes, use `python3 scripts/cobertura_legendas.py --detalhes`. O relatório conta apenas as linhas disponíveis. Uma tradução de todos os exemplos não significa que o vídeo inteiro foi transcrito.
+
+As fontes são os canais indicados na [planilha](planilha/plano_estudos_italiano_144_aulas.csv). A [aula 21](https://www.youtube.com/watch?v=9qurTgAjiHk) foi o piloto. As aulas 24, 25, 26, 27 e 33 usam transcrições automáticas. A aula 26 termina com um exercício escrito sem fala. Nas aulas bilíngues, só as frases selecionadas em [legendas/italiano](legendas/italiano) entram na consulta ao dicionário e nos treinos de áudio.
+
+Depois de estudar uma aula com trechos disponíveis, o atalho do ditado aparece na revisão. O áudio é reproduzido pelo YouTube. Onde faltam trechos, a voz do navegador lê os exemplos na Sombra.
 
 O YouTube bloqueia servidores, então a coleta roda no seu computador:
 
@@ -89,7 +99,7 @@ Os arquivos de `data/` são gerados: não edite à mão. O id da aula fica preso
 ./scripts/testar.sh
 ```
 
-Precisa de Node 18+ e de Python 3 com `pytest` e `playwright`. Os testes de vídeo usam legendas fictícias (`tests/navegador/legendas_falsas.py`). Nenhuma dessas ferramentas vai para o site.
+Precisa de Node 18+ e de Python 3 com `pytest` e `playwright`. Os testes de vídeo usam tanto o catálogo da aula 21 como legendas fictícias (`tests/navegador/legendas_falsas.py`), com o player simulado. O comando `python3 scripts/conferir_gerados.py` reconstrói os dados em uma pasta temporária e aponta arquivos divergentes. Essa verificação também roda em pull requests e envios à branch `main`. Nenhuma dessas ferramentas vai para o site.
 
 ## Publicar
 
@@ -97,9 +107,9 @@ Settings → Pages → Deploy from a branch → `main`, pasta raiz. Não há bui
 
 ## Limites
 
-O conteúdo foi escrito com IA a partir dos temas da planilha, sem as transcrições dos vídeos, e não foi revisado por um professor de italiano.
+O conteúdo inicial foi escrito com IA a partir dos temas da planilha. As novas perguntas usam as legendas. O conjunto ainda não passou por revisão de um professor de italiano.
 
 ## Licença
 
-Código MIT. Conteúdo didático CC BY 4.0. Os vídeos pertencem aos seus canais e são apenas incorporados.
+Código MIT. Conteúdo didático próprio CC BY 4.0. Vídeos e legendas de terceiros mantêm os direitos dos respectivos titulares. Os vídeos são apenas incorporados.
 Feito por [André Luiz](https://www.linkedin.com/in/andrentfs).

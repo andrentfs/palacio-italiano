@@ -16,7 +16,7 @@
   const ref = aulaId => `${PREFIXO}${aulaId}`;
   const aulaDe = r => (typeof r === 'string' && r.startsWith(PREFIXO) && /^\d+$/.test(r.slice(2))) ? +r.slice(2) : null;
 
-  const normalizar = t => String(t).replace(/[’‘ʼ`]/g, "'");
+  const normalizar = t => String(t).normalize('NFC').replace(/[’‘ʼ`]/g, "'");
   const palavras = t => normalizar(t).match(/[A-Za-zÀÈÉÌÍÒÓÙÚàèéìíòóùú]+/g) || [];
   /** Número inteiro estável do texto (identifica a versão da frase). */
   function hash32(txt) { let h = 2166136261; for (const c of String(txt)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return (h >>> 0) % 2147483646 + 1; }

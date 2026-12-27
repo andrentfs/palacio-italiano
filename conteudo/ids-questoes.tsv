@@ -1,34 +1,47 @@
 id	aula	tipo	legado	versao	hash	chave	estado
+a001-p1	1	pausa	P:1:0	1	h2:283ebe4a8b28	na história o professor apresenta a letra h como ela é descrita em italiano	ativo
+a001-p2	1	pausa	P:1:1	1	h2:50073532da5f	luca notou que faltam cinco letras j k w x e y quando elas são usadas em italiano	removida
+a001-p3	1	pausa		1	h2:051660426786	luca notou que faltam cinco letras j k w x e y segundo o professor em que tipo de palavra elas aparecem	ativo
 a001-x1	1	lacuna	1:0	2	h2:659e718d69bc	l'alfabeto italiano ha ___ lettere	ativo
 a001-x2	1	escolha	1:1	1	h2:d190f546af2e	qual destas letras não faz parte do alfabeto italiano tradicional	ativo
 a001-x3	1	ordem	1:2	1	h2:5980bdc970aa	come si scrive il tuo nome	ativo
 a001-x4	1	erro	1:3	1	h2:0b5bfce9b1a9	come se scrive il tuo nome	ativo
 a001-x5	1	traduzir	1:4	1	h2:05f3b7072c45	o h é mudo	ativo
 a001-x6	1	ditado	1:5	1	h2:3d7098c32a63	mi chiamo anna con due enne	ativo
+a002-p1	2	pausa	P:2:0	1	h2:09a337fe5e6c	como se chama a letra h em italiano	ativo
+a002-p2	2	pausa	P:2:1	1	h2:8c7f00bce9f1	como se chama a letra j em italiano	ativo
 a002-x1	2	lacuna	2:0	1	h2:587410e2da7c	il ___ dorme sul divano	ativo
 a002-x2	2	escolha	2:1	1	h2:0147064ee2ec	como termina a palavra notte	ativo
 a002-x3	2	ordem	2:2	1	h2:9ec3d697418d	la notte è bella e calma	ativo
 a002-x4	2	erro	2:3	1	h2:7ea1645d30f7	il gatu dorme	ativo
 a002-x5	2	traduzir	2:4	1	h2:31365cbe7454	a noite é bonita	ativo
 a002-x6	2	ditado	2:5	1	h2:d207110abe7b	il pane è sul tavolo	ativo
+a003-p1	3	pausa	P:3:0	1	h2:6ae5984b06d1	em italiano como se pronuncia a letra h no início das palavras	ativo
+a003-p2	3	pausa	P:3:1	1	h2:2ddca7f481d3	segundo a professora qual som tem a combinação s h em italiano em palavras estrangeiras	ativo
 a003-x1	3	lacuna	3:0	1	h2:6a2f620236ea	dove sono le ___	ativo
 a003-x2	3	escolha	3:1	1	h2:d8db76c25e8a	como se diz bruschetta	ativo
 a003-x3	3	ordem	3:2	1	h2:7272b0b9cbe4	vorrei un bicchiere d'acqua con ghiaccio	ativo
 a003-x4	3	erro	3:3	1	h2:a2a3973ea917	mangio gli spagetti	ativo
 a003-x5	3	traduzir	3:4	1	h2:e71a7dcade55	o peixe está fresco	ativo
 a003-x6	3	ditado	3:5	1	h2:7721433b2ccf	mangio una bruschetta al pomodoro	ativo
+a004-p1	4	pausa	P:4:0	1	h2:03412655b82c	você chega ao trabalho de manhã e cumprimenta a equipe o que diz	ativo
+a004-p2	4	pausa	P:4:1	1	h2:ab5b562d30f6	você está com amigos à noite e quer desejar que aproveitem o resto da noite ao se despedir o que diz	ativo
 a004-x1	4	lacuna	4:0	1	h2:54f1a16f4780	vado a dormire ___	ativo
 a004-x2	4	escolha	4:1	1	h2:7db7880aeb6a	são oito da noite e você entra em um restaurante o que diz	ativo
 a004-x3	4	ordem	4:2	1	h2:170b6201f298	grazie e buona giornata	ativo
 a004-x4	4	erro	4:3	1	h2:57cfbfa5e35c	buonanotte un tavolo per due	ativo
 a004-x5	4	traduzir	4:4	1	h2:69c6fb9500e4	obrigado e tenha um bom dia	ativo
 a004-x6	4	ditado	4:5	1	h2:80affecc00ce	vado a dormire buonanotte	ativo
+a005-p1	5	pausa	P:5:0	1	h2:d3860532efcf	você vai embora de manhã e quer desejar um bom dia a quem fica o que diz	ativo
+a005-p2	5	pausa	P:5:1	1	h2:5b313cccceb6	qual despedida é a mais formal	ativo
 a005-x1	5	lacuna	5:0	1	h2:630120ab51ab	buongiorno signora come ___	ativo
 a005-x2	5	escolha	5:1	1	h2:a03f0fef07a3	você encontra o seu médico na rua o que diz	ativo
 a005-x3	5	ordem	5:2	1	h2:5eb6eca7f135	buongiorno dottore come sta	ativo
 a005-x4	5	erro	5:3	1	h2:d14f53c1ae73	sono bene grazie	ativo
 a005-x5	5	traduzir	5:4	1	h2:bf9f1a61d7d5	até amanhã	ativo
 a005-x6	5	ditado	5:5	1	h2:396fd20c927c	arrivederci a domani	ativo
+a006-p1	6	pausa	P:6:0	1	h2:c3c7a3838d8f	depois da nacionalidade qual preposição a professora usa antes do nome da cidade	ativo
+a006-p2	6	pausa	P:6:1	1	h2:ccd913dfb977	para dizer o motivo de estar na itália para estudar para trabalhar qual expressão ela usa	ativo
 a006-x1	6	lacuna	6:0	1	h2:2560f353b152	___ trentadue anni	ativo
 a006-x2	6	escolha	6:1	1	h2:0be9a01e23d4	como se diz eu moro em milão	ativo
 a006-x3	6	ordem	6:2	1	h2:dfe7dba6df52	vengo dal brasile e abito a goiânia	ativo
@@ -36,12 +49,16 @@ a006-x4	6	erro	6:3	1	h2:4954b709f521	io sono trenta anni	ativo
 a006-x5	6	traduzir	6:4	1	h2:5e7467cf7f21	eu sou brasileiro	ativo
 a006-x6	6	ditado	6:5	1	h2:dcfaa7d5bbed	piacere di conoscerti	ativo
 a006-x7	6	lacuna	6:6	1	h2:062a8277ba96	vengo ___ brasile	ativo
+a007-p1	7	pausa	P:7:0	1	h2:f689fd2543c0	quantos filhos a professora tem	ativo
+a007-p2	7	pausa	P:7:1	1	h2:227738d19ef8	como perguntar o nome de alguém informalmente	ativo
 a007-x1	7	lacuna	7:0	1	h2:027735d27fa7	come ti ___	ativo
 a007-x2	7	escolha	7:1	1	h2:4e619750fc61	lei ___ italiana	ativo
 a007-x3	7	ordem	7:2	1	h2:c002bb6b1470	lei si chiama giulia ed è italiana	ativo
 a007-x4	7	erro	7:3	1	h2:fb2262b80fd1	io chiamo paolo	ativo
 a007-x5	7	traduzir	7:4	1	h2:c38ecad67e00	nós somos estudantes	ativo
 a007-x6	7	ditado	7:5	1	h2:2d9f700748f7	mi chiamo paolo e tu	ativo
+a008-p1	8	pausa	P:8:0	1	h2:28609fb26b35	qual artigo acompanha ragazza no singular	ativo
+a008-p2	8	pausa	P:8:1	1	h2:9c453d27098b	como fica o amigo em italiano	ativo
 a008-x1	8	lacuna	8:0	1	h2:d6e4574d21df	___ zaino è nuovo	ativo
 a008-x2	8	escolha	8:1	1	h2:6564d6c05082	___ libro è sul divano	ativo
 a008-x3	8	ordem	8:2	1	h2:dc9a6a8ec17a	gli amici arrivano alle otto	ativo
@@ -50,12 +67,16 @@ a008-x5	8	traduzir	8:4	1	h2:c7067e66a8a8	os livros estão na mesa	ativo
 a008-x6	8	ditado	8:5	1	h2:f2537c6e0712	le case del centro sono belle	ativo
 a008-x7	8	lacuna	8:6	1	h2:eeb6f7614e32	___ amici di marco sono simpatici	ativo
 a008-x8	8	escolha	8:7	1	h2:ad7ffc9d71e4	___ studenti parlano italiano	ativo
+a009-p1	9	pausa	P:9:0	1	h2:def6353a91e1	qual artigo indefinido vem antes de 'libro' livro	ativo
+a009-p2	9	pausa	P:9:1	1	h2:5d85f40dd220	qual artigo indefinido vem antes de 'amica' amiga	ativo
 a009-x1	9	lacuna	9:0	1	h2:0cd6ba552d83	compro ___ specchio per il bagno	ativo
 a009-x2	9	escolha	9:1	1	h2:afdba0f4becb	marta è ___ amica di laura	ativo
 a009-x3	9	ordem	9:2	1	h2:c01af3c20833	c'è uno specchio in bagno	ativo
 a009-x4	9	erro	9:3	1	h2:41b384f62135	marco è un'amico di roma	ativo
 a009-x5	9	traduzir	9:4	1	h2:31e80e54342f	eu tenho uma ideia	ativo
 a009-x6	9	ditado	9:5	1	h2:cf755071b6ce	ho un'idea per stasera	ativo
+a010-p1	10	pausa	P:10:0	1	h2:af52770d1f4a	nas palavras masculinas que terminam em a o que muda no plural	ativo
+a010-p2	10	pausa	P:10:1	1	h2:518e88d4f1bc	em palavras de origem estrangeira terminadas em consoante o que muda no plural	ativo
 a010-x1	10	lacuna	10:0	1	h2:456570cfc73d	ho due ___ e un cane	ativo
 a010-x2	10	escolha	10:1	1	h2:e65e01c7fb57	qual é o plural de la città	ativo
 a010-x3	10	ordem	10:2	1	h2:0357b1f48fe0	le città italiane sono antiche	ativo
@@ -63,12 +84,16 @@ a010-x4	10	erro	10:3	1	h2:8f127341bad5	le mie amice sono a roma	ativo
 a010-x5	10	traduzir	10:4	1	h2:66833416661c	dois cafés por favor	ativo
 a010-x6	10	ditado	10:5	1	h2:8e8503257042	le mie amiche hanno tre cani	ativo
 a010-x7	10	lacuna	10:6	1	h2:fc607ad28e94	le ___ sono lunghe in inverno	ativo
+a011-p1	11	pausa	P:11:0	1	h2:b8b382bb4abf	na forma de tratamento respeitosa o que significa lei	ativo
+a011-p2	11	pausa	P:11:1	1	h2:9e89e3f29211	qual pronome serve tanto para eles quanto para elas	ativo
 a011-x1	11	lacuna	11:0	1	h2:0d2bc612ca6e	___ siete brasiliani	ativo
 a011-x2	11	escolha	11:1	1	h2:186ddc7d3a49	como você trata um cliente que não conhece	ativo
 a011-x3	11	ordem	11:2	1	h2:86152c72c6ac	lei è la signora bianchi	ativo
 a011-x4	11	erro	11:3	1	h2:5a1e827a6c0b	tu è italiano	ativo
 a011-x5	11	traduzir	11:4	1	h2:1703cafd627b	eles moram em turim	ativo
 a011-x6	11	ditado	11:5	1	h2:692f3c5200da	loro abitano a torino	ativo
+a012-p1	12	pausa	P:12:0	1	h2:06b56cce2f97	qual verbo a professora conjuga primeiro	ativo
+a012-p2	12	pausa	P:12:1	1	h2:84ac21978a23	segundo a aula qual verbo italiano corresponde a 'ter'	ativo
 a012-x1	12	lacuna	12:0	1	h2:bf58510b5ead	noi ___ due figli	ativo
 a012-x2	12	escolha	12:1	1	h2:e47f3bac1724	os meninos estão com frio i bambini ___ freddo	ativo
 a012-x3	12	ordem	12:2	1	h2:736c986355b0	noi abbiamo una casa piccola	ativo
@@ -77,12 +102,16 @@ a012-x5	12	traduzir	12:4	1	h2:87b3b0303899	você está com sono	ativo
 a012-x6	12	ditado	12:5	1	h2:d65be0cb68e9	i bambini hanno freddo	ativo
 a012-x7	12	lacuna	12:6	1	h2:4375444df5f5	tu ___ molto simpatico	ativo
 a012-x8	12	escolha	12:7	1	h2:a670dc793769	marta ___ stanca	ativo
+a013-p1	13	pausa	P:13:0	1	h2:23ffb225268f	quantas situações do verbo stare a aula mostra primeiro	ativo
+a013-p2	13	pausa	P:13:1	1	h2:88d2c674a107	como começa a descrição sou alto	ativo
 a013-x1	13	lacuna	13:0	1	h2:28141edfc109	oggi non ___ bene ho la febbre	ativo
 a013-x2	13	escolha	13:1	1	h2:065b048f4a18	dove ___ il telefono	ativo
 a013-x3	13	ordem	13:2	1	h2:049bd5ce5323	il telefono è sul tavolo	ativo
 a013-x4	13	erro	13:3	1	h2:6bd282a83c99	sto stanco oggi	ativo
 a013-x5	13	traduzir	13:4	1	h2:b20a20ae8ccb	estou em casa	ativo
 a013-x6	13	ditado	13:5	1	h2:c23ca52590d5	oggi sto a casa e studio	ativo
+a014-p1	14	pausa	P:14:0	1	h2:f42a5739310a	como se diz você compra com tu	ativo
+a014-p2	14	pausa	P:14:1	1	h2:58c9ceff92d8	como se escreve nós pagamos	ativo
 a014-x1	14	lacuna	14:0	1	h2:8b75fa81a791	noi ___ italiano	ativo
 a014-x2	14	escolha	14:1	1	h2:ce699a1026d3	loro ___ in un ristorante	ativo
 a014-x3	14	ordem	14:2	1	h2:9de90656b7a3	lucia scrive una mail al capo	ativo
@@ -91,6 +120,8 @@ a014-x5	14	traduzir	14:4	1	h2:98b928d1c487	você fala português	ativo
 a014-x6	14	ditado	14:5	1	h2:812c9f3f7036	non capisco questa parola	ativo
 a014-x7	14	lacuna	14:6	1	h2:54d33b5da11e	lui non ___ la domanda	ativo
 a014-x8	14	escolha	14:7	1	h2:9f22d2c22564	tu ___ sempre il conto	ativo
+a015-p1	15	pausa	P:15:0	1	h2:f0c5ae31affa	qual é a forma de scrivere para lui	ativo
+a015-p2	15	pausa	P:15:1	1	h2:abddf71a53ff	como se diz eu termino	ativo
 a015-x1	15	lacuna	15:0	1	h2:dda55ef4850b	marco e anna ___ il treno ogni giorno	ativo
 a015-x2	15	escolha	15:1	1	h2:c4603e5b4d71	tu ___ la porta per favore	ativo
 a015-x3	15	ordem	15:2	1	h2:11d0d5888d35	voi mangiate a casa o fuori	ativo
@@ -98,6 +129,8 @@ a015-x4	15	erro	15:3	1	h2:95b9ffe78749	io no lavoro il sabato	ativo
 a015-x5	15	traduzir	15:4	1	h2:caa366ccf3d5	amanhã eu parto às seis	ativo
 a015-x6	15	ditado	15:5	1	h2:d938e15b6d3e	non lavoriamo il sabato	ativo
 a015-x7	15	lacuna	15:6	1	h2:e8168caca1db	voi ___ in ufficio	ativo
+a016-p1	16	pausa	P:16:0	1	h2:93b5d6d73acf	qual é o sentido de andare em português	ativo
+a016-p2	16	pausa	P:16:1	1	h2:d2033054a577	como dizer nós vamos dar uma volta	ativo
 a016-x1	16	lacuna	16:0	1	h2:3de6fe31a1ca	noi ___ al mare domani	ativo
 a016-x2	16	escolha	16:1	1	h2:dd06cfd260ed	quest'estate vado ___ italia	ativo
 a016-x3	16	ordem	16:2	1	h2:56aba88faebe	andiamo in italia a luglio	ativo
@@ -105,6 +138,8 @@ a016-x4	16	erro	16:3	1	h2:89ffcb9403ea	vado mangiare con laura	ativo
 a016-x5	16	traduzir	16:4	1	h2:7e6d31d430a7	eu vou ao médico	ativo
 a016-x6	16	ditado	16:5	1	h2:181a9aa40086	vai a fare la spesa	ativo
 a016-x7	16	lacuna	16:6	1	h2:ac43950e0855	i miei amici ___ a roma in treno	ativo
+a017-p1	17	pausa	P:17:0	1	h2:ae59d93083f0	os brasileiros costumam confundir o número 16 em italiano qual é a forma correta	ativo
+a017-p2	17	pausa	P:17:1	1	h2:62f1ede14b05	ao juntar cento com 1 uno ou 8 otto a palavra cento perde a vogal final como acontece nas dezenas	ativo
 a017-x1	17	lacuna	17:0	1	h2:1304add54f7d	il biglietto costa ___ euro	ativo
 a017-x2	17	escolha	17:1	1	h2:a8603bc822c7	como se diz 2 000	ativo
 a017-x3	17	ordem	17:2	1	h2:95c954961b20	ho cento messaggi da leggere	ativo
@@ -112,12 +147,16 @@ a017-x4	17	erro	17:3	1	h2:e7063a422df3	ho ventiotto anni	ativo
 a017-x5	17	traduzir	17:4	1	h2:58a14fdaab63	o aluguel custa mil euros	ativo
 a017-x6	17	ditado	17:5	1	h2:58c52061c360	l'affitto è di mille euro	ativo
 a017-x7	17	lacuna	17:6	1	h2:8d43467850b9	diciassette ___ diciannove	ativo
+a018-p1	18	pausa	P:18:0	1	h2:c6726af86f0f	como se diz quarta feira em italiano	ativo
+a018-p2	18	pausa	P:18:1	1	h2:286e3599e28a	qual palavra corresponde ao verão	ativo
 a018-x1	18	lacuna	18:0	1	h2:60ec931d7c09	___ domenica pranzo con i miei	ativo
 a018-x2	18	escolha	18:1	1	h2:4ce0b227a41d	todas as quintas é	ativo
 a018-x3	18	ordem	18:2	1	h2:653aa500bd9d	la domenica pranzo con la famiglia	ativo
 a018-x4	18	erro	18:3	1	h2:64c4f113f10b	in lunedì vado al mercato	ativo
 a018-x5	18	traduzir	18:4	1	h2:95ce4fe36bb3	eu nasci em julho	ativo
 a018-x6	18	ditado	18:5	1	h2:e90f5757f30a	in estate fa molto caldo	ativo
+a019-p1	19	pausa	P:19:0	1	h2:cdb4731ea9ab	qual palavra indica a meia hora em è l'una e	ativo
+a019-p2	19	pausa	P:19:1	1	h2:c6b3efa883e8	como se diz são três horas	ativo
 a019-x1	19	lacuna	19:0	1	h2:296277c79f42	il treno parte ___ otto	ativo
 a019-x2	19	escolha	19:1	1	h2:74f15c4e9284	são 13h o que você diz	ativo
 a019-x3	19	ordem	19:2	1	h2:a7b69c5d22bc	il film comincia alle nove	ativo
@@ -125,6 +164,8 @@ a019-x4	19	erro	19:3	1	h2:79e0808e8003	è le tre e mezza	ativo
 a019-x5	19	traduzir	19:4	1	h2:5e509d871022	a que horas você acorda	ativo
 a019-x6	19	ditado	19:5	1	h2:e023442da22d	lavoro dalle nove alle cinque	ativo
 a019-x7	19	lacuna	19:6	1	h2:b14ff265fefb	sono le dieci meno un ___	ativo
+a020-p1	20	pausa	P:20:0	1	h2:56da917512e9	qual preposição completa vado ___ italia	ativo
+a020-p2	20	pausa	P:20:1	1	h2:1294534c0e7f	em studio l'italiano ___ tre mesi como marcar uma duração que continua no presente	ativo
 a020-x1	20	lacuna	20:0	1	h2:d90c395a36d5	studio italiano ___ due mesi	ativo
 a020-x2	20	escolha	20:1	1	h2:6821ec8d22a9	il treno arriva ___ dieci minuti	ativo
 a020-x3	20	ordem	20:2	1	h2:8c973db6e2c5	il treno arriva tra dieci minuti	ativo
@@ -132,36 +173,56 @@ a020-x4	20	erro	20:3	1	h2:a87597b83cad	questa è la macchina da paolo	ativo
 a020-x5	20	traduzir	20:4	1	h2:6b94267c12be	este presente é para você	ativo
 a020-x6	20	ditado	20:5	1	h2:719a81a53edf	vado a firenze con mia sorella	ativo
 a020-x7	20	lacuna	20:6	1	h2:ebb2a25fd85b	la casa ___ anna è grande	ativo
+a021-p1	21	pausa	P:21:0	1	h2:114d61910284	qual é a grafia de contra dire	ativo
+a021-p2	21	pausa	P:21:1	1	h2:1d362dceb82b	qual palavra é uma exceção à regra do c antes de u seguido de vogal	ativo
+a021-p3	21	pausa	P:21:2	1	h2:119dc4257bbe	o que pode mudar quando duplicamos uma consoante	ativo
 a021-x1	21	lacuna	21:0	1	h2:56d9956fdee4	si paga alla ___	ativo
 a021-x2	21	escolha	21:1	1	h2:4297eba37274	qual palavra quer dizer avô	ativo
 a021-x3	21	ordem	21:2	1	h2:ddf6669506a7	pago alla cassa grazie	ativo
 a021-x4	21	erro	21:3	1	h2:a5a1ccfc1e2e	mio nono ha ottant'anni	ativo
 a021-x5	21	traduzir	21:4	1	h2:1b6ff2791eac	perdi a caneta	ativo
 a021-x6	21	ditado	21:5	1	h2:0535c09843b9	la mamma prepara la pappa	ativo
+a022-p1	22	pausa	P:22:0	1	h2:21143d63bd5c	qual palavra com c antes de i significa céu	ativo
+a022-p2	22	pausa	P:22:1	1	h2:fde978c07cf1	como soa o c inicial de caffè	ativo
 a022-x1	22	lacuna	22:0	1	h2:4bb2db5e9885	vorrei un ___ al limone	ativo
 a022-x2	22	escolha	22:1	1	h2:ee9d12f20b2e	como começa a palavra cena	ativo
 a022-x3	22	ordem	22:2	1	h2:12074a909ec1	la cena è in cucina	ativo
 a022-x4	22	erro	22:3	1	h2:7c0ca0f27970	la sena è pronta	ativo
 a022-x5	22	traduzir	22:4	1	h2:06de182d25b0	o cinema fica perto de casa	ativo
 a022-x6	22	ditado	22:5	1	h2:fe66a019f488	il cinema è vicino a casa	ativo
+a023-p1	23	pausa	P:23:0	1	h2:6f5363950ad6	em scarpe qual som tem sc	ativo
+a023-p2	23	pausa	P:23:1	1	h2:dc49c9f42f2a	que letra mantém o som de k em schiavo	ativo
 a023-x1	23	lacuna	23:0	1	h2:ce86b664e9c7	scusi dov'è l'___	ativo
 a023-x2	23	escolha	23:1	1	h2:2dd34c2315f2	em qual palavra sc soa como x	ativo
 a023-x3	23	ordem	23:2	1	h2:8c9cad821836	la scuola è vicino al mercato	ativo
 a023-x4	23	erro	23:3	1	h2:9c929991242a	la squola è chiusa	ativo
 a023-x5	23	traduzir	23:4	1	h2:a2b90d5b0d18	estou com dor nas costas	ativo
 a023-x6	23	ditado	23:5	1	h2:66945401ef6f	mi fa male la schiena	ativo
+a024-p1	24	pausa	P:24:0	1	h2:114f4b0cdc93	il divano é masculino ou feminino	ativo
+a024-p2	24	pausa	P:24:1	1	h2:3baeec60d61c	olhe a última letra de que gênero é la matita	ativo
+a024-p3	24	pausa	P:24:2	1	h2:4e531c5b855a	pace termina em e de que gênero é la pace	ativo
+a024-p4	24	pausa	P:24:3	1	h2:19a95ec9a6e2	qual nome terminado em o é uma exceção e é feminino	ativo
 a024-x1	24	lacuna	24:0	1	h2:8d00d2a679d5	___ fiore è rosso	ativo
 a024-x2	24	escolha	24:1	1	h2:61b2d4cd6ce6	qual destas palavras é masculina	ativo
 a024-x3	24	ordem	24:2	1	h2:3276c7cce2e6	la stazione è lontana	ativo
 a024-x4	24	erro	24:3	1	h2:390c15e17340	la viaggio è lunga	ativo
 a024-x5	24	traduzir	24:4	1	h2:e5fe81ee8ba9	eu gosto da cor azul	ativo
 a024-x6	24	ditado	24:5	1	h2:1372be2872ba	ho la mano fredda	ativo
+a025-p1	25	pausa	P:25:0	1	h2:1034e5df9acb	qual artigo definido precede zenzero	ativo
+a025-p2	25	pausa	P:25:1	1	h2:2078dcb9fea9	como se escreve um amigo em italiano	ativo
+a025-p3	25	pausa	P:25:2	1	h2:0b8969da1a24	qual forma significa um pouco de açúcar	ativo
+a025-p4	25	pausa	P:25:3	1	h2:36d7438bb933	qual possessivo mantém o artigo antes de madre	ativo
 a025-x1	25	lacuna	25:0	1	h2:a8a23fee0de9	ho comprato ___ mele	ativo
 a025-x2	25	escolha	25:1	1	h2:5d62adaadfc5	ho ___ amici a bologna	ativo
 a025-x3	25	ordem	25:2	1	h2:fd1474fad61b	ho degli amici in italia	ativo
 a025-x4	25	erro	25:3	1	h2:efe5d1f0fbf1	non ho dei soldi	ativo
 a025-x5	25	traduzir	25:4	1	h2:429082c87bd8	você quer um pouco de pão	ativo
 a025-x6	25	ditado	25:5	1	h2:9e1d2e629092	non ho soldi oggi	ativo
+a025-x7	25	traduzir		1	h2:30151cab81a8	o que acontece no masculino singular	ativo
+a026-p1	26	pausa	P:26:0	1	h2:7745e476cc16	i soldi sono nel portafoglio nel portafoglio ___ i soldi	ativo
+a026-p2	26	pausa	P:26:1	1	h2:f02c5a855457	l'orologio è nel cassetto nel cassetto ___ l'orologio	ativo
+a026-p3	26	pausa	P:26:2	1	h2:c5643e39cb1e	claudio è in cucina in cucina ___ claudio	ativo
+a026-p4	26	pausa	P:26:3	1	h2:be1e4d28758d	le sigarette sono nello zaino nello zaino ___ le sigarette	ativo
 a026-x1	26	lacuna	26:0	1	h2:49a455c029be	in piazza ___ due bar	ativo
 a026-x2	26	escolha	26:1	1	h2:8408816a4e38	nel frigo ___ le uova	ativo
 a026-x3	26	ordem	26:2	1	h2:4b4d8bd10b7d	ci sono due farmacie in piazza	ativo
@@ -169,12 +230,19 @@ a026-x4	26	erro	26:3	1	h2:953a9c6e81eb	ha un ristorante in questa via	ativo
 a026-x5	26	traduzir	26:4	1	h2:640dad77ffcd	não tem leite	ativo
 a026-x6	26	ditado	26:5	1	h2:5f4717d951e9	ci sono molte persone oggi	ativo
 a026-x7	26	lacuna	26:6	1	h2:035b578064e6	scusi ___ un bancomat qui vicino	ativo
+a027-p1	27	pausa	P:27:0	1	h2:10b8b3e7e476	ci è soa artificial qual é a forma natural	ativo
+a027-p2	27	pausa	P:27:1	1	h2:9c21c7c61163	para transformar c'è un gatto em pergunta o que muda	ativo
+a027-p3	27	pausa	P:27:2	1	h2:528856fe739c	milão não fica no litoral complete ___ il mare a milano	ativo
 a027-x1	27	lacuna	27:0	1	h2:005e59d30f6c	pronto ___ giulia	ativo
 a027-x2	27	escolha	27:1	1	h2:8d555d26ebd9	cosa c'è per cena quer dizer	ativo
 a027-x3	27	ordem	27:2	1	h2:3a2ddac9af76	pronto c'è marta	ativo
 a027-x4	27	erro	27:3	1	h2:dd9e151cd672	oggi è sole	ativo
 a027-x5	27	traduzir	27:4	1	h2:20f4a22458de	o marco não está	ativo
 a027-x6	27	ditado	27:5	1	h2:74aece3ec81e	che c'è sei triste	ativo
+a028-p1	28	pausa	P:28:0	1	h2:5cd017c17691	qual verbo se usa para dizer a idade	ativo
+a028-p2	28	pausa	P:28:1	1	h2:51e066465241	como se diz estou com sede	ativo
+a028-p3	28	pausa	P:28:2	1	h2:21e1b8a19e5d	qual forma completa mario ___ partito poco fa	ativo
+a028-p4	28	pausa	P:28:3	1	h2:61c89e4e0f66	como completar ieri ___ corso tutto il giorno	ativo
 a028-x1	28	lacuna	28:0	1	h2:94cc0d8896cd	ho ___ di dormire	ativo
 a028-x2	28	escolha	28:1	1	h2:041ad72ebcb9	tu ___ ragione	ativo
 a028-x3	28	ordem	28:2	1	h2:3f196f7bb6d6	ho bisogno di un caffè	ativo
@@ -182,12 +250,18 @@ a028-x4	28	erro	28:3	1	h2:14d13a6e47ad	sono d'accordo con te sei ragione	ativo
 a028-x5	28	traduzir	28:4	1	h2:62a3265e2f5c	estou atrasado	ativo
 a028-x6	28	ditado	28:5	1	h2:ae241b0e1e68	ho mal di testa	ativo
 a028-x7	28	lacuna	28:6	1	h2:dfe1de230e83	oggi non ___ voglia di cucinare	ativo
+a028-x8	28	traduzir		1	h2:8a35bff10fa2	hoje vou à praia	ativo
+a029-p1	29	pausa	P:29:0	1	h2:5708e42f9b6f	onde fica o banheiro no exemplo	ativo
+a029-p2	29	pausa	P:29:1	1	h2:2db68b50554e	com que frequência graziana envia materiais	ativo
 a029-x1	29	lacuna	29:0	1	h2:523ef0a618ce	il film ___ per cominciare	ativo
 a029-x2	29	escolha	29:1	1	h2:db6dac134125	sto per uscire quer dizer	ativo
 a029-x3	29	ordem	29:2	1	h2:11129607e7d3	stai attento alla borsa	ativo
 a029-x4	29	erro	29:3	1	h2:2edae9e200f7	siamo per partire	ativo
 a029-x5	29	traduzir	29:4	1	h2:be3aa56ddbf9	o trem está quase saindo	ativo
 a029-x6	29	ditado	29:5	1	h2:a65c4b0dd30b	la riunione è alle tre	ativo
+a029-x7	29	traduzir		1	h2:5a03d1d7ba6a	o banheiro fica no fim do corredor	ativo
+a030-p1	30	pausa	P:30:0	1	h2:32649356ae93	a qual conjugação pertence guardare	ativo
+a030-p2	30	pausa	P:30:1	1	h2:0196b6a476af	qual forma combina com noi	ativo
 a030-x1	30	lacuna	30:0	1	h2:2a55f34a7b81	loro ___ il giornale	ativo
 a030-x2	30	escolha	30:1	1	h2:02a8ea1b8e93	lucia ___ in piazza	ativo
 a030-x3	30	ordem	30:2	1	h2:f9fed7b4d055	tu conosci questo quartiere	ativo
@@ -195,12 +269,20 @@ a030-x4	30	erro	30:3	1	h2:c311573d6403	marco e lucia parlono troppo	ativo
 a030-x5	30	traduzir	30:4	1	h2:02fc63e6830e	você conhece este bairro	ativo
 a030-x6	30	ditado	30:5	1	h2:b782cba424a6	vendete anche il pane	ativo
 a030-x7	30	lacuna	30:6	1	h2:c26e70e0d6ee	tu ___ italiano da molto	ativo
+a031-p1	31	pausa	P:31:0	1	h2:1a6f811c7f51	como termina voi dorm	ativo
+a031-p2	31	pausa	P:31:1	1	h2:171363f68cb2	qual é a forma de finire para io	ativo
 a031-x1	31	lacuna	31:0	1	h2:fbce7ce61750	io ___ il tè al caffè	ativo
 a031-x2	31	escolha	31:1	1	h2:08e2bf7f2711	noi ___ alle sei	ativo
 a031-x3	31	ordem	31:2	1	h2:93986e5fecf4	preferisco il pane integrale	ativo
 a031-x4	31	erro	31:3	1	h2:362fab5d3830	il bar apra alle otto	ativo
 a031-x5	31	traduzir	31:4	1	h2:ebb3d25e861b	a que horas você termina	ativo
 a031-x6	31	ditado	31:5	1	h2:cbb9c779573f	noi puliamo la casa il sabato	ativo
+a032-p1	32	pausa	P:32:0	1	h2:067f015587b4	na frase la pizza piace a me qual é a função de la pizza	removida
+a032-p2	32	pausa	P:32:1	1	h2:ceb78bb37e1e	quando quem gosta tem um nome próprio como sofia qual preposição vai antes do nome	ativo
+a032-p3	32	pausa	P:32:2	1	h2:ae49b20a642e	é verdade que o verbo piacere só existe nas formas piace e piacciono	removida
+a032-p4	32	pausa	P:32:3	1	h2:e2c98b96ed67	no passato prossimo qual verbo auxiliar piacere usa sempre	ativo
+a032-p5	32	pausa		1	h2:b6bf760a26bd	o verbo piacere pode ser usado sozinho sem indicar a quem algo agrada ex só la pizza piace	ativo
+a032-p6	32	pausa		1	h2:79ffe59abaee	como se diz eu gosto de você você me agrada usando tu como sujeito	ativo
 a032-x1	32	lacuna	32:0	1	h2:54a9c7605b3e	mi ___ gli spaghetti	ativo
 a032-x2	32	escolha	32:1	1	h2:ae9ca18ea350	ela gosta de cinema é	ativo
 a032-x3	32	ordem	32:2	1	h2:4bac9c3f91bd	ti piacciono i film italiani	ativo
@@ -208,12 +290,18 @@ a032-x4	32	erro	32:3	1	h2:8f973254f94c	io piaccio la pizza	ativo
 a032-x5	32	traduzir	32:4	1	h2:b4dd2fde8dc4	você gosta deste bairro	ativo
 a032-x6	32	ditado	32:5	1	h2:55823641a0f4	non ci piace il freddo	ativo
 a032-x7	32	lacuna	32:6	1	h2:be79e5d5db97	a paolo ___ cucinare	ativo
+a033-p1	33	pausa	P:33:0	1	h2:1b82b72e4273	se o sr rossi responde que gosta muito de rock sì ___ piace moltissimo qual pronome ele usa	ativo
+a033-p2	33	pausa	P:33:1	1	h2:e5e2b5759059	para dizer que os gatos não agradam ao daniele i gatti non ___ piacciono qual pronome completa a frase	ativo
+a033-p3	33	pausa	P:33:2	1	h2:deb123272984	para perguntar se benedetta também gosta de cozinhar ma ___ piace anche cucinare qual pronome se usa	ativo
 a033-x1	33	lacuna	33:0	1	h2:dac253a94e4c	anna adora i gatti ___ piacciono molto	ativo
 a033-x2	33	escolha	33:1	1	h2:f4fa763de3fa	vocês gostam desta música é	ativo
 a033-x3	33	ordem	33:2	1	h2:ee77b712176e	a mio fratello piacciono le moto	ativo
 a033-x4	33	erro	33:3	1	h2:1c4881578595	a marco le piace il calcio	ativo
 a033-x5	33	traduzir	33:4	1	h2:dbede2e83bbc	ele gosta de queijo	ativo
 a033-x6	33	ditado	33:5	1	h2:e3d1ecaa8d60	gli piace viaggiare da solo	ativo
+a033-x7	33	traduzir		1	h2:4b5a0d247872	ele gosta de fazer esporte	ativo
+a034-p1	34	pausa	P:34:0	1	h2:eac44b5e7b29	qual sentido de potere aparece primeiro	ativo
+a034-p2	34	pausa	P:34:1	1	h2:260e86cd13c7	por que se diz ci siamo voluti arrendere	ativo
 a034-x1	34	lacuna	34:0	1	h2:d7d3c2c1358e	domani ___ alzarmi presto	ativo
 a034-x2	34	escolha	34:1	1	h2:ddb4f9c97e52	na loja qual é o pedido mais educado	ativo
 a034-x3	34	ordem	34:2	1	h2:997a90f02d2b	oggi devo lavorare fino a tardi	ativo
@@ -221,24 +309,34 @@ a034-x4	34	erro	34:3	1	h2:ee1f3eaf592c	devo di studiare	ativo
 a034-x5	34	traduzir	34:4	2	h2:d27cfb2cc16b	você quer vir com a gente	ativo
 a034-x6	34	ditado	34:5	1	h2:d55eaf56a365	vorrei provare questa giacca	ativo
 a034-x7	34	lacuna	34:6	1	h2:89ac30ab6d21	noi non ___ parcheggiare qui	ativo
+a034-x8	34	traduzir		1	h2:3ebe3d4a46c7	você sabe preparar tiramisù	ativo
+a035-p1	35	pausa	P:35:0	1	h2:ffbdefc91acb	qual verbo significa acordar	ativo
+a035-p2	35	pausa	P:35:1	1	h2:e7b11d11221e	o que significa lavarsi le mani	ativo
 a035-x1	35	lacuna	35:0	1	h2:48a73ee92105	io ___ alzo presto	ativo
 a035-x2	35	escolha	35:1	1	h2:c5e471aaaded	come ___ senti oggi	ativo
 a035-x3	35	ordem	35:2	1	h2:0754864e28d5	marco si fa la doccia la sera	ativo
 a035-x4	35	erro	35:3	1	h2:7aac81d08f89	prendo la doccia e poi vesto	ativo
 a035-x5	35	traduzir	35:4	1	h2:6fa50d3bfac4	a que horas você acorda	ativo
 a035-x6	35	ditado	35:5	1	h2:b74c1c1b9d23	ci divertiamo molto in piazza	ativo
+a036-p1	36	pausa	P:36:0	1	h2:85204595a202	quem recebe a ação quando marco lava a si mesmo	ativo
+a036-p2	36	pausa	P:36:1	1	h2:97c5a9a3c90f	qual particípio descreve um grupo formado só por mulheres que acordaram	ativo
 a036-x1	36	lacuna	36:0	1	h2:62e3cfeb4e17	mi lavo ___ mani	ativo
 a036-x2	36	escolha	36:1	1	h2:b959d394e727	ci vediamo domani quer dizer	ativo
 a036-x3	36	ordem	36:2	1	h2:47dfb6a4ceb1	mi lavo le mani prima di mangiare	ativo
 a036-x4	36	erro	36:3	1	h2:2bc3efbdde7b	mi lavo le mie mani	ativo
 a036-x5	36	traduzir	36:4	1	h2:2a1dc86bb716	a gente se vê amanhã	ativo
 a036-x6	36	ditado	36:5	1	h2:d2016c35503c	stamattina mi sono alzata tardi	ativo
+a036-x7	36	traduzir		1	h2:1e568f5ed27e	marco lava a si mesmo	ativo
+a037-p1	37	pausa	P:37:0	1	h2:df3d7e8d4a39	que objeto ilustra a ideia de refletir	ativo
+a037-p2	37	pausa	P:37:1	1	h2:e7b53523f56f	como se completa voi ___ lavate	ativo
 a037-x1	37	lacuna	37:0	1	h2:cf1ff0e68879	scusi posso seder___	ativo
 a037-x2	37	escolha	37:1	1	h2:43fcdcf05125	qual frase está certa	ativo
 a037-x3	37	ordem	37:2	1	h2:3ee932318943	non mi ricordo il tuo nome	ativo
 a037-x4	37	erro	37:3	1	h2:7e8fc61a691b	non ricordo mi il tuo nome	ativo
 a037-x5	37	traduzir	37:4	1	h2:3ab6285b3744	preciso descansar	ativo
 a037-x6	37	ditado	37:5	1	h2:f94240f495b0	ti devi sbrigare	ativo
+a038-p1	38	pausa	P:38:0	1	h2:588ea4ecd16c	qual expressão indica a minha bolsa	ativo
+a038-p2	38	pausa	P:38:1	1	h2:d3a4dbf9513a	como dizer minha irmã neste exemplo	ativo
 a038-x1	38	lacuna	38:0	1	h2:0ab1648a5296	___ amici arrivano stasera	ativo
 a038-x2	38	escolha	38:1	1	h2:8c03b5190110	qual está certo	ativo
 a038-x3	38	ordem	38:2	1	h2:a6495b80b406	i miei genitori sono in pensione	ativo
@@ -246,12 +344,16 @@ a038-x4	38	erro	38:3	1	h2:a1f1409f4946	la mia madre cucina bene	ativo
 a038-x5	38	traduzir	38:4	1	h2:a1a9cc189ed2	o trabalho dela é interessante	ativo
 a038-x6	38	ditado	38:5	1	h2:134779dbf511	anna ama il suo lavoro	ativo
 a038-x7	38	lacuna	38:6	1	h2:b5ce6d229455	___ sorelle studiano a roma	ativo
+a039-p1	39	pausa	P:39:0	1	h2:aa4eb17b1038	como se diz meu primo	ativo
+a039-p2	39	pausa	P:39:1	1	h2:8067ed61f143	para dizer nossa em casa ___ qual forma concorda com casa	ativo
 a039-x1	39	lacuna	39:0	1	h2:302a1f55a174	___ chi è questo ombrello	ativo
 a039-x2	39	escolha	39:1	1	h2:402ece26d886	a casa deles é	ativo
 a039-x3	39	ordem	39:2	1	h2:3ad063816f7c	la loro casa è in centro	ativo
 a039-x4	39	erro	39:3	1	h2:af94894d7fe6	questa è la macchina loro madre	ativo
 a039-x5	39	traduzir	39:4	1	h2:79b4b8f8c864	de quem é esta bolsa	ativo
 a039-x6	39	ditado	39:5	1	h2:86b42b3ade13	stasera ceniamo a casa mia	ativo
+a040-p1	40	pausa	P:40:0	1	h2:2c150e5d85f4	qual preposição completa sono ___ bari	ativo
+a040-p2	40	pausa	P:40:1	1	h2:0192891d70ac	qual combinação equivale a di lo	ativo
 a040-x1	40	lacuna	40:0	1	h2:c7886e3c1544	le chiavi sono ___ borsa	ativo
 a040-x2	40	escolha	40:1	1	h2:55adbe147529	vengo ___ ufficio adesso	ativo
 a040-x3	40	ordem	40:2	1	h2:7fd289ac87b4	le chiavi sono nella borsa	ativo
@@ -259,6 +361,8 @@ a040-x4	40	erro	40:3	1	h2:756458c3af3d	vado in la cucina	ativo
 a040-x5	40	traduzir	40:4	1	h2:a5c0530974b1	o gato está em cima da mesa	ativo
 a040-x6	40	ditado	40:5	1	h2:4ac4bcb79b73	il gatto è sul tetto	ativo
 a040-x7	40	lacuna	40:6	1	h2:0a1df410c4a7	il libro è ___ zaino	ativo
+a041-p1	41	pausa	P:41:0	1	h2:98c5dafde8fb	como se diz uma camisa listrada	ativo
+a041-p2	41	pausa	P:41:1	1	h2:e37cef40825a	qual preposição aparece em il più alto ___ i miei amici	ativo
 a041-x1	41	lacuna	41:0	1	h2:5b313af118c1	il bar è accanto ___ banca	ativo
 a041-x2	41	escolha	41:1	1	h2:ce2189c3b63b	abito lontano ___ centro	ativo
 a041-x3	41	ordem	41:2	1	h2:83c83806e295	ti aspetto davanti al cinema	ativo
@@ -266,36 +370,51 @@ a041-x4	41	erro	41:3	1	h2:d4585e2682a2	ti aspetto davanti del bar	ativo
 a041-x5	41	traduzir	41:4	1	h2:b48e156db8af	o cachorro está embaixo da mesa	ativo
 a041-x6	41	ditado	41:5	1	h2:545e87da12f2	abito lontano dal centro	ativo
 a041-x7	41	lacuna	41:6	1	h2:779d4ab98823	lavoro fino ___ sei	ativo
+a041-x8	41	traduzir		1	h2:c2763846d6ed	quem é o dono do telefone	ativo
+a042-p1	42	pausa	P:42:0	1	h2:6e458504b400	em que recipiente é servido o caffè al vetro	ativo
+a042-p2	42	pausa	P:42:1	1	h2:d23909e90258	quando é preciso pagar antes o que se recebe no caixa	ativo
 a042-x1	42	lacuna	42:0	1	h2:f03a0e955732	___ me un caffè macchiato	ativo
 a042-x2	42	escolha	42:1	1	h2:2e9f2a9641e3	o que chega se você pedir só un latte	ativo
 a042-x3	42	ordem	42:2	1	h2:e17399f184d2	per me un cappuccino senza zucchero	ativo
 a042-x4	42	erro	42:3	1	h2:8d477697ec7a	voglio prendere un caffè quanto è costa	ativo
 a042-x5	42	traduzir	42:4	1	h2:c856d82d8e40	eu pago	ativo
 a042-x6	42	ditado	42:5	1	h2:539a25236ed2	facciamo colazione al bar	ativo
+a042-x7	42	traduzir		1	h2:037b83d8e0e4	posso pedir um café por favor	ativo
+a043-p1	43	pausa	P:43:0	1	h2:6f22d824f852	qual palavra torna o pedido cortês	ativo
+a043-p2	43	pausa	P:43:1	1	h2:ff4d69060e37	o que a pessoa pede para beber	ativo
 a043-x1	43	lacuna	43:0	1	h2:3cdf2128c385	altro no ___ così grazie	ativo
 a043-x2	43	escolha	43:1	1	h2:cb604272f2ff	o garçom diz ecco a lei o que ele está fazendo	ativo
 a043-x3	43	ordem	43:2	1	h2:3dffadd716f3	prendo un panino al prosciutto	ativo
 a043-x4	43	erro	43:3	1	h2:cbd6d600d3bd	per io un tè freddo	ativo
 a043-x5	43	traduzir	43:4	1	h2:153337388594	eu queria uma água com gás	ativo
 a043-x6	43	ditado	43:5	1	h2:a8c968738613	basta così grazie	ativo
+a044-p1	44	pausa	P:44:0	1	h2:cb955be53a68	qual expressão é usada para pedir uma informação com cortesia	ativo
+a044-p2	44	pausa	P:44:1	1	h2:5b2e6954d9a2	o que fazer ao ouvir continua dritto	ativo
 a044-x1	44	lacuna	44:0	1	h2:c0e2af206461	giri a ___ al semaforo	ativo
 a044-x2	44	escolha	44:1	1	h2:d3d31064d489	você fala com um desconhecido mais velho como pede atenção	ativo
 a044-x3	44	ordem	44:2	1	h2:3be5b44e6c39	vada sempre dritto fino al semaforo	ativo
 a044-x4	44	erro	44:3	1	h2:a76a23c2b321	scusi dove è la stazione di treno	ativo
 a044-x5	44	traduzir	44:4	1	h2:e462001ae5cc	vá reto e depois vire à direita	ativo
 a044-x6	44	ditado	44:5	1	h2:44f0bbda374c	è in fondo alla via sulla destra	ativo
+a044-x7	44	traduzir		1	h2:e44cd427160d	como faço para chegar à praia daqui	ativo
+a045-p1	45	pausa	P:45:0	1	h2:58787df55a48	qual verbo aparece em scusi sa dov'è il museo	ativo
+a045-p2	45	pausa	P:45:1	1	h2:570379c69298	como chamar a atenção de um desconhecido para perguntar pelo estádio	ativo
 a045-x1	45	lacuna	45:0	1	h2:77e832a6c91b	può ripetere più ___ per favore	ativo
 a045-x2	45	escolha	45:1	1	h2:f41b1098cbc5	subito dopo il ponte quer dizer	ativo
 a045-x3	45	ordem	45:2	1	h2:f872bc49ce3a	il museo è subito dopo il ponte	ativo
 a045-x4	45	erro	45:3	1	h2:bc92e48a7da9	prendi la secondo a destra	ativo
 a045-x5	45	traduzir	45:4	1	h2:c6ce744dd5f4	dá para ir a pé	ativo
 a045-x6	45	ditado	45:5	1	h2:41fbaeecc601	quindi giro a destra giusto	ativo
+a046-p1	46	pausa	P:46:0	1	h2:0bb886c1cede	qual preposição acompanha treno	ativo
+a046-p2	46	pausa	P:46:1	1	h2:60f390496b01	que pergunta pede o nome de alguém	ativo
 a046-x1	46	lacuna	46:0	1	h2:211d3e8c10a6	___ anni hai	ativo
 a046-x2	46	escolha	46:1	1	h2:3e22c7759dd0	como se escreve qual é	ativo
 a046-x3	46	ordem	46:2	1	h2:54b2aa36977d	perché studi l'italiano	ativo
 a046-x4	46	erro	46:3	1	h2:1f9386058b4e	per che non vieni	ativo
 a046-x5	46	traduzir	46:4	1	h2:d13f5f74ff4a	o que você faz	ativo
 a046-x6	46	ditado	46:5	1	h2:90c04613d6ba	qual è il tuo numero di telefono	ativo
+a047-p1	47	pausa	P:47:0	1	h2:65209f4f082a	qual preposição completa torno ___ casa dopo il lavoro	ativo
+a047-p2	47	pausa	P:47:1	1	h2:17b8ceccb0cb	complete preferisco il mare ___ montagna	ativo
 a047-x1	47	lacuna	47:0	1	h2:e7fb4a4d45d8	___ zaini sono pesanti	ativo
 a047-x2	47	escolha	47:1	1	h2:5de27ff88d52	qual é o plural de medico	ativo
 a047-x3	47	ordem	47:2	1	h2:42a8e47d1bb9	mi piacciono i dolci italiani	ativo
@@ -303,12 +422,18 @@ a047-x4	47	erro	47:3	1	h2:0dc77b0fb0c0	mi piace i dolci	ativo
 a047-x5	47	traduzir	47:4	1	h2:8156a9dce763	a gente se vê às oito	ativo
 a047-x6	47	ditado	47:5	1	h2:202f329b0aad	mia nonna ha novant'anni	ativo
 a047-x7	47	lacuna	47:6	1	h2:df1da5d9474c	mia nonna ___ novant'anni	ativo
+a047-x8	47	traduzir		1	h2:ee7919b2b472	volto para casa depois do trabalho	ativo
+a048-p1	48	pausa	P:48:0	1	h2:0af027e6d143	qual preposição vem antes de firenze em vado ___ firenze	ativo
+a048-p2	48	pausa	P:48:1	1	h2:0072cb3001f3	qual verbo indica tocar um instrumento musical	ativo
 a048-x1	48	lacuna	48:0	1	h2:21e2eb92ca16	paolo è ___ marco	ativo
 a048-x2	48	escolha	48:1	1	h2:102f8ce25462	vivo ___ brasile	ativo
 a048-x3	48	ordem	48:2	1	h2:839422eaa829	paolo non è a casa è da marco	ativo
 a048-x4	48	erro	48:3	1	h2:52b760ed4efe	in questa città c'è molti turisti	ativo
 a048-x5	48	traduzir	48:4	1	h2:7c149003036f	eu não falo italiano muito bem	ativo
 a048-x6	48	ditado	48:5	1	h2:4b699f17f173	anna parla con la sua amica	ativo
+a048-x7	48	traduzir		1	h2:0bda08041883	marco toca violão	ativo
+a049-p1	49	pausa	P:49:0	1	h2:195a462cb7d7	qual verbo de movimento é usado para questionar a escolha do auxiliar	ativo
+a049-p2	49	pausa	P:49:1	1	h2:3005153437d3	como dizer que duas mulheres chegaram	ativo
 a049-x1	49	lacuna	49:0	1	h2:d70a33f3b081	laura ___ partita stamattina	ativo
 a049-x2	49	escolha	49:1	1	h2:8088f1b8fbc2	le ragazze sono ___ tardi	ativo
 a049-x3	49	ordem	49:2	1	h2:fe9459cd2326	maria è andata al mercato	ativo
@@ -316,12 +441,16 @@ a049-x4	49	erro	49:3	1	h2:95873e67a6ee	ho andato al cinema	ativo
 a049-x5	49	traduzir	49:4	1	h2:fc7b7f860bc2	ontem comi uma pizza	ativo
 a049-x6	49	ditado	49:5	1	h2:ce5dfb3d377c	il film mi è piaciuto molto	ativo
 a049-x7	49	lacuna	49:6	1	h2:39c423bc3038	noi ___ mangiato una pizza	ativo
+a050-p1	50	pausa	P:50:0	1	h2:8d634b7c1d0b	qual auxiliar a aula associa com frequência aos verbos de movimento	ativo
+a050-p2	50	pausa	P:50:1	1	h2:3e52e521c0dd	qual auxiliar aparece quando o verbo aceita um objeto direto	ativo
 a050-x1	50	lacuna	50:0	1	h2:125cc1895f25	il film ___ finito tardi	ativo
 a050-x2	50	escolha	50:1	1	h2:c0473e7b86e3	___ cambiato lavoro l'anno scorso	ativo
 a050-x3	50	ordem	50:2	1	h2:80bc2b06151b	ho cominciato un corso di italiano	ativo
 a050-x4	50	erro	50:3	1	h2:c048a907972d	la lezione ha cominciato alle otto	ativo
 a050-x5	50	traduzir	50:4	1	h2:8a7888dced0f	terminei o trabalho	ativo
 a050-x6	50	ditado	50:5	1	h2:97e1d65d34ee	sono dovuta tornare a casa	ativo
+a051-p1	51	pausa	P:51:0	1	h2:42cbe5617a1a	qual é o particípio de conoscere	ativo
+a051-p2	51	pausa	P:51:1	1	h2:74d5025b5c07	com qual auxiliar o particípio permanece invariável no exemplo	ativo
 a051-x1	51	lacuna	51:0	1	h2:4b9e5caeda8b	hai ___ il nuovo film	ativo
 a051-x2	51	escolha	51:1	1	h2:3c9f192edec2	qual é o particípio de prendere	ativo
 a051-x3	51	ordem	51:2	1	h2:8b98a275df84	ho scritto una mail lunghissima	ativo
@@ -329,6 +458,8 @@ a051-x4	51	erro	51:3	1	h2:1b27c237814c	ho aprito la finestra	ativo
 a051-x5	51	traduzir	51:4	1	h2:537c8690113b	o que você disse	ativo
 a051-x6	51	ditado	51:5	1	h2:d300a707db99	ho chiesto il conto	ativo
 a051-x7	51	lacuna	51:6	1	h2:c177482e0487	ho ___ un libro in due giorni	ativo
+a052-p1	52	pausa	P:52:0	1	h2:0170c029e776	qual é o particípio de chiedere	ativo
+a052-p2	52	pausa	P:52:1	1	h2:dfbeb26053f4	qual é o particípio de correre	ativo
 a052-x1	52	lacuna	52:0	1	h2:7892d78fa8d0	chi ha ___ la partita	ativo
 a052-x2	52	escolha	52:1	1	h2:d886d7e3a449	qual é o particípio de scegliere	ativo
 a052-x3	52	ordem	52:2	1	h2:e7060dd8b778	abbiamo scelto un tavolo fuori	ativo
@@ -336,6 +467,8 @@ a052-x4	52	erro	52:3	1	h2:534233dc18fd	che cosa ha successo	ativo
 a052-x5	52	traduzir	52:4	1	h2:100f31a7db01	você apagou a luz	ativo
 a052-x6	52	ditado	52:5	1	h2:060683b84a5a	che cosa è successo	ativo
 a052-x7	52	lacuna	52:6	1	h2:14d0c41f487b	siamo ___ a casa tutto il giorno	ativo
+a053-p1	53	pausa	P:53:0	1	h2:c1f55050dc4d	qual forma indica que a pessoa costumava sair à noite	ativo
+a053-p2	53	pausa	P:53:1	1	h2:27ffe72270d0	o que indica ho dormito da mezzanotte alle otto	ativo
 a053-x1	53	lacuna	53:0	1	h2:c8cd41f4404e	da piccola anna ___ molti libri	ativo
 a053-x2	53	escolha	53:1	1	h2:97fd22324cdd	quando ero piccolo mia madre ___ il pane	ativo
 a053-x3	53	ordem	53:2	1	h2:dd8ab0d01adf	mia nonna faceva la pasta ogni domenica	ativo
@@ -343,24 +476,32 @@ a053-x4	53	erro	53:3	1	h2:b7d1c18348df	quando sono stato bambino giocavo fuori	a
 a053-x5	53	traduzir	53:4	1	h2:531fd3e6d23b	fazia frio	ativo
 a053-x6	53	ditado	53:5	1	h2:4712fb1863ee	faceva freddo e pioveva	ativo
 a053-x7	53	lacuna	53:6	1	h2:d09296e9bd3e	noi ___ sempre al mare	ativo
+a054-p1	54	pausa	P:54:0	1	h2:53abdb4a3f9c	qual tempo descreve ações sem começo ou fim claramente delimitados no exemplo	ativo
+a054-p2	54	pausa	P:54:1	1	h2:aa6ba6cd567a	qual tempo descreve a ação breve que interrompe a ação longa	ativo
 a054-x1	54	lacuna	54:0	1	h2:0bd8fb610b70	mentre ___ è arrivato paolo	ativo
 a054-x2	54	escolha	54:1	1	h2:9eef307be7f2	ieri ___ un vecchio amico	ativo
 a054-x3	54	ordem	54:2	1	h2:91023f4e44e0	mentre cenavamo è andata via la luce	ativo
 a054-x4	54	erro	54:3	1	h2:a04905aaf813	vivevo a roma per tre anni	ativo
 a054-x5	54	traduzir	54:4	1	h2:5d36664232ae	eu estava dormindo quando você chegou	ativo
 a054-x6	54	ditado	54:5	1	h2:13c77efda4fe	era tardi e siamo tornati a casa	ativo
+a055-p1	55	pausa	P:55:0	1	h2:72ec228cdad5	quantas vezes a ação ocorreu no exemplo	ativo
+a055-p2	55	pausa	P:55:1	1	h2:c4ea4b8d0f40	que tempo aparece em mentre cenavo	ativo
 a055-x1	55	lacuna	55:0	1	h2:9cb3f7a9ad84	ieri ___ una ragazza simpatica	ativo
 a055-x2	55	escolha	55:1	1	h2:d8c46ef96b7f	fiquei sabendo ontem é	ativo
 a055-x3	55	ordem	55:2	1	h2:c2ca29daa99e	non sapevo la verità	ativo
 a055-x4	55	erro	55:3	1	h2:5280e52e9390	di solito siamo andati al mare ogni estate	ativo
 a055-x5	55	traduzir	55:4	1	h2:d4580607fc91	eu não sabia	ativo
 a055-x6	55	ditado	55:5	1	h2:52eb390b469f	di solito andavamo al mare ad agosto	ativo
+a056-p1	56	pausa	P:56:0	1	h2:93cad48ce7c2	qual imagem representa o imperfetto na comparação	ativo
+a056-p2	56	pausa	P:56:1	1	h2:c4e6ed97202a	em mentre studiavo mi hai telefonato qual é a ação pontual	ativo
 a056-x1	56	lacuna	56:0	1	h2:cd82342cbce9	all'improvviso qualcuno ___ alla porta	ativo
 a056-x2	56	escolha	56:1	1	h2:4419b624adda	qual expressão anuncia um fato que muda a história	ativo
 a056-x3	56	ordem	56:2	1	h2:6653032191b7	all'improvviso qualcuno ha bussato	ativo
 a056-x4	56	erro	56:3	1	h2:99ec030d6569	era tardi e tutti hanno dormito	ativo
 a056-x5	56	traduzir	56:4	1	h2:1c52c7ffb6d5	no fim entendi tudo	ativo
 a056-x6	56	ditado	56:5	1	h2:151fbff17366	alla fine siamo diventati amici	ativo
+a057-p1	57	pausa	P:57:0	1	h2:59b0496ae242	qual tempo é usado para uma ação concluída um número definido de vezes	ativo
+a057-p2	57	pausa	P:57:1	1	h2:1bed14a8546e	qual tempo aparece nas duas ações simultâneas em andamento	ativo
 a057-x1	57	lacuna	57:0	1	h2:76ba307e13db	non ho mangiato perché non ___ fame	ativo
 a057-x2	57	escolha	57:1	1	h2:299c274ad569	che tempo ___ ieri	ativo
 a057-x3	57	ordem	57:2	1	h2:7eae2604a229	mi sono alzata ho fatto colazione e sono uscita	ativo
@@ -368,12 +509,16 @@ a057-x4	57	erro	57:3	1	h2:eb04dc16ab2a	non sono venuto perché sono stato malato
 a057-x5	57	traduzir	57:4	1	h2:ee79674492ed	não saí porque chovia	ativo
 a057-x6	57	ditado	57:5	1	h2:81dd5df38649	aspettavo l'autobus quando ti ho visto	ativo
 a057-x7	57	lacuna	57:6	1	h2:dd4a0e46df72	mi sono alzato e ___ colazione	ativo
+a058-p1	58	pausa	P:58:0	1	h2:3545714812af	que tipo de referência temporal acompanha o imperfeito nos exemplos	ativo
+a058-p2	58	pausa	P:58:1	1	h2:2e9d9cd81881	a que dia se refere sabato scorso	ativo
 a058-x1	58	lacuna	58:0	1	h2:9d54f13c20fe	___ uscendo quando ha telefonato luca	ativo
 a058-x2	58	escolha	58:1	1	h2:1520ce52f11d	mentre lei leggeva lui ___	ativo
 a058-x3	58	ordem	58:2	1	h2:c8539515d396	stavo uscendo quando è arrivata	ativo
 a058-x4	58	erro	58:3	1	h2:7658ec3e97e6	mentre ho mangiato è suonato il telefono	ativo
 a058-x5	58	traduzir	58:4	1	h2:d86423212eb4	eu estava lendo quando você ligou	ativo
 a058-x6	58	ditado	58:5	1	h2:ad49de90b623	mentre camminavo ho perso il telefono	ativo
+a059-p1	59	pausa	P:59:0	1	h2:599eda9ad79c	como se diz que luciano escreverá uma carta	ativo
+a059-p2	59	pausa	P:59:1	1	h2:e283fb3aed23	qual é o futuro de essere com io	ativo
 a059-x1	59	lacuna	59:0	1	h2:ec6f84687895	domani ___ con il medico	ativo
 a059-x2	59	escolha	59:1	1	h2:d511898af60d	deve ser o marco é	ativo
 a059-x3	59	ordem	59:2	1	h2:38a351e8a40b	l'anno prossimo andremo in italia	ativo
@@ -381,24 +526,36 @@ a059-x4	59	erro	59:3	1	h2:0386a38af361	domani parlarò con anna	ativo
 a059-x5	59	traduzir	59:4	1	h2:17089b102160	no ano que vem terei mais tempo	ativo
 a059-x6	59	ditado	59:5	1	h2:3e0617fac40c	un giorno avrò una casa al mare	ativo
 a059-x7	59	lacuna	59:6	1	h2:7c59b5cc75cf	l'anno prossimo noi ___ in italia	ativo
+a059-x8	59	traduzir		1	h2:9ed475f102b7	luciano escreverá uma carta de amor para nicole	ativo
+a060-p1	60	pausa	P:60:0	1	h2:65188491566c	o que acontece com o a de are no futuro regular	ativo
+a060-p2	60	pausa	P:60:1	1	h2:eb9b9a7af0b8	em que consiste a primeira exceção apresentada	ativo
 a060-x1	60	lacuna	60:0	1	h2:73ddc36984aa	quando ___ tempo verrò a trovarti	ativo
 a060-x2	60	escolha	60:1	1	h2:166a8a2df196	domani ___ il conto io	ativo
 a060-x3	60	ordem	60:2	1	h2:db63cd7b93d9	stasera ceno da mia sorella	ativo
 a060-x4	60	erro	60:3	1	h2:bdc5d1ed6981	quando ho avuto tempo ti chiamerò	ativo
 a060-x5	60	traduzir	60:4	1	h2:8baa02cb2e1c	assim que eu chegar ligo para você	ativo
 a060-x6	60	ditado	60:5	1	h2:a0966c41f2f8	ti prometto che non pagherai niente	ativo
+a060-x7	60	traduzir		1	h2:272d4b32d520	o que será de nós	ativo
+a061-p1	61	pausa	P:61:0	1	h2:174b026243bd	qual forma expressa seria perfeito	ativo
+a061-p2	61	pausa	P:61:1	1	h2:29a19a9642a7	qual forma apresenta a roupa escolhida como plano mais certo	ativo
 a061-x1	61	lacuna	61:0	1	h2:e0a626a041af	io ___ in palestra ma sono stanca	ativo
 a061-x2	61	escolha	61:1	1	h2:deddc9fd1b32	nós falaríamos é	ativo
 a061-x3	61	ordem	61:2	1	h2:0595fe9aa75a	parlerei con il dottore ma non c'è	ativo
 a061-x4	61	erro	61:3	1	h2:f402f9ad1557	mi piacerà un caffè adesso	ativo
 a061-x5	61	traduzir	61:4	1	h2:ca7fa8acd1b5	eu iria com você mas tenho que trabalhar	ativo
 a061-x6	61	ditado	61:5	1	h2:3c2bde2d7769	un giorno faremo una maratona	ativo
+a061-x7	61	traduzir		1	h2:b8b5da298295	você precisaria de algo em especial	ativo
+a062-p1	62	pausa	P:62:0	1	h2:867662143366	como se diz nós iríamos	ativo
+a062-p2	62	pausa	P:62:1	1	h2:b2c458a361e7	a que momento se referem os acontecimentos no condicional passado	ativo
 a062-x1	62	lacuna	62:0	1	h2:e29521bfd938	___ dovuto chiamarti prima scusa	ativo
 a062-x2	62	escolha	62:1	1	h2:bbc1a25090c2	você deveria descansar é	ativo
 a062-x3	62	ordem	62:2	1	h2:13b79db2f55a	avrei dormito di più ma avevo un esame	ativo
 a062-x4	62	erro	62:3	1	h2:10a6000d00c8	avrei andato al mare ma pioveva	ativo
 a062-x5	62	traduzir	62:4	1	h2:3c5cebd76f18	você poderia abrir a janela	ativo
 a062-x6	62	ditado	62:5	1	h2:664d4b90a56c	potresti chiudere la porta	ativo
+a062-x7	62	traduzir		1	h2:86214403d81c	eu gostaria muito de visitar nova york	ativo
+a063-p1	63	pausa	P:63:0	1	h2:3f6220f4538f	como dizer eu tomaria com prendere	ativo
+a063-p2	63	pausa	P:63:1	1	h2:1919a447458e	qual forma de essere indica eu seria	ativo
 a063-x1	63	lacuna	63:0	1	h2:a6f96120e2ad	tu cosa ___ al mio posto	ativo
 a063-x2	63	escolha	63:1	1	h2:a15be99ab870	noi ___ un appuntamento per lunedì	ativo
 a063-x3	63	ordem	63:2	1	h2:0153760b9e95	loro verrebbero volentieri	ativo
@@ -406,12 +563,16 @@ a063-x4	63	erro	63:3	1	h2:cdb8fa0329d6	io vorrebbe un'informazione	ativo
 a063-x5	63	traduzir	63:4	1	h2:aef66627e9c7	o que você faria	ativo
 a063-x6	63	ditado	63:5	1	h2:138d18121794	noi preferiremmo il mattino	ativo
 a063-x7	63	lacuna	63:6	1	h2:55a77f15ccc4	loro ___ volentieri	ativo
+a064-p1	64	pausa	P:64:0	1	h2:76478a0c6968	qual tempo acompanha o se na condição antes do condicional	ativo
+a064-p2	64	pausa	P:64:1	1	h2:5b98d750a85b	na correção da frase mi piacerebbe andare al ristorante giapponese o condicional indica o quê	ativo
 a064-x1	64	lacuna	64:0	1	h2:3f43055853ac	scusi ___ aiutarmi	ativo
 a064-x2	64	escolha	64:1	1	h2:b0ec4578c07d	no jornal il cantante sarebbe a roma o que isso significa	ativo
 a064-x3	64	ordem	64:2	1	h2:fa07c9d9d582	mi piacerebbe imparare a nuotare	ativo
 a064-x4	64	erro	64:3	1	h2:c0d9fc04b8fe	mi piacerebbe di imparare a nuotare	ativo
 a064-x5	64	traduzir	64:4	1	h2:f75f0b18f9c0	no seu lugar eu iria ao médico	ativo
 a064-x6	64	ditado	64:5	1	h2:775a7859705b	non saprei cosa dire	ativo
+a065-p1	65	pausa	P:65:0	1	h2:51c4a7152f63	em qual exemplo o pronome se une a ecco	ativo
+a065-p2	65	pausa	P:65:1	1	h2:204b0fb9fd4b	complete giulia ___ dà com os pronomes que significam o dá a mim	ativo
 a065-x1	65	lacuna	65:0	1	h2:58561b39a881	le chiavi ___ ho perse	ativo
 a065-x2	65	escolha	65:1	1	h2:cbfbd41a025a	ascolti la radio sì ___ ascolto	ativo
 a065-x3	65	ordem	65:2	1	h2:83bb9585b69f	telefono a marco e gli chiedo un favore	ativo
@@ -419,6 +580,8 @@ a065-x4	65	erro	65:3	1	h2:9d65645d0829	ho telefonato maria ieri	ativo
 a065-x5	65	traduzir	65:4	2	h2:4b8d5c0ad7b3	eu o vi ontem	ativo
 a065-x6	65	ditado	65:5	1	h2:d04ecc23f484	signora la posso aiutare	ativo
 a065-x7	65	lacuna	65:6	1	h2:4670313fea30	scrivo a giulia e ___ chiedo un consiglio	ativo
+a066-p1	66	pausa	P:66:0	1	h2:1b325db23de5	qual é a função de stefano na frase analisada	ativo
+a066-p2	66	pausa	P:66:1	1	h2:bdbe791a83c3	qual pronome é indicado como alternativa nesse caso	ativo
 a066-x1	66	lacuna	66:0	1	h2:5b4ecb39722e	marco è simpatico ___ conosco da anni	ativo
 a066-x2	66	escolha	66:1	1	h2:9358e5c26483	vedo paolo e ___ dico tutto	ativo
 a066-x3	66	ordem	66:2	1	h2:a39d3a38dea7	gli ho dato il mio numero	ativo
@@ -426,12 +589,16 @@ a066-x4	66	erro	66:3	1	h2:e32039eebb85	lo telefono domani	ativo
 a066-x5	66	traduzir	66:4	1	h2:6cd79f5052ae	eu o ajudo sempre	ativo
 a066-x6	66	ditado	66:5	1	h2:2428df545341	domani gli scrivo una mail	ativo
 a066-x7	66	lacuna	66:6	1	h2:7d0db0485394	è il compleanno di luca ___ regalo un libro	ativo
+a067-p1	67	pausa	P:67:0	1	h2:febbe7b78af9	o que alex deu de presente	ativo
+a067-p2	67	pausa	P:67:1	1	h2:8da70dbac564	qual pronome substitui a cristina	ativo
 a067-x1	67	lacuna	67:0	1	h2:298057095102	mi ___ male i piedi	ativo
 a067-x2	67	escolha	67:1	1	h2:c7ff1ce5f475	sinto a sua falta é	ativo
 a067-x3	67	ordem	67:2	1	h2:fd7041ad2ac8	ti serve una mano	ativo
 a067-x4	67	erro	67:3	1	h2:bb815f3380e4	mi serve due giorni di riposo	ativo
 a067-x5	67	traduzir	67:4	1	h2:2e9a2848919c	estou com saudade do brasil	ativo
 a067-x6	67	ditado	67:5	1	h2:355881c1dc1c	a lei non interessa lo sport	ativo
+a068-p1	68	pausa	P:68:0	1	h2:e52e1ce9c06a	qual pronome indica a ele	ativo
+a068-p2	68	pausa	P:68:1	1	h2:df9f9201f85e	por que a resposta usa comprata	ativo
 a068-x1	68	lacuna	68:0	1	h2:8b46c1bbabcc	cerco gli occhiali e non ___ trovo	ativo
 a068-x2	68	escolha	68:1	1	h2:ca9f6c6f1baa	il professore ___ ascolto sempre	ativo
 a068-x3	68	ordem	68:2	1	h2:c7b11be7e15a	non gli credo più	ativo
@@ -439,6 +606,8 @@ a068-x4	68	erro	68:3	1	h2:581f3c8b16be	le aspetto laura alla fermata	ativo
 a068-x5	68	traduzir	68:4	1	h2:ca65c851909b	preciso dizer a verdade a ela	ativo
 a068-x6	68	ditado	68:5	1	h2:80e946b323b9	devo dirgli la verità	ativo
 a068-x7	68	lacuna	68:6	1	h2:4f89cff8d783	quando marta scrive io ___ rispondo subito	ativo
+a069-p1	69	pausa	P:69:0	1	h2:d757671d6dd7	como convidar alguém a passar na frente de maneira formal	ativo
+a069-p2	69	pausa	P:69:1	1	h2:e906875f1d6d	que bebida é oferecida	ativo
 a069-x1	69	lacuna	69:0	1	h2:8f2fe377fa09	marco non ___ così veloce	ativo
 a069-x2	69	escolha	69:1	1	h2:3b30f6039863	para um amigo ___ questa mela	ativo
 a069-x3	69	ordem	69:2	1	h2:7ee22c683cfd	signora prenda questa medicina	ativo
@@ -446,6 +615,9 @@ a069-x4	69	erro	69:3	1	h2:4bd1d5073615	paolo non mangia troppo	ativo
 a069-x5	69	traduzir	69:4	1	h2:69e9f16ea7f8	senhora sente se	ativo
 a069-x6	69	ditado	69:5	1	h2:45272aa1ce30	senta dov'è lo spogliatoio	ativo
 a069-x7	69	lacuna	69:6	1	h2:f85a6560edac	signore ___ a destra	ativo
+a069-x8	69	traduzir		1	h2:cef5c5ce615d	vamos vestir o avental e cozinhar	ativo
+a070-p1	70	pausa	P:70:0	1	h2:a0c6a550dc06	quais formas coincidem com o presente no exemplo	ativo
+a070-p2	70	pausa	P:70:1	1	h2:a5f20ab1db56	quais formas de fare são aceitas no imperativo com tu	ativo
 a070-x1	70	lacuna	70:0	1	h2:d900276c217f	signora ___ pazienza	ativo
 a070-x2	70	escolha	70:1	1	h2:6e385a587902	o médico diz mi dica ele está falando	ativo
 a070-x3	70	ordem	70:2	1	h2:bc88d1e3c385	prego entri pure	ativo
@@ -453,6 +625,9 @@ a070-x4	70	erro	70:3	1	h2:acfada77a0bb	signore va' dritto e gira a destra	ativo
 a070-x5	70	traduzir	70:4	1	h2:a880a0d004f1	espera um momento	ativo
 a070-x6	70	ditado	70:5	1	h2:803758f26f22	mi dica che cosa sente	ativo
 a070-x7	70	lacuna	70:6	1	h2:32a4621bf384	giulia ___ attenzione	ativo
+a070-x8	70	traduzir		1	h2:86a86c1b81bf	como se dão ordens em italiano	ativo
+a071-p1	71	pausa	P:71:0	1	h2:21b85a8ffa65	qual tempo serve de base ao imperativo indireto	ativo
+a071-p2	71	pausa	P:71:1	1	h2:6d11c448f2da	o que significa bevilo diante de uma xícara de café	ativo
 a071-x1	71	lacuna	71:0	1	h2:c36ef098c742	ragazzi ___ silenzio	ativo
 a071-x2	71	escolha	71:1	1	h2:88ad4bbc50c0	na porta está escrito tirare o que você faz	ativo
 a071-x3	71	ordem	71:2	1	h2:5e59d396a62b	finisci la terapia e riposa	ativo
@@ -460,6 +635,8 @@ a071-x4	71	erro	71:3	1	h2:df4027d519e0	dottore senti ho una domanda	ativo
 a071-x5	71	traduzir	71:4	1	h2:d0613b1cb2f4	vamos fazer uma pausa	ativo
 a071-x6	71	ditado	71:5	1	h2:1fa3b7571aeb	sulla porta c'è scritto tirare	ativo
 a071-x7	71	escolha	71:6	1	h2:901b57e34430	não fume para um amigo	ativo
+a072-p1	72	pausa	P:72:0	1	h2:059740fb507a	o que ci substitui em andateci	ativo
+a072-p2	72	pausa	P:72:1	1	h2:0952a04b113f	na negativa quantas posições são possíveis para o pronome no exemplo	ativo
 a072-x1	72	lacuna	72:0	1	h2:17168752c96b	marco ___ l'acqua per favore	ativo
 a072-x2	72	escolha	72:1	1	h2:3b6c879b3daf	ao médico você diz	ativo
 a072-x3	72	ordem	72:2	1	h2:8f8a67dd1e6c	siediti e raccontami tutto	ativo
@@ -467,6 +644,8 @@ a072-x4	72	erro	72:3	1	h2:4eac029b10bd	signora siediti qui	ativo
 a072-x5	72	traduzir	72:4	1	h2:843325c1fc64	me diz tudo	ativo
 a072-x6	72	ditado	72:5	1	h2:b718c9147bc3	non preoccuparti va tutto bene	ativo
 a072-x7	72	lacuna	72:6	1	h2:64b680b601e3	alza___ è tardi	ativo
+a073-p1	73	pausa	P:73:0	1	h2:3aae7c886afc	que palavra marca o comparativo de superioridade	ativo
+a073-p2	73	pausa	P:73:1	1	h2:eafe8ce719b5	como completar guidare è più comodo ___ camminare	ativo
 a073-x1	73	lacuna	73:0	1	h2:898dd7a9b676	marta è più giovane ___ paolo	ativo
 a073-x2	73	escolha	73:1	1	h2:8eed1764bd24	oggi mi sento ___	ativo
 a073-x3	73	ordem	73:2	1	h2:06502bf06e8a	il treno è meno caro dell'aereo	ativo
@@ -474,6 +653,8 @@ a073-x4	73	erro	73:3	1	h2:c9399b927ce4	questo medico è più meglio	ativo
 a073-x5	73	traduzir	73:4	1	h2:143fc3187139	ela é mais alta do que eu	ativo
 a073-x6	73	ditado	73:5	1	h2:535e1670f547	oggi sto meglio di ieri	ativo
 a073-x7	73	lacuna	73:6	1	h2:5b103c26b2b7	mi piace più nuotare ___ correre	ativo
+a074-p1	74	pausa	P:74:0	1	h2:a4c16fe518f7	como dizer que linda é a melhor aluna da turma	ativo
+a074-p2	74	pausa	P:74:1	1	h2:fab97f82ceff	a que equivale simpaticissimo	ativo
 a074-x1	74	lacuna	74:0	1	h2:a3eed2cc5df1	è il ragazzo più simpatico ___ gruppo	ativo
 a074-x2	74	escolha	74:1	1	h2:ac1db75c932e	qual está certo	ativo
 a074-x3	74	ordem	74:2	1	h2:9e07cc586ccf	sono stanchissimo dopo la corsa	ativo
@@ -481,12 +662,16 @@ a074-x4	74	erro	74:3	1	h2:77f06caf7e92	è la città più bella nel mondo	ativo
 a074-x5	74	traduzir	74:4	1	h2:a653d5f0201b	é o melhor restaurante da cidade	ativo
 a074-x6	74	ditado	74:5	1	h2:55c9d0b0ad1b	il mio peggiore difetto è la pigrizia	ativo
 a074-x7	74	lacuna	74:6	1	h2:bf9cc76c6d09	dopo la corsa sono stanch___	ativo
+a075-p1	75	pausa	P:75:0	1	h2:fb4908acbbe9	qual é o advérbio formado a partir de leggero	ativo
+a075-p2	75	pausa	P:75:1	1	h2:f28a818ed066	qual advérbio equivale a all'improvviso	ativo
 a075-x1	75	lacuna	75:0	2	h2:88219cd6828d	parla ___ non ho fretta	ativo
 a075-x2	75	escolha	75:1	1	h2:1d97b0b03f5e	qual é o advérbio de facile	ativo
 a075-x3	75	ordem	75:2	1	h2:14724ee89ce7	vado regolarmente in piscina	ativo
 a075-x4	75	erro	75:3	1	h2:f5f760d9fe15	lui canta molto buono	ativo
 a075-x5	75	traduzir	75:4	1	h2:def7ad9013b1	eu vou sempre à academia	ativo
 a075-x6	75	ditado	75:5	1	h2:1c162ae37389	finalmente è venerdì	ativo
+a076-p1	76	pausa	P:76:0	1	h2:a67578e41279	como dizer que marta estava preparando uma festa ontem	ativo
+a076-p2	76	pausa	P:76:1	1	h2:a1dae2f9b390	que dois verbos a professora exclui da construção progressiva neste trecho	ativo
 a076-x1	76	lacuna	76:0	1	h2:6eb89832a933	aspetta ___ parlando al telefono	ativo
 a076-x2	76	escolha	76:1	1	h2:3301c51b241b	estou viajando amanhã é	ativo
 a076-x3	76	ordem	76:2	1	h2:56c7b6d1ad02	il dottore sta visitando un paziente	ativo
@@ -494,12 +679,16 @@ a076-x4	76	erro	76:3	1	h2:e150b0eda5a6	sono leggendo un libro	ativo
 a076-x5	76	traduzir	76:4	1	h2:6d6b5a5bbf93	estávamos falando de você	ativo
 a076-x6	76	ditado	76:5	1	h2:c63988f392be	sto cercando la mia tessera	ativo
 a076-x7	76	lacuna	76:6	1	h2:bd734c3e5319	che cosa stai ___	ativo
+a077-p1	77	pausa	P:77:0	1	h2:2bcc5e05ca8b	qual idioma a pessoa começará a estudar depois de aprender inglês	ativo
+a077-p2	77	pausa	P:77:1	1	h2:862dd268e530	o que terá acontecido antes de assar a pizza	ativo
 a077-x1	77	lacuna	77:0	1	h2:67147fba2132	quando ___ finito ti chiamerò	ativo
 a077-x2	77	escolha	77:1	1	h2:75e75a411c1a	ele deve ter saído é	ativo
 a077-x3	77	ordem	77:2	1	h2:f42d08848508	appena sarete arrivati chiamateci	ativo
 a077-x4	77	erro	77:3	1	h2:4c3546ead907	appena avrò arrivato ti scriverò	ativo
 a077-x5	77	traduzir	77:4	1	h2:20196f7085a0	quando eu tiver terminado vou descansar	ativo
 a077-x6	77	ditado	77:5	1	h2:bdf1cb7f226d	marco non risponde sarà uscito	ativo
+a078-p1	78	pausa	P:78:0	1	h2:fc8fc4e08810	em quando avrò finito gli esercizi o que vem primeiro	ativo
+a078-p2	78	pausa	P:78:1	1	h2:300263762475	a que momento se refere a hipótese do exemplo	ativo
 a078-x1	78	lacuna	78:0	1	h2:ed8ff59a45a2	___ venerdì avrò finito tutto	ativo
 a078-x2	78	escolha	78:1	1	h2:9e66abee7dca	anna sarà già ___	ativo
 a078-x3	78	ordem	78:2	1	h2:7986ca72f16e	tra un anno avremo imparato l'italiano	ativo
@@ -507,6 +696,8 @@ a078-x4	78	erro	78:3	1	h2:36249f689b32	fino a venerdì avrò finito il libro	ati
 a078-x5	78	traduzir	78:4	1	h2:bc109dfc6119	eles já devem ter chegado	ativo
 a078-x6	78	ditado	78:5	1	h2:605c7b29fbf3	avrà perso il treno come sempre	ativo
 a078-x7	78	lacuna	78:6	1	h2:712a61392b97	non risponde ___ dimenticato il telefono	ativo
+a079-p1	79	pausa	P:79:0	1	h2:1fd6e2ebcd3e	qual expressão indica o que a pessoa já tinha feito antes do jantar	ativo
+a079-p2	79	pausa	P:79:1	1	h2:31037a77f304	como a pessoa diz que já tinha imprimido o documento	ativo
 a079-x1	79	lacuna	79:0	1	h2:7f97897056dd	non ___ mai provato lo yoga prima	ativo
 a079-x2	79	escolha	79:1	1	h2:5d83e2489e23	qual frase mostra o que aconteceu primeiro	ativo
 a079-x3	79	ordem	79:2	1	h2:9f39aa04c5cc	avevo dimenticato la tessera a casa	ativo
@@ -514,18 +705,24 @@ a079-x4	79	erro	79:3	1	h2:8c3759ecfb43	quando sono arrivato anna ha già uscito	
 a079-x5	79	traduzir	79:4	1	h2:96a0e34c85dc	eu já tinha comido	ativo
 a079-x6	79	ditado	79:5	1	h2:55b640f2b014	era stanca perché aveva lavorato tanto	ativo
 a079-x7	79	lacuna	79:6	1	h2:bb7989202062	quando siamo arrivati il treno ___ già partito	ativo
+a080-p1	80	pausa	P:80:0	1	h2:115020a27f88	em que tempo se conjuga avere para formar o trapassato prossimo	ativo
+a080-p2	80	pausa	P:80:1	1	h2:68d65bfec8d1	qual meio de transporte é descrito como mais cômodo e econômico	ativo
 a080-x1	80	lacuna	80:0	1	h2:a8acd26439f5	mi ___ alzata presto ma ho perso l'autobus	ativo
 a080-x2	80	escolha	80:1	1	h2:3a266020d1e4	ha detto che ___ già pagato	ativo
 a080-x3	80	ordem	80:2	1	h2:6ffdc14da438	non ero mai stata in una spa	ativo
 a080-x4	80	erro	80:3	1	h2:aff2ca24e1b5	non avevo mai stato a roma	ativo
 a080-x5	80	traduzir	80:4	1	h2:8b8da12449b3	ela tinha esquecido as chaves	ativo
 a080-x6	80	ditado	80:5	1	h2:06a068cc0b2d	avevamo prenotato ma l'hotel era chiuso	ativo
+a081-p1	81	pausa	P:81:0	1	h2:fad305830bbd	qual ação aconteceu primeiro	ativo
+a081-p2	81	pausa	P:81:1	1	h2:ead645db9573	qual cidade aparece em giulia non è mai stata a	ativo
 a081-x1	81	lacuna	81:0	1	h2:f34e15762457	non ___ ancora letto la mail quando mi hai chiamato	ativo
 a081-x2	81	escolha	81:1	1	h2:9121c06c90fa	depois de comer saí é	ativo
 a081-x3	81	ordem	81:2	1	h2:fca7c0de6dbf	non avevo ancora letto la mail	ativo
 a081-x4	81	erro	81:3	1	h2:661cd986309a	quando il capo ha chiamato io ho già finito	ativo
 a081-x5	81	traduzir	81:4	1	h2:d6d4a12067a3	a reunião já tinha começado	ativo
 a081-x6	81	ditado	81:5	1	h2:7859907c0bcb	il cliente aveva cambiato idea	ativo
+a082-p1	82	pausa	P:82:0	1	h2:1f0de629e9c7	que palavra ne retoma em non ne ho nessuno	ativo
+a082-p2	82	pausa	P:82:1	1	h2:db4abffae631	qual pronome aparece em possiamo contarci	ativo
 a082-x1	82	lacuna	82:0	1	h2:10a19d6b0afd	quanti caffè bevi ___ bevo tre	ativo
 a082-x2	82	escolha	82:1	1	h2:3e0cf9f7aa3f	pensi al progetto sì ___ penso sempre	ativo
 a082-x3	82	ordem	82:2	1	h2:12194517b481	ne parliamo nella riunione	ativo
@@ -533,12 +730,16 @@ a082-x4	82	erro	82:3	1	h2:ea28b9a942b5	quante copie vuoi voglio tre	ativo
 a082-x5	82	traduzir	82:4	1	h2:099005d79d30	não acredito nisso	ativo
 a082-x6	82	ditado	82:5	1	h2:688613025d1c	non ci credo	ativo
 a082-x7	82	lacuna	82:6	1	h2:7c4c591a6552	vieni alla riunione sì ___ vengo	ativo
+a083-p1	83	pausa	P:83:0	1	h2:44b83300745f	na conversa sobre o banco qual expressão ci substitui	ativo
+a083-p2	83	pausa	P:83:1	1	h2:d8b7a9299170	qual forma acompanha i panda no exemplo sobre a china	ativo
 a083-x1	83	lacuna	83:0	1	h2:3db1bb2ff155	bologna è bella ___ vado ogni mese	ativo
 a083-x2	83	escolha	83:1	1	h2:d34ab98e20e9	eu gostaria de voltar lá é	ativo
 a083-x3	83	ordem	83:2	1	h2:c442ccd0977b	ci andiamo in treno	ativo
 a083-x4	83	erro	83:3	1	h2:d8914ff59d7b	sei mai stato a milano sì sono stato due volte	ativo
 a083-x5	83	traduzir	83:4	1	h2:ed4d2acf9b41	vou lá amanhã	ativo
 a083-x6	83	ditado	83:5	1	h2:1013f2eef260	vorrei tornarci presto	ativo
+a084-p1	84	pausa	P:84:0	1	h2:f66d27d5a39f	em da luca qual ideia o professor destaca	ativo
+a084-p2	84	pausa	P:84:1	1	h2:943b41cefd5b	o que substitui o primeiro si para evitar si si diverte	ativo
 a084-x1	84	lacuna	84:0	1	h2:9c4b96f06b16	è difficile non ___ riesco	ativo
 a084-x2	84	escolha	84:1	1	h2:0fb652915559	um colega propõe um almoço e você topa o que diz	ativo
 a084-x3	84	ordem	84:2	1	h2:a65c4cfb86d8	non ci riesco da sola	ativo
@@ -546,6 +747,8 @@ a084-x4	84	erro	84:3	1	h2:4f52b4c2691f	tengo molto a questo progetto conto su	at
 a084-x5	84	traduzir	84:4	1	h2:a609af6389a2	não consigo	ativo
 a084-x6	84	ditado	84:5	1	h2:a3ba36b1d402	questo non c'entra niente	ativo
 a084-x7	84	escolha	84:6	1	h2:9d3a55ca6bb5	senza occhiali non ci vedo quer dizer	ativo
+a085-p1	85	pausa	P:85:0	1	h2:b54569ba0d63	qual é a resposta curta para dizer que temos três filhos	ativo
+a085-p2	85	pausa	P:85:1	1	h2:e96957100d71	como fica o particípio quando ne retoma birre nesta resposta	ativo
 a085-x1	85	lacuna	85:0	1	h2:13134bc8a0a0	hai dei fogli sì ___ ho molti	ativo
 a085-x2	85	escolha	85:1	1	h2:1628d635020e	i biscotti ___ ho mangiati tutti	ativo
 a085-x3	85	ordem	85:2	1	h2:987625c92228	hai una sigaretta no non ne ho	ativo
@@ -553,12 +756,16 @@ a085-x4	85	erro	85:3	1	h2:4d5eaa0737b0	quanti figli hai ho due	ativo
 a085-x5	85	traduzir	85:4	1	h2:03713889a2f0	não tenho nenhum	ativo
 a085-x6	85	ditado	85:5	1	h2:7f5e668e16bd	i biscotti li ho mangiati tutti	ativo
 a085-x7	85	lacuna	85:6	1	h2:ab8cba66126b	ho comprato delle mele ___ ho mangiate due	ativo
+a086-p1	86	pausa	P:86:0	1	h2:a54b98303481	qual quantidade indica ne ho mangiata metà	ativo
+a086-p2	86	pausa	P:86:1	1	h2:828d9f2a837e	em tu ne hai voglia o que ne substitui	ativo
 a086-x1	86	lacuna	86:0	1	h2:6946d64d2f45	che ___ dici di andare a pranzo	ativo
 a086-x2	86	escolha	86:1	1	h2:85403620335c	não aguento mais é	ativo
 a086-x3	86	ordem	86:2	1	h2:064395fd2e0b	ne ho davvero bisogno	ativo
 a086-x4	86	erro	86:3	1	h2:1fd3eb2a639d	il computer ci ho bisogno	ativo
 a086-x5	86	traduzir	86:4	1	h2:bc8097514874	o que você acha	ativo
 a086-x6	86	ditado	86:5	1	h2:7fb7e9fd9e4f	ne parlano tutti in ufficio	ativo
+a087-p1	87	pausa	P:87:0	1	h2:14768119095f	quantos itens foram lidos em ne ho letti	ativo
+a087-p2	87	pausa	P:87:1	1	h2:b55c9ab6a952	qual doce desperta a vontade da professora	ativo
 a087-x1	87	lacuna	87:0	1	h2:558a33f1520c	quante stampanti ci sono ___ ne sono due	ativo
 a087-x2	87	escolha	87:1	1	h2:dd367f14e635	não tem mais leite é	ativo
 a087-x3	87	ordem	87:2	1	h2:59f59aea790e	c'è ancora latte no non ce n'è più	ativo
@@ -566,6 +773,8 @@ a087-x4	87	erro	87:3	1	h2:ab5f08c38432	ci ne sono tre	ativo
 a087-x5	87	traduzir	87:4	1	h2:75d0ec29c4aa	quantas você quer	ativo
 a087-x6	87	ditado	87:5	1	h2:9d2208a44af2	ne basta una grazie	ativo
 a087-x7	87	lacuna	87:6	1	h2:db5ba936bb87	quanto prosciutto ne vorrei due ___	ativo
+a088-p1	88	pausa	P:88:0	1	h2:9ab88c88a1b9	em ci vedi qual a função de ci	ativo
+a088-p2	88	pausa	P:88:1	1	h2:138e99f1ee1c	o que significa cosa ne dici	ativo
 a088-x1	88	lacuna	88:0	1	h2:1706980b2c5a	il contratto me ___ occupo io	ativo
 a088-x2	88	escolha	88:1	1	h2:631eba1892d6	è tardi ___ vado	ativo
 a088-x3	88	ordem	88:2	1	h2:f7e73d3b7ed5	al freddo mi ci abituo piano piano	ativo
@@ -573,6 +782,8 @@ a088-x4	88	erro	88:3	1	h2:157b60d4a2f9	al nuovo orario non me ne abituo	ativo
 a088-x5	88	traduzir	88:4	1	h2:ee5c89b4dfda	eu cuido disso	ativo
 a088-x6	88	ditado	88:5	1	h2:18132131cea7	ci ho pensato tutta la notte	ativo
 a088-x7	88	lacuna	88:6	1	h2:e3a9d3537313	sei andata dal capo sì ___ sono andata ieri	ativo
+a089-p1	89	pausa	P:89:0	1	h2:f1d3132fe7c5	qual frase coloca os dois pronomes na ordem correta	ativo
+a089-p2	89	pausa	P:89:1	1	h2:11b1eae6be4e	com os três verbos citados há escolha na posição do pronome	ativo
 a089-x1	89	lacuna	89:0	1	h2:1d95ba205edc	la password ___ dico dopo	ativo
 a089-x2	89	escolha	89:1	1	h2:52e950c8578a	você pode me explicar isso é	ativo
 a089-x3	89	ordem	89:2	1	h2:6be67067b7ff	le chiavi gliele porto io	ativo
@@ -580,6 +791,8 @@ a089-x4	89	erro	89:3	1	h2:d367e5f25385	il libro le lo do domani	ativo
 a089-x5	89	traduzir	89:4	1	h2:212b743db3ce	eu já te disse	ativo
 a089-x6	89	ditado	89:5	1	h2:411dfdbf70d0	gliene ho parlato ieri	ativo
 a089-x7	89	lacuna	89:6	1	h2:bb0975093e31	anna vuole il report ___ mando ora	ativo
+a090-p1	90	pausa	P:90:0	1	h2:cde0c13dfd7c	qual combinação aparece com scrivi	ativo
+a090-p2	90	pausa	P:90:1	1	h2:4e837414da0f	qual expressão significa repito a regra para você	ativo
 a090-x1	90	lacuna	90:0	1	h2:437c7145b6af	è un segreto non posso dir___	ativo
 a090-x2	90	escolha	90:1	1	h2:e14d6a90c8c5	para um amigo me dá isso	ativo
 a090-x3	90	ordem	90:2	1	h2:ca917db87674	dimmelo subito per favore	ativo
@@ -587,18 +800,24 @@ a090-x4	90	erro	90:3	1	h2:8343cdc9bbed	dimmi lo adesso	ativo
 a090-x5	90	traduzir	90:4	1	h2:d257708dd112	não me lembro disso	ativo
 a090-x6	90	ditado	90:5	1	h2:0d51d09a6c6c	signora me lo ripeta per favore	ativo
 a090-x7	90	lacuna	90:6	1	h2:4d5e4ad176a1	hai dato i documenti a paolo sì ___ ho dati	ativo
+a091-p1	91	pausa	P:91:0	1	h2:75c5b193676f	a forma le lo diamo subito está correta	ativo
+a091-p2	91	pausa	P:91:1	1	h2:7614a43dedb9	como se forma o imperativo negativo de tu	ativo
 a091-x1	91	lacuna	91:0	1	h2:d15e76e84012	le foto te le ho ___	ativo
 a091-x2	91	escolha	91:1	1	h2:ae019a529c9b	eu disse isso a ela é	ativo
 a091-x3	91	ordem	91:2	1	h2:634efb7ea8ab	il regalo a sara gliel'ho dato ieri	ativo
 a091-x4	91	erro	91:3	1	h2:678a1da65bb3	il capo vuole il file se lo mando subito	ativo
 a091-x5	91	traduzir	91:4	1	h2:5e9ea68a43cf	você me dá isso	ativo
 a091-x6	91	ditado	91:5	1	h2:a01ac13d80b7	me lo dai un passaggio	ativo
+a092-p1	92	pausa	P:92:0	1	h2:55466a8dd75c	como a polícia considera o desaparecimento do professor	ativo
+a092-p2	92	pausa	P:92:1	1	h2:8aaff7ce5b40	em ce ne ha parlato o que ne retoma	ativo
 a092-x1	92	lacuna	92:0	1	h2:f1aa696e2449	chi te l'ha detto ___ l'ha detto anna	ativo
 a092-x2	92	escolha	92:1	1	h2:bdcd99a34ab9	marta riceve un cappello e ___ mette	ativo
 a092-x3	92	ordem	92:2	1	h2:60e90750dea6	marta se lo mette subito	ativo
 a092-x4	92	erro	92:3	1	h2:786f5f731cc7	paolo compra i fiori e gli la dà a marta	ativo
 a092-x5	92	traduzir	92:4	1	h2:6aec0bcdc0b6	quem contou isso a você	ativo
 a092-x6	92	ditado	92:5	1	h2:78e3f4b2d39c	me l'ha detto una collega	ativo
+a093-p1	93	pausa	P:93:0	1	h2:eb4e215b0491	o que il che pode retomar	ativo
+a093-p2	93	pausa	P:93:1	1	h2:96f0a0b57e69	com qual palavra o artigo de la cui moglie concorda	ativo
 a093-x1	93	lacuna	93:0	1	h2:857718adbf8e	è la collega con ___ lavoro	ativo
 a093-x2	93	escolha	93:1	1	h2:8e4e54c26d17	a cidade em que moro é	ativo
 a093-x3	93	ordem	93:2	1	h2:d1e335a9c89d	la persona a cui ho scritto non risponde	ativo
@@ -606,6 +825,8 @@ a093-x4	93	erro	93:3	1	h2:8f9a329c7728	la persona con chi parlo è il capo	ativo
 a093-x5	93	traduzir	93:4	1	h2:d312ebbefe03	é a pessoa de quem falei	ativo
 a093-x6	93	ditado	93:5	1	h2:81c78eef21c7	chi arriva tardi resta fuori	ativo
 a093-x7	93	lacuna	93:6	1	h2:f20536f0ac83	il film ___ ho visto era lungo	ativo
+a094-p1	94	pausa	P:94:0	1	h2:2a1d87b073ed	como completar un'amica ___ telefono spesso	ativo
+a094-p2	94	pausa	P:94:1	1	h2:5838ef5ba655	qual relativo substitui o objeto direto de leggere	ativo
 a094-x1	94	lacuna	94:0	1	h2:d7973277822e	ecco il libro ___ cui ti ho parlato	ativo
 a094-x2	94	escolha	94:1	1	h2:2351a615a844	è una persona ___ mi fido	ativo
 a094-x3	94	ordem	94:2	1	h2:906ccd6eee8d	ricordo il giorno in cui ti ho conosciuto	ativo
@@ -613,6 +834,8 @@ a094-x4	94	erro	94:3	1	h2:82ce5a3d01e8	il giorno che in ho cominciato era luned�
 a094-x5	94	traduzir	94:4	1	h2:086bd83dc6c1	eu não entendo o que ele diz	ativo
 a094-x6	94	ditado	94:5	1	h2:36ad174f0576	è una persona di cui mi fido	ativo
 a094-x7	94	lacuna	94:6	1	h2:8fa02d688c13	non capisco quello ___ dici	ativo
+a095-p1	95	pausa	P:95:0	1	h2:32b3f402d8cb	como uma mulher diz eu teria partido	ativo
+a095-p2	95	pausa	P:95:1	1	h2:12dafa7b6d0a	como completar se tu mi avessi chiamato subito	ativo
 a095-x1	95	lacuna	95:0	1	h2:59a562ffd5e2	ha detto che ___ venuto alle nove	ativo
 a095-x2	95	escolha	95:1	1	h2:9faa3d42487c	ieri anna ha promesso che mi ___	ativo
 a095-x3	95	ordem	95:2	1	h2:89996e17bcf5	avresti potuto avvisarmi	ativo
@@ -620,6 +843,8 @@ a095-x4	95	erro	95:3	1	h2:62ba6040c62d	ha detto che verrebbe alla riunione ma no
 a095-x5	95	traduzir	95:4	1	h2:d1fc90198b2c	eu teria feito a mesma coisa	ativo
 a095-x6	95	ditado	95:5	1	h2:40888a98f78e	non l'avrei mai immaginato	ativo
 a095-x7	95	lacuna	95:6	1	h2:23c315547423	___ potuto avvisarmi	ativo
+a096-p1	96	pausa	P:96:0	1	h2:8fcb5e4e2a9a	que forma verbal acompanha um substantivo plural na construção passiva com si	ativo
+a096-p2	96	pausa	P:96:1	1	h2:ab2e0a1f3bd4	qual terminação é usada em si è diventati no exemplo	ativo
 a096-x1	96	lacuna	96:0	1	h2:19e77554ff3f	in svizzera si ___ quattro lingue	ativo
 a096-x2	96	escolha	96:1	1	h2:a955f3883b26	qui ___ molto bene	ativo
 a096-x3	96	ordem	96:2	1	h2:fd0092a053d5	in aereo non si fuma	ativo
@@ -627,24 +852,32 @@ a096-x4	96	erro	96:3	1	h2:6095a5219427	si vende biglietti qui	ativo
 a096-x5	96	traduzir	96:4	1	h2:3bba38874071	come se bem na itália	ativo
 a096-x6	96	ditado	96:5	1	h2:f08f33eed824	quando si viaggia si impara molto	ativo
 a096-x7	96	lacuna	96:6	1	h2:d71db9cb3fca	come si ___ questa parola in italiano	ativo
+a097-p1	97	pausa	P:97:0	1	h2:427e237de2f3	quando usamos o si impessoal	ativo
+a097-p2	97	pausa	P:97:1	1	h2:cd950121ae67	como completar in questa scuola ___ molto com studiare na forma impessoal	ativo
 a097-x1	97	lacuna	97:0	1	h2:283ceef0ff14	scusi ___ può fumare qui	ativo
 a097-x2	97	escolha	97:1	1	h2:3e113752caf2	quando si è ___ si dorme bene	ativo
 a097-x3	97	ordem	97:2	1	h2:727ec3f45cfd	quando si è stanchi si sbaglia	ativo
 a097-x4	97	erro	97:3	1	h2:1d8653d41672	quando si è giovane si viaggia di più	ativo
 a097-x5	97	traduzir	97:4	1	h2:c855ed8ebd55	não se pode entrar	ativo
 a097-x6	97	ditado	97:5	1	h2:afb68ffed68f	si arriva a roma alle sei	ativo
+a098-p1	98	pausa	P:98:0	1	h2:dadd0c35af6f	como dizer que ontem se conversou	ativo
+a098-p2	98	pausa	P:98:1	1	h2:4213eadf8398	que forma evita repetir si com um verbo reflexivo	ativo
 a098-x1	98	lacuna	98:0	1	h2:0a429938bb16	ieri sera si ___ parlato troppo	ativo
 a098-x2	98	escolha	98:1	1	h2:36627351e968	si è ___ tardi per colpa della nebbia	ativo
 a098-x3	98	ordem	98:2	1	h2:6eb8fc0ab713	si è arrivati in ritardo	ativo
 a098-x4	98	erro	98:3	1	h2:e1f8ded1d284	ieri si ha mangiato bene	ativo
 a098-x5	98	traduzir	98:4	1	h2:6be70afbcf8d	falou se muito da viagem	ativo
 a098-x6	98	ditado	98:5	1	h2:16db25364b5d	si sono viste molte valigie perse	ativo
+a099-p1	99	pausa	P:99:0	1	h2:25d0dd9fc47f	como dizer de forma impessoal que se estuda muito na época das provas	ativo
+a099-p2	99	pausa	P:99:1	1	h2:62f29cce7497	como começa a forma impessoal de mettersi il cappotto	ativo
 a099-x1	99	lacuna	99:0	1	h2:f819377f2743	in vacanza ___ si sveglia tardi	ativo
 a099-x2	99	escolha	99:1	1	h2:f41036a6c0d3	a gente se diverte em geral é	ativo
 a099-x3	99	ordem	99:2	1	h2:54862c420f2e	a tutto ci si abitua	ativo
 a099-x4	99	erro	99:3	1	h2:13b3161a18e1	a roma si si diverte molto	ativo
 a099-x5	99	traduzir	99:4	1	h2:da7feaceedcc	a gente se acostuma a tudo	ativo
 a099-x6	99	ditado	99:5	1	h2:31321d07b37e	alla festa ci si è divertiti	ativo
+a100-p1	100	pausa	P:100:0	1	h2:4876c16255cf	em luca viene da palermo que ideia da expressa	ativo
+a100-p2	100	pausa	P:100:1	1	h2:8dc5dee168b8	qual preposição completa oggi parliamo ___ preposizioni	ativo
 a100-x1	100	lacuna	100:0	1	h2:ec6437a22d03	una tazza ___ caffè bella calda	ativo
 a100-x2	100	escolha	100:1	1	h2:8be7c5287a80	andiamo ___ mare o in montagna	ativo
 a100-x3	100	ordem	100:2	1	h2:4d2f7a534cd7	hai gli occhiali da sole	ativo
@@ -652,6 +885,8 @@ a100-x4	100	erro	100:3	1	h2:3b523b01e757	ho cominciato di studiare	ativo
 a100-x5	100	traduzir	100:4	1	h2:d2ffb1513142	você está com os óculos de sol	ativo
 a100-x6	100	ditado	100:5	1	h2:aae0c9d641c3	cerca di dormire un po'	ativo
 a100-x7	100	lacuna	100:6	1	h2:07182a8ab5e3	ho finito ___ lavorare alle sei	ativo
+a101-p1	101	pausa	P:101:0	1	h2:a057d06a5c5f	qual preposição introduz o destinatário em scrivo a luca	ativo
+a101-p2	101	pausa	P:101:1	1	h2:4a3c83550c38	qual função tem da em un fucile da caccia	ativo
 a101-x1	101	lacuna	101:0	1	h2:35447905e06e	dipende ___ prezzo del volo	ativo
 a101-x2	101	escolha	101:1	1	h2:dd8f29fdb6f6	giochi ___ tennis	ativo
 a101-x3	101	ordem	101:2	1	h2:8437f56cc7f4	mi sono innamorato di una romana	ativo
@@ -659,6 +894,8 @@ a101-x4	101	erro	101:3	1	h2:a4dc0a2dd737	penso in te ogni giorno	ativo
 a101-x5	101	traduzir	101:4	1	h2:1dc283afb463	depende de você	ativo
 a101-x6	101	ditado	101:5	1	h2:7ee1e5998a17	sono felice di vederti	ativo
 a101-x7	101	lacuna	101:6	1	h2:6f763374bb8d	si è innamorata ___ un pilota	ativo
+a102-p1	102	pausa	P:102:0	1	h2:a3e3e29710fc	como dizer que sei nadar	ativo
+a102-p2	102	pausa	P:102:1	1	h2:0c2bce526bfd	como dizer que não conheço esta região	ativo
 a102-x1	102	lacuna	102:0	1	h2:cb9760410262	___ un buon ristorante qui vicino	ativo
 a102-x2	102	escolha	102:1	1	h2:e155e98038c3	non ___ dove sia il gate	ativo
 a102-x3	102	ordem	102:2	1	h2:8cb91dbddbeb	conosco bene palermo	ativo
@@ -666,6 +903,8 @@ a102-x4	102	erro	102:3	1	h2:79176d59cbe2	sai venezia è bellissima	ativo
 a102-x5	102	traduzir	102:4	1	h2:249edfce3a38	eu não sei cozinhar	ativo
 a102-x6	102	ditado	102:5	1	h2:04a8633351f6	dove hai conosciuto tuo marito	ativo
 a102-x7	102	lacuna	102:6	1	h2:e5f5f991e425	mia figlia ___ nuotare	ativo
+a103-p1	103	pausa	P:103:0	1	h2:ddd1881a3f44	qual forma se usa para uma hora	ativo
+a103-p2	103	pausa	P:103:1	1	h2:b256ca78e868	volerci serve apenas para indicar tempo	ativo
 a103-x1	103	lacuna	103:0	1	h2:310848eb7427	in treno ci ___ due ore	ativo
 a103-x2	103	escolha	103:1	1	h2:dc4753c9d57a	per questa torta ___ tre uova	ativo
 a103-x3	103	ordem	103:2	1	h2:96f4d0828383	io ci metto dieci minuti a piedi	ativo
@@ -673,6 +912,8 @@ a103-x4	103	erro	103:3	1	h2:05cf27adccf6	io ci voglio un'ora per vestirmi	ativo
 a103-x5	103	traduzir	103:4	1	h2:c211687c5c86	é preciso ter paciência	ativo
 a103-x6	103	ditado	103:5	1	h2:4e5a575a639c	quanto ci hai messo	ativo
 a103-x7	103	lacuna	103:6	1	h2:8417fbb33a52	io ci ___ mezz'ora per arrivare al lavoro	ativo
+a104-p1	104	pausa	P:104:0	1	h2:64827029f355	o que significa contar algo per filo e per segno	ativo
+a104-p2	104	pausa	P:104:1	1	h2:32c3ebb2b4d9	qual preposição completa devo parlare ___ ragazzi no exemplo	ativo
 a104-x1	104	lacuna	104:0	1	h2:7f8850407de3	il nonno ci ___ sempre storie di guerra	ativo
 a104-x2	104	escolha	104:1	1	h2:afdff8059477	maria ___ tre lingue	ativo
 a104-x3	104	ordem	104:2	1	h2:f6d44c25cd47	di che cosa parlate	ativo
@@ -680,6 +921,8 @@ a104-x4	104	erro	104:3	1	h2:6ac3b71cb6c7	lui mi ha parlato che arriva domani	ati
 a104-x5	104	traduzir	104:4	1	h2:be5963830376	conte me tudo	ativo
 a104-x6	104	ditado	104:5	1	h2:da745b83b940	dico sul serio non scherzo	ativo
 a104-x7	104	lacuna	104:6	1	h2:b72eb2d39c78	il capitano ___ che partiamo tra poco	ativo
+a105-p1	105	pausa	P:105:0	1	h2:944e3f20148e	qual forma completa che io ___ com mangiare no presente do subjuntivo	ativo
+a105-p2	105	pausa	P:105:1	1	h2:c7c0cfe953c3	quais auxiliares serão examinados	ativo
 a105-x1	105	lacuna	105:0	1	h2:f646c83d262d	spero che il volo ___ in orario	ativo
 a105-x2	105	escolha	105:1	1	h2:43823f0d73ee	so che marco ___ a pisa	ativo
 a105-x3	105	ordem	105:2	1	h2:fe41755574c9	spero che tu stia bene	ativo
@@ -687,6 +930,8 @@ a105-x4	105	erro	105:3	1	h2:cc1561c7e1cf	voglio che tu vieni con me	ativo
 a105-x5	105	traduzir	105:4	1	h2:9e9ec17fd7b7	acho que ela está cansada	ativo
 a105-x6	105	ditado	105:5	1	h2:ed56dc2247c1	credo che luca abbia già prenotato	ativo
 a105-x7	105	lacuna	105:6	1	h2:ed9121f495c3	credo che loro ___ ragione	ativo
+a106-p1	106	pausa	P:106:0	1	h2:1b1ac87ad8ca	qual verbo regular ilustra a conjugação	ativo
+a106-p2	106	pausa	P:106:1	1	h2:488db488ab46	como formar o congiuntivo trapassato	ativo
 a106-x1	106	lacuna	106:0	1	h2:b1ee71c4d136	vorrei che tu ___ con me	ativo
 a106-x2	106	escolha	106:1	1	h2:7c7ead29b801	magari ___ vero	ativo
 a106-x3	106	ordem	106:2	1	h2:e7d56086542d	vorrei che tu restassi	ativo
@@ -694,6 +939,8 @@ a106-x4	106	erro	106:3	1	h2:e9f688bcd73d	volevo che tu vieni alla festa	ativo
 a106-x5	106	traduzir	106:4	1	h2:4c86d6d83d3e	eu pensava que você fosse italiano	ativo
 a106-x6	106	ditado	106:5	1	h2:9c3eaee6ddf2	magari avessi più tempo	ativo
 a106-x7	106	lacuna	106:6	1	h2:4eb6c0602885	pensavo che l'aereo ___ già partito	ativo
+a107-p1	107	pausa	P:107:0	1	h2:9c9a577795e1	que forma completa voglio che tu ___ alla festa	ativo
+a107-p2	107	pausa	P:107:1	1	h2:d7d920204e7e	qual é o tempo de andasse no exemplo sobre a festa	ativo
 a107-x1	107	lacuna	107:0	1	h2:511267b1c294	penso che ieri anna ___ stata in ritardo	ativo
 a107-x2	107	escolha	107:1	1	h2:91235f839363	pensavo che lui ___ francese	ativo
 a107-x3	107	ordem	107:2	1	h2:66ea4cf28a59	credo che abbia dormito male	ativo
@@ -701,6 +948,8 @@ a107-x4	107	erro	107:3	1	h2:7d37f173867c	penso che ieri lui parta alle otto	ativ
 a107-x5	107	traduzir	107:4	1	h2:f9d144ff8e3d	acho que ela já partiu	ativo
 a107-x6	107	ditado	107:5	1	h2:732fffde1167	credevo che avesse dormito qui	ativo
 a107-x7	107	lacuna	107:6	1	h2:e486fb702166	pensavo che marco ___ già mangiato	ativo
+a108-p1	108	pausa	P:108:0	1	h2:86db98d02c52	em che io guardi quais pessoas têm a mesma forma de guardare	ativo
+a108-p2	108	pausa	P:108:1	1	h2:52a1e14a9948	qual forma de andare corresponde a che io	ativo
 a108-x1	108	lacuna	108:0	1	h2:f67129dfa521	spero che loro ___ la valigia	ativo
 a108-x2	108	escolha	108:1	1	h2:783905979421	bisogna che io ___ subito	ativo
 a108-x3	108	ordem	108:2	1	h2:a38d538fc131	spero che trovino la valigia	ativo
@@ -708,6 +957,8 @@ a108-x4	108	erro	108:3	1	h2:6cffcb5208e0	non credo che lui sa la risposta	ativo
 a108-x5	108	traduzir	108:4	1	h2:e8ad53490159	é preciso que você faça o check in	ativo
 a108-x6	108	ditado	108:5	1	h2:dbfff5d876af	bisogna che voi finiate il lavoro	ativo
 a108-x7	108	lacuna	108:6	1	h2:5b52fcfa93ef	è meglio che tu ___ la verità	ativo
+a109-p1	109	pausa	P:109:0	1	h2:adf3b78b8425	o que quer dizer costi quel che costi	ativo
+a109-p2	109	pausa	P:109:1	1	h2:41f3e6283dc7	o que significa che vinca il migliore	ativo
 a109-x1	109	lacuna	109:0	1	h2:2da2d4ea9256	può darsi che ___ più tardi	ativo
 a109-x2	109	escolha	109:1	1	h2:e710e16c77e8	secondo me ___ troppo caro	ativo
 a109-x3	109	ordem	109:2	1	h2:abf66d9846f3	spero di arrivare in tempo	ativo
@@ -715,6 +966,8 @@ a109-x4	109	erro	109:3	1	h2:8d78f5c62ae7	spero che io arrivo in tempo	ativo
 a109-x5	109	traduzir	109:4	1	h2:50d7fa138475	pode ser que chova	ativo
 a109-x6	109	ditado	109:5	1	h2:671025228e41	secondo me è una buona idea	ativo
 a109-x7	109	lacuna	109:6	1	h2:893ea5041c4e	spero ___ trovare un taxi	ativo
+a110-p1	110	pausa	P:110:0	1	h2:e9d4b2e58464	com penso no presente qual tempo indica ações simultâneas no exemplo	ativo
+a110-p2	110	pausa	P:110:1	1	h2:7ed904eefdec	se a frase principal começa com pensavo qual tempo indica uma ação ainda anterior	ativo
 a110-x1	110	lacuna	110:0	1	h2:706a69573b40	credevo che il museo ___ aperto	ativo
 a110-x2	110	escolha	110:1	1	h2:8264ee474b80	speravo che tu ___	ativo
 a110-x3	110	ordem	110:2	1	h2:6a02a6f47581	credevo che il treno partisse alle otto	ativo
@@ -722,6 +975,8 @@ a110-x4	110	erro	110:3	1	h2:7c06c08e48d4	credevo che lui sia già arrivato	ativo
 a110-x5	110	traduzir	110:4	1	h2:335fb372cb26	eu esperava que você viesse	ativo
 a110-x6	110	ditado	110:5	1	h2:00672aed44bb	immaginavo che sarebbe finita così	ativo
 a110-x7	110	lacuna	110:6	1	h2:0f692e2f1a14	è strano che ieri non ___ telefonato	ativo
+a111-p1	111	pausa	P:111:0	1	h2:b0802123a04c	qual modo a professora associa a opiniões sentimentos e dúvidas	ativo
+a111-p2	111	pausa	P:111:1	1	h2:8b0771a1bb96	a ação indicada por ieri ocorre quando em relação à principal	ativo
 a111-x1	111	lacuna	111:0	1	h2:d155fe60cf80	sapevo che lui ___ ragione	ativo
 a111-x2	111	escolha	111:1	1	h2:b4968ac84f7c	è vero che lui ___ tre lingue	ativo
 a111-x3	111	ordem	111:2	1	h2:369fc6af5eb8	temo che il microfono non funzioni	ativo
@@ -729,6 +984,8 @@ a111-x4	111	erro	111:3	1	h2:06192fae52d8	so che lui sia un bravo oratore	ativo
 a111-x5	111	traduzir	111:4	1	h2:d93ad000449e	é possível que chova	ativo
 a111-x6	111	ditado	111:5	1	h2:c1f4c4f36106	non dico che sia facile	ativo
 a111-x7	111	lacuna	111:6	1	h2:154f32a878cc	temevo che lui ___ ragione	ativo
+a112-p1	112	pausa	P:112:0	1	h2:813c3441c149	secondo me por si só pede o subjuntivo	ativo
+a112-p2	112	pausa	P:112:1	1	h2:4b9fed792dcb	que tipo de consequência caracteriza a oração concessiva	ativo
 a112-x1	112	lacuna	112:0	1	h2:2ad02b51bd9a	siccome ___ tardi andiamo via	ativo
 a112-x2	112	escolha	112:1	1	h2:364ea954508c	forse ___ meglio aspettare	ativo
 a112-x3	112	ordem	112:2	1	h2:4c8935254da7	mi sembra che sia un po' lunga	ativo
@@ -736,6 +993,8 @@ a112-x4	112	erro	112:3	1	h2:76562ed4caa1	mi sembra che è stanco	ativo
 a112-x5	112	traduzir	112:4	1	h2:af78744e440d	é o filme mais bonito que já vi	ativo
 a112-x6	112	ditado	112:5	1	h2:34f5a9f1b855	è il libro più bello che io abbia letto	ativo
 a112-x7	112	lacuna	112:6	1	h2:522651ebad7e	peccato che il film ___ finito	ativo
+a113-p1	113	pausa	P:113:0	1	h2:f86ffab619a8	o que a pessoa fará se passar na prova	ativo
+a113-p2	113	pausa	P:113:1	1	h2:132be07422b4	como se chama a construção que combina uma hipótese passada com uma consequência presente	ativo
 a113-x1	113	lacuna	113:0	1	h2:f3ddbd5f38e8	se ___ più tempo leggerei di più	ativo
 a113-x2	113	escolha	113:1	1	h2:34c682f7a6e4	se ___ ricco viaggerei sempre	ativo
 a113-x3	113	ordem	113:2	1	h2:53be6d42027e	se avessi tempo resterei fino alla fine	ativo
@@ -743,6 +1002,8 @@ a113-x4	113	erro	113:3	1	h2:8ad688f16d87	se avrei tempo verrei con te	ativo
 a113-x5	113	traduzir	113:4	1	h2:eda40b0c6267	se eu fosse você eu ficaria	ativo
 a113-x6	113	ditado	113:5	1	h2:93be426b3c12	se avessi studiato ora capirei tutto	ativo
 a113-x7	113	lacuna	113:6	1	h2:77771b5e15dc	se avessi saputo ti ___ chiamato	ativo
+a114-p1	114	pausa	P:114:0	1	h2:260066bdf368	se pedirem pizza qual será a escolha	ativo
+a114-p2	114	pausa	P:114:1	1	h2:c6f803b44fdb	por que a pessoa não compraria o carro	ativo
 a114-x1	114	lacuna	114:0	1	h2:df101a547977	se domani c'è il sole ___ al mare	ativo
 a114-x2	114	escolha	114:1	1	h2:f2a0696fba7b	se ___ anna salutala	ativo
 a114-x3	114	ordem	114:2	1	h2:8a82bb3a03a7	se vincessi alla lotteria comprerei una casa	ativo
@@ -750,6 +1011,8 @@ a114-x4	114	erro	114:3	1	h2:ff43229756b8	se posso verrei con te domani ma lavoro
 a114-x5	114	traduzir	114:4	1	h2:873dccbbc248	se chover fico em casa	ativo
 a114-x6	114	ditado	114:5	1	h2:a5e9ac1e69b9	verrei volentieri se potessi	ativo
 a114-x7	114	lacuna	114:6	1	h2:f5bc5af89789	se vincessi alla lotteria ___ una casa	ativo
+a115-p1	115	pausa	P:115:0	1	h2:baf0f5d49f4e	por que essa hipótese passada é irreal	ativo
+a115-p2	115	pausa	P:115:1	1	h2:0368a13186e0	que esporte a pessoa praticaria se fosse mais alta	ativo
 a115-x1	115	lacuna	115:0	1	h2:ae1194611108	se ___ arrivata prima avresti trovato posto	ativo
 a115-x2	115	escolha	115:1	1	h2:c34175cc95ec	se mi ___ ascoltato non sarebbe successo	ativo
 a115-x3	115	ordem	115:2	1	h2:b8ccc3aaf919	se fossi arrivato prima l'avresti vista	ativo
@@ -757,6 +1020,8 @@ a115-x4	115	erro	115:3	1	h2:3cb4313b74e8	se avrei studiato avrei passato l'esame
 a115-x5	115	traduzir	115:4	1	h2:96b616dda216	se não tivesse chovido teríamos saído	ativo
 a115-x6	115	ditado	115:5	1	h2:4a264cd1b15f	se non avesse piovuto saremmo usciti	ativo
 a115-x7	115	lacuna	115:6	1	h2:6ee8ec0646e5	se avessimo giocato meglio ___ vinto	ativo
+a116-p1	116	pausa	P:116:0	1	h2:35df4a04fcdb	qual combinação é apresentada para uma hipótese real	ativo
+a116-p2	116	pausa	P:116:1	1	h2:7505e17c13fe	por que a pessoa não pode preparar o bolo	ativo
 a116-x1	116	lacuna	116:0	1	h2:dda567b6b6a7	se non avessi perso il treno ora ___ con voi	ativo
 a116-x2	116	escolha	116:1	1	h2:8a45b67ed82a	se eu tivesse dinheiro compraria agora	ativo
 a116-x3	116	ordem	116:2	1	h2:4fb125a4eb10	se volessi potresti farcela	ativo
@@ -764,6 +1029,8 @@ a116-x4	116	erro	116:3	1	h2:b5ef5e4a3ebb	se io sarei il direttore cambierei tutt
 a116-x5	116	traduzir	116:4	1	h2:7245b9e65e96	se eu soubesse eu diria a você	ativo
 a116-x6	116	ditado	116:5	1	h2:a1b16479c43c	se non avessi perso il treno ora sarei lì	ativo
 a116-x7	116	lacuna	116:6	1	h2:b2fecc47bd72	se ___ ti accompagno io	ativo
+a117-p1	117	pausa	P:117:0	1	h2:4ade71698903	como se forma a passiva no exemplo	ativo
+a117-p2	117	pausa	P:117:1	1	h2:8fc2826349b0	que função tem si em qui si vende il pane	ativo
 a117-x1	117	lacuna	117:0	1	h2:6545ad1e9eb9	la gioconda è stata ___ da leonardo	ativo
 a117-x2	117	escolha	117:1	1	h2:4be30bd84819	o agente da passiva vem com	ativo
 a117-x3	117	ordem	117:2	1	h2:b638c74103b9	la mostra viene inaugurata domani	ativo
@@ -771,12 +1038,16 @@ a117-x4	117	erro	117:3	1	h2:de738816a336	il libro è stato scritto per umberto e
 a117-x5	117	traduzir	117:4	1	h2:a204236e8228	o bilhete foi comprado ontem	ativo
 a117-x6	117	ditado	117:5	1	h2:916ee53abf7c	il romanzo è stato scritto da una giornalista	ativo
 a117-x7	117	lacuna	117:6	1	h2:93d6cff0799d	questo modulo ___ compilato subito	ativo
+a118-p1	118	pausa	P:118:0	1	h2:5e5ab0e9483e	o que venire destaca na passiva	ativo
+a118-p2	118	pausa	P:118:1	1	h2:768a13c03541	como dizer que o prefeito foi eleito no ano passado	ativo
 a118-x1	118	lacuna	118:0	1	h2:a9745508904b	i vincitori ___ annunciati stasera	ativo
 a118-x2	118	escolha	118:1	1	h2:9278d41460dc	qual frase mostra um estado e não uma ação	ativo
 a118-x3	118	ordem	118:2	1	h2:5ee4743fc8ee	i risultati verranno pubblicati lunedì	ativo
 a118-x4	118	erro	118:3	1	h2:2a3623347ee7	ieri il film è venuto premiato	ativo
 a118-x5	118	traduzir	118:4	1	h2:dbf23d0cfd69	o pão é preparado de noite	ativo
 a118-x6	118	ditado	118:5	1	h2:f2ed80ff2c1d	le mail venivano lette dal segretario	ativo
+a119-p1	119	pausa	P:119:0	1	h2:a3f076d3ef53	em il libro è scritto da fabiano quem recebe a ação	ativo
+a119-p2	119	pausa	P:119:1	1	h2:cf0d6f3c1c4c	com que palavra o particípio de scrivere concorda no exemplo	ativo
 a119-x1	119	lacuna	119:0	1	h2:632eff54b700	ieri è stata ___ una nuova legge	ativo
 a119-x2	119	escolha	119:1	1	h2:f2eb59aa6b99	passe para a passiva il pubblico applaude l'attore	ativo
 a119-x3	119	ordem	119:2	1	h2:ed481fced879	la legge è stata approvata ieri	ativo
@@ -784,6 +1055,8 @@ a119-x4	119	erro	119:3	1	h2:4bc7fa58c079	i quadri sono stato rubati	ativo
 a119-x5	119	traduzir	119:4	1	h2:27c0cac02d6e	a lei foi aprovada ontem	ativo
 a119-x6	119	ditado	119:5	1	h2:449918835e27	i documenti sono andati persi	ativo
 a119-x7	119	lacuna	119:6	1	h2:0a368155839d	i ladri sono ___ arrestati stamattina	ativo
+a120-p1	120	pausa	P:120:0	1	h2:0eefc1ab006a	como vidi aparece no discurso indireto depois de ha detto che	ativo
+a120-p2	120	pausa	P:120:1	1	h2:ec1f58871d56	que estrutura permite relatar o pedido de comprar um sorvete	ativo
 a120-x1	120	lacuna	120:0	1	h2:58ad786ffa40	sono stanco marco ha detto che ___ stanco	ativo
 a120-x2	120	escolha	120:1	1	h2:5d82199bccbc	verrò domani ha detto che ___ il giorno dopo	ativo
 a120-x3	120	ordem	120:2	1	h2:62035b0f1d35	ha detto che era stanco	ativo
@@ -791,6 +1064,8 @@ a120-x4	120	erro	120:3	1	h2:e156b94f473c	mi ha detto che aspetto fuori	ativo
 a120-x5	120	traduzir	120:4	1	h2:a3cb6fc7e767	ela me perguntou se eu falava italiano	ativo
 a120-x6	120	ditado	120:5	1	h2:de03134a6be8	ha detto che sarebbe tornato il giorno dopo	ativo
 a120-x7	120	lacuna	120:6	1	h2:e412b7c642ea	aspettami mi ha detto ___ aspettarlo	ativo
+a121-p1	121	pausa	P:121:0	1	h2:7de10bbfdf71	o que a professora sugere fazer com as frases de exemplo	ativo
+a121-p2	121	pausa	P:121:1	1	h2:29cd3d84f090	ao relatar uma fala passada como se pode substituir domani	ativo
 a121-x1	121	lacuna	121:0	1	h2:87f8fa000e09	vieni mi ha chiesto ___ venivo	ativo
 a121-x2	121	escolha	121:1	1	h2:47ed284bda13	la mia macchina è rotta anna ha detto che la ___ macchina era rotta	ativo
 a121-x3	121	ordem	121:2	1	h2:7ce1c3ff6c47	mi ha chiesto se avevo fame	ativo
@@ -798,6 +1073,8 @@ a121-x4	121	erro	121:3	1	h2:31a3085e8400	ieri ha detto che oggi verrà e invece 
 a121-x5	121	traduzir	121:4	1	h2:e95c9d9c3b19	ele me disse para não esperar	ativo
 a121-x6	121	ditado	121:5	1	h2:bad1398bd519	ci ha detto di non fare rumore	ativo
 a121-x7	121	lacuna	121:6	1	h2:0012f76d5745	non fate rumore ci ha detto di ___ fare rumore	ativo
+a122-p1	122	pausa	P:122:0	1	h2:ba73bef3ffd0	qual verbo acompanha o gerúndio na construção progressiva apresentada	ativo
+a122-p2	122	pausa	P:122:1	1	h2:8e37776bfa5e	qual forma é um gerúndio passado	ativo
 a122-x1	122	lacuna	122:0	1	h2:1fe527f8cbaf	pur ___ poco tempo legge molto	ativo
 a122-x2	122	escolha	122:1	1	h2:377e23a53c40	tendo terminado o trabalho é	ativo
 a122-x3	122	ordem	122:2	1	h2:f9d6ec2b92c6	tornando a casa ho incontrato paolo	ativo
@@ -805,6 +1082,8 @@ a122-x4	122	erro	122:3	1	h2:5e3a2e7aaddd	ho visto marco uscendo dal cinema era l
 a122-x5	122	traduzir	122:4	1	h2:f5b1522795e0	é errando que se aprende	ativo
 a122-x6	122	ditado	122:5	1	h2:e6bc11d56e75	avendo finito il lavoro sono uscito	ativo
 a122-x7	122	lacuna	122:6	1	h2:f2d0b9894325	ho visto anna ___ a casa	ativo
+a123-p1	123	pausa	P:123:0	1	h2:70f5f20d00d8	o que a pessoa não pode negar sobre ela	ativo
+a123-p2	123	pausa	P:123:1	1	h2:18072b0370c0	qual infinitivo substitui che sia no exemplo da cidade	ativo
 a123-x1	123	lacuna	123:0	1	h2:6a429813046e	è uscito ___ dire niente	ativo
 a123-x2	123	escolha	123:1	1	h2:559d19724432	mandei consertar o carro é	ativo
 a123-x3	123	ordem	123:2	1	h2:c5eb16164bc8	prima di parlare conta fino a dieci	ativo
@@ -812,12 +1091,16 @@ a123-x4	123	erro	123:3	1	h2:acfa71d3f3e5	dopo parlare con lui ho capito	ativo
 a123-x5	123	traduzir	123:4	1	h2:ee8ffcfa5399	deixe me falar	ativo
 a123-x6	123	ditado	123:5	1	h2:3f2aa28808d4	è uscito senza salutare	ativo
 a123-x7	123	lacuna	123:6	1	h2:b9bf49a8d0e9	mi ha fatto ___ tanto	ativo
+a124-p1	124	pausa	P:124:0	1	h2:731428605c01	em que o particípio concorda no exemplo apresentado	ativo
+a124-p2	124	pausa	P:124:1	1	h2:e01d6135b009	por que o exemplo usa vista la confusione	ativo
 a124-x1	124	lacuna	124:0	1	h2:335df5f40aa2	___ i compiti i bambini hanno giocato	ativo
 a124-x2	124	escolha	124:1	1	h2:f3d3418191f1	appena arrivata ha telefonato quem chegou	ativo
 a124-x3	124	ordem	124:2	1	h2:6e8dfb1f31f7	appena arrivata ha acceso il computer	ativo
 a124-x4	124	erro	124:3	1	h2:e0f34ea3f0ec	finito la riunione siamo andati a pranzo	ativo
 a124-x5	124	traduzir	124:4	1	h2:1172e0d10073	terminado o filme fomos para casa	ativo
 a124-x6	124	ditado	124:5	1	h2:3b0e50cc3e88	l'insegnante parla agli studenti	ativo
+a125-p1	125	pausa	P:125:0	1	h2:4fa3be241360	que parte de parlare a professora retira no primeiro passo mostrado	ativo
+a125-p2	125	pausa	P:125:1	1	h2:3a40c8f88c0b	que sequência de letras marca a exceção discutida	ativo
 a125-x1	125	lacuna	125:0	1	h2:d2379d348105	dante ___ la divina commedia	ativo
 a125-x2	125	escolha	125:1	1	h2:79d34ca1d9b7	eles foram passato remoto de essere é	ativo
 a125-x3	125	ordem	125:2	1	h2:c036d5d20a27	la strega disse vieni qui	ativo
@@ -825,6 +1108,8 @@ a125-x4	125	erro	125:3	1	h2:a879813399e3	dante nascette a firenze	ativo
 a125-x5	125	traduzir	125:4	1	h2:7c68b1ef3d1c	o rei disse não	ativo
 a125-x6	125	ditado	125:5	1	h2:d02b981f52a3	leonardo visse anche in francia	ativo
 a125-x7	125	lacuna	125:6	1	h2:84d4a72ce198	garibaldi ___ nel 1882	ativo
+a126-p1	126	pausa	P:126:0	1	h2:8d239db3e426	qual é a função de dunque neste trecho	ativo
+a126-p2	126	pausa	P:126:1	1	h2:563979044067	como dizer caso precise de ajuda no exemplo	ativo
 a126-x1	126	lacuna	126:0	1	h2:e4c467fdd6a7	ho perso il treno ___ sono arrivato tardi	ativo
 a126-x2	126	escolha	126:1	1	h2:6a670f7835ae	non mi disturbi ___ mi fa piacere	ativo
 a126-x3	126	ordem	126:2	1	h2:3126b7111d9d	piove quindi restiamo dentro	ativo
@@ -832,6 +1117,8 @@ a126-x4	126	erro	126:3	1	h2:f8c6db9cdac1	io sono alto infatti mio fratello è ba
 a126-x5	126	traduzir	126:4	1	h2:77e89b64fbf7	além disso é muito caro	ativo
 a126-x6	126	ditado	126:5	1	h2:d06a7fe28d74	luca è simpatico sua sorella invece no	ativo
 a126-x7	126	lacuna	126:6	1	h2:acb60fa516b7	è stanco ___ ha lavorato tutta la notte	ativo
+a127-p1	127	pausa	P:127:0	1	h2:c0285d34456a	em ripetilo affinché tutti lo sappiano qual é a finalidade	ativo
+a127-p2	127	pausa	P:127:1	1	h2:9d43f879d65b	que ocasião é mencionada depois de anche se era	ativo
 a127-x1	127	lacuna	127:0	1	h2:2f976050bf17	benché ___ poco tempo legge molto	ativo
 a127-x2	127	escolha	127:1	1	h2:2898ca7816d6	ti presto il libro ___ tu me lo restituisca	ativo
 a127-x3	127	ordem	127:2	1	h2:9f4a937718a3	vengo purché ci sia posto	ativo
@@ -839,12 +1126,16 @@ a127-x4	127	erro	127:3	1	h2:db058b112637	prima che il film comincia spegni il te
 a127-x5	127	traduzir	127:4	1	h2:4e07c2c09a92	embora esteja chovendo saímos	ativo
 a127-x6	127	ditado	127:5	1	h2:69f2b66126b7	usciamo prima che cominci a piovere	ativo
 a127-x7	127	lacuna	127:6	1	h2:851952f589c8	anche se ___ tardi restiamo	ativo
+a128-p1	128	pausa	P:128:0	1	h2:cc1ea47b8dfd	as expressões idiomáticas admitem alguma variação	ativo
+a128-p2	128	pausa	P:128:1	1	h2:5d216cb146ad	o que significa non valere la pena	ativo
 a128-x1	128	lacuna	128:0	1	h2:d3d3952a14f9	non vedo l'___ di partire	ativo
 a128-x2	128	escolha	128:1	1	h2:892960d6593c	alguém diz in bocca al lupo o que você responde	ativo
 a128-x3	128	ordem	128:2	1	h2:32f0e55325c3	non vedo l'ora di andare in vacanza	ativo
 a128-x4	128	erro	128:3	1	h2:8f062a871264	questa macchina costa gli occhi della faccia	ativo
 a128-x5	128	traduzir	128:4	1	h2:21745c644251	é muito fácil é brincadeira de criança	ativo
 a128-x6	128	ditado	128:5	1	h2:560de64a674c	marco mi ha dato buca ieri sera	ativo
+a129-p1	129	pausa	P:129:0	1	h2:38cf886d2ddf	que partícula caracteriza a classe de verbos apresentada agora	ativo
+a129-p2	129	pausa	P:129:1	1	h2:8b416715730a	qual verbo ilustra a classe em sene	ativo
 a129-x1	129	lacuna	129:0	1	h2:c92a7e0fab4e	brava ce l'hai ___	ativo
 a129-x2	129	escolha	129:1	1	h2:d33a2050ded8	marco ce l'ha con te quer dizer	ativo
 a129-x3	129	ordem	129:2	1	h2:2629d4b01cae	me la cavo in italiano	ativo
@@ -852,6 +1143,8 @@ a129-x4	129	erro	129:3	1	h2:917c6e50f172	finalmente ho fatto ho passato l'esame	
 a129-x5	129	traduzir	129:4	1	h2:c0b3c0344a7f	eu consigo	ativo
 a129-x6	129	ditado	129:5	1	h2:c8bbd7545b3d	perché ce l'hai con me	ativo
 a129-x7	129	lacuna	129:6	1	h2:ab287553b6be	parlo poco inglese ma me ___ cavo	ativo
+a130-p1	130	pausa	P:130:0	1	h2:ae93d05010b1	qual sentido pensarci ganha em ci penso io	ativo
+a130-p2	130	pausa	P:130:1	1	h2:3153dc24eff8	qual palavra distingue a forma negativa da afirmativa no trecho	ativo
 a130-x1	130	lacuna	130:0	1	h2:c5c7631d354a	è tardi ce ___ andiamo	ativo
 a130-x2	130	escolha	130:1	1	h2:b71306ca935b	você não vai se arrepender é	ativo
 a130-x3	130	ordem	130:2	1	h2:8dc8eeb3e4fd	non me ne sono accorto	ativo
@@ -859,6 +1152,8 @@ a130-x4	130	erro	130:3	1	h2:582d11267900	lei si ne è andata	ativo
 a130-x5	130	traduzir	130:4	1	h2:9bc720851508	vou embora	ativo
 a130-x6	130	ditado	130:5	1	h2:fe0a44a64db5	mio zio se ne intende di vino	ativo
 a130-x7	130	lacuna	130:6	1	h2:b255f80b26ca	ho sbagliato strada e non me ne sono ___	ativo
+a131-p1	131	pausa	P:131:0	1	h2:b104a7eb75d7	como o adulto do exemplo se dirige a um adolescente	ativo
+a131-p2	131	pausa	P:131:1	1	h2:3ba326de03e6	como algumas pessoas já tratavam o falante aos 21 ou 22 anos	ativo
 a131-x1	131	lacuna	131:0	1	h2:ccab3615415d	buongiorno come si ___	ativo
 a131-x2	131	escolha	131:1	1	h2:a073a05840b2	um senhor no banco pergunta as horas você responde	ativo
 a131-x3	131	ordem	131:2	1	h2:6d959ccc9526	possiamo darci del tu	ativo
@@ -866,6 +1161,8 @@ a131-x4	131	erro	131:3	1	h2:9873457c5125	scusa signore hai un minuto	ativo
 a131-x5	131	traduzir	131:4	1	h2:67917006754c	podemos nos tratar por tu	ativo
 a131-x6	131	ditado	131:5	1	h2:6ec3ba16fc4c	gentile dottoressa le scrivo per un'informazione	ativo
 a131-x7	131	lacuna	131:6	1	h2:1f2ac0966651	signora ___ ringrazio molto	ativo
+a132-p1	132	pausa	P:132:0	1	h2:6b4b1db2d29f	no exemplo em inglês o que significa sensible	ativo
+a132-p2	132	pausa	P:132:1	1	h2:fb8c53b0edac	como é a comida descrita como squisita em italiano	ativo
 a132-x1	132	lacuna	132:0	1	h2:e1cdca841241	stasera ___ con gli amici	ativo
 a132-x2	132	escolha	132:1	1	h2:4c28e0107976	prego pode querer dizer	ativo
 a132-x3	132	ordem	132:2	1	h2:6b69055ea9cc	sali sull'autobus o scendi	ativo
@@ -873,6 +1170,8 @@ a132-x4	132	erro	132:3	1	h2:aa31db3b6e66	ho guardato i soldi in banca	ativo
 a132-x5	132	traduzir	132:4	1	h2:082b763d0409	eu saio às oito	ativo
 a132-x6	132	ditado	132:5	1	h2:2fbd0a149752	questo cuscino è morbido	ativo
 a132-x7	132	lacuna	132:6	1	h2:5823f42d7982	l'acqua è troppo ___ aspetta	ativo
+a133-p1	133	pausa	P:133:0	1	h2:701e38c0933e	como chamar educadamente um garçom desconhecido	ativo
+a133-p2	133	pausa	P:133:1	1	h2:384a0adb09d3	em ci porta il conto o que significa ci	ativo
 a133-x1	133	lacuna	133:0	1	h2:796312a73e96	come ___ prendo gli spaghetti alle vongole	ativo
 a133-x2	133	escolha	133:1	1	h2:3ad8de47ac2e	o que é o contorno	ativo
 a133-x3	133	ordem	133:2	1	h2:8f8e06222795	cosa ci consiglia come primo	ativo
@@ -880,12 +1179,16 @@ a133-x4	133	erro	133:3	1	h2:ede737be23c3	io voglio un tavolo per due per stasera
 a133-x5	133	traduzir	133:4	1	h2:890460781c1c	o que o senhor nos recomenda	ativo
 a133-x6	133	ditado	133:5	1	h2:30c7149ba164	ci porta il conto per favore	ativo
 a133-x7	133	lacuna	133:6	1	h2:b99737711bbb	ci porta il ___ per favore	ativo
+a134-p1	134	pausa	P:134:0	1	h2:b4bd84342653	o que a pessoa pede para não filmar enquanto come	ativo
+a134-p2	134	pausa	P:134:1	1	h2:2b2bafd3cf87	o que se acrescenta ao macchiato freddo	ativo
 a134-x1	134	lacuna	134:0	1	h2:5cd15b75f550	ecco lo ___ due caffè	ativo
 a134-x2	134	escolha	134:1	1	h2:76b894035526	um caffè corretto é um café	ativo
 a134-x3	134	ordem	134:2	1	h2:f5807a84cc68	un caffè ristretto per favore	ativo
 a134-x4	134	erro	134:3	1	h2:56149bd1eb09	mi dai un bicchiere d'acqua signore	ativo
 a134-x5	134	traduzir	134:4	1	h2:ac78a9222430	primeiro se paga e depois se toma o café	ativo
 a134-x6	134	ditado	134:5	1	h2:17245483e3c7	al banco o al tavolo	ativo
+a135-p1	135	pausa	P:135:0	1	h2:e79ebfc81b9d	em qual cidade pretendem começar o projeto	ativo
+a135-p2	135	pausa	P:135:1	1	h2:b6b6334b8bad	o que significa o gesto mostrado no trecho	ativo
 a135-x1	135	lacuna	135:0	1	h2:3fb6833032b7	domani ho un ___ di lavoro	ativo
 a135-x2	135	escolha	135:1	1	h2:cd8d46956d2f	lo stipendio é	ativo
 a135-x3	135	ordem	135:2	1	h2:aee7f0a30f78	lavoro in questo settore da cinque anni	ativo
@@ -893,6 +1196,8 @@ a135-x4	135	erro	135:3	1	h2:b3fbe1f56eaf	lavoro come ingegnere per dieci anni e 
 a135-x5	135	traduzir	135:4	1	h2:6475b93fe085	sei trabalhar em equipe	ativo
 a135-x6	135	ditado	135:5	1	h2:4d2e1fe454f8	quando potrei cominciare	ativo
 a135-x7	135	lacuna	135:6	1	h2:5b9caaf6eb9a	lavoro in questo settore ___ cinque anni	ativo
+a136-p1	136	pausa	P:136:0	1	h2:285e2cfe5dfd	quais dois aspectos da carreira aparecem na resposta	ativo
+a136-p2	136	pausa	P:136:1	1	h2:a83cb57905b4	o que o exemplo associa à motivação pessoal	ativo
 a136-x1	136	lacuna	136:0	1	h2:ba66f62ccf7d	___ cinque anni vorrei guidare un team	ativo
 a136-x2	136	escolha	136:1	1	h2:c9b5a58ff226	perguntam ha domande per noi a melhor resposta é	ativo
 a136-x3	136	ordem	136:2	1	h2:85330c2a4ba4	uno dei miei pregi è la puntualità	ativo
@@ -900,6 +1205,8 @@ a136-x4	136	erro	136:3	1	h2:fd78cf2c2881	mio punto debole è che sono troppo per
 a136-x5	136	traduzir	136:4	1	h2:62d5dbcf7062	quais são os próximos passos	ativo
 a136-x6	136	ditado	136:5	1	h2:8f082f62324a	quali sono i prossimi passi	ativo
 a136-x7	136	lacuna	136:6	1	h2:dd1dd2967dca	mi parli di ___	ativo
+a137-p1	137	pausa	P:137:0	1	h2:c6fd614ed081	que resultado indica colpire nel segno no exemplo do produto	ativo
+a137-p2	137	pausa	P:137:1	1	h2:0ca2a4f9b0aa	o que significa far fronte alle spese	ativo
 a137-x1	137	lacuna	137:0	1	h2:55a2908ff1f0	trova il file in ___	ativo
 a137-x2	137	escolha	137:1	1	h2:01cbab4e63fc	ti giro la mail quer dizer	ativo
 a137-x3	137	ordem	137:2	1	h2:6fd763fe243d	ti giro subito la mail del cliente	ativo
@@ -907,6 +1214,8 @@ a137-x4	137	erro	137:3	1	h2:45efe7388dba	il termine è fino a venerdì dobbiamo 
 a137-x5	137	traduzir	137:4	1	h2:7e9d8e278a84	o prazo é amanhã	ativo
 a137-x6	137	ditado	137:5	1	h2:a777786bb9e7	possiamo spostare la riunione	ativo
 a137-x7	137	lacuna	137:6	1	h2:5d6c7b68986a	facciamo il ___ della situazione	ativo
+a138-p1	138	pausa	P:138:0	1	h2:e11d81dfda73	como dizer bairro tranquilo	ativo
+a138-p2	138	pausa	P:138:1	1	h2:d07786d90136	qual expressão indica o andar térreo	ativo
 a138-x1	138	lacuna	138:0	1	h2:40e89cd018de	l'___ è di settecento euro al mese	ativo
 a138-x2	138	escolha	138:1	1	h2:37a703e94ff9	um apartamento arredato é	ativo
 a138-x3	138	ordem	138:2	1	h2:2c86df9c5a35	l'affitto è di settecento euro al mese	ativo
@@ -914,6 +1223,8 @@ a138-x4	138	erro	138:3	1	h2:3fb58d103fa3	voglio affittare un appartamento per me
 a138-x5	138	traduzir	138:4	1	h2:1b010f4c7805	as despesas estão incluídas	ativo
 a138-x6	138	ditado	138:5	1	h2:60a95f00cace	quando posso vedere l'appartamento	ativo
 a138-x7	138	lacuna	138:6	1	h2:b59c65f567d9	le spese sono ___	ativo
+a139-p1	139	pausa	P:139:0	1	h2:047474c34802	o que o passageiro deve fazer na escala descrita	ativo
+a139-p2	139	pausa	P:139:1	1	h2:61844a469d5b	qual lanche o passageiro escolhe	ativo
 a139-x1	139	lacuna	139:0	1	h2:22df7d0192a7	preferisco il posto vicino al ___	ativo
 a139-x2	139	escolha	139:1	1	h2:7917ee184d4b	ho perso la coincidenza quer dizer	ativo
 a139-x3	139	ordem	139:2	1	h2:8a9f6d56e8bf	il volo per roma è in ritardo di un'ora	ativo
@@ -921,6 +1232,8 @@ a139-x4	139	erro	139:3	1	h2:5b7c291a4feb	mia valigia non ha arrivato	ativo
 a139-x5	139	traduzir	139:4	1	h2:29c503f911ed	onde fica a retirada de bagagem	ativo
 a139-x6	139	ditado	139:5	1	h2:e794618e5c85	la mia valigia non è arrivata	ativo
 a139-x7	139	lacuna	139:6	1	h2:51328f1de516	il volo è in ___ di due ore	ativo
+a140-p1	140	pausa	P:140:0	1	h2:c83096dd41eb	como o atendente descreve os trens de alta velocidade no diálogo	ativo
+a140-p2	140	pausa	P:140:1	1	h2:61a2b1f95424	o que se pergunta com da quale binario parte il treno	ativo
 a140-x1	140	lacuna	140:0	1	h2:38ee92376b64	da che ___ parte il treno per pisa	ativo
 a140-x2	140	escolha	140:1	1	h2:ed6750f38bcb	o painel diz soppresso o trem	ativo
 a140-x3	140	ordem	140:2	1	h2:08c102a81941	da che binario parte il treno	ativo
@@ -928,6 +1241,8 @@ a140-x4	140	erro	140:3	1	h2:9498e0a43553	il treno parte del binario tre	ativo
 a140-x5	140	traduzir	140:4	1	h2:d077eee1bbd8	preciso trocar de trem	ativo
 a140-x6	140	ditado	140:5	1	h2:fd3fce169be0	il prossimo treno è alle dieci e venti	ativo
 a140-x7	140	lacuna	140:6	1	h2:5fb72275b662	vorrei un biglietto di andata e ___	ativo
+a141-p1	141	pausa	P:141:0	1	h2:88053815df6f	quanto custa o iogurte por quilo	ativo
+a141-p2	141	pausa	P:141:1	1	h2:57d8b0cde029	qual é o total da compra	ativo
 a141-x1	141	lacuna	141:0	1	h2:92db7ec6e1ef	mi dà un ___ di formaggio	ativo
 a141-x2	141	escolha	141:1	1	h2:2faa3e99c716	a caixa pergunta ha la tessera ela quer saber se você tem	ativo
 a141-x3	141	ordem	141:2	1	h2:91dbcdb518d2	scusi dove trovo il riso	ativo
@@ -935,6 +1250,8 @@ a141-x4	141	erro	141:3	1	h2:4bcad2e3f07a	vorrei duecento grammi di prosciutto du
 a141-x5	141	traduzir	141:4	1	h2:22e9bd26ca22	onde encontro o arroz	ativo
 a141-x6	141	ditado	141:5	1	h2:9cf7d1f16d07	no grazie ho già il sacchetto	ativo
 a141-x7	141	lacuna	141:6	1	h2:aa21cbb30c92	pago in ___	ativo
+a142-p1	142	pausa	P:142:0	1	h2:ffb7cb21ad2b	que parte do corpo dói quando a pessoa diz la mia caviglia	ativo
+a142-p2	142	pausa	P:142:1	1	h2:6f388ad3069b	o que a atendente menciona ao olhar a pele	ativo
 a142-x1	142	lacuna	142:0	1	h2:8ce092198a80	ho mal ___ gola	ativo
 a142-x2	142	escolha	142:1	1	h2:c56e24a394a3	la ricetta na farmácia é	ativo
 a142-x3	142	ordem	142:2	1	h2:3d2afe0b1468	vorrei qualcosa per la tosse	ativo
@@ -942,6 +1259,8 @@ a142-x4	142	erro	142:3	1	h2:bda0159b1653	ho dolore di testa	ativo
 a142-x5	142	traduzir	142:4	1	h2:c0c4c8c62ae4	estou com febre desde ontem	ativo
 a142-x6	142	ditado	142:5	1	h2:0afe666075d1	serve la ricetta medica	ativo
 a142-x7	142	lacuna	142:6	1	h2:2117736a4270	una compressa dopo i ___	ativo
+a143-p1	143	pausa	P:143:0	1	h2:eb3d991309ae	o que os dois faziam quando se encontravam nessa fase	ativo
+a143-p2	143	pausa	P:143:1	1	h2:cbbc8d756ba3	o que a pessoa diz que desliga para reduzir as distrações	ativo
 a143-x1	143	lacuna	143:0	1	h2:3a421137425d	___ non ne ho idea	ativo
 a143-x2	143	escolha	143:1	1	h2:05a26e705783	você diz grazie e a pessoa responde figurati é	ativo
 a143-x3	143	ordem	143:2	1	h2:bcb98e574663	boh magari andiamo al cinema	ativo
@@ -949,6 +1268,8 @@ a143-x4	143	erro	143:3	1	h2:539e5ec5c5f6	vuoi un milione di euro speriamo	ativo
 a143-x5	143	traduzir	143:4	1	h2:b5ce43276f6d	então o que a gente faz	ativo
 a143-x6	143	ditado	143:5	1	h2:ff188b84acf8	grazie figurati	ativo
 a143-x7	143	lacuna	143:6	1	h2:6a2760b5a087	ti sposi ma ___	ativo
+a144-p1	144	pausa	P:144:0	1	h2:13fa8b5759c6	qual profissão a pessoa exerce no hospital	ativo
+a144-p2	144	pausa	P:144:1	1	h2:6cad4552ad2c	que tipo de leitura a pessoa menciona	ativo
 a144-x1	144	lacuna	144:0	1	h2:16d162ba5240	che lavoro ___	ativo
 a144-x2	144	escolha	144:1	1	h2:4f8f9736616b	qual destas é outra forma de perguntar a profissão	ativo
 a144-x3	144	ordem	144:2	1	h2:68a5442d70ee	faccio l'insegnante da vent'anni	ativo

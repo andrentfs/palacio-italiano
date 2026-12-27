@@ -4,6 +4,7 @@
 # Nada disso vai para o site: são ferramentas só de desenvolvimento (ADR 0001).
 set -euo pipefail
 cd "$(dirname "$0")/.."
+python3 scripts/conferir_gerados.py
 echo "== unitários (node --test)"
 TZ=America/Sao_Paulo node --test tests/unit/*.test.js
 echo "== conteúdo e navegador (pytest + Playwright)"

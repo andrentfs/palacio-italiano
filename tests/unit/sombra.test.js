@@ -36,7 +36,7 @@ test('trechos: todas as aulas têm frases, dentro do vídeo certo, inteiras e na
   }
   const comLegenda = CURSO.filter(a => a.video.lingua === 'it' && legenda(a).length).length;      // sem legenda, valem os exemplos com a voz do navegador
   assert.ok(doVideo >= comLegenda * .8, `só ${doVideo} de ${comLegenda} aulas com a voz do professor`);
-  assert.ok(CURSO.filter(a => a.video.lingua === 'pt').every(a => !S.trechos(a, DITADOS[a.id], legenda(a))[0].vid), 'aula em português não oferece a voz do professor');
+  assert.ok(CURSO.filter(a => a.video.lingua === 'pt' && !a.video.bilingue).every(a => !S.trechos(a, DITADOS[a.id], legenda(a))[0].vid), 'aula exclusivamente em português não oferece a voz do professor');
 });
 test('trechos: legenda cortada no meio, música e resto de frase ficam de fora', () => {
   const a = { video: { id: 'v' }, exemplos: ['Sono qui.'], regra: [] };
@@ -65,4 +65,33 @@ test('registro: conta por dia e por aula, guarda o melhor resultado e passa na v
 test('sequência: 5 frases ditas valem o dia; 4, não', () => {
   const st = { sombra: { v: 1, dias: { '2026-12-05': 4, '2026-12-06': 5 }, aulas: {} } };
   assert.deepStrictEqual([...H.dias(st)], ['2026-12-06']);
+});
+
+test('aula bilíngue permite repetir só os exemplos em italiano', () => {
+  const a = CURSO.find(a => a.id === 27);
+  const ts = S.trechos(a, DITADOS[a.id], legenda(a));
+  assert.ok(ts.some(t => t.vid && t.en === "Non c'è un gatto."));
+  assert.ok(ts.every(t => /c'è/i.test(t.en)), ts.map(t => t.en).join(' | '));
+});
+
+test('trechos: aula pt bilíngue usa só o italiano e não toca a fala em português', () => {
+  const a = { id: 900, video: { id: 'x', lingua: 'pt', bilingue: true }, regra: [], exemplos: [] };
+  const ls = [
+    [0, 1, 4, 'Lavoro in una banca grande.', 'Trabalho num banco grande.', [1, 4], 'it'],
+    [5, 5, 8, 'Parliamo del lavoro oggi.', 'Falamos do trabalho hoje.', [5, 8], 'pt'],
+    [9, 9, 12, 'Mia sorella lavora in banca.', 'Minha irmã trabalha no banco.', [9, 12], 'it'],
+  ];
+  const ts = S.trechos(a, [], ls);
+  assert.ok(ts.length >= 1 && ts.every(t => t.vid === 'x'), JSON.stringify(ts));
+  assert.ok(ts.every(t => !/Parliamo/.test(t.en)), ts.map(t => t.en).join(' | '));
+});
+
+test('aula 2 usa a despedida em italiano sem incluir as explicações em português', () => {
+  const aula = CURSO.find(a => a.video.id === 'hM7rVHJvnhI');
+  const ts = S.trechos(aula, DITADOS[aula.id], legenda(aula));
+  assert.ok(ts.some(t => t.vid === aula.video.id && t.en.includes('Alla prossima!')));
+  for (const t of ts) {
+    const falas = legenda(aula).filter(l => l[1] < t.fim && l[2] > t.ini);
+    assert.ok(falas.length && falas.every(l => l[6] === 'it'));
+  }
 });

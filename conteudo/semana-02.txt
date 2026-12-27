@@ -13,6 +13,9 @@ M: Qual palavra quer dizer «avô»? {nonno*/nono/nonò} | Nonno tem o N longo. 
 E: Mio nono ha ottant'anni. => Mio nonno ha ottant'anni. / Mio nonno ha ottanta anni. | Avô é nonno, com N duplo. | O meu avô tem oitenta anos.
 T: Perdi a caneta. => Ho perso la penna. / Io ho perso la penna. | Penna (caneta) com N duplo; pena é dó.
 F: Escreva quatro pares de palavras que só mudam na consoante dupla e uma frase com cada palavra.
+Q: ~1:30.6 > 1:40.8 | Qual é a grafia de “contra” + “dire”? {contradire/contraddire*/controddire} | A consoante inicial de “dire” se duplica após “contra”.
+Q: ~4:19.1 > 4:32.1 | Qual palavra é uma exceção à regra do C antes de U seguido de vogal? {cuore/taccuino*/scuola} | Em “taccuino” escrevemos dois Cs antes de “ui”.
+Q: ~6:08.0 > 6:26.2 | O que pode mudar quando duplicamos uma consoante? {O significado*/A posição da sílaba inicial/O número de vogais} | Por exemplo, “pala” é pá e “palla” é bola.
 
 // Aula 22: Pronúncia de C e G
 # 22
@@ -27,6 +30,8 @@ M: Como começa a palavra «cena»? {TCHÊ*/SÊ/KÊ} | C antes de E e I soa TCH.
 E: La sena è pronta. => La cena è pronta. | O jantar é la cena; o som TCHE se escreve ce. | O jantar está pronto.
 T: O cinema fica perto de casa. => Il cinema è vicino a casa. / Il cinema è vicino casa. | Perto de = vicino a.
 F: Escreva um cardápio com dez palavras que tenham ce, ci, ge ou gi e leia em voz alta.
+Q: ~2:46.4 > 2:51.0 | Qual palavra com C antes de I significa “céu”? {Cielo*/Cena/Cento} | Em “cielo”, o C tem som semelhante ao de “tch”.
+Q: ~4:43.6 > 4:47.9 | Como soa o C inicial de “caffè”? {Como K*/Como S/Como CH} | Antes de A, o C de “caffè” tem som de K.
 
 // Aula 23: Pronúncia de SC
 # 23
@@ -41,6 +46,8 @@ M: Em qual palavra SC soa como X? {uscita*/scuola/scarpa} | SC antes de E ou I s
 E: La squola è chiusa. => La scuola è chiusa. | Scuola se escreve com C. | A escola está fechada.
 T: Estou com dor nas costas. => Mi fa male la schiena. / Ho mal di schiena. | Mi fa male + parte do corpo no singular.
 F: Escreva oito palavras com SC, quatro com som de X e quatro com som de SK, e uma frase com duas delas.
+Q: ~2:41.5 > 2:54.5 | Em “scarpe”, qual som tem “sc”? {SK*/CH/Z} | Antes de A, ouvimos a sequência de sons S e K.
+Q: ~4:23.2 > 4:32.9 | Que letra mantém o som de K em “schiavo”? {H*/V/A} | A sequência “sch” mantém o som de SK antes de I.
 
 // Aula 24: Gênero: masculino e feminino
 # 24
@@ -55,6 +62,10 @@ M: Qual destas palavras é masculina? {viaggio*/domenica/mano} | A viagem = il v
 E: La viaggio è lunga. => Il viaggio è lungo. | Viaggio é masculino, e o adjetivo acompanha: lungo. | A viagem é longa.
 T: Eu gosto da cor azul. => Mi piace il colore blu. / Mi piace il blu. / Mi piace il colore azzurro. | Colore é masculino; blu não muda.
 F: Escreva dez palavras que mudam de gênero ou enganam o brasileiro, com artigo e um adjetivo.
+Q: ~4:53.6 > 5:01.4 | “Il divano” é masculino ou feminino? {Masculino*/Feminino/Os dois} | “Divano” termina em O e leva o artigo “il”: é masculino.
+Q: ~5:34.7 > 5:39.3 | Olhe a última letra: de que gênero é “la matita”? {Feminino*/Masculino/Os dois} | Em geral, nomes que terminam em A são femininos: “la matita”.
+Q: ~6:41.6 > 6:47.4 | “Pace” termina em E. De que gênero é “la pace”? {Feminino*/Masculino/Os dois} | O final E não decide sozinho: o artigo “la” mostra que “pace” é feminino.
+Q: ~7:27.1 > 7:41.3 | Qual nome terminado em O é uma exceção e é feminino? {la mano*/il quaderno/il libro} | “Mano” termina em O, mas é feminino: “la mano”.
 
 // Aula 25: Artigos definidos, indefinidos e partitivos
 # 25
@@ -68,7 +79,12 @@ L: Ho comprato ___ mele. [algumas] = delle | Di + le: delle mele. | Comprei algu
 M: Ho ___ amici a Bologna. {degli*/dei/delle} | Gli amici, degli amici.
 E: Non ho dei soldi. => Non ho soldi. | Na negativa o partitivo some. | Não tenho dinheiro.
 T: Você quer um pouco de pão? => Vuoi del pane? / Vuoi un po' di pane? | Del = di + il; un po' di diz o mesmo.
+T: O que acontece no masculino singular? => Cosa succede invece al maschile singolare? / Cosa succede al maschile singolare? / Che cosa succede al maschile singolare? | “Al” reúne a preposição “a” e o artigo “il”.
 F: Escreva uma lista de compras de oito itens usando del, dello, della, dell', dei, degli e delle.
+Q: ~3:25.5 > 3:46.1 | Qual artigo definido precede “zenzero”? {il/lo*/la} | Antes de Z, usamos “lo” no masculino singular.
+Q: ~7:21.2 > 7:45.3 | Como se escreve “um amigo” em italiano? {un amico*/un’amico/uno amico} | O artigo masculino “un” fica sem apóstrofo antes de vogal.
+Q: ~10:37.0 > 10:50.8 | Qual forma significa “um pouco de açúcar”? {del zucchero/dello zucchero*/della zucchero} | Como dizemos “lo zucchero”, o partitivo é “dello zucchero”.
+Q: ~15:32.2 > 15:40.9 | Qual possessivo mantém o artigo antes de “madre”? {mia/tua/loro*} | Dizemos “mia madre” e “tua madre”, mas “la loro madre”.
 
 // Aula 26: Uso de c'è e ci sono
 # 26
@@ -84,6 +100,10 @@ M: Nel frigo ___ le uova. {ci sono*/c'è/hanno} | Uova é plural: ci sono.
 E: Ha un ristorante in questa via? => C'è un ristorante in questa via? | «Tem» no sentido de existir é c'è, nunca ha. | Tem um restaurante nesta rua?
 T: Não tem leite. => Non c'è latte. / Non c'è il latte. | Existir = c'è. Na negativa, sem partitivo.
 F: Descreva o seu bairro em seis frases: três com c'è, duas com ci sono e uma com non c'è.
+Q: ~0:29.5 > 0:32.2 | I soldi sono nel portafoglio. Nel portafoglio ___ i soldi. {ci sono*/c'è/è} | “I soldi” é plural em italiano: ci sono.
+Q: ~0:50.1 > 0:52.4 | L'orologio è nel cassetto. Nel cassetto ___ l'orologio. {c'è*/ci sono/sono} | “L'orologio” é uma coisa só: c'è.
+Q: ~1:29.7 > 1:31.8 | Claudio è in cucina. In cucina ___ Claudio. {c'è*/ci sono/ha} | Uma pessoa só: c'è. Aqui “c'è” quer dizer “está”.
+Q: ~1:59.2 > 2:02.1 | Le sigarette sono nello zaino. Nello zaino ___ le sigarette. {ci sono*/c'è/hanno} | “Le sigarette” é plural: ci sono.
 
 // Aula 27: Prática simples com c'è
 # 27
@@ -98,6 +118,9 @@ M: «Cosa c'è per cena?» quer dizer: {O que tem para o jantar?*/A que horas é
 E: Oggi è sole. => Oggi c'è il sole. / Oggi c'è sole. | O tempo usa c'è: c'è il sole, c'è vento. | Hoje está fazendo sol.
 T: O Marco não está. => Marco non c'è. / Non c'è Marco. | Non c'è = não está aqui.
 F: Escreva o que tem na sua mesa, na sua geladeira e na sua rua agora, e como está o tempo.
+Q: ~0:39.8 > 0:53.3 | “Ci è” soa artificial. Qual é a forma natural? {C'è*/Cie/Ci'è} | O “i” de “ci” cai e o apóstrofo entra no lugar: c'è.
+Q: ~0:58.6 > 1:06.2 | Para transformar “C'è un gatto” em pergunta, o que muda? {Só a entonação*/A ordem das palavras/O verbo} | A frase fica igual; só o tom é de pergunta: “C'è un gatto?”.
+Q: ~1:19.6 > 1:22.6 | Milão não fica no litoral. Complete: ___ il mare a Milano. {Non c'è*/C'è/Non ci sono} | Para negar, coloque “non” antes de “c'è”.
 
 // Aula 28: Essere vs avere
 # 28
@@ -112,7 +135,12 @@ M: Tu ___ ragione. {hai*/sei/stai} | Avere ragione = ter razão.
 E: Sono d'accordo con te, sei ragione. => Sono d'accordo con te, hai ragione. | De acordo vai com essere; razão vai com avere. | Concordo com você, você tem razão.
 T: Estou atrasado. => Sono in ritardo. | Essere in ritardo = estar atrasado (a pessoa). Tardi é a hora: è tardi.
 L: Oggi non ___ voglia di cucinare. [estou com] = ho | Avere voglia di = estar com vontade de. | Hoje não estou com vontade de cozinhar.
+T: Hoje vou à praia! => Oggi vado al mare! / Oggi vado in spiaggia! | “Andare al mare” é uma forma comum de dizer que se vai à praia.
 F: Escreva seis frases sobre você hoje: três com essere e três com avere bisogno, voglia ou mal di.
+Q: ~1:28.2 > 1:51.2 | Qual verbo se usa para dizer a idade? {essere/avere*/stare} | “Giuseppe ha 56 anni” usa “ha”, do verbo “avere”.
+Q: ~3:48.0 > 4:07.3 | Como se diz “estou com sede”? {Sono sete/Ho sete*/Sto sete} | Para expressar sede, usamos “avere” com o substantivo “sete”.
+Q: ~5:55.4 > 6:17.1 | Qual forma completa “Mario ___ partito poco fa”? {è*/ha/sta} | “Partire” forma o passado composto com “essere”.
+Q: ~9:05.0 > 9:26.5 | Como completar “Ieri ___ corso tutto il giorno”? {sono/ho*/sto} | Aqui “correre” descreve a atividade de correr, sem um destino indicado. O auxiliar é “avere”.
 
 // Aula 29: Essere vs stare
 # 29
@@ -126,7 +154,10 @@ L: Il film ___ per cominciare. [está quase] = sta | Stare per + verbo = estar q
 M: «Sto per uscire» quer dizer: {Estou quase saindo*/Estou fora de casa/Quero sair} | Stare per + infinitivo mostra algo que vai acontecer já.
 E: Siamo per partire. => Stiamo per partire. | A expressão é stare per. | Estamos quase partindo.
 T: O trem está quase saindo. => Il treno sta per partire. | Partir de trem: partire.
+T: O banheiro fica no fim do corredor. => Il bagno è in fondo al corridoio. / Il bagno si trova in fondo al corridoio. | Para localizar um cômodo, usamos “essere” ou “trovarsi”.
 F: Escreva três coisas que você está quase fazendo (sto per) e três que está fazendo agora (sto + gerúndio).
+Q: ~6:03.1 > 6:25.8 | Onde fica o banheiro no exemplo? {No fim do corredor*/Ao lado da cozinha/No início da escada} | “In fondo al corridoio” significa no fim do corredor.
+Q: ~22:20.3 > 22:37.8 | Com que frequência Graziana envia materiais? {Todo dia/Toda semana*/Uma vez por mês} | “Ogni settimana” significa toda semana.
 
 // Aula 30: Presente: -are e -ere
 # 30
@@ -142,6 +173,8 @@ M: Lucia ___ in piazza. {corre*/corra/corri} | Lei em -ere: corre.
 E: Marco e Lucia parlono troppo. => Marco e Lucia parlano troppo. | Loro em -are: -ano. | O Marco e a Lucia falam demais.
 T: Você conhece este bairro? => Conosci questo quartiere? / Tu conosci questo quartiere? | Conoscere: conosco, conosci.
 F: Escreva seis frases sobre pessoas do seu bairro usando verbos em -are e -ere.
+Q: ~2:35.5 > 2:40.6 | A qual conjugação pertence “guardare”? {Primeira*/Segunda/Terceira} | O infinitivo termina em “-are”.
+Q: ~5:27.1 > 5:33.8 | Qual forma combina com “noi”? {guardate/guardiamo*/guardo} | Com “noi”, o verbo termina em “-iamo”.
 
 // Aula 31: Presente: -ire
 # 31
@@ -156,6 +189,8 @@ M: Noi ___ alle sei. {finiamo*/finisciamo/finischiamo} | Noi e voi nunca levam i
 E: Il bar apra alle otto. => Il bar apre alle otto. | Lui em -ire: apre. | O bar abre às oito.
 T: A que horas você termina? => A che ora finisci? / A che ora finisci tu? | Finire com isc: finisci, com som de X.
 F: Escreva três frases com verbos -ire com isc e três sem isc.
+Q: ~2:17.1 > 2:26.2 | Como termina “voi dorm…”? {-ite*/-ate/-iamo} | O verbo “dormire” fica “dormite” com “voi”.
+Q: ~6:13.8 > 6:38.4 | Qual é a forma de “finire” para “io”? {finisci/finisco*/finiamo} | A forma é “finisco”, com “-isc-”.
 
 // Aula 32: Verbo piacere
 # 32
@@ -171,6 +206,10 @@ M: «Ela gosta de cinema» é: {Le piace il cinema*/Lei piace il cinema/Gli piac
 E: Io piaccio la pizza. => Mi piace la pizza. / A me piace la pizza. | Io piaccio = «eu agrado». A pizza é que agrada a mim. | Eu gosto de pizza.
 T: Você gosta deste bairro? => Ti piace questo quartiere? / A te piace questo quartiere? | Ti piace, sem «di».
 F: Escreva cinco coisas de que você gosta e três de que não gosta, misturando singular, plural e verbo.
+Q: ~2:48.8 > 3:12.5 | O verbo «piacere» pode ser usado sozinho, sem indicar a quem algo agrada (ex.: só «la pizza piace»)? {Não, precisa sempre de alguém a quem agradar*/Sim, quando está no presente/Só com substantivos no plural} | «Piacere» precisa sempre de um objeto indireto («a me», «mi», «a Paolo», etc.) indicando quem sente o prazer.
+Q: ~4:20.7 > 4:43.8 | Quando quem gosta tem um nome próprio (como Sofia), qual preposição vai antes do nome? {a Sofia*/di Sofia/da Sofia} | Com nome próprio, usa-se a preposição «a»: «A Sofia piace la pizza».
+Q: ~6:39.2 > 6:54.4 | Como se diz «eu gosto de você» (você me agrada), usando «tu» como sujeito? {tu mi piaci*/tu mi piace/io ti piaci} | Com «tu» provocando o prazer, o verbo vai para a 2ª pessoa do singular: «tu mi piaci».
+Q: ~9:08.1 > 9:32.0 | No passato prossimo, qual verbo auxiliar «piacere» usa sempre? {essere*/avere/stare} | «Piacere» sempre usa «essere» como auxiliar no passato prossimo, concordando com o sujeito (ex.: «Mi è piaciuto il film»).
 
 // Aula 33: Exercício: pronomes indiretos + piacere
 # 33
@@ -184,7 +223,11 @@ L: Anna adora i gatti: ___ piacciono molto. [a ela] = le | A lei = le. | A Anna 
 M: «Vocês gostam desta música?» é: {Vi piace questa canzone?*/Ci piace questa canzone?/Voi piace questa canzone?} | A voi = vi.
 E: A Marco le piace il calcio. => A Marco piace il calcio. / Gli piace il calcio. / A lui piace il calcio. | A + nome já basta; e, para ele, o pronome é gli. | O Marco gosta de futebol.
 T: Ele gosta de queijo. => Gli piace il formaggio. / A lui piace il formaggio. | A lui = gli.
+T: Ele gosta de fazer esporte? => Gli piace fare sport? / A lui piace fare sport? | “Gli” indica a pessoa a quem a atividade agrada.
 F: Escreva do que gostam cinco pessoas que você conhece, com gli, le e a + nome.
+Q: ~0:19.0 > 0:22.9 | Se o Sr. Rossi responde que gosta muito de rock («Sì, ___ piace moltissimo»), qual pronome ele usa? {mi*/le/gli} | Na resposta em 1ª pessoa («eu gosto»), usa-se «mi»: «Sì, mi piace moltissimo».
+Q: ~0:49.1 > 0:53.6 | Para dizer que os gatos não agradam ao Daniele («I gatti non ___ piacciono»), qual pronome completa a frase? {gli*/le/mi} | Para «a lui» (ao Daniele), usa-se o pronome indireto «gli».
+Q: ~1:01.5 > 1:07.2 | Para perguntar se Benedetta também gosta de cozinhar («ma ___ piace anche cucinare?»), qual pronome se usa? {le*/gli/ti} | Para «a lei» (à Benedetta), usa-se «le», e não «gli».
 
 // Aula 34: Verbos modais (volere, potere, dovere)
 # 34
@@ -199,7 +242,10 @@ L: Noi non ___ parcheggiare qui. [podemos] = possiamo | Noi possiamo. | Não pod
 M: Na loja, qual é o pedido mais educado? {Vorrei questa giacca*/Voglio questa giacca/Devo questa giacca} | Vorrei é o condicional de volere: «eu gostaria».
 E: Devo di studiare. => Devo studiare. | Depois de dovere, potere e volere o verbo vai direto. | Tenho que estudar.
 T: Você quer vir com a gente? => Vuoi venire con noi? / Vuoi venire insieme a noi? | Vuoi + infinitivo.
+T: Você sabe preparar tiramisù? => Sai preparare il tiramisù? / Sai fare il tiramisù? | “Sapere” com infinitivo expressa uma habilidade.
 F: Escreva duas coisas que você quer, duas que pode e duas que tem que fazer esta semana.
+Q: ~3:22.4 > 3:39.6 | Qual sentido de “potere” aparece primeiro? {Ter a obrigação/Ter a possibilidade*/Ter vontade} | “Avere la possibilità” indica que algo é possível.
+Q: ~8:57.5 > 9:07.4 | Por que se diz “ci siamo voluti arrendere”? {O verbo é reflexivo*/A frase é negativa/O sujeito está no singular} | “Arrendersi” é reflexivo e usa “essere” com o pronome antes do auxiliar.
 
 // Aula 35: Verbos reflexivos e rotina diária
 # 35
@@ -214,6 +260,8 @@ M: Come ___ senti oggi? {ti*/si/mi} | Tu: ti senti.
 E: Prendo la doccia e poi vesto. => Faccio la doccia e poi mi vesto. / Mi faccio la doccia e poi mi vesto. | Tomar banho é fare la doccia, e vestir-se precisa do mi. | Tomo banho e depois me visto.
 T: A que horas você acorda? => A che ora ti svegli? | Svegliarsi = acordar; alzarsi = levantar.
 F: Conte a sua manhã em seis frases com verbos reflexivos.
+Q: ~1:47.1 > 1:53.6 | Qual verbo significa “acordar”? {alzarsi/svegliarsi*/vestirsi} | “Svegliarsi” é acordar, e “alzarsi” é levantar-se.
+Q: ~2:37.8 > 2:44.7 | O que significa “lavarsi le mani”? {Lavar as mãos*/Escovar os dentes/Lavar o rosto} | “Le mani” significa “as mãos”.
 
 // Aula 36: Guia completo de verbos reflexivos
 # 36
@@ -227,7 +275,10 @@ L: Mi lavo ___ mani. [as] = le | Parte do corpo com artigo, sem possessivo. | Eu
 M: «Ci vediamo domani» quer dizer: {A gente se vê amanhã*/Vocês nos veem amanhã/Vemos tudo amanhã} | Ci recíproco: um ao outro.
 E: Mi lavo le mie mani. => Mi lavo le mani. | O mi já diz de quem são as mãos. | Eu lavo as mãos.
 T: A gente se vê amanhã. => Ci vediamo domani. / Ci vediamo domani! | Verbo recíproco com ci.
+T: Marco lava a si mesmo. => Marco lava se stesso. / Marco si lava. | Na forma reflexiva, “si” retoma Marco.
 F: Escreva três frases reflexivas, duas recíprocas e uma com arrabbiarsi ou annoiarsi.
+Q: ~1:49.0 > 2:06.6 | Quem recebe a ação quando Marco lava a si mesmo? {Outra pessoa/O próprio Marco*/Ninguém} | No uso reflexivo, sujeito e objeto coincidem.
+Q: ~4:48.9 > 5:02.6 | Qual particípio descreve um grupo formado só por mulheres que acordaram? {svegliato/svegliati/svegliate*} | A terminação “-e” indica o feminino plural.
 
 // Aula 37: Verbos reflexivos (parte 1)
 # 37
@@ -242,6 +293,8 @@ M: Qual frase está certa? {Voglio riposarmi*/Voglio mi riposare/Voglio riposare
 E: Non ricordo mi il tuo nome. => Non mi ricordo il tuo nome. / Non ricordo il tuo nome. | Com verbo conjugado, o pronome vem antes. | Não me lembro do seu nome.
 T: Preciso descansar. => Devo riposarmi. / Mi devo riposare. / Ho bisogno di riposarmi. / Ho bisogno di riposare. | Descansar = riposarsi.
 F: Escreva quatro frases com modal + verbo reflexivo e reescreva cada uma mudando o pronome de lugar.
+Q: ~2:04.5 > 2:37.2 | Que objeto ilustra a ideia de refletir? {Uma janela/Um espelho*/Uma fotografia} | “Uno specchio” é um espelho. A imagem volta para quem está diante dele.
+Q: ~8:13.8 > 8:43.2 | Como se completa “voi ___ lavate”? {ci/vi*/si} | O pronome reflexivo de “voi” é “vi”.
 
 // Aula 38: Adjetivos possessivos
 # 38
@@ -257,6 +310,8 @@ E: La mia madre cucina bene. => Mia madre cucina bene. | Com um parente só, tir
 T: O trabalho dela é interessante. => Il suo lavoro è interessante. | Dela e dele = suo, que concorda com lavoro.
 L: ___ sorelle studiano a Roma. [as minhas] = Le mie | Parente no plural volta a ter artigo. | As minhas irmãs estudam em Roma.
 F: Apresente a sua família em seis frases, com e sem artigo.
+Q: ~3:04.5 > 3:07.5 | Qual expressão indica “a minha bolsa”? {La mia borsa*/Il mio borsa/Le mie borsa} | “Borsa” é feminino singular.
+Q: ~4:00.6 > 4:14.4 | Como dizer “minha irmã” neste exemplo? {La mia sorella/Mia sorella*/Mio sorella} | Aqui o parentesco no singular dispensa o artigo.
 
 // Aula 39: Possessivos: mio, tuo, suo...
 # 39
@@ -271,6 +326,8 @@ M: «A casa deles» é: {la loro casa*/la lora casa/la sua casa} | Loro nunca mu
 E: Questa è la macchina loro madre. => Questa è la macchina della loro madre. | Posse entre dois nomes é di + artigo, e loro mantém o artigo. | Este é o carro da mãe deles.
 T: De quem é esta bolsa? => Di chi è questa borsa? | Resposta curta: è mia.
 F: Escolha seis objetos da casa e diga de quem são, com È mio, È di... e la loro.
+Q: ~6:04.8 > 6:14.1 | Como se diz “meu primo”? {il mio cugino/mio cugino*/mia cugino} | Com parentesco no singular sem modificador, “mio cugino” dispensa o artigo.
+Q: ~15:38.7 > 15:53.4 | Para dizer “nossa” em “casa ___”, qual forma concorda com “casa”? {nostro/nostre/nostra*} | “Casa” é feminino singular, por isso usamos “nostra”.
 
 // Aula 40: Preposições articuladas
 # 40
@@ -286,3 +343,5 @@ M: Vengo ___ ufficio adesso. {dall'*/dal/dallo} | Da + l' = dall'ufficio.
 E: Vado in la cucina. => Vado nella cucina. / Vado in cucina. | In + la vira nella; com cômodos da casa também se diz só in cucina. | Vou à cozinha.
 T: O gato está em cima da mesa. => Il gatto è sul tavolo. / Il gatto sta sul tavolo. | Su + il = sul.
 F: Escreva dez combinações diferentes de preposição + artigo, cada uma em uma frase sobre o seu dia.
+Q: ~5:14.2 > 5:34.6 | Qual preposição completa “Sono ___ Bari”? {di*/della/del} | Para indicar a cidade de origem, aqui se usa “di” sem artigo.
+Q: ~7:33.0 > 8:07.9 | Qual combinação equivale a “di + lo”? {del/dello*/dei} | A preposição “di” se une ao artigo “lo” para formar “dello”.

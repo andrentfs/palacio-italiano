@@ -50,3 +50,56 @@ def test_arquivos_gerados_estao_em_dia():
     for script in ("build_ditados.py",):
         r = subprocess.run([sys.executable, f"scripts/{script}", "--verifica"], cwd=RAIZ, capture_output=True, text=True)
         assert r.returncode == 0, r.stdout + r.stderr
+
+
+def test_piloto_tem_legenda_traduzida_perguntas_e_ditados_com_audio_do_video():
+    curso = json.loads((RAIZ / "data/curso.json").read_text())
+    aula = next(a for a in curso["aulas"] if a["id"] == 21)
+    vid = aula["video"]["id"]
+    linhas = json.loads((RAIZ / f"data/legendas/{vid}.json").read_text())
+    assert linhas and all(x[4].strip() for x in linhas)
+    assert len(aula["paradas"]) >= 2
+    trechos = json.loads((RAIZ / "data/ditados.json").read_text())["aulas"]["21"]
+    assert len(trechos) >= 4
+    for t in trechos:
+        assert t["vid"] == vid and t["pt"] and t["v"] == bd.hash32(t["en"])
+        assert any(x[3:5] == [t["en"], t["pt"]] and t["ini"] <= x[1] < x[2] <= t["fim"] for x in linhas)
+
+
+def test_nao_extrai_fragmento_sem_pontuacao_quando_sobra_fala():
+    assert not textos([[10, 12, 15, "In particolare non raddoppiano", "Em particular, não se duplica", [10, 15]]])
+
+
+def test_pausa_no_meio_da_frase_nao_inventa_ponto_final():
+    linhas = [cue(0, 3, "Oggi devo preparare la cena."), cue(5, 8, "Ho molti amici ma oggi non ne ho invitato"),
+              cue(10, 11, "nessuno.")]
+    assert textos(linhas) == ["Oggi devo preparare la cena."]
+
+
+def cue_tag(ini, fim, es, tag, pt="Traduzido"):
+    return [ini - 0.05, ini, fim, es, pt, [ini - 0.05, fim + 0.05], tag]
+
+
+def test_aula_pt_bilingue_so_usa_linhas_em_italiano():
+    linhas = [cue_tag(10, 13, "Lavoro in una banca grande.", "it"), cue_tag(14, 17, "Oggi parliamo del lavoro.", "pt"),
+              cue_tag(18, 21, "Mia sorella lavora in una banca.", "it")]
+    assert [x["en"] for x in bd.candidatas(linhas, set(), True)] == ["Lavoro in una banca grande.", "Mia sorella lavora in una banca."]
+
+
+def test_linha_em_portugues_corta_a_frase_em_vez_de_entrar_nela():
+    linhas = [cue_tag(10, 11, "Mio fratello lavora", "it"), cue_tag(11.5, 12.5, "ma questo non", "pt"),
+              cue_tag(13, 14, "in un ospedale.", "it")]
+    assert bd.candidatas(linhas, set(), True) == []
+
+
+def test_aula_it_tira_linhas_mul_pt_e_en():
+    linhas = [cue_tag(10, 13, "Lavoro in una banca grande.", "pt"), cue_tag(14, 17, "Oggi parliamo del lavoro.", "en"),
+              cue_tag(18, 21, "Oggi parliamo del lavoro in banca.", "mul"), cue_tag(22, 25, "Mia sorella lavora in una banca.", "it")]
+    assert [x["en"] for x in bd.candidatas(linhas, set())] == ["Mia sorella lavora in una banca."]
+
+
+def test_escolher_inclui_aula_pt_bilingue_so_com_italiano():
+    aula = {"id": 900, "regra": [], "exemplos": [], "video": {"id": "x", "lingua": "pt", "bilingue": True}}
+    linhas = [cue_tag(10 + 6 * k, 13 + 6 * k, f"Lavoro a {n} tutti i giorni.", "it") for k, n in enumerate("casa Milano Torino Napoli".split())]
+    assert bd.pt_bilingue(aula) and not bd.pt_bilingue({"video": {"lingua": "pt"}})
+    assert {x["en"] for x in bd.escolher(aula, linhas, set())} <= {x[3] for x in linhas}

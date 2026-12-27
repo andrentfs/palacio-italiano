@@ -52,8 +52,10 @@ test('frases de memória: sobe e volta de caixa', () => {
   const st = E.vazio(), t0 = '2026-12-22T15:00:00.000Z';
   assert.equal(F.responder(st, 'E:1:0', true, t0).caixa, 1);
   assert.ok(st.fala.cartoes['E:1:0'].vence > t0);
-  F.responder(st, 'E:1:0', true, t0); assert.equal(st.fala.cartoes['E:1:0'].caixa, 2);
-  const c = F.responder(st, 'E:1:0', false, t0); assert.equal(c.caixa, 0); assert.equal(c.vence, t0); assert.equal(c.erros, 1);
+  const vence = st.fala.cartoes['E:1:0'].vence;
+  for (let i = 0; i < 6; i++) assert.equal(F.responder(st, 'E:1:0', true, t0).caixa, 1);
+  assert.equal(F.responder(st, 'E:1:0', true, vence).caixa, 2);
+  const c = F.responder(st, 'E:1:0', false, vence); assert.equal(c.caixa, 0); assert.equal(c.vence, vence); assert.equal(c.erros, 1);
   assert.ok(F.valido(st.fala)); assert.deepEqual(E.validar(st), []);
 });
 test('sessão: vencidas antes, até 6 novas, só de aulas praticadas', () => {
@@ -82,4 +84,30 @@ test('estado: fala inválida vai para a quarentena, e a importação recusa', ()
 test('sons e temas completos', () => {
   assert.ok(D.sons.length >= 14 && D.temas.length === 30);
   for (const s of D.sons) assert.ok(s.pares.length >= 2 && s.palavras.length === 5 && s.frase.length === 2 && s.trava);
+});
+
+test('negação não ganha crédito e cortesia continua aceita', () => {
+  assert.ok(F.melhor('Ho un amico a Roma.', ['Non ho un amico a Roma.']).score < 80);
+  assert.ok(F.melhor('Non ho un amico a Roma.', ['Ho un amico a Roma.']).score < 80);
+  assert.equal(F.melhor("Dov'è il bagno?", ["Buongiorno, scusi, dov'è il bagno, per favore?"]).score, 100);
+  const pedido = D.conversas[1].turnos[0];
+  assert.ok(!F.avaliarTurno(pedido, ['Non vorrei un cappuccino']).ok);
+  assert.ok(!F.avaliarTurno(D.conversas[19].turnos[4], ['un caffè, una brioche, un tavolo, una sedia, un libro, una penna']).ok);
+});
+
+test('portuliano preserva usos legítimos de palavras ambíguas', () => {
+  for (const t of ['Mi domandavo se sarebbe venuto.', 'Non capisco se sarebbe meglio partire.', 'La mia SIM non funziona.', 'Non sei male!', 'Penso in questo modo.', 'Ha partita IVA.'])
+    assert.deepEqual(P.verificar(t), [], t);
+});
+
+test('um cartão de fala danificado não apaga o restante da prática', () => {
+  const st = E.vazio();
+  const valido = F.responder(st, 'E:1:0', true, '2026-12-22T15:00:00.000Z');
+  F.contar(st, '2026-12-22');
+  st.fala.cartoes['E:1:1'] = { ...valido, vence: 'inválido' };
+  const { estado } = E.sanear(st);
+  assert.deepEqual(estado.fala.cartoes, { 'E:1:0': valido });
+  assert.equal(estado.fala.dias['2026-12-22'].n, 1);
+  assert.deepEqual(estado.quarentena.cartoesFala['E:1:1'], st.fala.cartoes['E:1:1']);
+  assert.deepEqual(E.validarCompleto(estado), []);
 });

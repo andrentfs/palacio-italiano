@@ -363,7 +363,7 @@ input.wide,textarea.wide{width:100%;min-height:48px;padding:10px 12px;border-rad
 @media (hover:hover) and (pointer:fine){.flagbtn:hover{opacity:1}}
 @media (prefers-reduced-motion:reduce){.expt{transition:none}}
 
-.vpt[hidden],.expt[hidden]{display:none}
+#ptbtn[hidden],.vpt[hidden],.expt[hidden]{display:none}
 .exhead{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .extr{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding:8px 12px;border-radius:10px;background:var(--bg2);font-style:normal}
 .extr[hidden]{display:none}

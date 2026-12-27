@@ -36,11 +36,11 @@ test('sete dias locais, ajuda, contestação, pulo e versões seguem a prática'
     tentativa(instante(9), { k: 'pulou', motivo: 'sem-voz' }), tentativa(instante(10), { k: 'pulou', q: 'a001-x3' }),
     tentativa(instante(11, 16)), tentativa(instante(10), { q: 'desconhecida' })];
   const m = A.analisar(e, curso, agora, 7);
-  assert.deepEqual(m.app, { independentes: 1, assistidos: 1, erros: 2, naoAvaliados: 0 });
-  assert.equal(A.taxa(m.app), 25);
-  assert.equal(m.atividade.length, 4);
+  assert.deepEqual(m.app, { independentes: 0, assistidos: 1, erros: 2, naoAvaliados: 0 });
+  assert.equal(A.taxa(m.app), 0);
+  assert.equal(m.atividade.length, 3);
   assert.equal(m.habilidades[0].nome, curso.aulas[0].titulo);
-  assert.equal(m.habilidades[0].recuperadas, 1);
+  assert.equal(m.habilidades[0].recuperadas, 0);
   assert.equal(m.habilidades[0].abertas, 1);
   assert.equal(A.analisar(e, curso, agora, 0).app.erros, 3);
 });

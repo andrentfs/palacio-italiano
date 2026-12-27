@@ -75,5 +75,5 @@ test('data/ditados.json: IDs únicos, aula coerente, tempos válidos e versão =
   }
   const com = curso.aulas.filter(a => a.video.lingua === 'it' && a.video.legenda).length;          // os trechos nascem das legendas
   assert.ok(n >= com * 2, `poucos trechos: ${n} em ${com} aulas com legenda`);
-  assert.ok(Object.keys(dados.aulas).every(id => aulas.get(+id).video.lingua === 'it'), 'aula em português não entra no ditado');
+  assert.ok(Object.keys(dados.aulas).every(id => aulas.get(+id).video.lingua === 'it' || aulas.get(+id).video.bilingue), 'aula exclusivamente em português não entra no ditado');
 });

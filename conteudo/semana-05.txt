@@ -13,6 +13,8 @@ M: «Depois de comer, saí» é: {Dopo aver mangiato, sono uscito*/Dopo mangiato
 E: Quando il capo ha chiamato, io ho già finito. => Quando il capo ha chiamato, io avevo già finito. / Quando il capo ha chiamato, avevo già finito. | O que veio antes vai no trapassato. | Quando o chefe ligou, eu já tinha terminado.
 T: A reunião já tinha começado. => La riunione era già cominciata. / La riunione era già iniziata. | Cominciare sem objeto: era cominciata.
 F: Conte um dia de trabalho confuso usando três vezes o trapassato e uma vez «dopo aver...».
+Q: ~1:53.0 > 2:15.5 | Qual ação aconteceu primeiro? {Guardar os objetos*/Encontrar os objetos/As duas ao mesmo tempo} | “Dove le avevo messe” se refere a uma ação anterior ao momento da descoberta.
+Q: ~6:35.1 > 7:03.2 | Qual cidade aparece em “Giulia non è mai stata a…”? {Roma/Praga*/Milano} | “Non è mai stata a Praga” indica que Giulia nunca esteve em Praga.
 
 // Aula 82: Resumo: partículas CI e NE
 # 82
@@ -28,6 +30,8 @@ M: Pensi al progetto? Sì, ___ penso sempre. {ci*/ne/lo} | Pensare a: ci.
 E: Quante copie vuoi? Voglio tre. => Quante copie vuoi? Ne voglio tre. | Número sem o nome pede ne. | Quantas cópias você quer? Quero três.
 T: Não acredito nisso! => Non ci credo! / Io non ci credo! / Non ci credo. | Credere a: ci.
 F: Responda com ci ou ne: Vai spesso al cinema? Quanti fratelli hai? Pensi al futuro? Parli mai di politica?
+Q: ~2:26.0 > 2:35.7 | Que palavra “ne” retoma em “non ne ho nessuno”? {fratelli*/amici/cugini} | “Ne” retoma os irmãos mencionados na primeira oração.
+Q: ~7:14.4 > 7:27.0 | Qual pronome aparece em “possiamo contarci”? {ne/ci*/lo} | Aqui “ci” está ligado ao infinitivo e retoma aquilo com que podemos contar.
 
 // Aula 83: Partícula CI (lugar)
 # 83
@@ -42,6 +46,8 @@ M: «Eu gostaria de voltar lá» é: {Vorrei tornarci*/Vorrei ci tornare/Vorrei 
 E: Sei mai stato a Milano? Sì, sono stato due volte. => Sei mai stato a Milano? Sì, ci sono stato due volte. | O lugar precisa voltar na resposta, com ci. | Você já esteve em Milão? Sim, estive duas vezes.
 T: Vou lá amanhã. => Ci vado domani. / Domani ci vado. / Ci andrò domani. | Lá, já citado: ci.
 F: Fale de quatro cidades que você conhece ou quer conhecer, usando ci em cada frase.
+Q: ~1:24.0 > 1:43.8 | Na conversa sobre o banco, qual expressão “ci” substitui? {in banca*/in Italia/a scuola} | Em “ci vado più tardi”, a pessoa vai ao banco mais tarde.
+Q: ~4:15.8 > 4:25.4 | Qual forma acompanha “i panda” no exemplo sobre a China? {c’è/ci sono*/ci sei} | “I panda” está no plural, por isso usamos “ci sono”.
 
 // Aula 84: Todas as regras da partícula CI
 # 84
@@ -57,6 +63,8 @@ M: «Senza occhiali non ci vedo» quer dizer: {Sem óculos não enxergo*/Sem óc
 E: Tengo molto a questo progetto, conto su. => Tengo molto a questo progetto, ci conto. | Contare su isso: ci conto. | Este projeto é muito importante para mim, conto com ele.
 T: Não consigo! => Non ci riesco! / Non ce la faccio! / Non riesco! / Non ci riesco. / Non ce la faccio. | Riuscirci ou farcela.
 F: Escreva uma frase com cada expressão: ci penso, ci tengo, ci riesco, ci sto, non c'entra.
+Q: ~3:20.9 > 3:31.3 | Em “da Luca”, qual ideia o professor destaca? {Lugar*/Quantidade/Tempo} | A expressão pode indicar o lugar onde Luca está, como a casa dele.
+Q: ~9:40.4 > 9:57.2 | O que substitui o primeiro “si” para evitar “si si diverte”? {ne/ci*/lo} | A construção impessoal reflexiva fica “ci si diverte”.
 
 // Aula 85: Partícula NE partitivo
 # 85
@@ -72,6 +80,8 @@ M: I biscotti? ___ ho mangiati tutti. {Li*/Ne/Gli} | «Todos» não é uma parte
 E: Quanti figli hai? Ho due. => Quanti figli hai? Ne ho due. | Número sem o nome pede ne. | Quantos filhos você tem? Tenho dois.
 T: Não tenho nenhum. => Non ne ho nessuno. / Non ne ho. | Non ne ho nessuno, com dupla negação.
 F: Responda com ne: Quanti libri leggi all'anno? Quanti caffè bevi? Quante lingue parli? Hai dei cugini?
+Q: ~2:16.6 > 2:33.7 | Qual é a resposta curta para dizer que temos três filhos? {Li abbiamo tre./Ne abbiamo tre.*/Ci abbiamo tre.} | “Ne” retoma “figli”, e “tre” indica a quantidade.
+Q: ~4:36.0 > 4:56.1 | Como fica o particípio quando “ne” retoma “birre” nesta resposta? {bevuti/bevuto/bevute*} | “Birre” está no feminino plural, daí “ne ho bevute”.
 
 // Aula 86: Guia completo da partícula NE
 # 86
@@ -86,6 +96,8 @@ M: «Não aguento mais» é: {Non ne posso più*/Non ci posso più/Non lo posso 
 E: Il computer? Ci ho bisogno. => Il computer? Ne ho bisogno. | Aver bisogno DI: ne. | O computador? Preciso dele.
 T: O que você acha? => Che ne pensi? / Cosa ne pensi? / Che ne dici? / Tu che ne pensi? | Pensare DI algo, opinião: ne. Pensare A: ci.
 F: Peça a opinião de alguém sobre três coisas com che ne pensi e responda usando ne.
+Q: ~1:29.9 > 1:46.2 | Qual quantidade indica “ne ho mangiata metà”? {Tudo/A metade*/Nada} | “Metà” é metade. “Ne” retoma aquilo de que se comeu uma parte.
+Q: ~5:05.0 > 5:20.5 | Em “tu ne hai voglia?”, o que “ne” substitui? {del gelato*/al cinema/a casa} | A expressão é “avere voglia di qualcosa”.
 
 // Aula 87: Uso prático de NE
 # 87
@@ -101,6 +113,8 @@ M: «Não tem mais» (leite) é: {Non ce n'è più*/Non c'è ne più/Non ne c'è
 E: Ci ne sono tre. => Ce ne sono tre. | Antes de ne, ci vira ce. | Tem três.
 T: Quantas você quer? => Quante ne vuoi? / Quante ne vuole? / Tu quante ne vuoi? | Quante + ne + verbo.
 F: Escreva um diálogo no mercado com cinco itens, usando ne vorrei, ne basta e non ce n'è più.
+Q: ~12:08.4 > 12:34.7 | Quantos itens foram lidos em “ne ho letti…”? {Cinque*/Venti/Dieci} | “Ne ho letti cinque” significa que a pessoa leu cinco deles.
+Q: ~48:32.0 > 48:51.9 | Qual doce desperta a vontade da professora? {Torta de maçã/Bolo de chocolate*/Sorvete de creme} | “Torta al cioccolato” é bolo de chocolate. A expressão é “avere voglia di”.
 
 // Aula 88: Teste prático: CI e NE
 # 88
@@ -116,6 +130,8 @@ M: È tardi, ___ vado! {me ne*/mi ne/me ci} | Andarsene: me ne vado = vou embora
 E: Al nuovo orario non me ne abituo. => Al nuovo orario non mi ci abituo. / Al nuovo orario non mi abituo. | Abituarsi A: ci. | Não me acostumo com o novo horário.
 T: Eu cuido disso. => Me ne occupo io. / Ci penso io. / Ci penso io! / Me ne occupo io! | Ci penso io também é «deixa comigo».
 F: Escreva dez perguntas curtas para um colega responder só com ci ou ne.
+Q: ~2:06.7 > 2:21.8 | Em “Ci vedi?”, qual a função de “ci”? {Objeto direto*/Lugar/Quantidade} | “Ci vedi?” significa “Você nos vê?”. O pronome substitui “nós”.
+Q: ~16:33.0 > 16:49.3 | O que significa “Cosa ne dici?”? {Onde você mora?/O que você acha disso?*/Quanto custa?} | “Ne” retoma o assunto sobre o qual se pede a opinião.
 
 // Aula 89: Pronomes combinados (me lo, gliela...)
 # 89
@@ -131,6 +147,8 @@ M: «Você pode me explicar isso?» é: {Me lo puoi spiegare?*/Mi lo puoi spiega
 E: Il libro? Le lo do domani. => Il libro? Glielo do domani. | Le + lo sempre vira glielo. | O livro? Dou para ela amanhã.
 T: Eu já te disse. => Te l'ho già detto. / Te l'ho detto. / Te l'ho detto già. | Ti + lo + ho = te l'ho.
 F: Responda com pronomes combinados: Mi presti la penna? Dai il libro a Marco? Mandi le foto a Giulia?
+Q: ~2:34.9 > 2:58.9 | Qual frase coloca os dois pronomes na ordem correta? {Luca mi la manda/Luca me la manda*/Luca la me manda} | Antes de “la”, o pronome “mi” passa a “me”.
+Q: ~10:05.6 > 10:30.4 | Com os três verbos citados, há escolha na posição do pronome? {Sim*/Não/Só no plural} | Podemos colocar os pronomes antes do verbo conjugado ou ligá-los ao infinitivo.
 
 // Aula 90: Guia definitivo: pronomi combinati
 # 90
@@ -146,6 +164,8 @@ E: Dimmi lo adesso! => Dimmelo adesso! | Os dois pronomes colam juntos: dimmelo.
 T: Não me lembro disso. => Non me lo ricordo. / Io non me lo ricordo. | Ricordarsi: me lo ricordo.
 L: Hai dato i documenti a Paolo? Sì, ___ ho dati. [os dei a ele] = glieli | Gli + li = glieli; o particípio concorda. | Você deu os documentos ao Paolo? Sim, dei.
 F: Escreva três pedidos com dammelo, dimmelo, mandamelo e passe todos para o formal.
+Q: ~1:18.7 > 1:35.7 | Qual combinação aparece com “scrivi”? {me lo*/gli la/mi li} | Em “me lo scrivi”, “me” indica o destinatário e “lo” retoma o que se escreve.
+Q: ~13:24.7 > 13:42.8 | Qual expressão significa “repito a regra para você”? {te la ripeto*/ti lo ripeto/te le ripeto} | Em “te la ripeto”, “la” retoma “la regola”.
 
 // Aula 91: 5 erros com pronomi combinati
 # 91
@@ -160,6 +180,8 @@ M: «Eu disse isso a ela» é: {Gliel'ho detto*/Se lo ho detto/Le l'ho detto} | 
 E: Il capo vuole il file? Se lo mando subito. => Il capo vuole il file? Glielo mando subito. | A ele + o = glielo. Se é só reflexivo. | O chefe quer o arquivo? Mando para ele agora.
 T: Você me dá isso? => Me lo dai? / Me la dai? / Mi dai questo? | Pessoa primeiro: me lo.
 F: Escreva os cinco erros da aula do jeito errado e corrija cada um com uma frase sua.
+Q: ~8:09.1 > 8:34.4 | A forma “le lo diamo subito” está correta? {Sim/Não*} | Os pronomes se fundem em “glielo”. A frase fica “glielo diamo subito”.
+Q: ~23:35.3 > 24:05.6 | Como se forma o imperativo negativo de “tu”? {non + infinitivo*/non + particípio/mai + gerúndio} | Com “tu”, usamos “non” e o infinitivo. Os pronomes podem vir antes ou depois do infinitivo.
 
 // Aula 92: Pronomi combinati em história
 # 92
@@ -174,6 +196,8 @@ M: Marta riceve un cappello e ___ mette. {se lo*/glielo/si lo} | Mettersi: se lo
 E: Paolo compra i fiori e gli la dà a Marta. => Paolo compra i fiori e li dà a Marta. / Paolo compra i fiori e glieli dà. | I fiori = li; a Marta = gli: glieli. Não se repete a pessoa. | O Paolo compra as flores e dá para a Marta.
 T: Quem contou isso a você? => Chi te l'ha detto? / Chi te l'ha raccontato? | Ti + lo + ha = te l'ha.
 F: Invente uma pequena história de presente (quem, o quê, para quem) em seis frases, com quatro pronomes combinados.
+Q: ~4:07.7 > 4:24.9 | Como a polícia considera o desaparecimento do professor? {Muito urgente/Pouco urgente*/Sem explicação} | “Considera la cosa poco urgente” indica que a polícia não vê urgência.
+Q: ~12:46.6 > 13:14.0 | Em “ce ne ha parlato”, o que “ne” retoma? {O livro*/O apartamento/A viagem} | “Parlare di quel libro” vira “parlarne”. “Ce” indica a quem ele falou.
 
 // Aula 93: Pronomes relativos (che, cui, il quale)
 # 93
@@ -189,6 +213,8 @@ M: «A cidade em que moro» é: {La città in cui vivo*/La città in che vivo/La
 E: La persona con chi parlo è il capo. => La persona con cui parlo è il capo. / La persona con la quale parlo è il capo. | Com antecedente (la persona), use cui. | A pessoa com quem falo é o chefe.
 T: É a pessoa de quem falei. => È la persona di cui ho parlato. / È la persona di cui parlavo. / È la persona di cui ti ho parlato. | Parlare di: di cui.
 F: Defina seis pessoas ou objetos do seu trabalho com che e com preposição + cui.
+Q: ~2:12.7 > 2:39.7 | O que “il che” pode retomar? {Uma frase inteira*/Somente uma pessoa/Somente um lugar} | No exemplo, “il che” retoma o fato de ter discutido com a esposa.
+Q: ~8:54.2 > 9:14.3 | Com qual palavra o artigo de “la cui moglie” concorda? {cugino/moglie*/cui} | Antes de “cui”, o artigo concorda com o substantivo que vem depois.
 
 // Aula 94: Pronomes relativos che e cui
 # 94
@@ -204,6 +230,8 @@ M: È una persona ___ mi fido. {di cui*/che/a cui} | Fidarsi di: di cui.
 E: Il giorno che in ho cominciato era lunedì. => Il giorno in cui ho cominciato era lunedì. | Tempo: in cui. | O dia em que comecei era segunda.
 T: Eu não entendo o que ele diz. => Non capisco quello che dice. / Non capisco ciò che dice. / Non capisco cosa dice. / Io non capisco quello che dice. | O que = quello che ou ciò che.
 F: Complete sobre você: Il giorno in cui..., La persona a cui..., Una cosa di cui..., Il lavoro che...
+Q: ~0:34.9 > 0:40.8 | Como completar “un’amica ___ telefono spesso”? {a cui*/che/di cui} | “Telefonare a qualcuno” pede a preposição “a”.
+Q: ~2:43.3 > 2:47.4 | Qual relativo substitui o objeto direto de “leggere”? {a cui/che*/di cui} | Em “il libro che sto leggendo”, “che” retoma “il libro”.
 
 // Aula 95: Condizionale passato
 # 95
@@ -219,3 +247,5 @@ M: Ieri Anna ha promesso che mi ___. {avrebbe aiutato*/aiuterebbe/aiuterà ieri}
 E: Ha detto che verrebbe alla riunione, ma non è venuto. => Ha detto che sarebbe venuto alla riunione, ma non è venuto. | O futuro no passado pede o condicional passado. | Ele disse que viria à reunião, mas não veio.
 T: Eu teria feito a mesma coisa. => Avrei fatto la stessa cosa. / Io avrei fatto la stessa cosa. / Avrei fatto lo stesso. | Fare com avere: avrei fatto.
 F: Escreva três coisas que você teria feito de outro jeito e duas promessas que alguém não cumpriu (ha detto che...).
+Q: ~3:08.9 > 3:36.5 | Como uma mulher diz “eu teria partido”? {sarei partita*/avrei partito/sarebbe partita} | Com “essere”, o particípio concorda com quem fala.
+Q: ~6:02.1 > 6:23.0 | Como completar “Se tu mi avessi chiamato, … subito”? {vengo/verrò/sarei venuto*} | A consequência hipotética no passado pede o condizionale passato.

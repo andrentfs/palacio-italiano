@@ -1,4 +1,4 @@
-/* Palácio do Italiano — área Falar (ADR 0035): conversas, frases de memória, sons e um minuto falando.
+/* Palácio do Italiano — área Falar (ADR 0035): conversas, frases de memória, frases próprias, sons e um minuto falando.
    As regras ficam em assets/core/fala.js e portuliano.js; aqui estão as telas, o microfone e a voz. A sombra tem tela própria (sombra.js).
    O app.js chama criar(ctx) uma vez e repassa a rota (#falar…) e os cliques com data-act="fl-…".
    O áudio nunca sai daqui: a gravação para reouvir fica na memória da aba. O reconhecimento de fala é do navegador. */
@@ -153,14 +153,15 @@
         <p class="lead">Entender não basta: só aprende a falar quem fala. São uns 15 minutos: uma conversa, algumas frases e um minuto livre.</p>
         ${metaHTML()}</div><div>${missaoHTML()}</div></div></section>
       <section class="band fl"><div class="wrap">
+        ${minhasHTML()}
         <div class="fl-tit"><h2>Conversas</h2><p class="muted">Situações reais, da mais fácil à mais difícil. A pessoa fala com você e você responde do seu jeito. <b>${fez(dia)} de ${dia.length}</b> feitas.</p></div>
         <div class="fl-convs" id="fl-dia">${dia.map(conversa).join('')}</div>
         <div class="fl-tit"><h2>Italiano para TI</h2><p class="muted">Daily, incidente, revisão de código e entrevista de SRE, em italiano. <b>${fez(ti)} de ${ti.length}</b> feitas.</p>
           <label class="fl-trilha"><input type="checkbox" data-act="fl-trilha"${f.trilha === 'ti' ? ' checked' : ''}> Alternar com as do dia a dia nas minhas sessões</label></div>
         <div class="fl-convs" id="fl-ti">${ti.map(conversa).join('')}</div>
         <div class="cols2 fl-duo">
-          <div class="panel"><h2>Sombra</h2><p>Repita logo depois do professor, com a voz dele no vídeo da aula. É o treino que mais melhora ritmo e entonação.</p>
-            <div class="row">${nav('sombra', 'Repetir com o professor', 'btn')}</div></div>
+          <div class="panel"><h2>Sombra</h2><p>Treine ritmo e entonação repetindo o áudio da aula ou, quando não houver trecho, a voz do navegador.</p>
+            <div class="row">${nav('sombra', 'Ouvir e repetir', 'btn')}</div></div>
           <div class="panel"><h2>Sons do italiano</h2><p>Os ${D.sons.length} sons que entregam o sotaque brasileiro: ouvir a diferença, depois dizer.</p>
             <div class="chips">${D.sons.map(s => { const x = f.sons[s.id]; return `<a class="chip${x && x.ouvir + x.dizer >= 8 ? ' ok' : ''}" href="#falar-som-${s.id}">${esc(s.titulo)}</a>`; }).join('')}</div></div>
         </div>
@@ -238,7 +239,7 @@
     const t = CV.c.turnos[CV.i], r = F.avaliarTurno(t, x.hipoteses);
     falou(x.seg); CV.tentou++; CV.res = r;
     const id = `C:${CV.c.id}:${CV.i}`;
-    if (r.ok && !CV.viu) { if ((ST().fala.cartoes || {})[id]) F.responder(ST(), id, true, agora()); }
+    if (r.ok && !CV.viu && !CV.ajuda) { if ((ST().fala.cartoes || {})[id]) F.responder(ST(), id, true, agora()); }
     else if (CV.viu && !((ST().fala.cartoes || {})[id])) F.responder(ST(), id, false, agora());   // precisou ver: volta nas frases de memória
     ctx.gravar(); conversa(); anunciar(r.ok ? 'Entendido.' : 'Ainda não. ' + ($('#fl-res') || {}).textContent);
   }
@@ -274,7 +275,7 @@ Não me corrija no meio da conversa. Depois de uns 10 turnos, pare e me diga em 
   function frases() {
     if (!FR.total) {
       const tem = Object.keys((ST().fala || {}).cartoes || {}).length;
-      return pagina(`${cab('Frases de memória', '')}<div class="panel"><p>${tem ? 'Nenhuma frase para hoje. As que você já disse voltam na hora certa, antes de esquecer.' : 'As frases aparecem aqui quando você faz uma conversa ou pratica uma aula.'}</p><div class="row">${nav(`falar-conversa-${F.proximaConversa(ST(), D.conversas).id}`, 'Fazer uma conversa', 'btn honey')}${nav('palacio', 'Ir para as aulas')}</div></div>`);
+      return pagina(`${cab('Frases de memória', '')}<div class="panel"><p>${tem ? 'Nenhuma frase para hoje. As que você já disse voltam na hora certa, antes de esquecer.' : 'As frases aparecem aqui quando você faz uma conversa ou pratica uma aula.'}</p><div class="row">${nav(`falar-conversa-${F.proximaConversa(ST(), D.conversas).id}`, 'Fazer uma conversa', 'btn honey')}${nav('palacio', 'Ir para as aulas')}${minhas().length ? nav('falar-minhas', 'Minhas frases') : ''}</div></div>`);
     }
     if (FR.i >= FR.lista.length) {
       if (!FR.gravou) { FR.gravou = true; const d = F.contar(ST(), ctx.hoje(), { n: 0 }); d.f = (d.f || 0) + 1; ctx.gravar(); }
@@ -287,7 +288,7 @@ Não me corrija no meio da conversa. Depois de uns 10 turnos, pare e me diga em 
       <div class="meter"><i style="width:${Math.round(FR.i / FR.lista.length * 100)}%"></i></div>
       <div class="panel fl-frase"><span class="muted small">${FR.fase === 'repetir' ? 'Agora diga você' : 'Diga em italiano'} · ${esc(x.de)}</span><h2>${esc(x.pt)}</h2>
         ${FR.fase !== 'dizer' ? `<div class="fl-mod grande"><b lang="it">${r && !fim ? palavrasHTML(F.comparar(fr, r.ouvido)) : esc(fr)}</b>${ouvirBtn(fr)}</div>` : ''}
-        ${r && r.ouvido ? `<div class="fl-res ${r.ok ? 'ok' : 'no'}" id="fl-res"><b>${r.ok ? (r.repetiu ? 'Isso.' : 'Certo, de memória.') : 'Ainda não.'}</b> ${r.ok && r.score >= 95 ? '' : `Ouvi: <span lang="it">“${esc(bonito(r.ouvido))}”</span>`}${r.ok ? '' : avisosHTML(r.ouvido)}</div>` : ''}
+        ${r && r.ouvido ? `<div class="fl-res ${r.ok ? 'ok' : 'no'}" id="fl-res"><b>${r.contestada ? 'Tentativa contestada.' : r.ok ? (r.repetiu ? 'Isso.' : 'Certo, de memória.') : r.negacaoDiferente ? 'Confira o uso de “non”.' : 'Ainda não.'}</b> ${r.ok && r.score >= 95 ? '' : `Ouvi: <span lang="it">“${esc(bonito(r.ouvido))}”</span>`}${r.ok ? '' : avisosHTML(r.ouvido)}</div>` : ''}
         ${fim ? '<div class="row"><button class="btn honey" data-act="fl-fr-segue" id="fl-segue">Próxima</button></div>'
           : `${entradaHTML({ dica: FR.fase === 'repetir' ? 'Toque e repita' : 'Toque e diga em italiano' })}
           <div class="fl-ajudas">${FR.fase === 'dizer' ? '<button class="fl-link" data-act="fl-fr-ver">Não sei, me mostra</button>' : ''}${r && !r.ok && !r.viu ? '<button class="fl-link" data-act="fl-fr-certo">Eu disse certo, o microfone errou</button>' : ''}${FR.fase === 'repetir' ? '<button class="fl-link" data-act="fl-fr-segue">Pular</button>' : ''}</div>`}</div>`, 'fl-frases');
@@ -297,7 +298,9 @@ Não me corrija no meio da conversa. Depois de uns 10 turnos, pare e me diga em 
   function notaFrase(ok) {
     const x = FR.lista[FR.i];
     if (FR.repetidas.has(x.id)) return;              // a volta na mesma sessão não muda a data
-    F.responder(ST(), x.id, ok, agora());
+    const anterior = ST().fala?.cartoes?.[x.id];
+    const registro = F.responder(ST(), x.id, ok, agora());
+    FR.anterior = { i: FR.i, caixa: anterior?.caixa || 0, erros: anterior?.erros || 0, registro };
     if (ok) FR.certas++; else { FR.repetidas.add(x.id); FR.lista.push(x); }
   }
   function respostaFrase(h) {
@@ -308,6 +311,59 @@ Não me corrija no meio da conversa. Depois de uns 10 turnos, pare e me diga em 
     FR.res = { ...m, ok, repetiu, viu: repetiu }; FR.fase = ok ? 'fim' : 'repetir';
     ctx.gravar(); frases();
     if (!ok || m.score < 95) dizer(m.alvo); anunciar(ok ? 'Certo.' : 'Ainda não. A frase é: ' + m.alvo);
+  }
+
+  /* ---------- minhas frases: treino livre ----------
+     As frases que o aluno escreveu nas aulas. Nada aqui passa por F.responder: só a contagem de falas do dia muda. */
+  let LV = null;
+  const minhas = () => F.proprias(ST(), ctx.aulas()), doGrupo = g => minhas().filter(x => x.grupo === g);
+  const SITUACAO = x => x.grupo === 'aprovada' ? 'Aprovada na verificação' : x.grupo === 'revisar' ? 'Precisa de revisão'
+    : { correta: 'Certa com ajuda ou sem registro da verificação', pouco_natural: 'Compreensível, mas pouco natural', inconclusiva: 'Verificação parcial', nao_avaliada: 'Não avaliada' }[x.veredito] || 'Ainda não verificada';
+  const plural = n => `${n} ${n === 1 ? 'frase' : 'frases'}`;
+  const semFrases = () => { const l = ctx.aulas().find(a => !((ST().aulas[a.id] || {}).frase || '').trim()) || ctx.aulas()[0]; return `<p>Em cada aula, na etapa “Sua frase”, você escreve algo da sua vida. Depois ela aparece aqui para você dizer em voz alta.</p><div class="row">${nav(`aula-${l.num}`, `Escrever na aula ${l.num}`, 'btn')}</div>`; };
+  function minhasHTML() {
+    const l = minhas(), n = l.filter(x => x.grupo !== 'revisar').length;
+    return `<div class="fl-convs"><div class="panel" id="fl-minhas" style="grid-column:1/-1"><h2>Minhas frases</h2>${l.length
+      ? `<p>${n ? `Treino livre com o que você mesmo escreveu: ${plural(n)} para dizer em voz alta, sem nota.` : 'Suas frases pedem uma revisão antes do treino.'}</p><div class="row">${nav('falar-minhas', n ? 'Treinar minhas frases' : 'Ver minhas frases', 'btn')}</div>` : semFrases()}</div></div>`;
+  }
+  function listaMinhas() {
+    const card = x => `<a class="fl-conv" href="#${x.grupo === 'revisar' ? `aula-${x.num}` : `falar-minhas-${x.num}`}"><span class="n">${x.num}</span><span class="tx" style="overflow-wrap:anywhere"><b lang="it">${esc(x.it)}</b><span class="muted small">${SITUACAO(x)}</span></span>${x.grupo === 'revisar' ? '<span class="tag">revisar</span>' : ''}</a>`;
+    const bloco = (g, titulo, sub, rota) => { const l = doGrupo(g); return l.length ? `<div class="fl-tit"><h2>${titulo}</h2><p class="muted">${sub}</p>${rota && l.length > 1 ? `<a href="#falar-minhas-${rota}">Treinar as ${l.length}</a>` : ''}</div><div class="fl-convs" id="fl-minhas-${g}">${l.map(card).join('')}</div>` : ''; };
+    if (!minhas().length) return pagina(`${cab('Minhas frases', '')}<div class="panel">${semFrases()}</div>`);
+    pagina(`${cab('Minhas frases', 'Escolha uma frase sua e diga em voz alta. O treino é livre: não muda notas nem a agenda das revisões.')}
+      ${bloco('livre', 'Sem aprovação', 'Você escolhe se quer treinar. Elas podem ter erros.', 'livres')}
+      ${bloco('aprovada', 'Aprovadas', 'Passaram na verificação da aula. Também voltam sozinhas na revisão.', 'aprovadas')}
+      ${bloco('revisar', 'Para revisar antes', 'Foram apontadas como incorretas. Corrija na aula para não decorar o erro.', '')}`);
+  }
+  function abrirMinhas(qual) {
+    const l = qual === 'livres' ? doGrupo('livre') : qual === 'aprovadas' ? doGrupo('aprovada') : minhas().filter(x => x.num === +qual && x.grupo !== 'revisar');
+    if (!l.length) return listaMinhas();
+    LV = { lista: l, i: 0, oculta: false, res: null, fim: false }; UI.receber = respostaLivre; livre();
+  }
+  function livre() {
+    const topo = `<div class="fl-cab"><a class="fl-voltar" href="#falar-minhas">← Minhas frases</a><span class="muted small">${LV.fim ? '' : `${LV.i + 1} de ${LV.lista.length}`}</span></div>`;
+    if (LV.fim) {
+      pagina(`${topo}<h1>Treino livre feito</h1><div class="panel fl-fim"><p>Você passou por ${plural(LV.lista.length)} suas. Nenhuma nota ou revisão mudou.</p>
+        <div class="row"><button class="btn honey" data-act="fl-lv-denovo">Treinar de novo</button>${nav('falar-minhas', 'Escolher outra')}${nav('falar', 'Voltar')}</div></div>`);
+      foco('h1'); return;
+    }
+    const x = LV.lista[LV.i], r = LV.res, avisos = x.grupo === 'livre' && !LV.oculta ? avisosHTML(x.it) : '';
+    pagina(`${topo}<div class="panel fl-frase"><span class="muted small">${LV.oculta ? 'Diga a sua frase de memória' : 'Leia em voz alta'} · Aula ${x.num} · ${SITUACAO(x)}</span>
+        ${LV.oculta ? `<h2>${esc(x.tarefa)}</h2>` : `<h2 lang="it" id="fl-minha" style="overflow-wrap:anywhere">${r ? palavrasHTML(r) : esc(x.it)}</h2><div class="row">${ouvirBtn(x.it)}</div>`}
+        ${x.grupo === 'livre' && !LV.oculta ? `<p class="muted small">Esta frase não foi aprovada e pode ter erros. <a href="#aula-${x.num}">Rever na aula</a></p>${avisos}` : ''}
+        ${r ? `<div class="fl-res ${r.score >= 80 ? 'ok' : 'no'}" id="fl-res"><b>${r.negacaoDiferente ? 'Confira o uso de “non”.' : r.score >= 95 ? `Você disse a frase inteira${r.memoria ? ', de memória' : ''}.` : 'Compare com a sua frase.'}</b> Ouvi: <span lang="it">“${esc(bonito(r.ouvido))}”</span></div>` : ''}
+        ${entradaHTML({ dica: LV.oculta ? 'Toque e diga de memória' : r ? 'Toque e diga de novo' : 'Toque e leia em voz alta' })}
+        <div class="fl-ajudas"><button class="fl-link" data-act="fl-lv-ocultar">${LV.oculta ? 'Mostrar a frase' : 'Esconder e dizer de memória'}</button></div>
+        <div class="row"><button class="btn ${r ? 'honey' : 'ghost'}" data-act="fl-lv-segue">${LV.i + 1 < LV.lista.length ? 'Próxima frase' : 'Terminar'}</button></div></div>
+      ${avisoPrivacidade()}`, 'fl-frases');
+    if (UI.escrever) { const i = $('#fl-texto'); if (i) i.focus({ preventScroll: true }); }
+  }
+  function respostaLivre(h) {
+    const m = F.melhor(LV.lista[LV.i].it, h.hipoteses);
+    falou(h.seg); ctx.gravar();
+    LV.res = { ...m, memoria: LV.oculta }; LV.oculta = false; livre();
+    if (!UI.escrever) { const b = $('#fl-mic'); if (b) b.focus({ preventScroll: true }); }
+    anunciar(($('#fl-res') || {}).textContent || '');
   }
 
   /* ---------- sons ---------- */
@@ -403,7 +459,7 @@ Responda em português: (1) a minha fala reescrita em italiano natural, mantendo
   function sair() {
     cancelarMic(); calar();
     if (MN) { if (MN.encerrar) MN.encerrar(true); clearInterval(MN.rel); fimAudio(); MN = null; }
-    CV = FR = SN = null; UI.receber = null;
+    CV = FR = SN = LV = null; UI.receber = null;
   }
   function render(h) {
     sair();
@@ -415,6 +471,8 @@ Responda em português: (1) a minha fala reescrita em italiano natural, mantendo
     let m;
     if ((m = /^falar-conversa-(\d+)$/.exec(h))) abrirConversa(+m[1]);
     else if (h === 'falar-frases') abrirFrases();
+    else if (h === 'falar-minhas') listaMinhas();
+    else if ((m = /^falar-minhas-(\d+|livres|aprovadas)$/.exec(h))) abrirMinhas(m[1]);
     else if ((m = /^falar-som-(\w+)$/.exec(h))) abrirSom(m[1]);
     else if ((m = /^falar-minuto-aula-(\d+)$/.exec(h))) abrirMinuto(DA_AULA + ((ctx.aulas().find(x => x.num === +m[1]) || {}).id || 0));
     else if ((m = /^falar-minuto(?:-(\d+))?$/.exec(h))) abrirMinuto(m[1] ? +m[1] : null);
@@ -425,7 +483,7 @@ Responda em português: (1) a minha fala reescrita em italiano natural, mantendo
     if (a === 'mic') return micClique();
     if (a === 'trilha') { const f = F.de(ST()); if (b.checked) f.trilha = 'ti'; else delete f.trilha; ctx.gravar(); inicio(); foco('[data-act="fl-trilha"]'); return toast(b.checked ? 'As próximas conversas alternam TI e dia a dia.' : 'Nas suas sessões, só as conversas do dia a dia.'); }
     if (a === 'enviar') return enviarTexto();
-    if (a === 'modo') { UI.escrever = !UI.escrever; cancelarMic(); return CV ? conversa() : FR ? frases() : SN ? som() : null; }
+    if (a === 'modo') { UI.escrever = !UI.escrever; cancelarMic(); return CV ? conversa() : FR ? frases() : SN ? som() : LV ? livre() : null; }
     if (a === 'dizer') { cancelarMic(); return void dizer(b.dataset.t, { voz: b.dataset.voz || 'f' }); }
     if (CV) {
       if (a === 'cv-ouvido') { CV.soOuvido = b.checked; return; }
@@ -434,8 +492,8 @@ Responda em português: (1) a minha fala reescrita em italiano natural, mantendo
       if (a === 'cv-lento') return void falaNpc(0.65);
       if (a === 'cv-trad') { CV.trad = true; return conversa(); }
       if (a === 'cv-texto') { CV.abriu = true; return conversa(); }
-      if (a === 'cv-ajuda') { CV.ajuda = true; return conversa(); }
-      if (a === 'cv-ver') { CV.viu = true; CV.dicas++; CV.res = null; conversa(); return void dizer(CV.c.turnos[CV.i].modelos[0]); }
+      if (a === 'cv-ajuda') { if (!CV.ajuda) CV.dicas++; CV.ajuda = true; return conversa(); }
+      if (a === 'cv-ver') { CV.viu = true; if (!CV.ajuda) CV.dicas++; CV.res = null; conversa(); return void dizer(CV.c.turnos[CV.i].modelos[0]); }
       if (a === 'cv-certo') { CV.res = { ...CV.res, ok: true, meu: true }; return conversa(); }
       if (a === 'cv-segue') return proximoTurno();
       if (a === 'cv-denovo') { abrirConversa(CV.c.id, { soOuvido: b.dataset.ouvido === '1' }); return proximoTurno(); }
@@ -445,9 +503,27 @@ Responda em português: (1) a minha fala reescrita em italiano natural, mantendo
     }
     if (FR) {
       if (a === 'fr-ver') { notaFrase(false); FR.fase = 'repetir'; FR.res = null; ctx.gravar(); frases(); return void dizer(FR.lista[FR.i].it[0]); }
-      if (a === 'fr-certo') { const x = FR.lista[FR.i]; FR.repetidas.delete(x.id); const k = FR.lista.lastIndexOf(x); if (k > FR.i) FR.lista.splice(k, 1); const c = ST().fala.cartoes[x.id]; c.erros = Math.max(0, c.erros - 1); F.responder(ST(), x.id, true, agora()); FR.certas++; FR.res = { ...FR.res, ok: true }; FR.fase = 'fim'; ctx.gravar(); return frases(); }
+      if (a === 'fr-certo' && FR.res && !FR.res.ok && !FR.res.viu) {
+        const x = FR.lista[FR.i], anterior = FR.anterior;
+        if (anterior?.i === FR.i) {
+          const cartoes = ST().fala.cartoes, atual = cartoes[x.id];
+          if (atual === anterior.registro) {
+            const amanha = new Date(agora()); amanha.setDate(amanha.getDate() + 1); amanha.setHours(3, 0, 0, 0);
+            cartoes[x.id] = { ...atual, caixa: anterior.caixa, erros: anterior.erros, vence: amanha.toISOString() };
+          }
+          FR.repetidas.delete(x.id);
+          const k = FR.lista.lastIndexOf(x); if (k > FR.i) FR.lista.splice(k, 1);
+        }
+        FR.res = { ...FR.res, ok: true, contestada: true }; FR.fase = 'fim'; ctx.gravar(); return frases();
+      }
       if (a === 'fr-segue') { FR.i++; FR.fase = 'dizer'; FR.res = null; calar(); return frases(); }
       if (a === 'fr-mais') return abrirFrases();
+    }
+    if (LV) {
+      cancelarMic(); calar();                          // uma escuta em curso não pode cair na frase seguinte
+      if (a === 'lv-ocultar') { LV.oculta = !LV.oculta; LV.res = null; livre(); if (!UI.escrever) foco('.fl-frase h2'); return; }
+      if (a === 'lv-segue') { LV.res = null; LV.oculta = false; if (++LV.i >= LV.lista.length) LV.fim = true; livre(); return LV.fim || UI.escrever ? undefined : foco('.fl-frase h2'); }
+      if (a === 'lv-denovo') { Object.assign(LV, { i: 0, fim: false, res: null, oculta: false }); livre(); return UI.escrever ? undefined : foco('.fl-frase h2'); }
     }
     if (SN) {
       const q = SN.pares[SN.i];

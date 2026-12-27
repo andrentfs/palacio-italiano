@@ -29,6 +29,7 @@ test('resultado de cada questão', () => {
 test('nota do cartão: falha material nunca vira Difícil', () => {
   const casos = [
     ['3 independentes', ['independente', 'independente', 'independente'], 3],
+    ['contestação limita o cartão a Difícil', ['contestada', 'independente'], 2],
     ['1 autocorreção', ['independente', 'autocorrecao', 'independente'], 2],
     // B6 (segunda auditoria): acerto com a tradução aberta não é recuperação; antes dava 2
     ['1 com tradução', ['com_traducao', 'independente', 'independente'], 1],

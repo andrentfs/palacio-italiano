@@ -1,10 +1,21 @@
 /* Palácio do Italiano — legenda: navegar pelas linhas da legenda de uma aula (ADR 0038).
-   Cada linha é [aparece, começa, termina, italiano, português, [de, até]?] (data/legendas/<vídeo>.json). Funções puras. */
+   Cada linha é [aparece, começa, termina, texto, tradução, [de, até]?, idioma?] (data/legendas/<vídeo>.json). Funções puras. */
 (function (raiz, nome, fabrica) {
   const m = fabrica(raiz);
   if (typeof module === 'object' && module.exports) module.exports = m;
   else (raiz.Palacio = raiz.Palacio || {})[nome] = m;
 })(typeof globalThis !== 'undefined' ? globalThis : this, 'legenda', function (raiz) {
+  const italiana = (linha, base = 'it') => !!linha && (linha[6] || base) === 'it';
+  // O tempo de exibição pode começar segundos antes do áudio. Nunca use a linha retida no silêncio.
+  function proximaFala(linhas, t, base) {
+    return linhas.find(l => l[2] > t && italiana(l, base)) || null;
+  }
+  function escutando(video, linhas, t) {
+    if (!video.bilingue) return video.lingua === 'it';
+    const fala = proximaFala(linhas, t, video.lingua);
+    return !!fala && fala[1] <= t;
+  }
+
   const FOLGA = 0.5;
 
   /** Índice da linha em `t`. Com `limite` (instante de uma pausa), nada que venha depois dele aparece. */
@@ -30,6 +41,7 @@
     linhas.forEach((a, i) => {
       if (deCerto(a) < a[1] - TOL) return;
       for (let j = i; j < Math.min(i + 3, linhas.length); j++) {
+        if (!italiana(linhas[j])) break;
         if (ateCerto(linhas[j]) > linhas[j][2] + TOL) continue;
         const g = linhas.slice(i, j + 1); out.push([a[0], a[1], linhas[j][2], g.map(l => l[3]).join(' '), g.map(l => l[4]).filter(Boolean).join(' ')]); return;
       }
@@ -61,7 +73,7 @@
     const [antes, depois] = String(frase).includes('___') ? String(frase).split('___') : [null, null];
     const a = antes === null ? [] : norm(antes), r = antes === null ? norm(frase) : norm(resposta), f = [...a, ...r, ...(antes === null ? [] : norm(depois))];
     if (f.length < MIN_PALAVRAS || !r.length) return null;
-    const t = [], dono = []; linhas.forEach((l, i) => norm(l[3]).forEach(w => { t.push(w); dono.push(i); }));
+    const t = [], dono = []; linhas.forEach((l, i) => (!italiana(l) ? [''] : norm(l[3])).forEach(w => { t.push(w); dono.push(i); }));
     const precisa = Math.max(MIN_PALAVRAS, Math.ceil(f.length * COBERTURA)), de = a.length, ate = a.length + r.length;
     let melhor = null, ant = new Array(f.length + 1).fill(0);
     for (let i = 0; i < t.length; i++) {
@@ -92,5 +104,5 @@
   /** O trecho em que o professor diz a frase da questão (a mais completa), ou null. */
   const doExercicio = (linhas, e) => frases(e).map(f => fala(linhas, ...f)).filter(Boolean).sort((a, b) => b.cobre - a.cobre)[0] || null;
 
-  return { indice, visivel, trecho, vizinha, exatos, fala, frases, doExercicio };
+  return { italiana, proximaFala, escutando, indice, visivel, trecho, vizinha, exatos, fala, frases, doExercicio };
 });

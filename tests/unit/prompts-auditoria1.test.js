@@ -144,8 +144,8 @@ test('P2-02: o tema (campo livre) entra só como dado entre aspas, com escape, s
   assert.match(r.texto, /não é uma garantia/);
 });
 test('P2-02: significado legítimo preservado (aspas, barras e acentos)', () => {
-  const r = gerar(base([2]), { modalidade: 'revisao', foco: 'tema', tema: 'past "simple" e a/b ação' });
-  assert.ok(r.texto.includes('"past \\"simple\\" e a/b ação"'));
+  const r = gerar(base([2]), { modalidade: 'revisao', foco: 'tema', tema: 'passato "prossimo" e a/b ação' });
+  assert.ok(r.texto.includes('"passato \\"prossimo\\" e a/b ação"'));
 });
 test('P2-02: dados.citar aplica a mesma política a qualquer campo livre', () => {
   const dados = require('../../assets/core/dados.js');
@@ -164,7 +164,7 @@ test('P2-02: o tema também é escapado na tela', () => {
 function estadoGrande({ concluidas = 60, frase = 400 } = {}) {
   const e = estado.vazio();
   for (const a of CURSO.aulas.slice(0, concluidas)) {
-    e.aulas[a.id] = { viu: true, pratica: true, status: 'concluido', data: '2026-11-20', voz: { 0: 80 }, frase: 'She work. '.repeat(40).slice(0, frase), veredito: 'incorreta' };
+    e.aulas[a.id] = { viu: true, pratica: true, status: 'concluido', data: '2026-11-20', voz: { 0: 80 }, frase: 'Lei lavoro. '.repeat(40).slice(0, frase), veredito: 'incorreta' };
     a.exercicios.forEach(x => estado.registrarEvento(e, { k: 'tentativa', t: '2026-12-01T10:00:00.000Z', q: x.id, aula: a.id, ctx: 'revisao', n: 1, ok: false, assist: false, v: x.v }));
     e.fsrs.cartoes[a.id] = { cartao: { dueAt: '2026-12-05T10:00:00.000Z', lastReviewAt: '2026-12-01T10:00:00.000Z', stability: 3, difficulty: 5, state: 2, reps: 2, lapses: 1 } };
   }

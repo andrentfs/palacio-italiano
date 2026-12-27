@@ -31,7 +31,7 @@ MARGEM = 0.25    # segundos antes do trecho, para não cortar a fala
 MARGEM_FIM = 0.4 # e depois dele: a legenda costuma sumir um pouco antes de a pessoa terminar
 SOBRA, TOL = 3.5, 0.35
 LETRAS = "A-Za-zÀÈÉÌÍÒÓÙÚàèéìíòóùú"
-FORA = re.compile(r"\biscriv|\bcanale\b|\bcampanell|learnamo|vaporetto|patreon|instagram|\blink\b|sottotitoli|_", re.I)
+FORA = re.compile(r"\biscriv|commenti|microfono|buon lavoro|video di oggi|questo video|nuovo video|\bcanale\b|\bcampanell|learnamo|vaporetto|patreon|instagram|\blink\b|sottotitoli|_", re.I)
 POUCO_UTEIS = set("il lo la i gli le l un uno una di del della dei a al alla in nel con su per da e o che si è sono non mi ti ci vi ne io tu suo mio come molto più".split())
 FIM_RUIM = set("il lo la i gli le l un uno una di del dello della dei degli delle a al allo alla ai agli alle in nel nella con su sul sulla per da dal dalla e o che si mi ti ci vi ne io come molto più se ma perché quando è sono ho ha senza tra fra ogni può possono usare dire voglio diciamo abbiamo usiamo avere eh alcuni".split())
 
@@ -63,7 +63,7 @@ def minusculas(todas):
 
 
 def frases(cues, comuns):
-    """Remonta as frases: lista de (ini, fim, texto, índices das linhas usadas, letras por linha)."""
+    """Remonta as frases: lista de (ini, fim, texto, índices das linhas usadas, pontuação final)."""
     ws = []
     for i, q in enumerate(cues):
         toks, total = q[3].split(), max(1, len(q[3]))
@@ -93,9 +93,36 @@ def frases(cues, comuns):
     return out
 
 
-def candidatas(cues, comuns):
+def permitida(q, pt_bilingue):
+    """Linha que pode virar ditado. Aula pt bilíngue: só o italiano (x[6] == 'it'). Aula it: não 'mul', 'pt' nem 'en'."""
+    tag = q[6] if len(q) > 6 else None
+    return tag == "it" if pt_bilingue else tag not in ("mul", "pt", "en")
+
+
+def corridas(cues, pt_bilingue):
+    """Trechos contínuos de linhas permitidas: [(índice da primeira no vídeo, linhas)]. Linha proibida corta a frase."""
+    out, ini = [], None
+    for i in range(len(cues) + 1):
+        if i < len(cues) and permitida(cues[i], pt_bilingue):
+            if ini is None:
+                ini = i
+        elif ini is not None:
+            out.append((ini, cues[ini:i]))
+            ini = None
+    return out
+
+
+def candidatas(cues, comuns, pt_bilingue=False):
     r = []
-    for ini, fim, txt, linhas, _p in frases(cues, comuns):
+    usaveis = [q for q in cues if permitida(q, pt_bilingue)]
+    # Em legendas pontuadas, uma pausa ou maiúscula no meio da fala não encerra a frase.
+    # O corte por maiúscula continua disponível nas transcrições sem pontuação.
+    pontuadas = any(re.search(r"[.?!](?:\s|$)", q[3]) for q in usaveis)
+    sentencas = [(off, s) for off, trecho in corridas(cues, pt_bilingue) for s in frases(trecho, comuns)]
+    for off, (ini, fim, txt, linhas, pontuada) in sentencas:
+        linhas = [i + off for i in linhas]          # índices de volta ao vídeo inteiro
+        if (pontuadas and not pontuada) or txt.endswith("..."):
+            continue
         ws, dur = palavras(txt), fim - ini
         if not (MIN_PAL <= len(ws) <= MAX_PAL and MIN_DUR <= dur <= MAX_DUR):
             continue
@@ -119,15 +146,20 @@ def candidatas(cues, comuns):
         de, ate = (a[5][0] if len(a) > 5 else a[1]), (b[5][1] if len(b) > 5 else b[2])
         if ini - de > SOBRA or ate - fim > SOBRA:
             continue
-        if not pt and (ini - de > TOL or ate - fim > TOL):
+        if (not pt or not pontuada) and (ini - de > TOL or ate - fim > TOL):
             continue              # pedaço sem tradução própria e com outra fala junto: em geral é meia frase
         r.append({"ini": ini, "fim": fim, "de": de, "ate": ate, "folga": ini - de > TOL or ate - fim > TOL, "en": txt, "pt": pt, "ws": {w.lower() for w in ws}})
     return r
 
 
+def pt_bilingue(aula):
+    video = aula.get("video") or {}
+    return video.get("lingua") == "pt" and video.get("bilingue") is True
+
+
 def escolher(aula, cues, comuns):
     vocab = vocabulario(aula)
-    cands = candidatas(cues, comuns)
+    cands = candidatas(cues, comuns, pt_bilingue(aula))
     for x in cands:
         x["pontos"] = min(3, len(x["ws"] & vocab)) + (1.5 if x["pt"] else 0) + (0 if x["folga"] else 2.5)
     cands.sort(key=lambda x: (-x["pontos"], x["ini"]))
@@ -146,9 +178,12 @@ def montar():
     leg = {}
     for a in curso["aulas"]:
         arq = ROOT / "data" / "legendas" / f"{a['video']['id']}.json"
-        if arq.exists() and a["video"].get("lingua") != "pt":         # aulas em português não servem de ditado
+        # aulas em português só servem de ditado quando são bilíngues (então só o italiano conta: ver permitida)
+        if arq.exists() and (a["video"].get("lingua") != "pt" or pt_bilingue(a)):
             leg[a["id"]] = json.loads(arq.read_text(encoding="utf-8"))
-    comuns = minusculas(leg.values())
+    # as palavras comuns vêm só das aulas em italiano, como antes
+    por_id = {a["id"]: a for a in curso["aulas"]}
+    comuns = minusculas(v for k, v in leg.items() if not pt_bilingue(por_id[k]))
     out, sem = {}, []
     for a in curso["aulas"]:
         if a["id"] not in leg:

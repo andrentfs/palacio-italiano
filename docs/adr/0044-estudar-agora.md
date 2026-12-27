@@ -26,7 +26,7 @@ sob o topo, para não cobrir a legenda do vídeo.
 
 A tela final lista o que foi treinado e quando volta, o que ficou para depois e o que vem amanhã.
 
-**Espanhol para TI:** 10 conversas (daily, incidente, suporte, revisão de código, arquitetura, migração, prazo, pós-incidente e duas de
+**Italiano para TI:** 10 conversas (daily, incidente, suporte, revisão de código, arquitetura, migração, prazo, pós-incidente e duas de
 entrevista de SRE) em `conteudo/conversas-ti.txt`, com `trilha: "ti"`. Só entram na sessão de quem marca a opção, e aí alternam com as do
 dia a dia, que são graduadas do fácil ao difícil.
 
@@ -44,4 +44,9 @@ dias, e gera um lembrete diário em iCalendar para o calendário da própria pes
 `estado.estudo` é opcional, entra no backup e é validado: tempo escolhido, sessão em curso, sessões e minutos por dia, data da última
 cópia e hora do lembrete. O site sabe que gerou a cópia e o lembrete, não que a pessoa guardou o arquivo. Os minutos de cada etapa são
 estimativas, exceto os da aula, que usam a duração do vídeo e o ritmo medido. As conversas de TI foram escritas com IA e ainda não foram
-revisadas por um professor de espanhol.
+revisadas por um professor de italiano.
+
+
+## Adaptação da sessão
+
+O planejador considera os últimos 14 dias. A taxa de acertos independentes só entra no cálculo com pelo menos seis tentativas. Contestações e avaliações externas de IA ficam de fora. A fila de revisões e os erros pendentes também orientam a distribuição dos minutos. A tela explica os ajustes antes de começar. As datas do FSRS, o nivelamento e as metas do plano permanecem iguais.

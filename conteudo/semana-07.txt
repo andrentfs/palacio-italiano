@@ -14,6 +14,8 @@ M: È vero che lui ___ tre lingue. {parla*/parli/parlasse} | È vero che = fato:
 E: So che lui sia un bravo oratore. => So che lui è un bravo oratore. / So che è un bravo oratore. | Certeza não pede congiuntivo. | Sei que ele é um bom orador.
 T: É possível que chova. => È possibile che piova. | Possibilidade: congiuntivo.
 F: Escreva três fatos com so che ou è vero che e três opiniões com temo che, mi sembra che ou è possibile che.
+Q: ~6:33.0 > 6:58.3 | Qual modo a professora associa a opiniões, sentimentos e dúvidas? {imperativo/congiuntivo*/infinito} | Os exemplos usam o congiuntivo na oração subordinada.
+Q: ~13:27.8 > 13:54.7 | A ação indicada por “ieri” ocorre quando em relação à principal? {Antes*/Ao mesmo tempo/Depois} | A explicação apresenta uma ação passada em relação ao verbo principal.
 
 // Aula 112: Congiuntivo vs indicativo (sia vs è)
 # 112
@@ -29,6 +31,8 @@ M: Forse ___ meglio aspettare. {è*/sia/fosse} | Forse vai com indicativo.
 E: Mi sembra che è stanco. => Mi sembra che sia stanco. / Mi sembra stanco. | Mi sembra che + congiuntivo. | Parece-me que ele está cansado.
 T: É o filme mais bonito que já vi. => È il film più bello che io abbia mai visto. / È il film più bello che abbia mai visto. / È il film più bello che io abbia visto. / È il film più bello che abbia visto. | Superlativo + che pede congiuntivo.
 F: Dê a sua opinião sobre um filme em seis frases: três com secondo me è e três com penso che sia ou mi sembra che sia.
+Q: ~2:39.3 > 2:54.7 | “Secondo me” por si só pede o subjuntivo? {Não*/Sim} | A expressão introduz uma opinião, mas não é uma oração principal com um verbo que exija o subjuntivo.
+Q: ~7:32.9 > 7:42.5 | Que tipo de consequência caracteriza a oração concessiva? {Inesperada*/Inevitável/Sempre futura} | “Anche se” introduz um fato que poderia levar a um resultado diferente.
 
 // Aula 113: Periodo ipotetico (1º, 2º, 3º e misto)
 # 113
@@ -44,6 +48,8 @@ M: Se ___ ricco, viaggerei sempre. {fossi*/sarei/sono stato} | Depois de se hipo
 E: Se avrei tempo, verrei con te. => Se avessi tempo, verrei con te. | O condicional não entra depois de se. | Se eu tivesse tempo, iria com você.
 T: Se eu fosse você, eu ficaria. => Se fossi in te, resterei. / Se io fossi in te, resterei. / Se fossi in te, rimarrei. / Se fossi te, resterei. | A expressão é se fossi in te.
 F: Complete de três jeitos: Se piove..., Se fossi famoso..., Se fossi nato in Italia...
+Q: ~1:42.0 > 2:00.8 | O que a pessoa fará se passar na prova? {Comemorará com os amigos*/Fará outra prova/Viajará sozinha} | “Festeggerò con i miei amici” está no futuro simples.
+Q: ~4:12.5 > 4:33.5 | Como se chama a construção que combina uma hipótese passada com uma consequência presente? {Periodo ipotetico misto*/Imperativo/Presente storico} | A hipótese não ocorreu no passado, mas sua consequência seria sentida agora.
 
 // Aula 114: Periodo ipotetico 1º e 2º tipo
 # 114
@@ -59,6 +65,8 @@ M: Se ___ Anna, salutala! {vedi*/vedessi/vedresti} | Situação real com imperat
 E: Se posso, verrei con te domani, ma lavoro. => Se potessi, verrei con te domani, ma lavoro. | Eu não posso, então é hipótese: potessi. | Se eu pudesse, iria com você amanhã, mas trabalho.
 T: Se chover, fico em casa. => Se piove, resto a casa. / Se piove, sto a casa. / Se pioverà, resterò a casa. / Se piove, rimango a casa. | O português usa «chover»; o italiano, presente ou futuro.
 F: Escreva três planos com se + presente e três sonhos com se + congiuntivo imperfetto.
+Q: ~2:26.2 > 2:47.3 | Se pedirem pizza, qual será a escolha? {Una margherita*/Una marinara/Una quattro formaggi} | Em “se ordiniamo una pizza, io prendo una margherita”, os dois verbos estão no presente.
+Q: ~7:46.4 > 8:04.8 | Por que a pessoa não compraria o carro? {Falta dinheiro*/Não sabe dirigir/O carro já foi vendido} | A frase “non ho i soldi” explica a condição que não se realiza.
 
 // Aula 115: Periodo ipotetico 3º tipo (irrealtà)
 # 115
@@ -74,6 +82,8 @@ M: Se mi ___ ascoltato, non sarebbe successo. {avessi*/avresti/avevi avuto} | Se
 E: Se avrei studiato, avrei passato l'esame. => Se avessi studiato, avrei passato l'esame. / Se avessi studiato, avrei superato l'esame. | Nunca condicional depois de se. | Se eu tivesse estudado, teria passado na prova.
 T: Se não tivesse chovido, teríamos saído. => Se non avesse piovuto, saremmo usciti. / Se non fosse piovuto, saremmo usciti. / Se non avesse piovuto, saremmo uscite. | Uscire com essere: saremmo usciti.
 F: Escreva três «ainda bem» (Se non avessi..., avrei perso...) e três arrependimentos.
+Q: ~2:59.1 > 3:18.8 | Por que essa hipótese passada é irreal? {O fato já aconteceu e não pode ser mudado*/A ação ainda está sendo planejada/É uma ordem} | O terceiro tipo imagina um passado diferente do que aconteceu.
+Q: ~8:11.5 > 8:26.1 | Que esporte a pessoa praticaria se fosse mais alta? {Tênis/Vôlei/Basquete*} | “Giocherei a basket” usa o condicional para uma possibilidade imaginada.
 
 // Aula 116: Periodo ipotetico completo
 # 116
@@ -89,6 +99,8 @@ M: «Se eu tivesse dinheiro, compraria» (agora): {Se avessi i soldi, lo comprer
 E: Se io sarei il direttore, cambierei tutto. => Se io fossi il direttore, cambierei tutto. / Se fossi il direttore, cambierei tutto. | Se + fossi. | Se eu fosse o diretor, mudaria tudo.
 T: Se eu soubesse, eu diria a você. => Se lo sapessi, te lo direi. / Se sapessi, te lo direi. | 2º tipo: sapessi, direi.
 F: Escolha um tema (dinheiro, amor, trabalho) e escreva a mesma hipótese nos três tapetes.
+Q: ~2:52.2 > 3:24.0 | Qual combinação é apresentada para uma hipótese real? {Presente com presente*/Infinitivo com gerúndio/Dois particípios} | Uma possibilidade é usar “se” com presente e a consequência também no presente.
+Q: ~7:09.9 > 7:19.9 | Por que a pessoa não pode preparar o bolo? {Não comprou ovos*/Faltou açúcar/O forno quebrou} | “Non ho comprato le uova” é o fato que torna a hipótese irreal.
 
 // Aula 117: Forma passiva (essere/venire/andare)
 # 117
@@ -104,6 +116,8 @@ M: O agente da passiva vem com: {da*/per/di} | Scritto da Dante. O português us
 E: Il libro è stato scritto per Umberto Eco. => Il libro è stato scritto da Umberto Eco. | Agente: da. Per seria «para». | O livro foi escrito por Umberto Eco.
 T: O bilhete foi comprado ontem. => Il biglietto è stato comprato ieri. | Foi comprado = è stato comprato.
 F: Escreva cinco frases passivas sobre livros, filmes ou monumentos (è stato scritto da, è stata costruita nel...).
+Q: ~3:31.0 > 4:00.2 | Como se forma a passiva no exemplo? {essere + particípio*/avere + gerúndio/stare + infinitivo} | O auxiliar mantém o tempo e o modo da forma ativa.
+Q: ~11:11.8 > 11:45.6 | Que função tem “si” em “qui si vende il pane”? {Reflexiva/Passiva*/Recíproca} | A frase equivale a “qui il pane viene venduto”.
 
 // Aula 118: Forma passiva com venire
 # 118
@@ -118,6 +132,8 @@ M: Qual frase mostra um estado, e não uma ação? {La finestra è rotta*/La fin
 E: Ieri il film è venuto premiato. => Ieri il film è stato premiato. | Em tempos compostos, só essere. | Ontem o filme foi premiado.
 T: O pão é preparado de noite. => Il pane viene preparato di notte. / Il pane è preparato di notte. / Il pane viene fatto di notte. | Processo: viene preparato.
 F: Explique como se faz um prato ou como funciona o seu trabalho em seis frases com viene ou vengono.
+Q: ~1:20.9 > 1:46.1 | O que “venire” destaca na passiva? {A ação em curso*/Uma obrigação/Uma posse} | “Venire” dá um caráter mais dinâmico à ação.
+Q: ~4:12.3 > 4:32.1 | Como dizer que o prefeito foi eleito no ano passado? {Il sindaco è stato eletto*/Il sindaco ha eletto/Il sindaco si elegge} | No passado composto, a passiva usa “è stato” e o particípio “eletto”.
 
 // Aula 119: Usos da forma passiva
 # 119
@@ -133,6 +149,8 @@ M: Passe para a passiva: «Il pubblico applaude l'attore». {L'attore è applaud
 E: I quadri sono stato rubati. => I quadri sono stati rubati. | Os dois particípios concordam: stati rubati. | Os quadros foram roubados.
 T: A lei foi aprovada ontem. => La legge è stata approvata ieri. / Ieri è stata approvata la legge. | È stata approvata.
 F: Escreva cinco manchetes sobre a sua cidade, na passiva ou só com o particípio.
+Q: ~2:29.9 > 2:49.2 | Em “il libro è scritto da Fabiano”, quem recebe a ação? {Fabiano/Il libro*/O leitor} | O livro é o sujeito da passiva e recebe a ação de escrever.
+Q: ~7:00.5 > 7:23.0 | Com que palavra o particípio de “scrivere” concorda no exemplo? {lettere*/verbo/passato} | Com “lettere”, feminino plural, o particípio é “scritte”.
 
 // Aula 120: Discorso indiretto
 # 120
@@ -148,6 +166,8 @@ M: «Verrò domani». Ha detto che ___ il giorno dopo. {sarebbe venuto*/verrebbe
 E: Mi ha detto che aspetto fuori. => Mi ha detto di aspettare fuori. | Ordem relatada: di + infinitivo. | Ele me disse para esperar lá fora.
 T: Ela me perguntou se eu falava italiano. => Mi ha chiesto se parlavo italiano. / Mi ha chiesto se parlassi italiano. / Lei mi ha chiesto se parlavo italiano. | Pergunta de sim ou não: se.
 F: Escreva cinco frases que alguém disse a você esta semana e passe todas para o discurso indireto (ha detto che, mi ha chiesto se, mi ha detto di).
+Q: ~3:20.1 > 3:33.0 | Como “vidi” aparece no discurso indireto depois de “ha detto che”? {aveva visto*/vede/vedrà} | A ação de ver é anterior à fala relatada.
+Q: ~10:39.8 > 10:58.7 | Que estrutura permite relatar o pedido de comprar um sorvete? {chiedere di + infinitivo*/chiedere a + particípio/chiedere per + gerúndio} | “Gli chiede di comprare un gelato” reproduz o pedido.
 
 // Aula 121: 5 erros comuns no discorso indiretto
 # 121
@@ -163,6 +183,8 @@ M: «La mia macchina è rotta». Anna ha detto che la ___ macchina era rotta. {s
 E: Ieri ha detto che oggi verrà, e invece non è venuto. => Ieri ha detto che oggi sarebbe venuto, e invece non è venuto. / Ieri ha detto che sarebbe venuto oggi, e invece non è venuto. | Futuro no passado: sarebbe venuto. | Ontem ele disse que hoje viria, mas não veio.
 T: Ele me disse para não esperar. => Mi ha detto di non aspettare. | Di non + infinitivo.
 F: Conte uma fofoca em seis frases indiretas e confira os cinco erros um por um.
+Q: ~7:46.9 > 8:09.6 | O que a professora sugere fazer com as frases de exemplo? {Adaptá-las à própria vida*/Ignorar os exemplos/Estudar apenas as terminações} | A sugestão é personalizar os exemplos e revisá-los diariamente.
+Q: ~23:02.2 > 23:28.9 | Ao relatar uma fala passada, como se pode substituir “domani”? {il giorno dopo*/il giorno prima/ieri} | Também se pode dizer “il giorno seguente” ou “l’indomani”.
 
 // Aula 122: Usos avançados do gerundio
 # 122
@@ -178,6 +200,8 @@ M: «Tendo terminado o trabalho» é: {Avendo finito il lavoro*/Essendo finito i
 E: Ho visto Marco uscendo dal cinema (era lui che usciva). => Ho visto Marco che usciva dal cinema. / Ho visto Marco uscire dal cinema. | O gerúndio fala do sujeito (eu). Para o Marco: che usciva ou uscire. | Vi o Marco saindo do cinema.
 T: É errando que se aprende. => Sbagliando si impara. / Si impara sbagliando. / Sbagliando s'impara. | Provérbio: sbagliando s'impara.
 F: Escreva uma frase para cada uso: modo, causa, quando, condição e pur + gerúndio.
+Q: ~5:00.1 > 5:15.5 | Qual verbo acompanha o gerúndio na construção progressiva apresentada? {essere/stare*/fare} | Em “stai facendo”, o verbo conjugado é “stare”.
+Q: ~14:42.3 > 14:55.3 | Qual forma é um gerúndio passado? {dormendo/avendo dormito*/dormire} | “Avendo” mais o particípio “dormito” forma o gerúndio passado.
 
 // Aula 123: Usos avançados do infinito
 # 123
@@ -193,6 +217,8 @@ M: «Mandei consertar o carro» é: {Ho fatto riparare la macchina*/Ho mandato r
 E: Dopo parlare con lui, ho capito. => Dopo aver parlato con lui, ho capito. | Dopo pede o infinitivo passado. | Depois de falar com ele, entendi.
 T: Deixe-me falar! => Lasciami parlare! / Fammi parlare! / Mi lasci parlare! | Lasciare + infinitivo.
 F: Escreva seis frases com prima di, dopo aver, senza, invece di, fare + infinitivo e lasciare + infinitivo.
+Q: ~7:19.0 > 7:33.6 | O que a pessoa não pode negar sobre ela? {Que ela tem talento*/Que ela se esforça muito/Que ela desistiu} | “Non posso negare che lei abbia talento” reconhece o talento dela.
+Q: ~14:30.1 > 14:44.3 | Qual infinitivo substitui “che sia” no exemplo da cidade? {avere/essere*/stare} | A nova construção é “che tutti pensano essere pericolosa”.
 
 // Aula 124: Participio presente e passato
 # 124
@@ -207,6 +233,8 @@ M: «Appena arrivata, ha telefonato». Quem chegou? {Ela, a mesma que telefonou*
 E: Finito la riunione, siamo andati a pranzo. => Finita la riunione, siamo andati a pranzo. | Riunione é feminina: finita. | Terminada a reunião, fomos almoçar.
 T: Terminado o filme, fomos para casa. => Finito il film, siamo andati a casa. / Finito il film, siamo tornati a casa. / Finito il film, siamo andate a casa. | Finito il film, com particípio absoluto.
 F: Reescreva cinco frases com «dopo aver...» usando o particípio absoluto (Finito..., Letta..., Arrivati...).
+Q: ~5:58.0 > 6:06.6 | Em que o particípio concorda no exemplo apresentado? {Gênero e número*/Tempo e modo/Pessoa e tempo} | O professor destaca a concordância em gênero e número.
+Q: ~11:20.1 > 11:33.7 | Por que o exemplo usa “vista la confusione”? {Concorda com Luca/Concorda com confusione*/É invariável} | O particípio “vista” concorda com o substantivo feminino singular “confusione”.
 
 // Aula 125: Passato remoto e irregulares
 # 125
@@ -222,6 +250,8 @@ M: «Eles foram» (passato remoto de essere) é: {furono*/fumo/erano} | Essere: 
 E: Dante nascette a Firenze. => Dante nacque a Firenze. | Nascere é irregular: nacqui, nacque, nacquero. | Dante nasceu em Florença.
 T: O rei disse não. => Il re disse di no. / Il re disse no. | Dire: dissi, disse, dissero.
 F: Escreva a biografia de um personagem histórico em seis frases, no passato remoto.
+Q: ~2:02.3 > 2:18.5 | Que parte de “parlare” a professora retira no primeiro passo mostrado? {-re*/-la/-pa} | Retirando “-re”, resta “parla-” para a formação ensinada no vídeo.
+Q: ~6:27.8 > 6:46.1 | Que sequência de letras marca a exceção discutida? {RR*/LL/TT} | Alguns verbos com RR antes da terminação apresentam RS em formas do passado remoto.
 
 // Aula 126: 15 conectivos avançados
 # 126
@@ -237,6 +267,8 @@ M: «Non mi disturbi, ___ mi fa piacere!» {anzi*/quindi/cioè} | Anzi = pelo co
 E: Io sono alto, infatti mio fratello è basso. => Io sono alto, invece mio fratello è basso. / Io sono alto, mio fratello invece è basso. | Contraste: invece. Infatti serve para confirmar. | Eu sou alto; já o meu irmão é baixo.
 T: Além disso, é muito caro. => Inoltre è molto caro. / Inoltre, è molto caro. / In più è molto caro. | Além disso = inoltre.
 F: Escreva um parágrafo de seis frases sobre a sua cidade com inoltre, tuttavia, quindi, infatti, invece e insomma.
+Q: ~3:32.2 > 3:49.5 | Qual é a função de “dunque” neste trecho? {Introduzir uma conclusão*/Indicar lugar/Negar uma condição} | A aula aproxima “dunque” de “quindi” e “in conclusione”.
+Q: ~6:34.9 > 6:48.5 | Como dizer “caso precise de ajuda” no exemplo? {qualora avessi bisogno di aiuto*/quando ho bisogno di aiuto/perché hai bisogno di aiuto} | “Qualora” introduz uma hipótese e vem acompanhado do congiuntivo.
 
 // Aula 127: Conectivos + congiuntivo (affinché, purché...)
 # 127
@@ -252,6 +284,8 @@ M: Ti presto il libro ___ tu me lo restituisca. {purché*/anche se/perché sì} 
 E: Prima che il film comincia, spegni il telefono. => Prima che il film cominci, spegni il telefono. | Prima che + congiuntivo. | Antes que o filme comece, desligue o telefone.
 T: Embora esteja chovendo, saímos. => Benché piova, usciamo. / Sebbene piova, usciamo. / Nonostante piova, usciamo. / Benché stia piovendo, usciamo. | Benché + congiuntivo.
 F: Escreva cinco frases, uma com cada conectivo: benché, affinché, purché, prima che, a meno che non.
+Q: ~2:11.3 > 2:38.2 | Em “Ripetilo, affinché tutti lo sappiano”, qual é a finalidade? {Que todos saibam*/Que ninguém entre/Que todos saiam} | “Affinché” introduz uma finalidade e pede o subjuntivo.
+Q: ~6:26.2 > 6:50.4 | Que ocasião é mencionada depois de “anche se era…”? {Meu aniversário*/Uma festa de casamento/Um feriado} | “Il mio compleanno” significa “meu aniversário”.
 
 // Aula 128: 10 expressões idiomáticas essenciais
 # 128
@@ -266,6 +300,8 @@ M: Alguém diz «In bocca al lupo!». O que você responde? {Crepi!*/Grazie, anc
 E: Questa macchina costa gli occhi della faccia. => Questa macchina costa un occhio della testa. | Em italiano é um olho só, e da cabeça. | Este carro custa os olhos da cara.
 T: É muito fácil, é brincadeira de criança. => È molto facile, è un gioco da ragazzi. / È facilissimo, è un gioco da ragazzi. | Gioco da ragazzi.
 F: Escreva uma pequena história com quatro expressões da aula.
+Q: ~3:34.3 > 3:51.2 | As expressões idiomáticas admitem alguma variação? {Em alguns casos, sim*/Nunca/Sempre, sem limites} | A explicação reconhece que certas expressões permitem alguma variação.
+Q: ~11:12.4 > 11:24.3 | O que significa “non valere la pena”? {Não valer a pena*/Pagar uma multa/Perder o horário} | O “non” nega a ideia de que o esforço compensa.
 
 // Aula 129: Verbos pronominais (farcela, andarsene...)
 # 129
@@ -281,6 +317,8 @@ M: «Marco ce l'ha con te» quer dizer: {O Marco está bravo com você*/O Marco 
 E: Finalmente ho fatto! Ho passato l'esame! => Finalmente ce l'ho fatta! Ho passato l'esame! / Finalmente ce l'ho fatta! Ho superato l'esame! | Conseguir = farcela: ce l'ho fatta. | Finalmente consegui! Passei na prova!
 T: Eu consigo! => Ce la faccio! / Ce la posso fare! / Io ce la faccio! | Farcela: ce la faccio.
 F: Conte algo difícil que você conseguiu, usando ce l'ho fatta, me la cavo e non te la prendere.
+Q: ~2:33.6 > 2:58.8 | Que partícula caracteriza a classe de verbos apresentada agora? {ci*/ne/la} | O exemplo “entrarci” termina em “-ci”.
+Q: ~7:21.6 > 7:38.5 | Qual verbo ilustra a classe em “-sene”? {fregarsene*/farcela/entrarci} | “Fregarsene” é uma forma coloquial de dizer que alguém não se importa.
 
 // Aula 130: Verbos pronominais com NE
 # 130
@@ -296,3 +334,5 @@ M: «Você não vai se arrepender» é: {Non te ne pentirai*/Non ti ne pentirai/
 E: Lei si ne è andata. => Lei se n'è andata. / Se n'è andata. / Lei se ne è andata. | Si antes de ne vira se: se n'è andata. | Ela foi embora.
 T: Vou embora. => Me ne vado. / Io me ne vado. / Vado via. | Andarsene ou andare via.
 F: Escreva uma cena de seis frases em que alguém vai embora de uma festa, usando quatro verbos com ne.
+Q: ~4:03.8 > 4:33.0 | Qual sentido “pensarci” ganha em “ci penso io”? {Eu cuido disso*/Eu penso nele/Eu me esqueci} | Com o pronome pessoal no fim, a pessoa assume a tarefa.
+Q: ~11:02.9 > 11:18.0 | Qual palavra distingue a forma negativa da afirmativa no trecho? {non*/ci/che} | O professor contrasta a construção de “fregarsene” com e sem “non”.

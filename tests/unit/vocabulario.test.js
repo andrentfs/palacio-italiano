@@ -23,8 +23,8 @@ test('procurar acha a forma base das flexões comuns', () => {
 test('o dicionário cobre pelo menos 95% das palavras das aulas, das conversas e das legendas em italiano', () => {
   const curso = require('../../data/curso.json').aulas, fala = require('../../data/fala.json');
   const textos = curso.flatMap(a => a.exemplos).concat(fala.conversas.flatMap(c => c.turnos.flatMap(x => [x.it, ...x.modelos])));
-  for (const a of curso.filter(x => x.video.lingua === 'it' && x.video.legenda))      // as 20 primeiras são em português
-    for (const l of JSON.parse(fs.readFileSync(path.join(__dirname, `../../data/legendas/${a.video.id}.json`), 'utf8'))) textos.push(l[3]);
+  for (const a of curso.filter(x => x.video.legenda))
+    for (const l of JSON.parse(fs.readFileSync(path.join(__dirname, `../../data/legendas/${a.video.id}.json`), 'utf8'))) if (L.italiana(l, a.video.lingua)) textos.push(l[3]);
   let t = 0, ok = 0;
   for (const s of textos) for (const x of V.dividir(s)) if (x.palavra) { t++; if (V.procurar(DIC, x.t)) ok++; }
   assert.ok(t > 3000 && ok / t >= .95, `${ok} de ${t}`);

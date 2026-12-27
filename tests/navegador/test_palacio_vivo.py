@@ -359,3 +359,30 @@ def test_menu_de_baixo_nao_rouba_o_toque_ao_sair_de_um_campo(pagina):
     assert p.evaluate('window.toques') == 1, (alvo, p.evaluate('[window.trilha, innerHeight, scrollY]'))
     p.evaluate('document.activeElement.blur()')
     p.wait_for_function("getComputedStyle(document.querySelector('.abas')).visibility === 'visible'")
+
+
+def test_legenda_automatica_do_catalogo_tem_aviso_e_traducao(pagina):
+    pg = pagina(init=PLAYER)
+    p = pg.abrir('aula-25')
+    p.wait_for_function('window.yt')
+    p.evaluate('yt.t = 2; yt.st = 1')
+    p.wait_for_selector('#vcap .pal')
+    assert 'legenda automática' in p.inner_text('.lingua')
+    assert 'articoli' in p.inner_text('#vcap')
+    p.click('#ptbtn')
+    p.wait_for_selector('#vpt-t')
+    assert 'artigos' in p.inner_text('#vpt-t')
+    assert not pg.erros_js
+
+
+def test_video_bilingue_so_oferece_dicionario_em_italiano(pagina):
+    pg = pagina(init=PLAYER)
+    p = pg.abrir('aula-27')
+    p.wait_for_function('window.yt')
+    p.evaluate('yt.t = 1; yt.st = 1')
+    p.wait_for_function("document.querySelector('#vcap').textContent.includes('Hello')")
+    assert not p.query_selector('#vcap .pal')
+    assert 'italiano e inglês' in p.inner_text('.lingua')
+    p.evaluate('yt.t = 75; yt.st = 1')
+    p.wait_for_selector('#vcap .pal', timeout=5000)
+    assert not pg.erros_js

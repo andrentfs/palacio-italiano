@@ -75,7 +75,7 @@
     return casca('treino', `${barra('Treino ·', m.i, m.n)}
       <div class="ex"><div class="exhead"><div class="extag rev">${esc(m.tipoNome)} · aula ${P.numAula(m.aula.id)}: ${esc(m.aula.titulo)}</div></div>
       ${m.corpo}
-      ${m.fim ? `<div class="fb ${m.ok ? 'ok' : 'no'}" id="tr-fb" tabindex="-1">${m.ok ? '<b>Correto!</b>' : `<b>Ainda não.</b> Resposta: <b>${esc(m.certa)}</b>${/[.?!]$/.test(m.certa) ? '' : '.'}`} ${esc(m.explica)}${m.diffHTML ? `<div class="small" style="margin-top:4px">${m.diffHTML}</div>` : ''}${!m.ok ? '<div class="small" style="margin-top:6px">Ela volta no fim deste treino.</div>' : ''}</div>
+      ${m.fim ? `<div class="fb ${m.ok ? 'ok' : 'no'}" id="tr-fb" tabindex="-1">${m.contestada ? '<b>Resposta contestada.</b>' : m.ok ? '<b>Correto!</b>' : `<b>Ainda não.</b> Resposta: <b>${esc(m.certa)}</b>${/[.?!]$/.test(m.certa) ? '' : '.'}`} ${esc(m.explica)}${m.diffHTML ? `<div class="small" style="margin-top:4px">${m.diffHTML}</div>` : ''}${!m.ok ? '<div class="small" style="margin-top:6px">Ela volta no fim deste treino.</div>' : ''}</div>
         ${m.contestavel ? '<button class="btn ghost small" data-act="tr-contest" style="margin-top:8px">Minha resposta também estava certa</button>' : ''}${m.clipe || ''}` : ''}
       <div class="row">${m.fim ? `<button class="btn honey" data-act="tr-next" id="nextbtn">${m.ultima ? 'Ver resultado' : 'Próxima →'}</button>` : m.verificar ? '<button class="btn" data-act="tr-check">Verificar</button>' : ''}</div></div>`);
   }
@@ -94,7 +94,7 @@
     const r = m.resumo;
     const topo = `<section class="band hero"><div class="wrap"><div class="kicker">Suas palavras</div>
       <h1>${r.total ? n1(r.total, 'palavra guardada', 'palavras guardadas') : 'Guarde palavras enquanto assiste'}</h1>
-      <p class="lead">${r.total ? 'Cada uma volta na data certa, dentro da frase em que o professor a disse.' : 'Toque em qualquer palavra da legenda ou dos exemplos para ver a tradução. Se quiser aprendê-la, guarde.'}</p>
+      <p class="lead">${r.total ? 'Cada uma volta na data certa, dentro da frase em que você a encontrou.' : 'Toque em qualquer palavra da legenda ou dos exemplos para ver a tradução. Se quiser aprendê-la, guarde.'}</p>
       <div class="row">${r.disponiveis ? `<a class="btn honey" href="#palavras-treino">Revisar ${n1(r.disponiveis, 'palavra', 'palavras')}</a>` : ''}
         ${r.total ? `<a class="btn ${r.disponiveis ? 'ghost' : 'honey'}" href="#palavras-livre">Treino livre</a>` : '<a class="btn honey" href="#palacio">Ir para as aulas</a>'}</div>
       ${!r.disponiveis && r.total ? `<p class="small muted">${r.amanha ? `${n1(r.amanha, 'palavra nova entra', 'palavras novas entram')} amanhã.` : ''} ${m.quando ? `Próxima revisão: ${esc(m.quando)}.` : ''}</p>` : ''}</div></section>`;

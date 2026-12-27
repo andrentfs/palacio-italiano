@@ -13,7 +13,10 @@ L: Lavoro fino ___ sei. [às] = alle | Fino a + le sei = fino alle sei. | Trabal
 M: Abito lontano ___ centro. {dal*/del/al} | Lontano pede da: lontano dal centro.
 E: Ti aspetto davanti del bar. => Ti aspetto davanti al bar. | Davanti pede a: davanti al bar. | Espero você em frente ao bar.
 T: O cachorro está embaixo da mesa. => Il cane è sotto il tavolo. / Il cane sta sotto il tavolo. | Sotto vai sem preposição.
+T: Quem é o dono do telefone? => Chi è il proprietario del telefono? / Di chi è il telefono? | “Del” une “di” e “il” para indicar posse.
 F: Explique onde fica a sua casa usando cinco expressões de lugar, como vicino a, davanti a e lontano da.
+Q: ~10:08.6 > 10:33.2 | Como se diz “uma camisa listrada”? {una camicia di righe/una camicia a righe*/una camicia per righe} | “A righe” descreve o padrão da camisa.
+Q: ~25:02.8 > 25:25.8 | Qual preposição aparece em “il più alto ___ i miei amici”? {su/da/tra*} | Aqui “tra” significa entre, dentro de um grupo.
 
 // Aula 42: Pedir café/comida no bar
 # 42
@@ -27,7 +30,10 @@ L: ___ me un caffè macchiato. [para] = Per | Per me = para mim: jeito curto e n
 M: O que chega se você pedir só «un latte»? {Um copo de leite*/Um café com leite/Um sorvete} | Latte é leite. Café com leite é caffelatte ou cappuccino.
 E: Voglio prendere un caffè, quanto è costa? => Vorrei un caffè, quanto costa? / Vorrei prendere un caffè, quanto costa? / Voglio prendere un caffè, quanto costa? | Quanto costa já tem o verbo; e vorrei é mais gentil. | Eu queria um café, quanto custa?
 T: Eu pago! => Pago io! / Offro io! | Io no fim dá ênfase: sou eu que pago.
+T: Posso pedir um café, por favor? => Posso avere un caffè, per favore? / Posso ordinare un caffè, per favore? / Posso chiedere un caffè, per favore? | “Posso avere” é um pedido frequente no balcão.
 F: Escreva o seu pedido em um bar italiano às nove da manhã, do «buongiorno» até pagar.
+Q: ~1:40.2 > 2:02.9 | Em que recipiente é servido o “caffè al vetro”? {Um copinho de vidro*/Uma caneca de metal/Uma tigela} | “Bicchierino di vetro” é um copinho de vidro.
+Q: ~6:09.3 > 6:35.2 | Quando é preciso pagar antes, o que se recebe no caixa? {Il menù/Lo scontrino*/La tazzina} | “Lo scontrino” é o comprovante de pagamento.
 
 // Aula 43: Diálogo: no café
 # 43
@@ -42,6 +48,8 @@ M: O garçom diz «Ecco a Lei!». O que ele está fazendo? {Entregando o pedido*
 E: Per io un tè freddo. => Per me un tè freddo. | Depois de preposição: me, te, lui, lei. | Para mim, um chá gelado.
 T: Eu queria uma água com gás. => Vorrei un'acqua frizzante. / Vorrei dell'acqua frizzante. / Vorrei un'acqua gassata. | Com gás = frizzante ou gassata.
 F: Escreva um diálogo de oito falas entre você e a garçonete, do «Buongiorno» ao «Arrivederci».
+Q: ~2:03.3 > 2:21.1 | Qual palavra torna o pedido cortês? {vorrei*/voglio/prendo} | “Vorrei” equivale a “gostaria”.
+Q: ~3:29.8 > 3:34.0 | O que a pessoa pede para beber? {Vinho branco/Cerveja/Vinho tinto*} | “Vino rosso” significa “vinho tinto”.
 
 // Aula 44: Pedir e dar direções
 # 44
@@ -55,7 +63,10 @@ L: Giri a ___ al semaforo. [esquerda] = sinistra | A sinistra, a destra: sem art
 M: Você fala com um desconhecido mais velho. Como pede atenção? {Scusi*/Scusa/Ehi} | Scusi é formal (Lei). Scusa é para tu.
 E: Scusi, dove è la stazione di treno? => Scusi, dov'è la stazione dei treni? / Scusi, dov'è la stazione? / Scusi, dove è la stazione? | Basta la stazione; dove + è se escreve dov'è. | Com licença, onde fica a estação de trem?
 T: Vá reto e depois vire à direita. => Vada dritto e poi giri a destra. / Vai dritto e poi gira a destra. / Vada sempre dritto e poi giri a destra. | Formal: vada, giri. Com tu: vai, gira.
+T: Como faço para chegar à praia daqui? => Come faccio a raggiungere la spiaggia da qui? / Come arrivo alla spiaggia da qui? / Come posso arrivare in spiaggia da qui? | “Raggiungere” recebe o destino diretamente.
 F: Explique a um turista (Lei) como ir da sua casa até a padaria mais próxima.
+Q: ~3:04.4 > 3:19.9 | Qual expressão é usada para pedir uma informação com cortesia? {Mi saprebbe dire…?*/Fammi vedere!/Dimmi subito!} | “Mi saprebbe dire…?” corresponde a “O senhor poderia me dizer…?”.
+Q: ~8:26.7 > 8:44.5 | O que fazer ao ouvir “continua dritto”? {Virar à esquerda/Seguir em frente*/Voltar} | “Dritto” indica seguir em linha reta.
 
 // Aula 45: Entender direções na rua
 # 45
@@ -70,6 +81,8 @@ M: «Subito dopo il ponte» quer dizer: {Logo depois da ponte*/Em cima da ponte/
 E: Prendi la secondo a destra. => Prendi la seconda a destra. / Prenda la seconda a destra. | La seconda (via) é feminino. | Pegue a segunda à direita.
 T: Dá para ir a pé? => Si può andare a piedi? / Ci si può andare a piedi? / Posso andare a piedi? | A pé = a piedi.
 F: Ouça um caminho em italiano (ou invente um) e anote só três coisas: número, lado e referência.
+Q: ~7:20.0 > 7:35.2 | Qual verbo aparece em “Scusi, sa dov’è il museo”? {sapere*/volere/potere} | “Sa” é a forma de “sapere” usada para se dirigir a alguém com “Lei”.
+Q: ~13:53.1 > 14:21.8 | Como chamar a atenção de um desconhecido para perguntar pelo estádio? {Scusi*/Scusimi/Scuse} | A pergunta começa com “Scusi, dov’è lo stadio?”.
 
 // Aula 46: Palavras interrogativas
 # 46
@@ -84,6 +97,8 @@ M: Como se escreve «qual é»? {qual è*/qual'è/quale è} | Qual è vai sem ap
 E: Per che non vieni? => Perché non vieni? | Perché é uma palavra só, com acento. | Por que você não vem?
 T: O que você faz? => Cosa fai? / Che cosa fai? / Che fai? | Cosa, che ou che cosa: os três servem.
 F: Escreva sete perguntas para um italiano que você acabou de conhecer, uma com cada interrogativo.
+Q: ~3:57.1 > 4:13.8 | Qual preposição acompanha “treno”? {a/in*/da} | Para dizer “vou de trem”, usamos “vado in treno”.
+Q: ~5:00.4 > 5:05.2 | Que pergunta pede o nome de alguém? {Come ti chiami?*/Come stai?/Dove vai?} | A resposta começa com “mi chiamo”.
 
 // Aula 47: Quiz de gramática A1-A2
 # 47
@@ -98,7 +113,10 @@ L: Mia nonna ___ novant'anni. [tem] = ha | Idade com avere. | A minha avó tem n
 M: Qual é o plural de «medico»? {medici*/medichi/medicos} | Medico, amico e greco fazem o plural em -ci. Já cuoco faz cuochi.
 E: Mi piace i dolci. => Mi piacciono i dolci. | Nome no plural pede piacciono. | Eu gosto de doces.
 T: A gente se vê às oito. => Ci vediamo alle otto. / Ci vediamo alle otto! | Recíproco + alle.
+T: Volto para casa depois do trabalho. => Torno a casa dopo il lavoro. / Ritorno a casa dopo il lavoro. | A expressão é “tornare a casa”.
 F: Invente um quiz de cinco perguntas sobre o A1 com as respostas no fim.
+Q: ~0:42.5 > 1:17.1 | Qual preposição completa “Torno ___ casa dopo il lavoro”? {a*/in/alla} | Para voltar para casa, dizemos “tornare a casa”.
+Q: ~2:32.6 > 3:05.8 | Complete “Preferisco il mare ___ montagna”. {alla*/della/per la} | “Preferire una cosa a un’altra” usa “a”, que com “la” vira “alla”.
 
 // Aula 48: Quiz geral nível A1
 # 48
@@ -112,7 +130,10 @@ L: Paolo è ___ Marco. [na casa de] = da | Da + pessoa = na casa de. | O Paolo e
 M: Vivo ___ Brasile. {in*/a/nel} | País no singular: in, sem artigo.
 E: In questa città c'è molti turisti. => In questa città ci sono molti turisti. | Turisti é plural: ci sono. | Nesta cidade tem muitos turistas.
 T: Eu não falo italiano muito bem. => Non parlo italiano molto bene. / Io non parlo italiano molto bene. / Non parlo molto bene italiano. / Non parlo molto bene l'italiano. | Non antes do verbo; molto bene = muito bem.
+T: Marco toca violão. => Marco suona la chitarra. | Usamos “suonare” com instrumentos musicais.
 F: Escreva dez frases simples sobre você e confira uma por uma: artigo, verbo, preposição.
+Q: ~3:19.1 > 3:41.4 | Qual preposição vem antes de “Firenze” em “Vado ___ Firenze”? {in/a*/alla} | Com nomes de cidades, normalmente usamos “a”.
+Q: ~11:36.2 > 12:03.5 | Qual verbo indica tocar um instrumento musical? {giocare/suonare*/sentire} | “Marco suona la chitarra” significa que Marco toca violão ou guitarra.
 
 // Aula 49: Passato prossimo: essere vs avere
 # 49
@@ -128,6 +149,8 @@ M: Le ragazze sono ___ tardi. {arrivate*/arrivato/arrivati} | Com essere, o part
 E: Ho andato al cinema. => Sono andato al cinema. / Sono andata al cinema. | Andare pede essere. | Fui ao cinema.
 T: Ontem comi uma pizza. => Ieri ho mangiato una pizza. | O «comi» do português vira ho mangiato.
 F: Conte o seu dia de ontem em seis frases: três com avere e três com essere.
+Q: ~6:00.4 > 6:23.4 | Qual verbo de movimento é usado para questionar a escolha do auxiliar? {partire/ballare*/arrivare} | “Ballare” descreve a atividade de dançar e usa “avere” nesse exemplo.
+Q: ~19:39.1 > 20:02.9 | Como dizer que duas mulheres chegaram? {Sono arrivati/Sono arrivata/Sono arrivate*} | Com “essere”, o particípio concorda com o sujeito feminino plural.
 
 // Aula 50: Passato prossimo: auxiliares
 # 50
@@ -142,6 +165,8 @@ M: ___ cambiato lavoro l'anno scorso. {Ho*/Sono/Mi sono} | Mudei alguma coisa (o
 E: La lezione ha cominciato alle otto. => La lezione è cominciata alle otto. | A aula começou por si: essere, e o particípio concorda. | A aula começou às oito.
 T: Terminei o trabalho. => Ho finito il lavoro. / Ho finito di lavorare. | Há um objeto: avere.
 F: Escreva três pares de frases com finire, cominciare e cambiare, uma com avere e uma com essere.
+Q: ~5:25.2 > 5:39.1 | Qual auxiliar a aula associa com frequência aos verbos de movimento? {fare/essere*/stare} | A professora apresenta “essere” como uma tendência que admite exceções.
+Q: ~10:08.0 > 10:23.6 | Qual auxiliar aparece quando o verbo aceita um objeto direto? {avere*/essere/andare} | A pergunta “chi?” ou “che cosa?” ajuda a identificar o objeto direto.
 
 // Aula 51: Particípios passados irregulares
 # 51
@@ -157,6 +182,8 @@ M: Qual é o particípio de «prendere»? {preso*/prenduto/prenso} | Prendere: p
 E: Ho aprito la finestra. => Ho aperto la finestra. | Aprire é irregular: aperto. | Abri a janela.
 T: O que você disse? => Cosa hai detto? / Che cosa hai detto? / Che hai detto? | Dire: detto.
 F: Conte uma história de seis frases com seis particípios irregulares diferentes.
+Q: ~2:24.5 > 2:56.6 | Qual é o particípio de “conoscere”? {conoscito/conosciuto*/conoscuto} | O I de “conosciuto” mantém o som de “sc” antes de U.
+Q: ~6:14.0 > 6:34.8 | Com qual auxiliar o particípio permanece invariável no exemplo? {avere*/essere/stare} | No exemplo com “avere”, o particípio não acompanha o gênero do sujeito.
 
 // Aula 52: 47 particípios irregulares
 # 52
@@ -172,6 +199,8 @@ M: Qual é o particípio de «scegliere»? {scelto*/scegliuto/sceso} | Scegliere
 E: Che cosa ha successo? => Che cosa è successo? / Cosa è successo? / Che è successo? | Succedere pede essere. | O que aconteceu?
 T: Você apagou a luz? => Hai spento la luce? / Tu hai spento la luce? | Spegnere: spento.
 F: Escreva dez perguntas curtas com hai ou sei + um particípio irregular.
+Q: ~1:05.1 > 1:33.7 | Qual é o particípio de “chiedere”? {chieduto/chiesto*/chieso} | O particípio irregular “chiesto” termina em “-sto”.
+Q: ~3:29.9 > 3:45.8 | Qual é o particípio de “correre”? {corrito/corruto/corso*} | “Correre” forma “corso”, assim como “soccorrere” forma “soccorso”.
 
 // Aula 53: Imperfetto
 # 53
@@ -187,6 +216,8 @@ M: Quando ero piccolo, mia madre ___ il pane. {faceva*/fava/ha fatto} | Fare usa
 E: Quando sono stato bambino, giocavo fuori. => Quando ero bambino, giocavo fuori. / Quando ero un bambino, giocavo fuori. | Descrição e idade no passado: ero. | Quando era criança, eu brincava na rua.
 T: Fazia frio. => Faceva freddo. | Tempo no passado: faceva freddo, c'era il sole.
 F: Escreva oito frases sobre a sua infância: onde morava, o que comia, do que brincava.
+Q: ~2:56.4 > 3:13.6 | Qual forma indica que a pessoa costumava sair à noite? {uscivo*/uscirò/esco} | “Uscivo” está no imperfeito e descreve um hábito passado.
+Q: ~10:06.1 > 10:23.0 | O que indica “ho dormito da mezzanotte alle otto”? {Uma ação concluída*/Uma ação futura/Um pedido} | O início e o fim delimitam a ação no passado.
 
 // Aula 54: Passato prossimo vs imperfetto
 # 54
@@ -201,6 +232,8 @@ M: Ieri ___ un vecchio amico. {ho incontrato*/incontravo/ho incontrare} | Aconte
 E: Vivevo a Roma per tre anni. => Ho vissuto a Roma per tre anni. | Tempo fechado (três anos): passato prossimo. | Morei em Roma por três anos.
 T: Eu estava dormindo quando você chegou. => Dormivo quando sei arrivato. / Dormivo quando sei arrivata. / Stavo dormendo quando sei arrivato. / Stavo dormendo quando sei arrivata. | Fundo no imperfetto, acontecimento no passato prossimo.
 F: Conte um imprevisto: três frases de cenário (imperfetto) e três de acontecimentos (passato prossimo).
+Q: ~2:13.6 > 2:24.3 | Qual tempo descreve ações sem começo ou fim claramente delimitados no exemplo? {futuro/imperfetto*/passato remoto} | O imperfeito apresenta a ação em andamento, sem marcar seu término.
+Q: ~5:22.5 > 5:36.5 | Qual tempo descreve a ação breve que interrompe a ação longa? {passato prossimo*/imperfetto/condizionale} | No contraste apresentado, o imperfeito dá o contexto e o passado composto indica a interrupção.
 
 // Aula 55: Passato prossimo vs imperfetto (uso)
 # 55
@@ -215,6 +248,8 @@ M: «Fiquei sabendo ontem» é: {L'ho saputo ieri*/Lo sapevo ieri/Lo so ieri} | 
 E: Di solito siamo andati al mare ogni estate. => Di solito andavamo al mare ogni estate. | Hábito repetido: imperfetto. | Normalmente íamos à praia todo verão.
 T: Eu não sabia. => Non lo sapevo. / Non sapevo. / Io non lo sapevo. | Sabia = sapevo, quase sempre com lo.
 F: Escreva como você conheceu três pessoas importantes (ho conosciuto) e como elas eram (era, aveva).
+Q: ~2:35.6 > 2:46.2 | Quantas vezes a ação ocorreu no exemplo? {Uma vez/Duas vezes/Cerca de três vezes*} | “Più o meno tre volte” delimita o número de ocorrências.
+Q: ~10:08.4 > 10:30.5 | Que tempo aparece em “mentre cenavo”? {imperfetto*/passato prossimo/futuro} | “Cenavo” mostra o jantar em andamento.
 
 // Aula 56: Podcast: passato prossimo vs imperfetto
 # 56
@@ -229,6 +264,8 @@ M: Qual expressão anuncia um fato que muda a história? {All'improvviso*/Di sol
 E: Era tardi e tutti hanno dormito. => Era tardi e tutti dormivano. | Cenário, sem começo nem fim: dormivano. | Era tarde e todos dormiam.
 T: No fim entendi tudo. => Alla fine ho capito tutto. | Alla fine = no fim das contas; capire: ho capito.
 F: Conte em voz alta, por um minuto, algo engraçado que aconteceu com você, usando poi, all'improvviso e alla fine.
+Q: ~2:24.6 > 2:46.1 | Qual imagem representa o imperfetto na comparação? {um vídeo em movimento*/uma fotografia/um ponto isolado} | O vídeo mostra a ação em andamento, como a cena de fundo.
+Q: ~6:03.9 > 6:14.8 | Em “Mentre studiavo mi hai telefonato”, qual é a ação pontual? {o estudo/a ligação*/as duas} | “Hai telefonato” marca o acontecimento durante o estudo.
 
 // Aula 57: Prática: passato prossimo vs imperfetto
 # 57
@@ -244,6 +281,8 @@ M: Che tempo ___ ieri? {faceva*/ha fatto freddo/fare} | «Como estava?» pede im
 E: Non sono venuto perché sono stato malato ieri sera e ho avuto sonno. => Non sono venuto perché ieri sera ero malato e avevo sonno. / Non sono venuto perché ero malato ieri sera e avevo sonno. | Motivos e estados: ero, avevo. | Não vim porque ontem à noite estava doente e com sono.
 T: Não saí porque chovia. => Non sono uscito perché pioveva. / Non sono uscita perché pioveva. | Fato + motivo.
 F: Escreva cinco frases «não fiz X porque Y» sobre a sua semana.
+Q: ~5:22.2 > 5:47.1 | Qual tempo é usado para uma ação concluída um número definido de vezes? {imperfetto/passato prossimo*/futuro} | O exemplo relata uma ação concluída em uma ocasião específica.
+Q: ~10:30.0 > 10:58.9 | Qual tempo aparece nas duas ações simultâneas em andamento? {imperfetto*/passato remoto/futuro} | Os dois verbos descrevem ações que estavam em curso ao mesmo tempo.
 
 // Aula 58: Combinar imperfetto e passato prossimo
 # 58
@@ -258,6 +297,8 @@ M: Mentre lei leggeva, lui ___. {dormiva*/ha dormito/è dormito} | Duas ações 
 E: Mentre ho mangiato, è suonato il telefono. => Mentre mangiavo, è suonato il telefono. / Mentre mangiavo, ha suonato il telefono. | Depois de mentre, imperfetto. | Enquanto eu comia, o telefone tocou.
 T: Eu estava lendo quando você ligou. => Leggevo quando hai chiamato. / Stavo leggendo quando hai chiamato. / Leggevo quando hai telefonato. / Stavo leggendo quando hai telefonato. | Fundo + acontecimento.
 F: Conte a sua última viagem em oito frases, usando mentre, quando e stavo.
+Q: ~14:02.5 > 14:29.4 | Que tipo de referência temporal acompanha o imperfeito nos exemplos? {Genérica*/Um horário exato/Uma data específica} | “Tempo fa” e “anni fa” situam a ação de modo amplo.
+Q: ~50:10.4 > 50:33.5 | A que dia se refere “sabato scorso”? {Próximo sábado/Sábado passado*/Domingo passado} | “Scorso” indica o período anterior. A pergunta usa “hai fatto”.
 
 // Aula 59: Futuro semplice
 # 59
@@ -272,7 +313,10 @@ L: L'anno prossimo noi ___ in Italia. [andare] = andremo | Andare encurta: andr�
 M: «Deve ser o Marco» é: {Sarà Marco*/È Marco domani/Essere Marco} | O futuro também serve para supor.
 E: Domani parlarò con Anna. => Domani parlerò con Anna. | No futuro, -are vira -er-: parlerò. | Amanhã vou falar com a Anna.
 T: No ano que vem terei mais tempo. => L'anno prossimo avrò più tempo. | Avere: avrò.
+T: Luciano escreverá uma carta de amor para Nicole. => Luciano scriverà una lettera d’amore a Nicole. / Luciano scriverà una lettera d’amore per Nicole. | A terceira pessoa do futuro termina em “-à”.
 F: Faça seis previsões para o seu próximo ano, usando pelo menos três verbos irregulares.
+Q: ~2:21.6 > 2:43.7 | Como se diz que Luciano escreverá uma carta? {Luciano scriveva/Luciano scriverà*/Luciano scriverebbe} | “Scriverà” é a terceira pessoa do futuro de “scrivere”.
+Q: ~7:18.4 > 7:35.9 | Qual é o futuro de “essere” com “io”? {sarò*/sarei/ero} | “Io sarò” significa “eu serei” ou “eu estarei”.
 
 // Aula 60: Formação e uso do futuro semplice
 # 60
@@ -286,4 +330,7 @@ L: Quando ___ tempo, verrò a trovarti. [avere, eu] = avrò | Quando + futuro: a
 M: Domani ___ il conto io. {pagherò*/pagarò/pagerò} | -gare ganha H para guardar o som: pagherò.
 E: Quando ho avuto tempo, ti chiamerò. => Quando avrò tempo, ti chiamerò. | Futuro nos dois lados. | Quando eu tiver tempo, ligo para você.
 T: Assim que eu chegar, ligo para você. => Appena arriverò, ti chiamerò. / Appena arrivo, ti chiamo. / Ti chiamerò appena arriverò. / Ti chiamo appena arrivo. | Appena = assim que; na fala, o presente também serve.
+T: O que será de nós? => Che cosa sarà di noi? / Cosa sarà di noi? / Che ne sarà di noi? | O futuro de “essere” aqui é “sarà”.
 F: Escreva três planos combinados (presente) e três sonhos (futuro com quando ou se).
+Q: ~3:53.6 > 4:18.1 | O que acontece com o A de “-are” no futuro regular? {Vira I/Vira E*/Permanece A} | A mudança aparece em “parlare” e “parlerò”.
+Q: ~12:31.7 > 12:43.1 | Em que consiste a primeira exceção apresentada? {O A permanece*/O E vira I/O verbo perde o R} | Alguns verbos em “-are” mantêm o A no futuro, como “dare” em “darò”.

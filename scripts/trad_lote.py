@@ -23,7 +23,7 @@ def pendentes(curso):
     vistos, out = set(), []
     for a in curso["aulas"]:
         v = a["video"]["id"]
-        if v in vistos or not a["video"].get("legenda") or a["video"].get("lingua") == "pt": continue
+        if v in vistos or not a["video"].get("legenda") or (a["video"].get("lingua") == "pt" and not a["video"].get("bilingue")): continue
         vistos.add(v); out.append((v, a["id"]))
     return out
 
@@ -39,7 +39,7 @@ def frases(v):
 
 def falta(v):
     feito = carregar_feito(v)
-    return [i for i, x in enumerate(frases(v)) if x[3] not in feito]
+    return [i for i, x in enumerate(frases(v)) if (len(x) < 7 or x[6] != "pt") and x[3] not in feito]
 
 
 def fila():
@@ -74,7 +74,10 @@ def grava(v, arq):
     feito = carregar_feito(v)
     for i, s in zip(idx, out): feito[fr[i][3]] = s.replace("\t", " ").replace("\n", " ").strip()
     PT_DIR.mkdir(parents=True, exist_ok=True)
-    (PT_DIR / f"{v}.tsv").write_text("".join(f"{x[3]}\t{feito[x[3]]}\n" for x in fr if x[3] in feito), encoding="utf-8")
+    destino = PT_DIR / f"{v}.tsv"
+    automatica = destino.exists() and destino.read_text(encoding="utf-8").startswith("# automática\n")
+    cabecalho = "# automática\n" if automatica else ""
+    destino.write_text(cabecalho + "".join(f"{x[3]}\t{feito[x[3]]}\n" for x in fr if x[3] in feito), encoding="utf-8")
     print(f"✓ {v}: +{len(out)} (faltam {len(idx) - len(out)} neste vídeo)")
 
 

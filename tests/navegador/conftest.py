@@ -31,6 +31,11 @@ EXTERNOS_PERMITIDOS = {
 }
 
 
+class _ServidorLocal(socketserver.ThreadingTCPServer):
+    # O navegador abre várias conexões em paralelo para os módulos do aplicativo.
+    request_queue_size = 128
+
+
 class _Silencioso(http.server.SimpleHTTPRequestHandler):
     """Servidor estático. Um caminho começando com /__lento/ responde o mesmo arquivo
     com 2,5 s de atraso, para simular uma biblioteca que demora a carregar."""
@@ -48,7 +53,7 @@ class _Silencioso(http.server.SimpleHTTPRequestHandler):
 @pytest.fixture(scope='session')
 def servidor():
     handler = functools.partial(_Silencioso, directory=str(RAIZ))
-    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler)
+    srv = _ServidorLocal(('127.0.0.1', 0), handler)
     srv.daemon_threads = True
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     yield f'http://127.0.0.1:{srv.server_address[1]}'
@@ -206,7 +211,7 @@ def servidor_pages(tmp_path_factory):
     raiz = tmp_path_factory.mktemp('pages')
     (raiz / 'palacio-italiano').symlink_to(RAIZ, target_is_directory=True)
     handler = functools.partial(_Silencioso, directory=str(raiz))
-    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler)
+    srv = _ServidorLocal(('127.0.0.1', 0), handler)
     srv.daemon_threads = True
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     yield f'http://127.0.0.1:{srv.server_address[1]}'

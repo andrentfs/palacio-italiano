@@ -189,6 +189,8 @@
           if (l[PRINCIPAL]) g[BACKUP] = { salvoEm: agora(), motivo, rev: revAtual, estado: l[PRINCIPAL].estado };
           // o hash do texto legado efetivamente aplicado é registrado junto com a troca: ou os dois
           // ficam, ou nenhum (um texto legado que chegou depois continua não visto)
+          // o texto recebido, quando algo nele precisou ser reparado: guardado como cópia na mesma transação
+          if (opcoes.original) { const [n, v] = copia('corrompido', opcoes.original); g[n] = v; }
           if (opcoes.legado) g[META] = { ...(l[META] || {}), legado: { ...((l[META] || {}).legado || {}), ...opcoes.legado } };
           return { gravar: g, resultado: { rev: revAtual + 1 } };
         });
@@ -197,15 +199,18 @@
       /** Restaura o backup: troca principal e backup de lugar numa transação. O backup que está
           sendo restaurado só deixa de ser backup se a troca inteira for confirmada; e nesse caso
           ele é o principal e o estado anterior virou o backup. Nada some. */
-      restaurar(revEsperada, validar) {
+      restaurar(revEsperada, validar, preparar) {
         return transacao([PRINCIPAL, BACKUP], l => {
           const b = l[BACKUP];
           if (!b || !b.estado) throw new Recusa('sem-backup', 'não há cópia anterior');
-          if (validar) { const p = validar(b.estado); if (p.length) throw new Recusa('invalido', p.slice(0, 3).join('; ')); }
+          // `preparar` (pura e síncrona) pode devolver a cópia reparada; o original dela fica guardado à parte
+          const estado = (preparar && preparar(b.estado)) || b.estado;
+          if (validar) { const p = validar(estado); if (p.length) throw new Recusa('invalido', p.slice(0, 3).join('; ')); }
           const revAtual = confere(l[PRINCIPAL], revEsperada);
-          const g = { [PRINCIPAL]: envelope(b.estado, revAtual + 1) };
+          const g = { [PRINCIPAL]: envelope(estado, revAtual + 1) };
+          if (estado !== b.estado) { const [n, v] = copia('corrompido', JSON.stringify(b.estado)); g[n] = v; }
           g[BACKUP] = l[PRINCIPAL] ? { salvoEm: agora(), motivo: 'restaurar', rev: revAtual, estado: l[PRINCIPAL].estado } : b;
-          return { gravar: g, resultado: { rev: revAtual + 1, estado: b.estado } };
+          return { gravar: g, resultado: { rev: revAtual + 1, estado } };
         });
       },
 

@@ -11,10 +11,12 @@
   let RES = null, minutos = null;            // o resumo da sessão que acabou de terminar; o tempo escolhido na tela
 
   /* ---------- montar ---------- */
-  function dados(min) {
+  function dados(min, pl = ctx.plano()) {
     const a = ctx.atividades(), aulas = ctx.proximasAulas(), d = FL().dados(), agr = agora();
+    const des = E.desempenho(ST(), agr, { revisar: a.revisar, palavras: a.palavras.disponiveis, erros: a.erros });
+    const plano = pl ? { meta: pl.meta, usado: pl.usado, falta: Math.max(0, pl.meta - pl.usado), bloco: pl.bloco } : null;
     return { minutos: min, revisar: a.revisar, palavras: a.palavras.disponiveis, erros: a.erros, aulas, frases: d ? F.sessao(ST(), FL().todasFrases(), agr).length : 0,
-      conversa: d ? F.proximaConversa(ST(), d.conversas).id : null, passeio: ctx.passos(), vida: !!ctx.ultimaAula(), ia: ctx.conversaIa() };
+      conversa: d ? F.proximaConversa(ST(), d.conversas).id : null, passeio: ctx.passos(), vida: !!ctx.ultimaAula(), ia: ctx.conversaIa(), desempenho: des, plano };
   }
   const FL = () => ctx.falar();
   /** Os tempos oferecidos e o marcado: com plano, um bloco dele; sem plano, o último usado. */
@@ -86,11 +88,12 @@
       return `<div class="est" id="est">${planoHTML(pl)}<h2>Sua sessão está aberta</h2><p>Etapa ${ss.i + 1} de ${ss.etapas.length}: ${esc(titulo(e))}</p>
         <div class="row"><button class="btn honey" data-act="es-voltar">Continuar a sessão</button><button class="btn ghost" data-act="es-fim">Encerrar</button></div></div>`;
     }
-    const op = tempos(pl), T = op.marcado, etapas = E.montar(dados(T)), total = etapas.reduce((n, e) => n + e.min, 0);
+    const op = tempos(pl), T = op.marcado, planoSessao = E.planejar(dados(T, pl)), etapas = planoSessao.etapas, total = etapas.reduce((n, e) => n + e.min, 0);
     return `<div class="est" id="est">${planoHTML(pl)}
       <div class="est-tempos" role="group" aria-label="Quanto tempo você tem agora?">${op.opcoes.map(m => `<button data-act="es-min" data-m="${m}" aria-pressed="${m === T}">${m} min${m === op.sessao ? '<small>do plano</small>' : ''}</button>`).join('')}</div>
       <button class="btn honey est-ir" data-act="es-ir">Estudar agora</button>
       <ol class="est-plano" aria-label="O que vem nesta sessão, cerca de ${total} minutos">${etapas.map(e => `<li><span>${esc(titulo(e))}</span><i>${e.min} min</i></li>`).join('')}</ol>
+      ${planoSessao.resumo ? `<p class="small muted est-ajuste" id="est-ajuste" data-modo="${esc(planoSessao.modo)}">${esc(planoSessao.resumo)}</p>` : ''}
       ${avisoCopia(5)}</div>`;
   }
   /** Depois de carregar as conversas, refaz só o bloco do começo. */
@@ -111,8 +114,9 @@
     const mostra = !!ss && !SEM_BARRA.test(hash());
     b.hidden = !mostra; document.body.classList.toggle('com-guia', mostra);
     if (!mostra) { pintada = ''; b.replaceChildren(); return; }
-    const e = ss.etapas[ss.i], a = andamento(ss, e), aqui = naEtapa(ss, e), ultima = ss.i === ss.etapas.length - 1;
-    const prox = ultima ? null : ss.etapas[ss.i + 1], chave = `${ss.inicio}|${ss.i}|${a.ok}|${a.tarde}|${a.txt}|${aqui}|${!!FL().dados()}`;
+    const e = ss.etapas[ss.i], a = andamento(ss, e), aqui = naEtapa(ss, e);
+    const prox = ss.etapas.slice(ss.i + 1).find(x => !E.progresso(ST(), ss, x).ok) || null, ultima = !prox;
+    const chave = `${ss.inicio}|${ss.i}|${prox?.tipo}|${prox?.aula}|${a.ok}|${a.tarde}|${a.txt}|${aqui}|${!!FL().dados()}`;
     if (chave === pintada) return; pintada = chave;
     const adiante = a.ok || a.tarde, foco = document.activeElement && b.contains(document.activeElement) && document.activeElement.dataset.act;
     b.innerHTML = `<div class="guia-in"><ol class="guia-passos" aria-hidden="true">${ss.etapas.map((x, i) => `<li class="${i < ss.i ? (andamento(ss, x).ok ? 'ok' : 'pulou') : i === ss.i ? (a.ok ? 'ok on' : 'on') : ''}"></li>`).join('')}</ol>
@@ -131,23 +135,35 @@
     const T = tempos().marcado, etapas = E.montar(dados(T));
     if (!etapas.length) return toast('Nada para estudar agora. Escolha uma aula no palácio.');
     if (ST().estudo && ST().estudo.atual) E.encerrar(ST(), ctx.hoje());          // a de ontem, que ficou aberta
-    const ss = E.comecar(ST(), T, etapas, ctx.hoje(), agora()); RES = null; minutos = null; ctx.gravar();
+    const ss = E.comecar(ST(), T, etapas, ctx.hoje(), agora()); RES = null; minutos = null; ctx.sessaoMudou && ctx.sessaoMudou(); ctx.gravar();
     anunciar(`Sessão de ${T} minutos, ${s(etapas.length, 'etapa', 'etapas')}. Primeira: ${titulo(etapas[0])}.`);
     ir(destino(ss, etapas[0]));
   }
   function proxima() {
     const ss = E.atual(ST(), ctx.hoje()); if (!ss) return atualizar();
-    if (ss.i >= ss.etapas.length - 1) return terminar();
-    ss.i++;
+    let i = ss.i + 1;
     // nada mais nesta etapa (feita antes da hora, por fora): passa adiante
-    while (ss.i < ss.etapas.length - 1 && E.progresso(ST(), ss, ss.etapas[ss.i]).ok) ss.i++;
-    ctx.gravar(); ir(destino(ss, ss.etapas[ss.i]));
+    while (i < ss.etapas.length && E.progresso(ST(), ss, ss.etapas[i]).ok) i++;
+    if (i >= ss.etapas.length) return terminar();
+    ss.i = i; ctx.gravar(); ir(destino(ss, ss.etapas[ss.i]));
   }
   function terminar() {
     const ss = E.atual(ST(), ctx.hoje()); if (!ss) return ir('palacio');
     const cartoes = [...new Set(ST().fsrs.revlog.filter(r => r.t >= ss.inicio).map(r => r.aula))], aulas = ss.etapas.filter(e => e.tipo === 'aula' && ctx.feita(e.aula)).map(e => e.aula);
     ss.etapas.forEach(e => { e.titulo = titulo(e); });
-    RES = { ...E.encerrar(ST(), ctx.hoje()), cartoes, feitas: aulas, em: Date.now() }; ctx.gravar(); ir('estudo-fim');
+    RES = { ...E.encerrar(ST(), ctx.hoje()), cartoes, feitas: aulas, em: Date.now() }; ctx.sessaoMudou && ctx.sessaoMudou(); ctx.gravar(); ir('estudo-fim');
+  }
+  function naSessao(id) {
+    const ss = E.atual(ST(), ctx.hoje());
+    return !!(ss && ss.etapas.some(e => e.tipo === 'aula' && e.aula === id));
+  }
+  function avisoAula(id) {
+    const ss = E.atual(ST(), ctx.hoje());
+    if (!ss) return 'Aula concluída!';
+    const e = ss.etapas[ss.i];
+    if (e.tipo !== 'aula' || e.aula !== id) return 'Aula concluída! Use Voltar na barra para retomar a sessão.';
+    const prox = ss.etapas.slice(ss.i + 1).find(x => !E.progresso(ST(), ss, x).ok);
+    return prox ? `Aula concluída! Próxima etapa: ${titulo(prox)}.` : 'Aula concluída! Toque em Terminar para ver o resumo.';
   }
 
   /* ---------- fim ---------- */
@@ -187,10 +203,10 @@
 
   function acao(act, b) {
     const a = act.slice(3);
-    if (a === 'min') { minutos = +b.dataset.m; repintar(); const x = $(`[data-act="es-min"][data-m="${minutos}"]`); if (x) x.focus({ preventScroll: true }); return anunciar(`${minutos} minutos: ${E.montar(dados(minutos)).map(titulo).join('; ')}.`); }
+    if (a === 'min') { minutos = +b.dataset.m; repintar(); const x = $(`[data-act="es-min"][data-m="${minutos}"]`); if (x) x.focus({ preventScroll: true }); const p = E.planejar(dados(minutos)); return anunciar(`${minutos} minutos: ${p.etapas.map(titulo).join('; ')}.${p.resumo ? ' ' + p.resumo : ''}`); }
     if (a === 'ir') return comecar();
     if (a === 'outra') { if (RES) ctx.pausar(Math.round((Date.now() - RES.em) / 1000)); minutos = +b.dataset.m; return comecar(); }
-    if (a === 'voltar') { const ss = E.atual(ST(), ctx.hoje()); return ss ? ir(destino(ss, ss.etapas[ss.i])) : ctx.redesenhar(); }
+    if (a === 'voltar') { const ss = E.atual(ST(), ctx.hoje()); if (!ss) return ctx.redesenhar(); return E.progresso(ST(), ss, ss.etapas[ss.i]).ok && !naEtapa(ss, ss.etapas[ss.i]) ? proxima() : ir(destino(ss, ss.etapas[ss.i])); }
     if (a === 'prox') return proxima();
     if (a === 'fim') return terminar();
     if (a === 'copia') { ctx.baixarCopia(); const p = b.closest('.panel,.est-copia'); if (p) p.innerHTML = '<p role="status">Cópia baixada. Guarde o arquivo em um lugar seu, como o Drive ou o e-mail.</p>'; }
@@ -201,12 +217,13 @@
   if (vv) vv.addEventListener('resize', () => { if (vv.width !== larga) { larga = vv.width; alta = 0; } alta = Math.max(alta, vv.height); document.body.classList.toggle('teclado', vv.height < alta - 150); });
 
   /* ---------- relógio: conta só o tempo na etapa, com alguém ali ---------- */
+  // A conversa externa recebe apenas a duração reservada, uma vez, ao confirmar.
   let seg = 0;
   setInterval(() => {
     const ss = ST() && E.atual(ST(), ctx.hoje()); if (!ss) { if (!$('#guia').hidden) atualizar(); return; }
-    if (!document.hidden && ctx.presente() && !SEM_BARRA.test(hash())) { const e = ss.etapas[ss.i]; if (naEtapa(ss, e)) { e.seg++; if (++seg % 15 === 0) ctx.gravarSilencioso(); } }
+    if (!document.hidden && ctx.presente() && !SEM_BARRA.test(hash())) { const e = ss.etapas[ss.i]; if (e.tipo !== 'ia' && naEtapa(ss, e)) { e.seg++; if (++seg % 15 === 0) ctx.gravarSilencioso(); } }
     atualizar();
   }, 1000);
 
-  return { inicioHTML, preparar, atualizar, renderFim, acao, aulaDaVida };
+  return { inicioHTML, preparar, atualizar, renderFim, acao, aulaDaVida, naSessao, avisoAula };
 };

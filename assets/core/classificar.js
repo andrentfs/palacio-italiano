@@ -42,7 +42,7 @@
   const NOTA = Object.freeze({ ERREI: 1, DIFICIL: 2, BOM: 3, FACIL: 4 });
   const NOME_NOTA = Object.freeze({ 1: 'Errei', 2: 'Difícil', 3: 'Bom', 4: 'Fácil' });
   const MAX_TENTATIVAS = 2;
-  const SUCESSO = Object.freeze({ independente: 'pleno', autocorrecao: 'esforco' });
+  const SUCESSO = Object.freeze({ independente: 'pleno', autocorrecao: 'esforco', contestada: 'esforco' });
   // com_traducao é falha (segunda auditoria, B6): a tradução da frase revela o alvo da recuperação
   const FALHA = Object.freeze(['com_traducao', 'regra_revelada', 'corrigida_com_ajuda', 'errada', 'pulada']);
   const RESULTADOS = Object.freeze([...Object.keys(SUCESSO), ...FALHA, 'pendente']);
@@ -63,6 +63,7 @@
     }
     const ajudas = t.slice(0, k + 1).map(ajudaDe);
     if (ajudas.includes('regra')) return 'regra_revelada';
+    if (t[k].contestada && !ajudas.some(Boolean)) return 'contestada';
     if (k === 0) return ajudas[0] === 'traducao' ? 'com_traducao' : 'independente';
     return ajudas.some(a => a) ? 'corrigida_com_ajuda' : 'autocorrecao';
   }

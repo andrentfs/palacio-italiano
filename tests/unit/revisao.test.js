@@ -108,8 +108,8 @@ test('ver a regra vale para as respostas seguintes; pular e contestar (ADR 0007)
   const s2 = R.iniciarCartao(4, ['a', 'b'], '2026-12-06T13:00:00.000Z');
   R.pular(s2, 'a');
   R.tentar(s2, 'b', false);
-  assert.equal(R.contestar(s2, 'b'), 'independente', 'a 1ª tentativa estava certa');
-  assert.deepEqual(R.resultados(s2), ['pulada', 'independente']);
+  assert.equal(R.contestar(s2, 'b'), 'contestada', 'não inferir recuperação independente de uma contestação');
+  assert.deepEqual(R.resultados(s2), ['pulada', 'contestada']);
   assert.equal(R.nota(s2), 1, 'uma questão pulada é falha material: Errei, não Difícil');
 });
 

@@ -14,9 +14,15 @@ const lista = dir => fs.readdirSync(path.join(RAIZ, dir), { withFileTypes: true 
   .flatMap(e => (e.isDirectory() ? lista(`${dir}/${e.name}`) : e.name.endsWith('.json') ? [`${dir}/${e.name}`] : []));
 
 const alvo = path.join(RAIZ, 'index.html'), antes = fs.readFileSync(alvo, 'utf8');
+const ditados = JSON.parse(ler('data/ditados.json')).aulas;
+const aulas = Object.keys(ditados).filter(id => ditados[id].length).join(',');
 const depois = antes
+  .replace(/(<meta name="aulas-ditado" content=")[^"]*"/, (_, a) => a + aulas + '"')
   .replace(/((?:<script src|<link rel="stylesheet" href)=")(assets\/[^"?]+)(?:\?v=[^"]*)?"/g, (_, a, f) => `${a}${f}?v=${resumo([ler(f)])}"`)
   .replace(/(<meta name="versao-dados" content=")[^"]*"/, (_, a) => `${a}${resumo(lista('data').flatMap(f => [f, ler(f)]))}"`);
+if (!depois.includes(`<meta name="aulas-ditado" content="${aulas}">`)) {
+  console.error('index.html sem <meta name="aulas-ditado">'); process.exit(1);
+}
 if (!/name="versao-dados" content="[0-9a-f]{10}"/.test(depois)) { console.error('index.html sem <meta name="versao-dados">'); process.exit(1); }
 if (args.includes('--verifica')) {
   if (depois !== antes) { console.error('index.html com versão antiga dos arquivos: rode node scripts/versionar.js'); process.exit(1); }

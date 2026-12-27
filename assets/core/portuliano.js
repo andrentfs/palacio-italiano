@@ -35,12 +35,12 @@
     [`mi piace di (${INF})`, 'mi piace $1', 'Depois de mi piace, o verbo vai direto, sem di: mi piace leggere.'],
     [`mi piace (?:molto |tanto )?(?:i|gli|le) (?!mie |tue |sue )[${L}]+`, 'mi piacciono…', 'Com nome no plural, o verbo vai para o plural: mi piacciono i libri.'],
     [`mi piacciono ${INF}`, 'mi piace + verbo', 'Com verbo no infinitivo é sempre singular: mi piace viaggiare.'],
-    ['(?:ho|hai|ha|abbiamo|avete|hanno) (andat[oaie]|venut[oaie]|arrivat[oaie]|partit[oaie]|nat[oaie]|uscit[oa]|tornat[oaie]|entrat[oa]|stat[oaie]|rimast[oaie]|diventat[oaie]|restat[oaie])', 'essere + $1', 'Verbos de movimento e de mudança pedem essere no passado: sono andato, è nata.'],
+    ['(?:ho|hai|ha|abbiamo|avete|hanno) (andat[oaie]|venut[oaie]|arrivat[oaie]|partit[oaie](?! iva)|nat[oaie]|uscit[oa]|tornat[oaie]|entrat[oa]|stat[oaie]|rimast[oaie]|diventat[oaie]|restat[oaie])', 'essere + $1', 'Verbos de movimento e de mudança pedem essere no passado: sono andato, è nata.'],
     ['io sono (?:\\d+|vent[a-z]*|trent[a-z]*|quarant[a-z]*|cinquant[a-z]*|sessant[a-z]*) anni', 'ho … anni', 'Idade vai com avere: ho trent’anni.'],
     ['quanti anni sei', 'quanti anni hai', 'Idade vai com avere: quanti anni hai?'],
     ['(?:sono|sto|sei|stai|è) con (fame|sete|sonno|freddo|caldo|paura|fretta|febbre)', 'avere + $1', 'Essas sensações vão com avere: ho fame, ho sonno.'],
     ['sto (stanc[oa]|malat[oa]|content[oa]|felice|triste|arrabbiat[oa]|occupat[oa]|preoccupat[oa])', 'sono $1', 'Com adjetivo, o italiano usa essere: sono stanco.'],
-    ['(?:sono|sei) (bene|male)', 'sto $1 / stai $1', 'Para saúde e ânimo usa-se stare: sto bene.'],
+    ['(?<!non )(?:sono|sei) (bene|male)', 'sto $1 / stai $1', 'Para saúde e ânimo usa-se stare: sto bene.'],
     [`in (${DIAS})`, '$1', 'Com dias da semana não vai in: lunedì, il lunedì (toda segunda).'],
     ['no (?:luned[iì]|sabato|bar|centro|lavoro|mare|cinema|ristorante)', 'il… / al… / nel…', '«No» em italiano é só a resposta negativa. A preposição com artigo é al, nel ou sul.'],
     [`(vado|vai|va|andiamo|andate|vanno) (${INF})`, '$1 a $2', 'Entre andare e outro verbo vai a: vado a mangiare.'],
@@ -64,7 +64,7 @@
     ['più (?:peggior[ei]|peggio)', 'peggiore / peggio', 'Peggiore e peggio já são comparativos: não levam più.'],
     ['è le (?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici)', 'sono le…', 'Só l’una, mezzogiorno e mezzanotte vão no singular: sono le due.'],
     ['sono l[’\'](?:una|1)', 'è l’una', 'Com l’una o verbo é singular.'],
-    ['penso in (te|lui|lei|voi|loro|questo|quello)', 'penso a $1', 'Pensar em alguém é pensare a: penso a te.'],
+    ['penso in (te|lui|lei|voi|loro|questo(?! modo)|quello)', 'penso a $1', 'Pensar em alguém é pensare a: penso a te.'],
     [`devo d[ie] (${INF})`, 'devo $1', 'Depois de dovere, o verbo vai direto: devo partire.'],
     [`ho che (${INF})`, 'devo $1', '«Ter que» em italiano é dovere: devo lavorare.'],
     [`preciso (?:di |de )?(${INF})`, 'devo $1 / ho bisogno di $1', 'Preciso em italiano quer dizer exato. Para «precisar»: devo, ou ho bisogno di.'],
@@ -72,7 +72,7 @@
     ['prend[oi] (?:la |una )?doccia', 'faccio la doccia', 'Tomar banho é fare la doccia.'],
     ['(?:assisto|assistere|assistito) (?:a )?(?:un|una|il|lo|la) (?:film|serie|video|partita)', 'guardo / ho guardato…', 'Assistir a um filme é guardare un film.'],
     ['caffè (?:di|della) mattina', 'la colazione', 'Café da manhã é la colazione; tomar café da manhã é fare colazione.'],
-    ['(?<!so |sa |sai |sapere |sapevo |chiedo |chiede |chiesto |domando )se (?:io |tu )?(?:avrei|sarei|potrei|farei|andrei|vorrei|avresti|saresti|avrebbe|sarebbe|potrebbe)', 'se avessi, se fossi…', 'Depois de se (condição) não vai condicional: se avessi tempo, viaggerei.'],
+    ['(?<!so |sa |sai |sapere |sapevo |chiedo |chiede |chiesto |domando |domandavo |capisco |capire )se (?:io |tu )?(?:avrei|sarei|potrei|farei|andrei|vorrei|avresti|saresti|avrebbe|sarebbe|potrebbe)', 'se avessi, se fossi…', 'Depois de se (condição) não vai condicional: se avessi tempo, viaggerei.'],
     ['(?:voglio|vorrei|spero) che (?:tu |lui |lei |Lei )?(?:è|sei|hai|ha|vieni|viene|vai|va|fai|fa|puoi|può|parli tu)', 'che + congiuntivo', 'Depois de voglio che e spero che vai congiuntivo: spero che tu venga.'],
     ['qual[’\']è', 'qual è', 'Qual è se escreve sem apóstrofo.'],
     ['un pò', 'un po’', 'Un po’ leva apóstrofo, não acento: é a forma curta de poco.'],
@@ -93,7 +93,7 @@
     PAL_RE.lastIndex = 0;
     for (let m; (m = PAL_RE.exec(t));) {
       const k = m[1].toLowerCase();
-      if (vistos.has(k)) continue;
+      if (m[1] === 'SIM' || vistos.has(k)) continue;
       vistos.add(k);
       if (out.some(o => m.index >= o.i && m.index < o.i + o.trecho.length)) continue;
       out.push({ i: m.index, trecho: m[1], sugestao: PALAVRAS[k], explica: SEM_ACENTO.has(k) ? 'Falta o acento.' : 'Esta palavra é do português.' });

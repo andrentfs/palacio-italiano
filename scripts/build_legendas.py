@@ -43,7 +43,7 @@ def spread(words, a, b):
         d = (b - a) * (len(w) + 1) / tot; out.append([t, t + d, w, False, a, b]); t += d
     return out
 
-def words_of(text):
+def words_of(text, separar_blocos=False):
     """[[começa, termina, palavra, fecha a frase?, certeza de, certeza até], ...]"""
     cs = cues(text)
     rolling = sum(1 for a, b, _ in cs if b - a < 0.05) > len(cs) * 0.3
@@ -64,12 +64,14 @@ def words_of(text):
             if ws: ws[-1][3] = True                          # sem tempo por palavra: cada linha é uma frase
             W += ws
         else:
-            W += spread(clean(" ".join(body)).split(), a, b)
+            ws = spread(clean(" ".join(body)).split(), a, b)
+            if separar_blocos and ws: ws[-1][3] = True
+            W += ws
     W = [w for w in W if w[2]]
     for i in range(len(W) - 1): W[i][1] = min(W[i][1], W[i + 1][0])
     return W
 
-def chunks(W, cuts=(), pausas=()):
+def chunks(W, cuts=(), pausas=(), *, manter_tempos=False):
     """`cuts` cortam a frase no tempo da pausa. `pausas` não cortam: só seguram a frase seguinte até depois delas."""
     cuts = sorted(cuts); out, cur = [], []
     def flush():
@@ -85,10 +87,10 @@ def chunks(W, cuts=(), pausas=()):
         cut_before = max([c for c in todas if c <= a + 0.05] or [-1])
         show = max(a - LEAD, prev_end + 0.05, cut_before + 0.5 if cut_before >= 0 else 0, 0)   # nunca antes de uma pausa (com folga)
         certo = a - de < 0.06 and ate - b < 0.06                # começo e fim vêm da legenda, não do palpite
-        b = min(b, a + 0.6 * len(t.split()) + 1.5)              # não fica parada na tela durante música ou silêncio
+        if not manter_tempos: b = min(b, a + 0.6 * len(t.split()) + 1.5)              # não fica parada na tela durante música ou silêncio
         linha = [round(show, 2), round(a, 2), round(max(b, a + 0.8), 2), t]; prev_end = b
         res.append(linha if certo else linha + [[round(de, 2), round(ate, 2)]])
     return res
 
-def convert(path, cuts=(), pausas=()):
-    return chunks(words_of(path.read_text(encoding="utf-8")), cuts, pausas)
+def convert(path, cuts=(), pausas=(), *, separar_blocos=False, manter_tempos=False):
+    return chunks(words_of(path.read_text(encoding="utf-8"), separar_blocos), cuts, pausas, manter_tempos=manter_tempos)

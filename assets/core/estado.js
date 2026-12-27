@@ -196,6 +196,7 @@
   const INT = (n, min = 0) => Number.isInteger(n) && n >= min;
   const OBJ = x => !!x && typeof x === 'object' && !Array.isArray(x);
   const NUM = x => typeof x === 'number' && isFinite(x);
+  const pausaValida = x => x === null || (OBJ(x) && DIA(x.dia) && INT(x.base));
   const idValido = k => /^[1-9]\d{0,4}$/.test(k);
 
   function problemasAula(a) {
@@ -270,6 +271,9 @@
     return h.toString(16).padStart(8, '0');
   }
 
+  /* Cartão que a recuperação não conseguiu refazer: volta para a revisão, sem nota inventada. */
+  const semBase = c => OBJ(c) && c.pendente === true && c.origem === 'recuperacao';
+
   /** Vínculos entre eventos, sessões, revlog, configurações e cartões (segunda auditoria, B19). */
   function problemasVinculos(e) {
     const p = [], eventos = Array.isArray(e.eventos) ? e.eventos.filter(OBJ) : [];
@@ -330,6 +334,7 @@
     const cartoes = OBJ(fs.cartoes) ? fs.cartoes : {};
     for (const [aula, r] of Object.entries(ultimo)) {
       const c = cartoes[aula];
+      if (semBase(c)) continue;                  // sinalizado pela recuperação: o histórico não basta para refazer o cartão
       if (!OBJ(c) || !OBJ(c.cartao)) p.push(`fsrs.cartoes.${aula}: falta o cartão da última revisão`);
       else if (canonico(c.cartao) !== canonico(r.depois)) p.push(`fsrs.cartoes.${aula}: diferente do resultado da última revisão`);
     }
@@ -370,18 +375,135 @@
     }
     problemasSessao(e.revisaoAtual).forEach(x => p.push(`revisaoAtual: ${x}`));
     avaliacoes().problemas(e).forEach(x => p.push(x));
-    if (e.pausaRevisao !== undefined && e.pausaRevisao !== null && !(OBJ(e.pausaRevisao) && DIA(e.pausaRevisao.dia) && INT(e.pausaRevisao.base))) p.push('pausaRevisao inválida');
+    if (e.pausaRevisao !== undefined && !pausaValida(e.pausaRevisao)) p.push('pausaRevisao inválida');
     if (!p.length) p.push(...problemasVinculos(e));
     return p;
   }
 
-  /** Separa em `quarentena` o que não passa na validação; o resto segue. Nada é apagado. */
+  /** A última revisão da aula, se for íntegra e inequívoca; senão null. `suspeitas` são as linhas do
+      revlog que estão na quarentena: se uma delas pode ser mais nova, não dá para saber qual é a última. */
+  function ultimaRevisaoIntegra(revlog, suspeitas, aula) {
+    const linhas = revlog.filter(r => r.aula === aula);
+    if (!linhas.length) return null;
+    const ms = r => Date.parse(r.t), topo = Math.max(...linhas.map(ms));
+    const ultimas = linhas.filter(r => ms(r) === topo);
+    if (ultimas.length !== 1) return null;
+    const r = ultimas[0];
+    if (problemasCartao({ cartao: r.depois }).length) return null;
+    if (r.depois.lastReviewAt != null && Date.parse(r.depois.lastReviewAt) !== topo) return null;
+    const duvida = x => !OBJ(x) || ((x.aula === aula || !INT(x.aula, 1)) && !(ISO(x.t) && Date.parse(x.t) < topo));
+    return suspeitas.some(duvida) ? null : r;
+  }
+
+  /** Depois do saneamento item a item: resolve os vínculos que sobraram. Nenhuma nota, resposta ou data é
+      criada: um vínculo sem par é retirado (o registro original vai para a quarentena), o cartão volta do
+      `depois` da última revisão ou, sem base confiável, fica pendente de uma avaliação real. */
+  function sanearVinculos(e, q, guardar, danificados) {
+    const fs = e.fsrs, recuperados = [], pendentes = [];
+
+    // eventos: id, versão e sessão. Com o mesmo id e conteúdo igual, fica um; com conteúdo diferente, nenhum é confiável.
+    let maior = 0;
+    const porId = new Map();
+    for (const ev of e.eventos) {
+      const m = typeof ev.id === 'string' && /^e(\d+)$/.exec(ev.id);
+      if (m) maior = Math.max(maior, +m[1]);
+      if (!porId.has(ev.id)) porId.set(ev.id, []);
+      porId.get(ev.id).push(ev);
+    }
+    const algumId = e.eventos.some(ev => ev.id !== undefined), vistos = new Set();
+    const motivoEvento = ev => {
+      if (!algumId) return null;
+      if (typeof ev.id !== 'string' || !/^e\d+$/.test(ev.id)) return 'id inválido';
+      if (ev.v !== undefined && ev.v !== null && !INT(ev.v, 1)) return 'versão inválida';
+      if (ev.sessao !== undefined && typeof ev.sessao !== 'string') return 'sessão inválida';
+      const iguais = porId.get(ev.id);
+      if (iguais.length > 1) {
+        if (new Set(iguais.map(canonico)).size > 1) return `id ${ev.id} repetido com conteúdo diferente`;
+        if (vistos.has(ev.id)) return `id ${ev.id} repetido`;
+        vistos.add(ev.id);
+      }
+      return null;
+    };
+    e.eventos = e.eventos.filter(ev => { const x = motivoEvento(ev); if (x) guardar('eventos', null, ev, x); return !x; });
+    if (Number.isInteger(e.seq) && e.seq < maior) e.seq = maior;   // um id que já existiu não volta a ser usado
+
+    if (fs.configs !== undefined && !OBJ(fs.configs)) { guardar('configs', null, fs.configs, 'configurações inválidas'); delete fs.configs; }
+    for (const [h, c] of Object.entries(fs.configs || {})) if (!OBJ(c) || hashConfig(c) !== h) { guardar('configsFsrs', h, c, 'não confere com o hash'); delete fs.configs[h]; }
+
+    // revlog: sessão aplicada duas vezes (mesma regra dos ids) e, na linha que fica, os vínculos sem par
+    const ids = new Map(e.eventos.filter(ev => ev.id !== undefined).map(ev => [ev.id, ev]));
+    const porSessao = new Map(), sessoes = new Set();
+    for (const r of fs.revlog) { if (!porSessao.has(r.sessao)) porSessao.set(r.sessao, []); porSessao.get(r.sessao).push(r); }
+    fs.revlog = fs.revlog.filter(r => {
+      if (r.sessao === undefined) return true;
+      let x = null;
+      const iguais = porSessao.get(r.sessao);
+      if (typeof r.sessao !== 'string' || !r.sessao) x = 'sessão inválida';
+      else if (iguais.length > 1 && new Set(iguais.map(canonico)).size > 1) x = `sessão ${r.sessao} repetida com conteúdo diferente`;
+      else if (sessoes.has(r.sessao)) x = `sessão ${r.sessao} repetida`;
+      sessoes.add(r.sessao);
+      if (x) guardar('revlog', null, r, x);
+      return !x;
+    });
+    const suspeitas = Array.isArray(q.revlog) ? [...q.revlog] : [];   // antes de guardar os originais das linhas que continuam em uso
+    fs.revlog = fs.revlog.map(r => {
+      const n = { ...r }, x = [];
+      if (r.eventos !== undefined) {
+        const liga = id => { const ev = ids.get(id); return !!ev && (ev.sessao === undefined || ev.sessao === r.sessao) && (ev.aula === undefined || ev.aula === r.aula); };
+        const bons = Array.isArray(r.eventos) ? r.eventos.filter(liga) : [];
+        if (!Array.isArray(r.eventos)) { x.push('eventos não é lista'); delete n.eventos; }
+        else if (bons.length !== r.eventos.length) { x.push(`${r.eventos.length - bons.length} vínculo(s) com evento ausente ou de outra revisão`); n.eventos = bons; }
+      }
+      if (r.questoes !== undefined) {
+        const boa = k => { const id = OBJ(k) ? k.id : k, v = OBJ(k) ? k.v : null; return typeof id === 'string' && (v === null || v === undefined || INT(v, 1)); };
+        // a posição liga questões, tentativas e resultados: uma questão ruim tira a lista, sem deslocar as outras
+        if (!Array.isArray(r.questoes) || !r.questoes.every(boa)) { x.push('questões inválidas'); delete n.questoes; }
+      }
+      const a = r.agendador;
+      if (a !== undefined && a !== null && !(OBJ(a) && typeof a.versao === 'string' && typeof a.configHash === 'string' && OBJ(fs.configs) && OBJ(fs.configs[a.configHash]))) {
+        x.push('configuração do agendador ausente'); n.agendador = null;
+      }
+      if (!x.length) return r;
+      guardar('revlogOriginal', null, r, `aula ${r.aula}: ${x.join(', ')}`);
+      return n;
+    });
+
+    // cartões: cache da última revisão
+    const ultimo = {};
+    for (const r of fs.revlog) if (OBJ(r.depois) && (!ultimo[r.aula] || r.t >= ultimo[r.aula].t)) ultimo[r.aula] = r;
+    for (const k of new Set([...Object.keys(ultimo), ...danificados.keys()])) {
+      const c = fs.cartoes[k], u = ultimo[k];
+      if (semBase(c) || (c && (!u || (OBJ(c.cartao) && canonico(c.cartao) === canonico(u.depois))))) continue;
+      const r = ultimaRevisaoIntegra(fs.revlog, suspeitas, +k);
+      const motivo = !c ? 'faltava o cartão da última revisão' : 'diferente do resultado da última revisão';
+      if (c) guardar('cartoes', k, c, motivo, !!r);
+      else if (!danificados.has(k)) guardar('cartoes', k, undefined, motivo, !!r);
+      if (r) { fs.cartoes[k] = { cartao: clonar(r.depois), atualizadoEm: r.t }; recuperados.push(+k); }
+      else {
+        const a = e.aulas[k];
+        fs.cartoes[k] = { pendente: true, desde: a && DIA(a.data) ? a.data : null, origem: 'recuperacao' };
+        pendentes.push(+k);
+      }
+    }
+
+    // uma sessão que já virou revisão (mesmo que a linha esteja na quarentena) não pode ser aplicada de novo
+    const aplicadas = new Set([...fs.revlog, ...suspeitas].filter(OBJ).map(r => r.sessao).filter(Boolean));
+    if (OBJ(e.revisaoAtual) && e.revisaoAtual.id && aplicadas.has(e.revisaoAtual.id)) { guardar('sessoes', null, e.revisaoAtual, 'sessão já aplicada'); e.revisaoAtual = null; }
+    return { recuperados, pendentes };
+  }
+
+  /** Separa em `quarentena` o que não passa na validação; o resto segue. Nada é apagado.
+      @returns {{estado, problemas: string[], perdas: string[], recuperados: number[], pendentes: number[]}}
+      `perdas`: os problemas que deixaram algo de fora (um cartão refeito a partir do histórico não é perda);
+      `recuperados`: aulas com o cartão restaurado; `pendentes`: aulas sinalizadas para uma nova avaliação. */
   function sanear(e0) {
     const e = completar(clonar(e0));
     const q = OBJ(e.quarentena) ? e.quarentena : {};
-    const problemas = [];
-    const guardar = (onde, chave, valor, motivo) => {
+    const problemas = [], semPerda = new Set(), danificados = new Map();   // danificados: aula -> posição em `problemas`
+    const guardar = (onde, chave, valor, motivo, refeito) => {
+      if (refeito) semPerda.add(problemas.length);
       problemas.push(`${onde}${chave !== null ? '.' + chave : ''}: ${motivo}`);
+      if (valor === undefined) return;             // não havia o que guardar (cartão ausente)
       if (chave === null) (q[onde] = Array.isArray(q[onde]) ? q[onde] : []).push(valor);
       else {
         const caixa = (q[onde] = OBJ(q[onde]) ? q[onde] : {});
@@ -400,6 +522,13 @@
       const V = modulo('vocabulario');
       for (const [k, i] of Object.entries(e.vocab.itens)) if (!V.chaveValida(k) || !V.itemValido(i)) { guardar('vocab', k, i, 'palavra inválida'); delete e.vocab.itens[k]; }
     }
+    if (OBJ(e.fala) && e.fala.v === 1 && OBJ(e.fala.cartoes)) {
+      const F = modulo('fala');
+      for (const [id, c] of Object.entries(e.fala.cartoes)) if (!F.cartaoValido(c)) {
+        guardar('cartoesFala', id, c, 'cartão de fala inválido');
+        delete e.fala.cartoes[id];
+      }
+    }
     for (const k of colecoesInvalidas(e)) { guardar(k === 'vocab' ? 'vocabulario' : k, null, e[k], 'conteúdo inválido'); delete e[k]; }
     for (const [k, a] of Object.entries(e.aulas)) {
       const x = idValido(k) ? problemasAula(a) : ['número de aula inválido'];
@@ -409,7 +538,7 @@
     e.eventos = e.eventos.filter(ev => { const x = problemasEvento(ev); if (x.length) guardar('eventos', null, ev, x.join(', ')); return !x.length; });
     for (const [k, c] of Object.entries(e.fsrs.cartoes)) {
       const x = idValido(k) ? problemasCartao(c) : ['aula inválida'];
-      if (x.length) { guardar('cartoes', k, c, x.join(', ')); delete e.fsrs.cartoes[k]; }
+      if (x.length) { if (idValido(k)) danificados.set(k, problemas.length); guardar('cartoes', k, c, x.join(', ')); delete e.fsrs.cartoes[k]; }
     }
     e.fsrs.revlog = e.fsrs.revlog.filter(r => { const x = problemasRevlog(r); if (x.length) guardar('revlog', null, r, x.join(', ')); return !x.length; });
     if (OBJ(e.avaliacoes) && OBJ(e.avaliacoes.sessoes)) {
@@ -420,8 +549,36 @@
     }
     const xs = problemasSessao(e.revisaoAtual);
     if (xs.length) { guardar('sessoes', null, e.revisaoAtual, xs.join(', ')); e.revisaoAtual = null; }
-    if (problemas.length || OBJ(e.quarentena)) e.quarentena = q;
-    return { estado: e, problemas };
+    if (e.pausaRevisao !== undefined && !pausaValida(e.pausaRevisao)) { guardar('pausaRevisao', null, e.pausaRevisao, 'pausa inválida'); delete e.pausaRevisao; }
+    const { recuperados, pendentes } = sanearVinculos(e, q, guardar, danificados);
+    for (const aula of recuperados) if (danificados.has(String(aula))) semPerda.add(danificados.get(String(aula)));
+    if (Object.keys(q).length || OBJ(e.quarentena)) e.quarentena = q;
+    return { estado: e, problemas, perdas: problemas.filter((_, i) => !semPerda.has(i)), recuperados, pendentes };
+  }
+
+  /** Prepara um progresso já migrado para substituir o atual. Não altera `migrado`.
+      situacao 'integro': passa na validação como está; 'recuperado': só cartões foram refeitos a partir do
+      histórico, nada ficou de fora; 'parcial': algo ficaria de fora (só com a concordância do aluno);
+      'recusado': nem saneado passa na validação. */
+  function prepararTroca(migrado) {
+    const erros = validarCompleto(migrado);
+    if (!erros.length) return { situacao: 'integro', estado: migrado, erros, perdas: [], recuperados: [], pendentes: [] };
+    let s;
+    try { s = sanear(migrado); } catch (x) { return { situacao: 'recusado', estado: null, erros, perdas: erros, recuperados: [], pendentes: [] }; }
+    const resta = validarCompleto(s.estado);
+    if (resta.length) return { situacao: 'recusado', estado: null, erros: resta, perdas: resta, recuperados: [], pendentes: [] };
+    return { situacao: s.perdas.length ? 'parcial' : 'recuperado', estado: s.estado, erros, perdas: s.perdas, recuperados: s.recuperados, pendentes: s.pendentes };
+  }
+
+  /** O que mostrar antes de trocar o progresso: aulas concluídas, tamanho do histórico e a última atividade registrada. */
+  function resumoProgresso(e) {
+    let ultima = null, ms = -Infinity;
+    const ver = t => { const n = ISO(t) || DIA(t) ? Date.parse(t) : NaN; if (n > ms) { ms = n; ultima = t; } };
+    const aulas = Object.values(OBJ(e.aulas) ? e.aulas : {}).filter(a => OBJ(a) && a.status === 'concluido');
+    for (const a of aulas) ver(a.data);
+    for (const ev of e.eventos || []) if (OBJ(ev)) ver(ev.t);
+    for (const r of (e.fsrs && e.fsrs.revlog) || []) if (OBJ(r)) ver(r.t);
+    return { aulas: aulas.length, eventos: (e.eventos || []).length, revisoes: ((e.fsrs && e.fsrs.revlog) || []).length, ultima };
   }
 
   /** Ao concluir uma aula: cria o cartão pendente de primeira avaliação, se ainda não existe. */
@@ -431,5 +588,5 @@
     return e.fsrs.cartoes[k];
   }
 
-  return { VERSAO, vazio, versaoDe, completar, migrar, validar, validarCompleto, problemasBrutos, problemasVinculos, hashConfig, sanear, registrarEvento, marcarParaRevisao, ISO };
+  return { VERSAO, vazio, versaoDe, completar, migrar, validar, validarCompleto, problemasBrutos, problemasVinculos, hashConfig, sanear, prepararTroca, resumoProgresso, registrarEvento, marcarParaRevisao, ISO };
 });

@@ -44,6 +44,8 @@
     const originais = String(alvo).split(/\s+/).filter(x => norm(x)), t = [], dono = [];
     originais.forEach((o, i) => norm(o).split(' ').forEach(w => { t.push(w); dono.push(i); }));     // "8:15" vira quatro palavras de um dono só
     const h = norm(ouvido).split(' ').filter(Boolean);
+    // Uma negação acrescentada ou omitida muda o sentido, mesmo com todas as demais palavras presentes.
+    const negacaoDiferente = t.includes('non') !== h.includes('non');
     const M = Array.from({ length: t.length + 1 }, () => Array(h.length + 1).fill(0));
     for (let i = t.length - 1; i >= 0; i--) for (let j = h.length - 1; j >= 0; j--) { const x = nota(t[i], h[j]); M[i][j] = Math.max(M[i + 1][j], M[i][j + 1], x ? M[i + 1][j + 1] + x : 0); }
     const n = Array(t.length).fill(0), r = originais.map(() => 2);
@@ -52,7 +54,7 @@
       if (x && M[i][j] === M[i + 1][j + 1] + x) { n[i] = x; i++; j++; } else if (M[i + 1][j] >= M[i][j + 1]) i++; else j++;
     }
     n.forEach((x, i) => { r[dono[i]] = Math.min(r[dono[i]], x); });
-    return { score: t.length ? Math.round(100 * n.reduce((a, b) => a + b, 0) / (2 * t.length)) : 0, palavras: originais.map((w, i) => ({ w, r: r[i] })) };
+    return { negacaoDiferente, score: !negacaoDiferente && t.length ? Math.round(100 * n.reduce((a, b) => a + b, 0) / (2 * t.length)) : 0, palavras: originais.map((w, i) => ({ w, r: r[i] })) };
   }
   /** O reconhecedor devolve várias hipóteses: vale a melhor. */
   function melhor(alvo, hipoteses) {
@@ -77,8 +79,18 @@
    * Até 6 trechos da aula, na ordem do vídeo: os do ditado (já escolhidos à mão) e, para completar, frases da legenda que
    * mostram a regra da aula. Sem nenhum, os exemplos da aula, para a voz do navegador ler (vid null).
    */
+  /** Linha que pode virar trecho: aula pt bilíngue só usa o italiano (x[6] 'it'); aula it não usa 'mul', 'pt' nem 'en'. */
+  const permitida = (l, ptBil) => ptBil ? l[6] === 'it' : !['mul', 'pt', 'en'].includes(l[6]);
+  /** Trechos contínuos de linhas permitidas: uma linha proibida corta a sequência, para não tocar a fala dela. */
+  const corridas = (linhas, ptBil) => {
+    const out = []; let cur = [];
+    for (const l of linhas) { if (l && permitida(l, ptBil)) cur.push(l); else if (cur.length) { out.push(cur); cur = []; } }
+    if (cur.length) out.push(cur);
+    return out;
+  };
   function trechos(aula, doDitado, linhas) {
-    if (aula.video && aula.video.lingua === 'pt') doDitado = linhas = [];      // o professor fala português: valem os exemplos, com a voz do navegador
+    const ptBil = !!(aula.video && aula.video.lingua === 'pt' && aula.video.bilingue === true);
+    if (aula.video && aula.video.lingua === 'pt' && !ptBil) doDitado = linhas = [];      // o professor fala português e não há italiano conferido: valem os exemplos, com a voz do navegador
     const vocab = new Set(uteis([...(aula.regra || []).flat(), ...(aula.exemplos || [])].join(' '))), vid = aula.video && aula.video.id;
     const dd = (doDitado || []).filter((t, i, ts) => t.vid === vid && inteira(t.en, t.pt) && ts.findIndex(x => norm(x.en) === norm(t.en)) === i), certas = dd.filter(t => !t.folga);
     // as que tocam certinho; com menos de três, também as que têm um pouco de outra frase junto (a tela avisa)
@@ -95,9 +107,10 @@
         vistos.add(norm(t.en)); out.push(t);
       }
     };
-    completar(legenda().exatos(linhas || []).map(l => ({ l, ini: l[1], fim: l[2] })), POR_AULA);
+    const sequencias = corridas(linhas || [], ptBil);
+    completar(sequencias.flatMap(s => legenda().exatos(s)).map(l => ({ l, ini: l[1], fim: l[2] })), POR_AULA);
     // poucas frases com tempo certo: vale tocar o bloco em que a frase está, com até 3,5 s de sobra de cada lado; cortar, nunca
-    if (out.length < POUCAS) completar((linhas || []).filter(l => l[5] && l[1] - l[5][0] <= SOBRA && l[5][1] - l[2] <= SOBRA).map(l => ({ l, ini: l[5][0], fim: l[5][1], folga: true })), POR_AULA);
+    if (out.length < POUCAS) completar(sequencias.flat().filter(l => l[5] && l[1] - l[5][0] <= SOBRA && l[5][1] - l[2] <= SOBRA).map(l => ({ l, ini: l[5][0], fim: l[5][1], folga: true })), POR_AULA);
     if (out.length) return out.sort((a, b) => a.ini - b.ini);
     return (aula.exemplos || []).map((en, i) => ({ en, pt: (aula.exemplos_pt || [])[i] || '', vid: null, ini: 0, fim: 0 }));
   }

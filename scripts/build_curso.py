@@ -231,13 +231,27 @@ def main(argv=None):
     for vid_id, grupo in por_video.items():
         src = [f for f in (ROOT / "legendas").glob(f"{vid_id}.*") if f.suffix in (".srt", ".vtt")]
         if not src: continue
+        if len(src) != 1: fail(f"Mais de uma legenda para {vid_id}. Escolha uma única fonte.")
+        origem = src[0].read_text(encoding="utf-8")
+        cabecalho = origem.split("\n\n", 1)[0].splitlines()
+        automatica = "<c>" in origem or "Source: asr" in cabecalho
+        parcial = "Coverage: excerpts" in cabecalho
         cuts = sorted({q["t"] for a in grupo for q in a.get("paradas", []) if q["t"] not in livres[a["id"]]})
-        leg = build_legendas.convert(src[0], cuts, sorted({t for a in grupo for t in livres[a["id"]]}))
+        base_pt = grupo[0]["video"]["lingua"] == "pt"
+        # Os blocos do canal podem alternar idiomas mesmo sem intervalo ou pontuação.
+        leg = build_legendas.convert(src[0], cuts, sorted({t for a in grupo for t in livres[a["id"]]}),
+                                     separar_blocos=base_pt or "Blocks: separate" in cabecalho, manter_tempos=parcial)
         tsv = ROOT / "legendas" / "pt" / f"{vid_id}.tsv"
-        trad = tsv.exists()
+        if not leg: fail(f"Legenda vazia para {vid_id}")
+        lista = ROOT / "legendas" / "italiano" / f"{vid_id}.txt"
+        italiano = set(lista.read_text(encoding="utf-8").splitlines()) if lista.exists() else set()
+        trad = tsv.exists() and (not base_pt or bool(italiano))
         if trad:                                               # tradução: casada pelo texto em italiano da frase
-            pt = dict(ln.split("\t", 1) for ln in tsv.read_text(encoding="utf-8").splitlines() if "\t" in ln)
-            falta = [x[3] for x in leg if x[3] not in pt]
+            linhas_pt = tsv.read_text(encoding="utf-8").splitlines()
+            pt = dict(ln.split("\t", 1) for ln in linhas_pt if "\t" in ln)
+            if base_pt:
+                pt = {t: v for t, v in pt.items() if t in italiano}
+            falta = [x[3] for x in leg if (not base_pt or x[3] in italiano) and not pt.get(x[3], "").strip()]
             if falta: print(f"aviso: vídeo {vid_id} (aulas {[a['id'] for a in grupo]}): {len(falta)} frases sem tradução (ex.: {falta[0][:50]})")
             for x in leg: x.insert(4, pt.get(x[3], ""))        # antes do [de, até], quando ele existe
         else:
@@ -246,10 +260,24 @@ def main(argv=None):
         # "\\h" é espaço rígido do formato de legenda; só limpa depois de casar a tradução pelo texto original
         for x in leg: x[3] = " ".join(x[3].replace("\\h", " ").replace("\ufeff", "").split())
         leg = [x for x in leg if x[3]]
+        # Em aulas bilíngues, só as frases conferidas podem virar exercícios de italiano.
+        if lista.exists() and (not italiano or italiano - {x[3] for x in leg}):
+            fail(f"Revise as frases em italiano de {vid_id}")
+        for x in leg:
+            if base_pt or (lista.exists() and x[3] not in italiano):
+                if len(x) == 4: x.append("")
+                if len(x) == 5: x.append(x[1:3])
+                # Na trilha em português, apenas exemplos confirmados recebem recursos de italiano.
+                x.append(("it" if x[3] in italiano else "pt") if base_pt else "mul")
         arquivos.append((ROOT / "data" / "legendas" / f"{vid_id}.json", json.dumps(leg, ensure_ascii=False, separators=(",", ":"))))
         for a in grupo:
             a["video"]["legenda"] = True
-            if trad: a["video"]["traducao"] = True
+            if lista.exists(): a["video"]["bilingue"] = True
+            if parcial: a["video"]["legendaParcial"] = True
+            if automatica: a["video"]["legendaAutomatica"] = True
+            if trad and not falta:
+                a["video"]["traducao"] = True
+                if linhas_pt[0] == "# automática": a["video"]["traducaoAutomatica"] = True
     # tradução dos exemplos-chave (conteudo/traducoes-pt.tsv: italiano<TAB>português — exemplos e frases dos exercícios)
     tsv_ex = ROOT / "conteudo" / "traducoes-pt.tsv"
     if tsv_ex.exists():

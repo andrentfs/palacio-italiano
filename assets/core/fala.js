@@ -22,7 +22,7 @@
   }
 
   /* ---------- conversas ---------- */
-  const UNID = 'uno due tre quattro cinque sei sette otto nove', NUMS = new Set(`zero un una ${UNID} dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove venti trenta quaranta cinquanta sessanta settanta ottanta novanta cento`.split(' '));
+  const UNID = 'uno due tre quattro cinque sei sette otto nove', NUMS = new Set(`zero ${UNID} dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove venti trenta quaranta cinquanta sessanta settanta ottanta novanta cento`.split(' '));
   const COMPOSTO = new RegExp(`^(?:vent|trent|quarant|cinquant|sessant|settant|ottant|novant)[ia]?(?:${UNID.replace(/ /g, '|')})$`);
   /** Quantos algarismos ou números falados há na frase: "333 456" tem 6; "sei uno due" tem 3. */
   const numeros = t => (String(t).match(/\d/g) || []).length + norm(String(t).replace(/\d/g, ' ')).split(' ').filter(w => NUMS.has(w) || COMPOSTO.test(w)).length;
@@ -33,9 +33,11 @@
   }
   /** Cumpriu o objetivo? ok = todas as chaves (em alguma hipótese) ou frase muito parecida com um modelo. */
   function avaliarTurno(turno, hipoteses) {
+    const negativa = texto => norm(texto).split(' ').includes('non');
     const hs = [].concat(hipoteses).filter(x => x && x.trim());
     let b = { ok: false, tem: 0, ouvido: hs[0] || '' };
     for (const h of hs) {
+      if (!turno.modelos.some(m => negativa(m) === negativa(h))) continue;
       if (turno.it && comparar(turno.it, h).score >= 90 && melhor(turno.modelos, h).score < 90) continue;      // só repetiu o que a pessoa disse ("Ciao!" pode)
       const tem = turno.chaves.filter(g => g.some(a => temChave(a, h))).length;
       if (tem > b.tem) b = { ok: tem === turno.chaves.length, tem, ouvido: h };
@@ -49,10 +51,11 @@
   const vazia = () => ({ v: 1, dias: {}, cartoes: {}, conversas: {}, sons: {}, minutos: [] });
   const OBJ = x => !!x && typeof x === 'object' && !Array.isArray(x), INT = x => Number.isInteger(x) && x >= 0;
   const DIA = x => /^\d{4}-\d{2}-\d{2}$/.test(x), ISO = x => typeof x === 'string' && !isNaN(Date.parse(x));
+  const cartaoValido = c => OBJ(c) && INT(c.caixa) && c.caixa < CAIXAS.length && ISO(c.vence) && INT(c.n) && INT(c.erros);
   function valido(f) {
     return OBJ(f) && f.v === 1 && OBJ(f.dias) && OBJ(f.cartoes) && OBJ(f.conversas) && OBJ(f.sons) && Array.isArray(f.minutos) && (f.trilha === undefined || f.trilha === 'ti')
       && Object.entries(f.dias).every(([k, d]) => DIA(k) && OBJ(d) && INT(d.n) && INT(d.s))
-      && Object.values(f.cartoes).every(c => OBJ(c) && INT(c.caixa) && c.caixa < CAIXAS.length && ISO(c.vence) && INT(c.n) && INT(c.erros))
+      && Object.values(f.cartoes).every(cartaoValido)
       && Object.values(f.conversas).every(c => OBJ(c) && INT(c.n) && INT(c.estrelas) && c.estrelas <= 3 && ISO(c.t))
       && Object.values(f.sons).every(c => OBJ(c) && INT(c.ouvir) && INT(c.dizer) && ISO(c.t))
       && f.minutos.every(m => OBJ(m) && ISO(m.t) && INT(m.tema) && INT(m.seg) && INT(m.palavras) && INT(m.diferentes));
@@ -79,6 +82,8 @@
   const NOVAS_POR_SESSAO = 6, SESSAO = 12;
   function responder(estado, id, ok, agora) {
     const f = de(estado), c = f.cartoes[id] || { caixa: 0, n: 0, erros: 0 };
+    // Repetições livres antes do vencimento não estendem o intervalo.
+    if (ok && c.vence && Date.parse(c.vence) > Date.parse(agora)) return c;
     const caixa = ok ? Math.min(c.caixa + 1, CAIXAS.length - 1) : 0;
     const v = new Date(agora); v.setDate(v.getDate() + (ok ? CAIXAS[caixa] : 0)); if (ok) v.setHours(3, 0, 0, 0);
     return (f.cartoes[id] = { caixa, n: c.n + 1, erros: c.erros + (ok ? 0 : 1), vence: v.toISOString() });
@@ -107,8 +112,22 @@
   const vencidas = (estado, todas, agora) => { const c = (estado.fala && estado.fala.cartoes) || {}, t = new Date(agora).toISOString(); return todas.filter(x => c[x.id] && c[x.id].vence <= t).length; };
   const firmes = estado => Object.values((estado.fala && estado.fala.cartoes) || {}).filter(c => c.caixa >= 3).length;
 
+  /* ---------- frases próprias (treino livre) ----------
+     Só leitura: a frase que o aluno escreveu em cada aula. O treino livre não cria cartão, não muda nota nem veredito.
+     grupo: 'aprovada' (a mesma regra da revisão, ADR 0031) · 'livre' (sem aprovação: o aluno escolhe treinar) ·
+     'revisar' (apontada como incorreta: repetir em voz alta fixaria o erro, então não entra no treino). */
+  function proprias(estado, aulas) {
+    const { aprovacao } = dep('frases'), out = [];
+    for (const a of aulas) {
+      const s = (estado.aulas || {})[a.id], it = s && typeof s.frase === 'string' ? s.frase.trim() : '';
+      if (!norm(it)) continue;
+      out.push({ aula: a.id, num: a.num, tarefa: a.tarefa, it, veredito: s.veredito || '', grupo: aprovacao(s) ? 'aprovada' : s.veredito === 'incorreta' ? 'revisar' : 'livre' });
+    }
+    return out.reverse();      // as mais avançadas do curso primeiro
+  }
+
   /* ---------- registros ---------- */
-  /** estrelas: 1 concluída · 2 sem ver nenhuma resposta · 3 sem ver respostas e só de ouvido. Fica a melhor. */
+  /** estrelas: 1 concluída · 2 sem dicas · 3 sem dicas e só de ouvido. Fica a melhor. */
   function estrelas({ dicas, soOuvido }) { return dicas ? 1 : soOuvido ? 3 : 2; }
   function registrarConversa(estado, id, r, agora) {
     const f = de(estado), a = f.conversas[id] || { n: 0, estrelas: 0 };
@@ -146,5 +165,5 @@
     return nova(vez) || nova(outra) || daqui(vez);
   }
 
-  return { norm, canon, comparar, melhor, numeros, temChave, avaliarTurno, vazia, valido, de, contar, doDia, META_DIA, sequencia, CAIXAS, SESSAO, responder, frases, sessao, vencidas, firmes, estrelas, registrarConversa, registrarSom, medir, registrarMinuto, daTrilha, proximaConversa };
+  return { norm, canon, comparar, melhor, numeros, temChave, avaliarTurno, vazia, cartaoValido, valido, de, contar, doDia, META_DIA, sequencia, CAIXAS, SESSAO, responder, frases, proprias, sessao, vencidas, firmes, estrelas, registrarConversa, registrarSom, medir, registrarMinuto, daTrilha, proximaConversa };
 });

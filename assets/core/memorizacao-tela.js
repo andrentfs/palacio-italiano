@@ -99,12 +99,12 @@
       <div class="row"><a class="btn honey" href="#palacio">Voltar ao palácio</a><a class="btn ghost" href="#ditado" data-act="dv-de-novo">Mais um ditado</a></div>`);
   }
 
-  function ditadoVazioHTML(motivo) {
+  function ditadoVazioHTML(motivo, aula) {
     const txt = motivo === 'carregando' ? 'Carregando os trechos…'
       : motivo === 'sem-som' ? 'Este navegador não tem voz em italiano e o vídeo não carregou, então o ditado não está disponível agora. Tente de novo com conexão.'
       : motivo === 'erro' ? 'Não consegui carregar os trechos do ditado agora. Verifique a conexão e tente de novo.'
-      : 'Ainda não há trechos de ditado para as aulas que você estudou. Estude mais uma aula e volte aqui.';
-    return casca('ditado', `<h2>Ditado do professor</h2><p role="status">${txt}</p><div class="row"><a class="btn honey" href="#palacio">Voltar ao palácio</a></div>`);
+      : 'Ainda não há trechos de ditado para as aulas que você estudou.';
+    return casca('ditado', `<h2>Ditado do professor</h2><p role="status">${txt}</p>${aula ? `<a class="btn" href="#aula-${esc(aula)}">Estudar a aula ${esc(aula)} com ditado</a>` : ''}<div class="row"><a class="btn honey" href="#palacio">Voltar ao palácio</a></div>`);
   }
 
   return { esc, passeioPassoHTML, passeioFimHTML, passeioVazioHTML, ditadoPassoHTML, ditadoControlesHTML, ditadoFimHTML, ditadoVazioHTML };

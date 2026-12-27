@@ -18,7 +18,7 @@
     ['Gramática', 'Singular e plural', /\b(?:plural|singular|plurais|concordancia)\b/],
     ['Gramática', 'Terceira pessoa', /terceira pessoa|3a pessoa/],
     ['Gramática', 'Preposições de tempo', /preposi\w+ .*?(?:tempo|temporal|temporais)/],
-    ['Gramática', 'Expressões de tempo', /express\w+ (?:de tempo|tempora\w*)|every day/],
+    ['Gramática', 'Expressões de tempo', /express\w+ (?:de tempo|tempora\w*)|ogni giorno/],
     ['Gramática', 'Artigos', /\bartigos?\b/],
     ['Gramática', 'Essere e avere', /\bessere\b.*\bavere\b|\bavere\b.*\bessere\b|\bauxiliar(?:es)?\b/],
     ['Gramática', 'Preposições com artigo', /preposi\w+ articulad|preposi\w+ com artigo/],
@@ -111,7 +111,7 @@
       const q = ev.questoes.get(e.q);
       if (!q || (e.v != null && q.v != null && e.v !== q.v)) continue;
       if (e.k === 'pulou' && e.motivo !== 'sem-voz') dia(e.t).app.erros++;
-      if (e.k === 'tentativa') dia(e.t).app[e.ok || e.contestada ? (e.assist ? 'assistidos' : 'independentes') : 'erros']++;
+      if (e.k === 'tentativa' && !e.contestada) dia(e.t).app[e.ok ? (e.assist ? 'assistidos' : 'independentes') : 'erros']++;
     }
     for (const r of sessoes) {
       somar(ia, r.totais); somar(dia(r.importadaEm).ia, r.totais);

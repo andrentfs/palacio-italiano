@@ -147,7 +147,7 @@
   function contestar(sessao, q) {
     const r = sessao.regs[q], t = r && r.tentativas[r.tentativas.length - 1];
     if (!t || t.ok) return classificar.resultadoQuestao(r);
-    t.ok = true;
+    t.ok = true; t.contestada = true;
     return classificar.resultadoQuestao(r);
   }
 

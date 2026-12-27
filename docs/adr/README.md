@@ -54,6 +54,8 @@ substitui o anterior; o antigo fica, com o status "Substituído por NNNN".
 | [0046](0046-o-comodo-como-pagina.md) | O cômodo como página: cor por ambiente e móvel a lápis | Aceito |
 | [0047](0047-plano-no-estudar-agora.md) | O plano dentro do Estudar agora | Aceito |
 | [0048](0048-conversa-com-ia-no-plano.md) | A conversa com IA dentro do plano | Aceito |
+| [0049](0049-debate-e-evolucao-do-curso.md) | Debate entre modelos e critérios para evoluir o curso | Aceito |
+| [0050](0050-idioma-por-trecho.md) | Idioma por trecho em aulas bilíngues | Aceito |
 
-Os ADRs 0001 a 0031 e 0035 a 0047 vieram do Palácio do Espanhol e do Palácio do Inglês, sem mudança. A decisão vale aqui;
-os exemplos, os números medidos e os links para relatórios de auditoria são dos projetos de origem. Os escritos para este curso são 0032, 0033, 0034 e 0048.
+Os ADRs 0001 a 0031 e 0035 a 0047 vieram do Palácio do Espanhol e do Palácio do Inglês, com adaptações locais. A decisão vale aqui;
+os exemplos, os números medidos e os links para relatórios de auditoria são dos projetos de origem. Os escritos para este curso são 0032, 0033, 0034, 0048, 0049 e 0050.

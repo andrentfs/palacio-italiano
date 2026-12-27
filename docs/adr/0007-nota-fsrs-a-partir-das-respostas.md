@@ -25,6 +25,7 @@ explicações aparecem no fim.
 
 | Situação | Resultado | Conta como |
 | --- | --- | --- |
+| Contestou a correção, sem ajuda | contestada | limita a nota a Difícil |
 | Acertou de primeira, sem ajuda | independente | sucesso |
 | Errou, soube só que errou, acertou na 2ª sem ajuda | autocorrecao | sucesso com esforço |
 | Acertou com a tradução da frase aberta | com_traducao | **falha** (revisto, B6) |
@@ -34,7 +35,7 @@ explicações aparecem no fim.
 | Pulou | pulada | falha |
 | Sem resolução (saiu no meio) | pendente | sem nota |
 
-**Por cartão:** alguma pendente → sem nota; alguma falha → **Errei (1)**; alguma autocorreção →
+**Por cartão:** alguma pendente → sem nota; alguma falha → **Errei (1)**; alguma autocorreção ou contestação sem ajuda →
 **Difícil (2)**; todas independentes → **Bom (3)**.
 
 **Ajuda que revela o alvo (revisto depois da segunda auditoria, B6).** A tradução da frase

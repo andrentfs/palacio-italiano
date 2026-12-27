@@ -115,11 +115,11 @@
       if (ev.v != null && q.v != null && ev.v !== q.v) { q.outraVersao++; continue; }   // outra versão do enunciado
       if (ev.k === 'pulou' && ev.motivo === 'sem-voz') continue;       // sem voz em italiano: não é erro nem acerto
       q.eventos++;
-      if (ev.contestada) q.contestadas++;
+      if (ev.contestada) { q.contestadas++; continue; }
       let r;
       if (ev.k === 'pulou') { q.pulos++; q.erros++; r = 'e'; }
-      else if (ev.ok === false && !ev.contestada) { q.erros++; r = 'e'; }
-      else if (ev.ok === true || ev.contestada) { if (ev.assist) { q.acertosAssistidos++; r = 'a'; } else { q.acertosIndependentes++; r = 'i'; } }
+      else if (ev.ok === false) { q.erros++; r = 'e'; }
+      else if (ev.ok === true) { if (ev.assist) { q.acertosAssistidos++; r = 'a'; } else { q.acertosIndependentes++; r = 'i'; } }
       if (ev.k === 'tentativa') { if (ev.n === 1) { if (ev.ok) q.primeirasCertas++; else q.primeirasErradas++; } else if (ev.n > 1) q.posteriores++; }
       if (r) {
         const ms = Date.parse(ev.t);

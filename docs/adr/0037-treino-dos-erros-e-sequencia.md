@@ -12,7 +12,7 @@ revisando, que é o que mais fixa, perdia a sequência.
 - **Treino:** até 10 questões que o aluno errou, da mais errada para a menos. Fontes: o contador vivo da prática e as questões
   cujo último resultado é erro. Errada volta no fim da rodada, no máximo duas vezes.
 - A tentativa é evidência com `ctx: 'treino'`. **O cartão FSRS e a agenda não mudam** (ADR 0007): acertar minutos depois de
-  errar não mede retenção. Acerto de primeira abate um do contador, como na prática.
+  errar não mede retenção. Acerto de primeira sem ajuda abate um do contador, como na prática. Contestar desfaz só o aumento daquela tentativa. A contestação fica identificada no histórico e não soma acerto independente.
 - **Sequência:** conta qualquer dia com aula concluída, revisão, tentativa, passeio, palavra revisada ou 5 minutos de vídeo.
 - Depois da resposta, na revisão e no treino, o aluno ouve a frase certa. "Voz do professor" só aparece quando ele diz aquela
   frase na aula, comparada palavra por palavra na legenda. Com pelo menos 75% dela, o botão diz "frase parecida". Nos outros casos,

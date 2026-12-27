@@ -14,6 +14,8 @@ M: Qual destas letras NÃO faz parte do alfabeto italiano tradicional? {K*/Q/Z} 
 E: Come se scrive il tuo nome? => Come si scrive il tuo nome? | O «se» do português aqui é si: come si scrive, come si dice. | Como se escreve o seu nome?
 T: O H é mudo. => L'acca è muta. / La lettera acca è muta. / La acca è muta. / L'h è muta. | O nome da letra é acca, e as letras são femininas: la acca, l'acca.
 F: Soletre o seu nome e o seu sobrenome em italiano, em voz alta, e escreva a frase «Mi chiamo... e si scrive...».
+Q: ~1:20.1 > 1:29.1 | Na história, o professor apresenta a letra H. Como ela é descrita em italiano? {È una lettera muta*/Ha sempre un suono forte/Si usa solo in parole straniere} | Em “H, lettera H è una lettera muta. Non ha un suono”, vê-se que o H não é pronunciado em italiano.
+Q: ~3:11.8 > 3:22.2 | Luca notou que faltam cinco letras (J, K, W, X e Y). Segundo o professor, em que tipo de palavra elas aparecem? {In parole straniere*/Solo all'inizio delle parole/Solo nei nomi propri} | As letras i lunga (J), k, vu doppia (W), x e y “sono usate solo in parole straniere”.
 
 // Aula 2: Alfabeto e fonética
 # 2
@@ -28,6 +30,8 @@ M: Como termina a palavra «notte»? {Com E claro: NÓT-te*/Com som de I: NÓT-t
 E: Il gatu dorme. => Il gatto dorme. | O final é O, na fala e na escrita, e o T é duplo. | O gato dorme.
 T: A noite é bonita. => La notte è bella. | Notte termina em E, e bella tem dois L.
 F: Leia em voz alta, sem deixar o final virar I ou U: gatto, libro, notte, cane, sole, tutto. Depois escreva uma frase com duas delas.
+Q: ~3:42.8 > 4:06.7 | Como se chama a letra H em italiano? {Acca*/Esse/Elle} | Em italiano, a letra H se chama “acca”.
+Q: ~5:18.2 > 5:38.9 | Como se chama a letra J em italiano? {I lunga*/Doppia vu/Ipsilon} | “I lunga” corresponde à letra J. “Doppia vu” é o W.
 
 // Aula 3: Pronúncia: ch, gh, sc, h
 # 3
@@ -42,6 +46,8 @@ M: Como se diz «bruschetta»? {brus-KÊT-ta*/bru-XÊT-ta/brus-TCHÊT-ta} | SCHE
 E: Mangio gli spagetti. => Mangio gli spaghetti. | Sem o H, GE soaria DJE. O H guarda o som de GUE. | Eu como espaguete.
 T: O peixe está fresco. => Il pesce è fresco. | SCE soa XE: PÊ-xe. Aqui o italiano usa è, não um verbo «estar».
 F: Escreva uma lista de compras com cinco palavras que tenham CH, GH ou SC, e leia em voz alta.
+Q: ~1:19.0 > 1:27.0 | Em italiano, como se pronuncia a letra H no início das palavras? {É sempre muda*/Tem som aspirado forte/Tem som de R} | A letra H no início das palavras em italiano é muda, como em português.
+Q: ~5:18.8 > 5:26.0 | Segundo a professora, qual som tem a combinação S + H em italiano (em palavras estrangeiras)? {Som de CH, como em “chá”*/Som de SK, como em “escola”/Som de Z} | Em palavras com SH, o som é como o CH do português em “cheguei” e “chá”.
 
 // Aula 4: Saudações básicas
 # 4
@@ -56,6 +62,8 @@ M: São oito da noite e você entra em um restaurante. O que diz? {Buonasera*/Bu
 E: Buonanotte, un tavolo per due. => Buonasera, un tavolo per due. | Para cumprimentar à noite use buonasera. | Boa noite, uma mesa para dois.
 T: Obrigado e tenha um bom dia! => Grazie e buona giornata! / Grazie, buona giornata! | Buona giornata é a despedida; buongiorno é o cumprimento.
 F: Escreva o que você diria ao porteiro de manhã, ao garçom à noite e a alguém da família antes de dormir.
+Q: ~2:48.0 > 2:57.8 | Você chega ao trabalho de manhã e cumprimenta a equipe. O que diz? {Buongiorno*/Buona giornata/Buonanotte} | Ao chegar de manhã, diga “buongiorno”. Buona giornata é para quando você vai embora.
+Q: ~4:36.1 > 4:51.3 | Você está com amigos à noite e quer desejar que aproveitem o resto da noite ao se despedir. O que diz? {Buonanotte/Buonasera/Buona serata*} | Buona serata deseja uma boa noite na despedida. Buonanotte é só para quem vai dormir.
 
 // Aula 5: Saudações formais e informais
 # 5
@@ -70,6 +78,8 @@ M: Você encontra o seu médico na rua. O que diz? {Buongiorno, come sta?*/Ciao,
 E: Sono bene, grazie. => Sto bene, grazie. | Para saúde e ânimo o italiano usa stare: sto bene. | Estou bem, obrigado.
 T: Até amanhã! => A domani! / Ci vediamo domani! | A + dia ou momento: a domani, a lunedì, a dopo.
 F: Escreva dois diálogos de quatro falas: um com um amigo (tu) e um com uma vizinha idosa (Lei).
+Q: ~2:32.8 > 2:49.7 | Você vai embora de manhã e quer desejar um bom dia a quem fica. O que diz? {Buongiorno/Buona giornata*/Buonasera} | Na despedida, use “buona giornata”. Buongiorno é para chegar.
+Q: ~3:10.9 > 3:23.6 | Qual despedida é a mais formal? {Ciao/Arrivederci/Arrivederla*} | “Arrivederla” é uma despedida mais formal que “arrivederci”. “Ciao” é informal.
 
 // Aula 6: Apresentação pessoal
 # 6
@@ -85,6 +95,8 @@ E: Io sono trenta anni. => Io ho trenta anni. / Ho trent'anni. / Io ho trent'ann
 T: Eu sou brasileiro. => Sono brasiliano. / Io sono brasiliano. | O pronome io é opcional: o verbo já mostra quem fala.
 L: Vengo ___ Brasile. [do] = dal | Da + il vira dal: vengo dal Brasile. | Eu venho do Brasil.
 F: Escreva a sua apresentação em cinco frases: nome, nacionalidade, cidade, idade e uma coisa que você faz.
+Q: ~4:01.5 > 4:07.6 | Depois da nacionalidade, qual preposição a professora usa antes do nome da cidade? {di*/in/da} | Ela diz “Sono brasiliana di São Paulo” e “Sono brasiliano di Rio” usando “di” antes da cidade.
+Q: ~4:34.6 > 4:39.1 | Para dizer o motivo de estar na Itália (“para estudar”, “para trabalhar”), qual expressão ela usa? {Sono qui per*/Sono qui da/Vengo qui di} | Para explicar a finalidade, usa-se “Sono qui per...” seguido do verbo: “Sono qui per studiare”, “Sono qui per lavorare”.
 
 // Aula 7: Primeiros passos: essere e chiamarsi
 # 7
@@ -99,6 +111,8 @@ M: Lei ___ italiana. {è*/e/ha} | È, com acento, é o verbo. E, sem acento, é 
 E: Io chiamo Paolo. => Io mi chiamo Paolo. / Mi chiamo Paolo. | Sem o mi, a frase diz «eu ligo para o Paolo». | Eu me chamo Paolo.
 T: Nós somos estudantes. => Siamo studenti. / Noi siamo studenti. | Noi siamo; sem artigo antes da profissão.
 F: Apresente três pessoas da sua família com si chiama e è.
+Q: ~1:30.4 > 1:48.9 | Quantos filhos a professora tem? {Um/Dois*/Três} | “Ho due figli” significa “tenho dois filhos”.
+Q: ~6:49.5 > 6:58.5 | Como perguntar o nome de alguém informalmente? {Come ti chiami?*/Come stai?/Quanti anni hai?} | “Come ti chiami?” pergunta como a pessoa se chama.
 
 // Aula 8: Artigos definidos (il, lo, la, i, gli, le)
 # 8
@@ -115,6 +129,8 @@ M: ___ studenti parlano italiano. {Gli*/I/Le} | S + consoante: lo studente, gli 
 E: Il studente legge. => Lo studente legge. | S + consoante pede lo. | O estudante lê.
 T: Os livros estão na mesa. => I libri sono sul tavolo. / I libri stanno sul tavolo. | Il libro, i libri. Estar em um lugar, aqui, é essere.
 F: Escreva dez objetos da sua sala com o artigo certo, no singular e no plural.
+Q: ~1:39.5 > 1:57.2 | Qual artigo acompanha “ragazza” no singular? {Il/La*/Gli} | “Ragazza” é feminino singular e começa com consoante.
+Q: ~5:05.7 > 5:21.8 | Como fica “o amigo” em italiano? {Il amico/Lo amico/L’amico*} | Antes da vogal de “amico”, usamos “l’”.
 
 // Aula 9: Artigos indefinidos (un, uno, un', una)
 # 9
@@ -129,6 +145,8 @@ M: Marta è ___ amica di Laura. {un'*/un/uno} | Feminino com vogal: un'amica, co
 E: Marco è un'amico di Roma. => Marco è un amico di Roma. | No masculino não há apóstrofo: un amico. | Marco é um amigo de Roma.
 T: Eu tenho uma ideia. => Ho un'idea. / Io ho un'idea. | Idea é feminina e começa com vogal: un'idea.
 F: Escreva oito frases curtas com «ho» + un, uno, una ou un' e coisas que você tem.
+Q: ~2:43.3 > 2:51.5 | Qual artigo indefinido vem antes de 'libro' (livro)? {un*/uno/una} | Libro é masculino e começa com consoante, por isso usa-se un: un libro.
+Q: ~6:56.6 > 7:04.7 | Qual artigo indefinido vem antes de 'amica' (amiga)? {un'*/una/uno} | Amica começa com vogal e é feminina: un'amica, com apóstrofo.
 
 // Aula 10: Singular e plural dos substantivos
 # 10
@@ -144,6 +162,8 @@ E: Le mie amice sono a Roma. => Le mie amiche sono a Roma. | O H guarda o som de
 T: Dois cafés, por favor. => Due caffè, per favore. / Due caffè, per piacere. | Caffè não muda no plural.
 L: Le ___ sono lunghe in inverno. [noites] = notti | E vira I: notte, notti. | As noites são longas no inverno.
 F: Escolha dez objetos da casa e escreva cada um no singular e no plural, com artigo.
+Q: ~3:02.9 > 3:13.7 | Nas palavras masculinas que terminam em A, o que muda no plural? {A letra A vira I*/A letra A vira E/A palavra não muda} | A aula diz que palavras masculinas terminadas em A trocam a letra A pela letra I no plural.
+Q: ~9:36.0 > 9:51.0 | Em palavras de origem estrangeira terminadas em consoante, o que muda no plural? {Só o artigo*/A palavra e o artigo/Só a última letra} | Em “il film” e “i film”, o artigo muda e o substantivo permanece igual.
 
 // Aula 11: Pronomes pessoais sujeito
 # 11
@@ -158,6 +178,8 @@ M: Como você trata um cliente que não conhece? {Lei*/Tu/Voi} | Lei, com o verb
 E: Tu è italiano? => Tu sei italiano? / Sei italiano? | Com tu o verbo é sei. É a confusão com o «você é» do português. | Você é italiano?
 T: Eles moram em Turim. => Loro abitano a Torino. / Abitano a Torino. | Loro serve para eles e elas; cidade vai com a.
 F: Escreva uma frase com cada pronome (io, tu, lui, lei, noi, voi, loro). Depois leia tudo sem os pronomes.
+Q: ~0:22.8 > 0:34.0 | Na forma de tratamento respeitosa, o que significa “Lei”? {O senhor ou a senhora*/Nós/Vocês} | Na fala, o contexto distingue o tratamento formal do pronome feminino “lei”.
+Q: ~0:49.9 > 0:56.5 | Qual pronome serve tanto para “eles” quanto para “elas”? {Noi/Voi/Loro*} | “Loro” se refere à terceira pessoa do plural nos dois gêneros.
 
 // Aula 12: Presente: essere e avere
 # 12
@@ -174,6 +196,8 @@ M: Marta ___ stanca. {è*/ha/sta con} | Com adjetivo, essere: è stanca.
 E: Sono con fame. => Ho fame. / Io ho fame. | Em italiano a fome se tem: ho fame. | Estou com fome.
 T: Você está com sono? => Hai sonno? / Tu hai sonno? | Hai sonno, com avere.
 F: Escreva como você está agora em quatro frases: duas com essere (adjetivos) e duas com avere (fome, sede, frio, sono...).
+Q: ~0:35.5 > 0:47.1 | Qual verbo a professora conjuga primeiro? {Essere*/Avere/Andare} | A professora começa por “essere”, que pode significar “ser” ou “estar”.
+Q: ~1:47.3 > 1:58.9 | Segundo a aula, qual verbo italiano corresponde a 'ter'? {avere*/essere/stare} | A aula diz que o verbo ter, ou haver, em italiano é avere.
 
 // Aula 13: Essere vs stare
 # 13
@@ -188,6 +212,8 @@ M: Dove ___ il telefono? {è*/sta bene/ha} | Lugar das coisas: essere. Dov'è, d
 E: Sto stanco oggi. => Sono stanco oggi. / Oggi sono stanco. | Com adjetivo, o italiano usa essere: sono stanco. | Estou cansado hoje.
 T: Estou em casa. => Sono a casa. / Sono in casa. / Sto a casa. | Sono a casa diz onde você está; sto a casa também pode dizer «vou ficar em casa».
 F: Escreva cinco frases com «estar» em português e traduza cada uma, escolhendo entre essere e stare.
+Q: ~1:12.2 > 1:26.4 | Quantas situações do verbo “stare” a aula mostra primeiro? {três*/duas/quatro} | A aula diz que vai ver primeiro três situações do verbo “stare”.
+Q: ~5:09.6 > 5:17.0 | Como começa a descrição “sou alto”? {Sto alto/Sono alto*/Ho alto} | A descrição usa “sono”, forma de “essere” para “io”.
 
 // Aula 14: Verbos regulares (-are, -ere, -ire)
 # 14
@@ -204,6 +230,8 @@ E: I bambini dormeno. => I bambini dormono. | Verbo em -ire e -ere com loro: -on
 T: Você fala português? => Parli portoghese? / Tu parli portoghese? | Tu termina em -i: parli.
 M: Tu ___ sempre il conto. {paghi*/pagi/paga} | O H guarda o som de GUI: paghi.
 F: Conjugue em voz alta um verbo de cada grupo (lavorare, leggere, aprire) e escreva uma frase com cada um.
+Q: ~2:18.0 > 2:30.7 | Como se diz “você compra” com “tu”? {tu compri*/tu compra/tu compro} | A segunda pessoa do singular termina em “-i”.
+Q: ~3:48.0 > 4:01.3 | Como se escreve “nós pagamos”? {noi pagiamo/noi paghiamo*/noi pagamo} | O H mantém o som de G antes de I.
 
 // Aula 15: Prática: verbos regulares
 # 15
@@ -219,6 +247,8 @@ M: Tu ___ la porta, per favore? {apri*/apre/aprono} | Tu termina em -i: apri.
 E: Io no lavoro il sabato. => Io non lavoro il sabato. / Non lavoro il sabato. | A negação antes do verbo é non. No é só a resposta. | Eu não trabalho aos sábados.
 T: Amanhã eu parto às seis. => Domani parto alle sei. / Parto domani alle sei. | O presente serve para o futuro próximo.
 F: Descreva o seu dia em seis frases, cada uma com um verbo regular diferente e uma hora.
+Q: ~2:16.8 > 2:20.3 | Qual é a forma de “scrivere” para “lui”? {scrivo/scrivi/scrive*} | Na terceira pessoa do singular, usamos “scrive”.
+Q: ~4:45.9 > 5:04.1 | Como se diz “eu termino”? {io finisco*/io fino/io finisci} | O verbo “finire” recebe “-isc-” nessa forma.
 
 // Aula 16: Verbo andare no presente
 # 16
@@ -234,6 +264,8 @@ E: Vado mangiare con Laura. => Vado a mangiare con Laura. | Entre andare e outro
 T: Eu vou ao médico. => Vado dal medico. / Io vado dal medico. | Ir à casa ou ao consultório de alguém é da: dal medico.
 L: I miei amici ___ a Roma in treno. [vão] = vanno | Loro vanno, com dois N. | Os meus amigos vão a Roma de trem.
 F: Escreva para onde você vai esta semana: cinco frases com vado a, vado in e vado da.
+Q: ~2:30.1 > 2:44.0 | Qual é o sentido de “andare” em português? {Caminhar/Ir*/Voltar} | “Andare” significa “ir”. Para caminhar, usamos “camminare”.
+Q: ~5:58.3 > 6:10.9 | Como dizer “nós vamos dar uma volta”? {Noi andiamo a fare un giro.*/Voi andate a fare un giro./Loro vanno a fare un giro.} | Com “noi”, a forma de “andare” é “andiamo”.
 
 // Aula 17: Números de 0 a 10.000
 # 17
@@ -249,6 +281,8 @@ E: Ho ventiotto anni. => Ho ventotto anni. | Venti perde o I antes de otto: vent
 T: O aluguel custa mil euros. => L'affitto costa mille euro. | Euro não muda no plural, e mille vai sem «um».
 L: Diciassette, ___, diciannove. [18] = diciotto | Diciotto, com dois T. | Dezessete, dezoito, dezenove.
 F: Escreva por extenso a sua idade, o número da sua casa, o ano em que você nasceu e o preço de três coisas.
+Q: ~2:18.2 > 2:24.2 | Os brasileiros costumam confundir o número 16 em italiano. Qual é a forma correta? {Diciasei/Sedici*/Settanta} | Em italiano, “diciasei” não existe; o número 16 é “sedici”.
+Q: ~7:12.8 > 7:38.9 | Ao juntar “cento” com 1 (uno) ou 8 (otto), a palavra “cento” perde a vogal final como acontece nas dezenas? {Perde a vogal sempre/Não perde a vogal final*/Só perde antes de “uno”} | Nas dezenas perde a vogal (ventuno, ventotto), mas com “cento” a vogal final é mantida (centouno, centootto).
 
 // Aula 18: Dias, meses e estações
 # 18
@@ -263,6 +297,8 @@ M: «Todas as quintas» é: {il giovedì*/in giovedì/giovedì prossimo} | Artig
 E: In lunedì vado al mercato. => Lunedì vado al mercato. / Il lunedì vado al mercato. | Dia da semana não leva in. | Na segunda vou ao mercado.
 T: Eu nasci em julho. => Sono nato a luglio. / Sono nata a luglio. / Io sono nato a luglio. / Io sono nata a luglio. / Sono nato in luglio. / Sono nata in luglio. | Mês vai com a (ou in). Nascere pede essere: sono nato, sono nata.
 F: Escreva a sua semana: uma frase para cada dia, usando «il» ou «la» para o que você faz sempre.
+Q: ~0:21.9 > 0:27.6 | Como se diz quarta-feira em italiano? {Martedì/Mercoledì*/Giovedì} | “Mercoledì” vem depois de “martedì”.
+Q: ~4:12.4 > 4:20.2 | Qual palavra corresponde ao verão? {Estate*/Autunno/Inverno} | “Estate” significa verão e “autunno” significa outono.
 
 // Aula 19: Como dizer as horas
 # 19
@@ -278,6 +314,8 @@ E: È le tre e mezza. => Sono le tre e mezza. | A partir das duas, plural: sono 
 T: A que horas você acorda? => A che ora ti svegli? / A che ora ti alzi? | A che ora, no singular.
 L: Sono le dieci meno un ___. [quinze para as dez] = quarto | Meno un quarto = quinze para. | São quinze para as dez.
 F: Escreva a hora em que você faz cinco coisas do dia, usando alle, all' e dalle... alle.
+Q: ~17:09.3 > 17:14.0 | Qual palavra indica a meia hora em “è l’una e …”? {mezzo/mezza*/quarto} | “Mezza” corresponde a meia hora.
+Q: ~18:09.7 > 18:16.7 | Como se diz “são três horas”? {È le tre/Sono la tre/Sono le tre*} | Para três horas, usamos “sono le”.
 
 // Aula 20: Preposições simples (di, a, da, in, con, su, per, tra/fra)
 # 20
@@ -293,3 +331,5 @@ E: Questa è la macchina da Paolo. => Questa è la macchina di Paolo. | Posse é
 T: Este presente é para você. => Questo regalo è per te. | Destinatário: per + te.
 L: La casa ___ Anna è grande. [da, posse] = di | Posse: di + nome. | A casa da Anna é grande.
 F: Escreva oito frases sobre a sua vida, uma com cada preposição: di, a, da, in, con, su, per, tra.
+Q: ~3:03.4 > 3:15.2 | Qual preposição completa “Vado ___ Italia”? {in*/su/da} | A professora usa “in” antes do país de destino.
+Q: ~6:04.9 > 6:21.7 | Em “Studio l’italiano ___ tre mesi”, como marcar uma duração que continua no presente? {a/con/da*} | “Da tre mesi” indica que o estudo começou há três meses e continua.

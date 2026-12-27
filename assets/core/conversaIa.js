@@ -24,16 +24,37 @@
   }
   /** Minutos estimados de uma conversa. Quem escolheu Conversação no plano ganha 5 a mais. */
   const minutos = estado => DEGRAUS[degrau(estado)].min + (ligada(estado) && estado.plano.config.objetivo === 'fala' ? 5 : 0);
+  /** Etapa de conversa com IA na sessão ativa de hoje, se houver. */
+  function etapa(estado, dia) {
+    const s = dia ? dep('estudo').atual(estado, dia) : null;
+    return (s && s.etapas.find(x => x.tipo === 'ia')) || null;
+  }
+  /** Guarda a duração reservada para o id da conversa, para valer mesmo depois de encerrar a sessão. */
+  function vincular(estado, id, min) {
+    const estudo = dep('estudo');
+    if (typeof id !== 'string' || !estudo.ID_IA.test(id) || !Number.isInteger(min) || min < 1 || min > 720) return;
+    const est = estudo.de(estado), ia = (est.ia = est.ia || {});
+    ia[id] = min;
+    const ks = Object.keys(ia);
+    for (let i = 0; i < ks.length - 40; i++) delete ia[ks[i]];
+  }
+  /** Duração aplicável: a vinculada ao id da conversa, a da etapa ativa hoje ou a estimativa do perfil. */
+  function duracao(estado, dia, id) {
+    const salvo = id && estado.estudo && estado.estudo.ia && estado.estudo.ia[id];
+    if (Number.isInteger(salvo) && salvo >= 1) return salvo;
+    const e = etapa(estado, dia);
+    return e ? e.min : minutos(estado);
+  }
   /** Soma a conversa de hoje no plano. Devolve os minutos somados, ou 0 se a opção está desligada ou o dia já contou. */
-  function registrar(estado, dia) {
+  function registrar(estado, dia, id) {
     if (!ligada(estado) || feitaEm(estado, dia)) return 0;
-    const min = minutos(estado), d = estado.plano.hoje = dep('plano').dia(estado.plano, dia);
+    const min = duracao(estado, dia, id), d = estado.plano.hoje = dep('plano').dia(estado.plano, dia);
     d.ativo = Math.min(86400, d.ativo + min * 60); d.conversa = Math.min(86400, d.conversa + min * 60);
     estado.conversaIa = { v: 1, n: feitas(estado) + 1, ultima: dia };
-    const s = dep('estudo').atual(estado, dia), e = s && s.etapas[s.i];
-    if (e && e.tipo === 'ia') e.seg = min * 60;
+    const e = etapa(estado, dia);
+    if (e) e.seg = min * 60;
     return min;
   }
   const valido = c => !!c && typeof c === 'object' && c.v === 1 && Number.isInteger(c.n) && c.n >= 1 && c.n <= 1e6 && typeof c.ultima === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(c.ultima) && !isNaN(Date.parse(c.ultima));
-  return { DEGRAUS, feitas, ligada, feitaEm, degrau, minutos, registrar, valido };
+  return { DEGRAUS, feitas, ligada, feitaEm, degrau, minutos, etapa, vincular, duracao, registrar, valido };
 });

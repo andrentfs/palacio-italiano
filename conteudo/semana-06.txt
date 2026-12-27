@@ -14,6 +14,8 @@ M: Qui ___ molto bene. {si mangia*/si mangiano/mangia si} | Sem objeto no plural
 E: Si vende biglietti qui. => Si vendono biglietti qui. / Qui si vendono biglietti. | Biglietti é plural: si vendono. | Vendem-se bilhetes aqui.
 T: Come-se bem na Itália. => In Italia si mangia bene. / Si mangia bene in Italia. | Si impessoal, igual ao «se» do português.
 F: Escreva seis placas ou regras para um aeroporto usando si.
+Q: ~2:26.7 > 2:46.7 | Que forma verbal acompanha um substantivo plural na construção passiva com “si”? {Terceira pessoa do plural*/Primeira pessoa do plural/Segunda pessoa do singular} | Em “si vendono case”, o verbo concorda com “case”.
+Q: ~8:13.3 > 8:26.4 | Qual terminação é usada em “si è diventati” no exemplo? {-i*/-o/-a} | Com “diventare” impessoal, usa-se aqui o particípio no plural.
 
 // Aula 97: Forma impessoal (si)
 # 97
@@ -28,6 +30,8 @@ M: Quando si è ___, si dorme bene. {stanchi*/stanco/stanca} | Depois de si è, 
 E: Quando si è giovane, si viaggia di più. => Quando si è giovani, si viaggia di più. | Si è + plural: giovani. | Quando se é jovem, viaja-se mais.
 T: Não se pode entrar. => Non si può entrare. / Non si può entrare! | Si può + infinitivo.
 F: Escreva cinco conselhos gerais para quem viaja de avião, com si deve, si può e quando si è.
+Q: ~2:19.6 > 2:45.3 | Quando usamos o “si” impessoal? {Quando não indicamos um sujeito específico*/Para falar só de nós dois/Para nomear uma pessoa} | A construção permite falar das pessoas em geral.
+Q: ~6:46.1 > 7:29.6 | Como completar “In questa scuola ___ molto” com “studiare” na forma impessoal? {si studia*/studiamo/si studiano} | Sem objeto plural, usamos “si” com a terceira pessoa do singular.
 
 // Aula 98: Si impersonale no passado
 # 98
@@ -42,6 +46,8 @@ M: Si è ___ tardi per colpa della nebbia. {partiti*/partito/partita} | Partire 
 E: Ieri si ha mangiato bene. => Ieri si è mangiato bene. | O auxiliar é essere, mesmo com mangiare. | Ontem se comeu bem.
 T: Falou-se muito da viagem. => Si è parlato molto del viaggio. / Si è molto parlato del viaggio. | Parlare: si è parlato, em -o.
 F: Conte uma festa ou viagem em grupo com cinco frases em si è..., escolhendo -o ou -i.
+Q: ~2:48.9 > 3:14.4 | Como dizer que ontem se conversou? {Ieri si è chiacchierato*/Ieri si ha chiacchierato/Ieri si chiacchiererà} | O passado da construção impessoal emprega “essere”.
+Q: ~8:36.5 > 9:01.0 | Que forma evita repetir “si” com um verbo reflexivo? {ci si*/si si/ne ne} | Mantemos o pronome reflexivo e o “si” impessoal passa a “ci”.
 
 // Aula 99: Forma impessoal reflexiva (ci si)
 # 99
@@ -56,6 +62,8 @@ M: «A gente se diverte» (em geral) é: {Ci si diverte*/Si si diverte/Si ci div
 E: A Roma si si diverte molto. => A Roma ci si diverte molto. | Si si não existe. | Em Roma a gente se diverte muito.
 T: A gente se acostuma a tudo. => Ci si abitua a tutto. / A tutto ci si abitua. | Abituarsi a: ci si abitua.
 F: Descreva um dia de férias típico com cinco verbos reflexivos em ci si.
+Q: ~2:43.6 > 3:03.9 | Como dizer de forma impessoal que se estuda muito na época das provas? {si studia molto*/ci studiamo molto/si studiano molto} | Nesta frase, “si” acompanha a terceira pessoa do singular.
+Q: ~5:33.9 > 5:57.8 | Como começa a forma impessoal de “mettersi il cappotto”? {si si mette/ci si mette*/ci mettiamo} | Com o reflexivo, a sequência impessoal é “ci si”.
 
 // Aula 100: Aprofundamento: preposições
 # 100
@@ -71,6 +79,8 @@ M: Andiamo ___ mare o in montagna? {al*/in/nel} | Al mare, mas in montagna.
 E: Ho cominciato di studiare. => Ho cominciato a studiare. | Cominciare pede a. | Comecei a estudar.
 T: Você está com os óculos de sol? => Hai gli occhiali da sole? / Hai preso gli occhiali da sole? | Utilidade: da.
 F: Escreva quatro lugares com in, quatro com a e quatro objetos com da + utilidade.
+Q: ~3:03.3 > 3:22.0 | Em “Luca viene da Palermo”, que ideia “da” expressa? {Origem*/Duração/Finalidade} | Palermo é o lugar de onde Luca vem.
+Q: ~9:43.1 > 10:08.6 | Qual preposição completa “oggi parliamo ___ preposizioni”? {di*/da/in} | Usamos “parlare di” para indicar o assunto.
 
 // Aula 101: Guia avançado de preposições
 # 101
@@ -86,6 +96,8 @@ M: Giochi ___ tennis? {a*/di/con} | Giocare a + esporte ou jogo: giocare a tenni
 E: Penso in te ogni giorno. => Penso a te ogni giorno. | Pensar em = pensare a. | Penso em você todo dia.
 T: Depende de você. => Dipende da te. / Dipende da Lei. | Dipendere da.
 F: Escolha oito verbos da aula e escreva uma frase verdadeira sobre você com cada um.
+Q: ~3:32.7 > 3:49.5 | Qual preposição introduz o destinatário em “scrivo a Luca”? {a*/da/su} | O destinatário da ação é introduzido por “a”.
+Q: ~10:23.4 > 10:37.4 | Qual função tem “da” em “un fucile da caccia”? {Indicar finalidade*/Indicar procedência/Indicar horário} | “Da caccia” descreve para que serve o objeto.
 
 // Aula 102: Sapere vs conoscere
 # 102
@@ -101,6 +113,8 @@ M: Non ___ dove sia il gate. {so*/conosco/posso} | Informação: sapere.
 E: Sai Venezia? È bellissima. => Conosci Venezia? È bellissima. | Cidade se conhece: conoscere. | Você conhece Veneza? É lindíssima.
 T: Eu não sei cozinhar. => Non so cucinare. / Io non so cucinare. | Saber fazer: sapere + infinitivo.
 F: Escreva três coisas que você sabe fazer, três que sabe sobre a Itália e três pessoas ou lugares que conhece.
+Q: ~3:16.6 > 3:28.4 | Como dizer que sei nadar? {Conosco nuotare/So nuotare*/Conosco nuoto} | Para indicar uma habilidade, usamos “sapere” com o infinitivo.
+Q: ~7:14.2 > 7:28.9 | Como dizer que não conheço esta região? {Non so questa zona/Non saprei questa zona/Non conosco questa zona*} | A familiaridade com um lugar pede “conoscere”.
 
 // Aula 103: Volerci vs metterci
 # 103
@@ -116,6 +130,8 @@ M: Per questa torta ___ tre uova. {ci vogliono*/ci vuole/ci mettono} | Quantidad
 E: Io ci voglio un'ora per vestirmi. => Io ci metto un'ora per vestirmi. / Ci metto un'ora per vestirmi. / Io ci metto un'ora a vestirmi. / Ci metto un'ora a vestirmi. | Com uma pessoa: metterci. | Levo uma hora para me vestir.
 T: É preciso ter paciência. => Ci vuole pazienza. / Bisogna avere pazienza. | Ci vuole + singular.
 F: Diga quanto tempo leva (ci vuole) e quanto você leva (ci metto) para cinco trajetos ou tarefas.
+Q: ~1:45.6 > 2:07.6 | Qual forma se usa para uma hora? {Ci vuole un’ora*/Ci vogliono un’ora/Ci volere un’ora} | O sujeito “un’ora” é singular, por isso usamos “vuole”.
+Q: ~5:31.2 > 5:43.2 | “Volerci” serve apenas para indicar tempo? {Sim/Não*} | O verbo também indica que algo é necessário, como em “ci vuole pazienza”.
 
 // Aula 104: Dire vs parlare vs raccontare
 # 104
@@ -131,6 +147,8 @@ M: Maria ___ tre lingue. {parla*/dice/racconta} | Língua: parlare.
 E: Lui mi ha parlato che arriva domani. => Lui mi ha detto che arriva domani. / Mi ha detto che arriva domani. | «Que» + frase pede dire. | Ele me disse que chega amanhã.
 T: Conte-me tudo! => Raccontami tutto! / Dimmi tutto! / Mi racconti tutto! | Contar uma história: raccontare.
 F: Escreva duas frases com dire, duas com parlare e duas com raccontare sobre a sua última viagem.
+Q: ~1:57.6 > 2:20.2 | O que significa contar algo “per filo e per segno”? {Resumir em uma frase/Contar em detalhes*/Inventar uma história} | A expressão indica uma descrição precisa e detalhada.
+Q: ~4:10.9 > 4:34.4 | Qual preposição completa “Devo parlare ___ ragazzi” no exemplo? {ai*/dei/dagli} | “Parlare a” indica a quem a fala se dirige. “A” com “i” vira “ai”.
 
 // Aula 105: Congiuntivo presente e passato
 # 105
@@ -146,6 +164,8 @@ M: So che Marco ___ a Pisa. {è*/sia/fosse} | So che = certeza: indicativo.
 E: Voglio che tu vieni con me. => Voglio che tu venga con me. | Vontade sobre outra pessoa: congiuntivo. | Quero que você venha comigo.
 T: Acho que ela está cansada. => Penso che sia stanca. / Credo che sia stanca. / Penso che lei sia stanca. / Credo che lei sia stanca. | Opinião: penso che + congiuntivo. O português usa indicativo aqui.
 F: Escreva duas opiniões, dois desejos e duas dúvidas com penso che, spero che e non credo che.
+Q: ~3:48.0 > 4:08.7 | Qual forma completa “che io ___” com “mangiare” no presente do subjuntivo? {mangio/mangi*/mangia} | As três pessoas do singular usam “mangi”.
+Q: ~11:21.3 > 11:31.5 | Quais auxiliares serão examinados? {essere e avere*/stare e fare/andare e venire} | Os tempos compostos usam “essere” ou “avere”.
 
 // Aula 106: Congiuntivo imperfetto e trapassato
 # 106
@@ -161,6 +181,8 @@ M: Magari ___ vero! {fosse*/sia/sarebbe} | Desejo difícil: magari + imperfetto 
 E: Volevo che tu vieni alla festa. => Volevo che tu venissi alla festa. | Verbo principal no passado pede venissi. | Eu queria que você viesse à festa.
 T: Eu pensava que você fosse italiano. => Pensavo che tu fossi italiano. / Pensavo che fossi italiano. / Credevo che tu fossi italiano. / Credevo che fossi italiano. | Tu fossi; o português faz igual.
 F: Escreva três coisas que você pensava e estavam erradas (pensavo che...) e três desejos com vorrei che ou magari.
+Q: ~2:33.9 > 2:59.7 | Qual verbo regular ilustra a conjugação? {parlare*/scrivere/partire} | “Parlare” permite observar o radical “parl-” antes das terminações.
+Q: ~7:49.8 > 8:17.0 | Como formar o congiuntivo trapassato? {Auxiliar no subjuntivo imperfeito e particípio*/Auxiliar no futuro e infinitivo/Presente e gerúndio} | Um exemplo é “avessi parlato”, com o auxiliar “avere” no subjuntivo imperfeito.
 
 // Aula 107: Revisão dos 4 tempos do congiuntivo
 # 107
@@ -176,6 +198,8 @@ M: Pensavo che lui ___ francese. {fosse*/sia/è} | Pensavo pede imperfetto: foss
 E: Penso che ieri lui parta alle otto. => Penso che ieri lui sia partito alle otto. / Penso che lui ieri sia partito alle otto. | Penso (presente) + fato anterior: sia partito. | Acho que ontem ele partiu às oito.
 T: Acho que ela já partiu. => Penso che sia già partita. / Credo che sia già partita. / Penso che lei sia già partita. / Credo che lei sia già partita. | Presente + antes: congiuntivo passato.
 F: Pegue uma frase (Marco è a casa) e escreva as quatro versões: penso che (agora, antes) e pensavo che (na hora, antes).
+Q: ~8:58.0 > 9:10.8 | Que forma completa “Voglio che tu ___ alla festa”? {vieni/venga*/verrai} | A vontade expressa por “voglio che” pede o congiuntivo.
+Q: ~17:16.8 > 17:29.7 | Qual é o tempo de “andasse” no exemplo sobre a festa? {congiuntivo imperfetto*/indicativo presente/condizionale semplice} | “Andasse” é uma forma do congiuntivo imperfetto de “andare”.
 
 // Aula 108: Guia de conjugação do congiuntivo
 # 108
@@ -191,6 +215,8 @@ M: Bisogna che io ___ subito. {vada*/vado/andi} | Andare: vada.
 E: Non credo che lui sa la risposta. => Non credo che lui sappia la risposta. / Non credo che sappia la risposta. | Sapere: sappia. | Não acho que ele saiba a resposta.
 T: É preciso que você faça o check-in. => Bisogna che tu faccia il check-in. / È necessario che tu faccia il check-in. / Bisogna che faccia il check-in. | Fare: faccia.
 F: Conjugue no congiuntivo presente parlare, mettere, aprire, andare e fare, e escreva uma frase com cada um.
+Q: ~2:15.6 > 2:31.4 | Em “che io guardi”, quais pessoas têm a mesma forma de “guardare”? {As três do singular*/As três do plural/Só io e noi} | “Che io guardi”, “che tu guardi” e “che lui guardi” têm a mesma terminação.
+Q: ~7:46.8 > 8:02.3 | Qual forma de “andare” corresponde a “che io…”? {vado/vada*/andrò} | “Vada” é subjuntivo e “vado” é indicativo.
 
 // Aula 109: Congiuntivo na conversação
 # 109
@@ -206,6 +232,8 @@ M: Secondo me ___ troppo caro. {è*/sia/fosse} | Secondo me vai com indicativo.
 E: Spero che io arrivo in tempo. => Spero di arrivare in tempo. | Mesma pessoa nos dois verbos: di + infinitivo. | Espero chegar a tempo.
 T: Pode ser que chova. => Può darsi che piova. / Può essere che piova. / Forse piove. | Può darsi che + congiuntivo.
 F: Escreva um diálogo de seis falas com che io sappia, può darsi che, spero di e secondo me.
+Q: ~2:59.8 > 3:08.9 | O que quer dizer “costi quel che costi”? {Custe o que custar*/Quanto custa?/Custa pouco} | A expressão reforça a decisão de terminar o curso até julho.
+Q: ~9:40.9 > 9:53.8 | O que significa “che vinca il migliore”? {Que vença o melhor*/O melhor venceu/O melhor vencerá} | O subjuntivo “vinca” expressa um desejo.
 
 // Aula 110: Concordância dos tempos no congiuntivo
 # 110
@@ -221,3 +249,5 @@ M: Speravo che tu ___. {venissi*/venga/verrai} | Speravo está no passado: venis
 E: Credevo che lui sia già arrivato. => Credevo che lui fosse già arrivato. / Credevo che fosse già arrivato. | Trilho do passado: fosse arrivato. | Eu achava que ele já tivesse chegado.
 T: Eu esperava que você viesse. => Speravo che tu venissi. / Speravo che venissi. / Speravo che saresti venuto. / Speravo che saresti venuta. | Speravo che + imperfetto.
 F: Transforme cinco opiniões suas de hoje (credo che) em opiniões que você tinha no passado (credevo che).
+Q: ~3:04.0 > 3:24.6 | Com “penso” no presente, qual tempo indica ações simultâneas no exemplo? {Congiuntivo presente*/Congiuntivo passato/Congiuntivo trapassato} | As ações ocorrem no mesmo momento.
+Q: ~8:50.3 > 9:03.8 | Se a frase principal começa com “pensavo”, qual tempo indica uma ação ainda anterior? {Congiuntivo presente/Congiuntivo trapassato*/Futuro semplice} | O trapassato indica anterioridade em relação a um momento já passado.

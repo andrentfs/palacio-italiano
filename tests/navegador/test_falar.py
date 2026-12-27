@@ -100,7 +100,9 @@ def test_frases_de_memoria_erro_repete_e_contestacao(falar):
         dizer(p, e, '.fl-res.ok')
     p.click('[data-act=fl-fr-segue]')
     p.wait_for_selector('.fl-placar')
-    assert all(c['caixa'] == 1 for c in fala(p)['cartoes'].values())
+    cartoes = fala(p)['cartoes']
+    assert cartoes['E:1:0']['caixa'] == 0 and cartoes['E:1:0']['n'] == 1 and cartoes['E:1:0']['erros'] == 0
+    assert sum(c['caixa'] == 1 for c in cartoes.values()) == 3
 
 
 def test_som_pede_a_palavra_exata(falar):

@@ -81,7 +81,7 @@
     SB.res = { ...(m || {}), semNota: !m, seg: escrito ? 0 : s, escrito };
     SB.ditas.set(SB.i, Math.max(SB.ditas.get(SB.i) || 0, m ? m.score : 0));
     ctx.registrar(SB.l.id, m ? m.score : null); pintar();
-    anunciar(m ? `${m.score}% das palavras.` : 'Gravado. Compare com o professor.');
+    anunciar(m ? `${m.score}% das palavras.` : 'Gravado. Compare com a frase que ouviu.');
   }
 
   /* ---------- player ---------- */
@@ -148,7 +148,7 @@
   function resultadoHTML() {
     const r = SB.res, t = SB.ts[SB.i], prof = F.duracao(t), boa = r.semNota || r.score >= 80;
     const lento = !SB.voz && !t.folga && r.seg > prof * 1.4 && r.score >= 80;
-    return `<div class="sb-res ${boa ? 'ok' : 'no'}" id="sb-res"><p><b>${r.semNota ? 'Gravado.' : r.score >= 95 ? 'Perfeito.' : boa ? 'Boa.' : 'Mais uma vez.'}</b> ${r.semNota ? 'Ouça você, depois o professor. Ficou parecido?' : `Entendi ${r.score}% das palavras.`}${lento ? ' Agora ligue as palavras, sem parar entre elas.' : ''}</p>${!r.semNota && r.palavras.some(x => x.r < 2) ? '<p class="small">Toque na palavra sublinhada para ouvir como se fala.</p>' : ''}
+    return `<div class="sb-res ${boa ? 'ok' : 'no'}" id="sb-res"><p><b>${r.semNota ? 'Gravado.' : r.score >= 95 ? 'Perfeito.' : boa ? 'Boa.' : 'Mais uma vez.'}</b> ${r.semNota ? 'Ouça você, depois a frase original. Ficou parecido?' : r.negacaoDiferente ? 'Confira o uso de “non”. A negação muda o sentido da frase.' : `Entendi ${r.score}% das palavras.`}${lento ? ' Agora ligue as palavras, sem parar entre elas.' : ''}</p>${!r.semNota && r.palavras.some(x => x.r < 2) ? '<p class="small">Toque na palavra sublinhada para ouvir como se fala.</p>' : ''}
       ${!SB.voz && r.seg && !t.folga ? ritmoHTML(prof, r.seg) : ''}${SB.minha ? `<button class="btn small ghost" data-act="sb-minha">${ICON.play} Ouvir a minha voz</button>` : ''}</div>`;
   }
   function painelHTML() {
@@ -175,7 +175,7 @@
   function tela() {
     const l = SB.l, grupos = new Map(); for (const a of ctx.aulas()) { const g = ctx.grupo(a); (grupos.get(g) || grupos.set(g, []).get(g)).push(a); }
     app.innerHTML = `<section class="band sb"><div class="wrap">
-      <div class="sb-cab"><div><a class="fl-voltar" href="#falar">← Falar</a><h1>Repita com o professor</h1></div>${metaHTML()}</div>
+      <div class="sb-cab"><div><a class="fl-voltar" href="#falar">← Falar</a><h1>Ouça e repita</h1></div>${metaHTML()}</div>
       <p class="lead">Ouça a frase e diga logo em seguida, copiando o ritmo e a melodia.</p>
       <div class="sb-duas"><div><div class="sb-palco"><div class="sb-video"><div id="sb-yt"></div></div><div class="sb-capa" id="sb-capa"></div></div>
         <p class="muted small" id="sb-aviso"></p>
@@ -190,7 +190,7 @@
     $('.sb-palco').classList.toggle('tocando', SB.tocando);
     $('#sb-capa').innerHTML = SB.tocando ? '' : capaHTML(); box.innerHTML = painelHTML(); $('#sb-meta').outerHTML = metaHTML();
     const atual = SB.ts[SB.i];
-    $('#sb-aviso').textContent = !SB.voz ? (atual && atual.folga ? 'Neste trecho o professor fala um pouco mais do que a frase escrita.' : '') : SB.ts[0].vid ? 'O vídeo não abriu aqui: a frase é lida pela voz do navegador.' : 'A legenda desta aula não separa as frases, então quem lê é a voz do navegador.';
+    $('#sb-aviso').textContent = !SB.voz ? (atual && atual.folga ? 'Neste trecho o professor fala um pouco mais do que a frase escrita.' : '') : SB.ts[0].vid ? 'O vídeo não abriu aqui: a frase é lida pela voz do navegador.' : 'Nesta aula, a voz do navegador lê os exemplos em italiano.';
     if (digitado && !SB.res && $('#sb-texto')) $('#sb-texto').value = digitado;
     if (act) { const e = document.querySelector(`.sb [data-act="${act}"]${f.dataset.k ? `[data-k="${f.dataset.k}"]` : ''}`); if (e && !e.disabled) e.focus({ preventScroll: true }); }
   }
@@ -203,7 +203,7 @@
   }
   function render(num) {
     sair(); const l = ctx.aulas().find(a => a.num === num) || ctx.aulaPadrao(), eu = SB = { l };
-    app.innerHTML = '<section class="band"><div class="wrap"><p role="status">Separando as frases do professor…</p></div></section>';
+    app.innerHTML = '<section class="band"><div class="wrap"><p role="status">Separando as frases…</p></div></section>';
     ctx.trechos(l).then(ts => {
       if (SB !== eu) return;
       SB = { l, ts, i: 0, oculto: false, taxa: 1, res: null, pal: null, pronto: false, tocando: false, voz: false, tocou: false, mic: null, minha: null, ditas: new Map() };

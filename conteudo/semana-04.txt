@@ -12,7 +12,10 @@ L: Io ___ in palestra, ma sono stanca. [andare, eu iria] = andrei | Condicional:
 M: «Nós falaríamos» é: {parleremmo*/parleremo/parlaremmo} | Condicional tem dois M; futuro tem um só.
 E: Mi piacerà un caffè adesso. => Mi piacerebbe un caffè adesso. | Desejo agora: condicional, piacerebbe. | Eu gostaria de um café agora.
 T: Eu iria com você, mas tenho que trabalhar. => Verrei con te, ma devo lavorare. / Andrei con te, ma devo lavorare. | Ir junto com alguém costuma ser venire: verrei con te.
+T: Você precisaria de algo em especial? => Ti servirebbe qualcosa in particolare? / Avresti bisogno di qualcosa in particolare? | O condicional suaviza a pergunta.
 F: Escreva três frases com «vou fazer» (futuro) e três com «eu faria, mas...» (condicional).
+Q: ~2:10.1 > 2:17.4 | Qual forma expressa “seria perfeito”? {sarà perfetto/sarebbe perfetto*/era perfetto} | “Sarebbe” está no condicional.
+Q: ~6:58.3 > 7:10.3 | Qual forma apresenta a roupa escolhida como plano mais certo? {indosserei/indossavo/indosserò*} | “Indosserò” está no futuro simples e indica o que a pessoa pretende vestir.
 
 // Aula 62: Condizionale presente e passato
 # 62
@@ -26,7 +29,10 @@ L: ___ dovuto chiamarti prima, scusa. [eu deveria ter] = Avrei | Avrei dovuto + 
 M: «Você deveria descansar» é: {Dovresti riposare*/Dovrai riposare/Avresti riposato} | Conselho: condicional presente de dovere.
 E: Avrei andato al mare, ma pioveva. => Sarei andato al mare, ma pioveva. / Sarei andata al mare, ma pioveva. | Andare continua com essere no condicional. | Eu teria ido à praia, mas chovia.
 T: Você poderia abrir a janela? => Potresti aprire la finestra? / Potrebbe aprire la finestra? | Tu: potresti. Lei: potrebbe.
+T: Eu gostaria muito de visitar Nova York! => Mi piacerebbe tanto visitare New York! / Mi piacerebbe molto visitare New York! / Vorrei tanto visitare New York! | O condicional expressa desejo.
 F: Dê três conselhos com dovresti e conte três arrependimentos com avrei dovuto.
+Q: ~2:26.3 > 2:59.4 | Como se diz “nós iríamos”? {andremo/andremmo*/andiamo} | O condicional “andremmo” tem dois Ms. “Andremo” é futuro.
+Q: ~8:10.3 > 8:29.4 | A que momento se referem os acontecimentos no condicional passado? {Ao presente/Ao passado*/Ao futuro simples} | A explicação menciona “azioni ed eventi passati”.
 
 // Aula 63: Condizionale presente (formação)
 # 63
@@ -42,6 +48,8 @@ M: Noi ___ un appuntamento per lunedì. {vorremmo*/vorremo/voleremmo} | Condicio
 E: Io vorrebbe un'informazione. => Io vorrei un'informazione. / Vorrei un'informazione. | Io: -ei. Vorrebbe é lui, lei. | Eu gostaria de uma informação.
 T: O que você faria? => Cosa faresti? / Che cosa faresti? / Tu cosa faresti? / Che faresti? | Fare no condicional: faresti.
 F: Conjugue vorrei, farei e potrei nas seis pessoas e escreva uma frase com cada verbo.
+Q: ~6:25.6 > 6:33.8 | Como dizer “eu tomaria” com “prendere”? {prenderò/prenderei*/prendo} | “Prenderei” está no condizionale presente.
+Q: ~12:20.9 > 12:24.4 | Qual forma de “essere” indica “eu seria”? {io sarei*/io sarò/io sono} | “Sarei” expressa o condicional na primeira pessoa.
 
 // Aula 64: Condizionale presente (usos)
 # 64
@@ -56,6 +64,8 @@ M: No jornal: «Il cantante sarebbe a Roma». O que isso significa? {Dizem que e
 E: Mi piacerebbe di imparare a nuotare. => Mi piacerebbe imparare a nuotare. | Depois de piacere, o verbo vai direto. | Eu gostaria de aprender a nadar.
 T: No seu lugar, eu iria ao médico. => Al tuo posto, andrei dal medico. / Al posto tuo, andrei dal medico. / Io al tuo posto andrei dal medico. | Conselho: al tuo posto + condicional.
 F: Escreva quatro pedidos educados para uma clínica e dois conselhos para um amigo.
+Q: ~7:04.7 > 7:18.9 | Qual tempo acompanha o “se” na condição antes do condicional? {congiuntivo imperfetto*/presente indicativo/futuro semplice} | A professora explica que após o “se” se usa o congiuntivo imperfetto (como em “se potessi” e “se avessi”).
+Q: ~8:52.8 > 9:05.0 | Na correção da frase “mi piacerebbe andare al ristorante giapponese”, o condicional indica o quê? {um conselho/um desejo*/uma proposta} | A professora confirma que “mi piacerebbe” expressa um desejo.
 
 // Aula 65: Pronomes diretos e indiretos
 # 65
@@ -71,6 +81,8 @@ M: Ascolti la radio? Sì, ___ ascolto. {la*/le/gli} | Ascoltare algo é direto: 
 E: Ho telefonato Maria ieri. => Ho telefonato a Maria ieri. / Ieri ho telefonato a Maria. | Telefonare pede a. | Liguei para a Maria ontem.
 T: Eu o vi ontem. => L'ho visto ieri. / Ieri l'ho visto. | Lo + ho vira l'ho.
 F: Responda por escrito com pronomes: Vedi spesso i tuoi amici? Scrivi a tua madre? Ascolti la musica? Aiuti tuo fratello?
+Q: ~3:13.3 > 3:25.3 | Em qual exemplo o pronome se une a “ecco”? {Eccomi*/Mi ecco/Ecco io} | “Eccomi” equivale a “aqui estou”.
+Q: ~8:57.6 > 9:18.5 | Complete “Giulia ___ dà” com os pronomes que significam “o dá a mim”. {mi lo/me lo*/lo me} | Antes de “lo”, o pronome “mi” assume a forma “me”.
 
 // Aula 66: LO vs GLI (direto vs indireto)
 # 66
@@ -86,6 +98,8 @@ M: Vedo Paolo e ___ dico tutto. {gli*/lo/la} | Dire a qualcuno: gli.
 E: Lo telefono domani. => Gli telefono domani. / Lo chiamo domani. | Telefonare a: gli. Chiamare: lo. | Ligo para ele amanhã.
 T: Eu o ajudo sempre. => Lo aiuto sempre. / L'aiuto sempre. / Io lo aiuto sempre. | Aiutare é direto em italiano.
 F: Escreva oito frases sobre um amigo: quatro com lo e quatro com gli.
+Q: ~2:19.8 > 2:38.6 | Qual é a função de Stefano na frase analisada? {Sujeito/Objeto direto*/Objeto indireto} | No exemplo, o nome se liga ao verbo sem preposição.
+Q: ~7:28.3 > 7:41.9 | Qual pronome é indicado como alternativa nesse caso? {ci*/lo/la} | O professor sugere “ci” para retomar o complemento apresentado.
 
 // Aula 67: Pronomes indiretos
 # 67
@@ -100,6 +114,8 @@ M: «Sinto a sua falta» é: {Mi manchi*/Ti manco/Mi mancano} | Quem falta é o 
 E: Mi serve due giorni di riposo. => Mi servono due giorni di riposo. / Ho bisogno di due giorni di riposo. | Due giorni é plural: servono. | Preciso de dois dias de descanso.
 T: Estou com saudade do Brasil. => Mi manca il Brasile. | O Brasil é que «falta» a mim.
 F: Escreva do que você sente falta, do que precisa, o que dói e o que interessa a você: duas frases de cada.
+Q: ~4:56.0 > 4:59.5 | O que Alex deu de presente? {Um livro/Flores*/Uma bolsa} | “Dei fiori” significa flores.
+Q: ~7:37.3 > 7:40.7 | Qual pronome substitui “a Cristina”? {le*/lo/la} | “Le” indica a destinatária do presente.
 
 // Aula 68: Quiz: pronomes diretos vs indiretos
 # 68
@@ -115,6 +131,8 @@ M: Il professore? ___ ascolto sempre. {Lo*/Gli/Le} | Ascoltare é direto em ital
 E: Le aspetto Laura alla fermata. => Aspetto Laura alla fermata. / La aspetto alla fermata. / L'aspetto alla fermata. | Aspettare é direto e não repete o nome. | Espero a Laura no ponto.
 T: Preciso dizer a verdade a ela. => Devo dirle la verità. / Le devo dire la verità. | Dire a: le, colado ou antes do modal.
 F: Escreva dez frases curtas sobre a sua família e troque o complemento por um pronome em cada uma.
+Q: ~4:24.6 > 4:29.3 | Qual pronome indica “a ele”? {lo/gli*/le} | “Gli” marca quem recebeu o presente.
+Q: ~9:13.5 > 9:42.3 | Por que a resposta usa “comprata”? {Retoma “tazza”*/Indica o futuro/Concorda com “lunedì”} | “La” retoma “tazza”, feminino singular.
 
 // Aula 69: Imperativo (tu, Lei, noi, voi)
 # 69
@@ -129,7 +147,10 @@ L: Signore, ___ a destra. [girare, formal] = giri | Lei em -are termina em -i: g
 M: Para um amigo: «___ questa mela!» {Mangia*/Mangi/Mangiare} | Tu em -are: mangia. Mangi é o formal.
 E: Paolo, non mangia troppo! => Paolo, non mangiare troppo! | Tu na negativa usa o infinitivo. | Paolo, não coma demais!
 T: Senhora, sente-se. => Signora, si sieda. / Signora, si accomodi. / Si sieda, signora. / Si accomodi, signora. | Formal: si sieda ou si accomodi.
+T: Vamos vestir o avental e cozinhar! => Indossiamo il grembiule e cuciniamo! / Mettiamo il grembiule e cuciniamo! | O imperativo com “noi” convida o grupo a agir.
 F: Escreva cinco instruções de treino para um amigo (tu) e as mesmas para um senhor (Lei).
+Q: ~2:57.0 > 3:14.0 | Como convidar alguém a passar na frente de maneira formal? {Vada avanti!*/Vai via!/Ferma!} | “Vada” é a forma de cortesia de “andare”.
+Q: ~9:53.1 > 10:03.7 | Que bebida é oferecida? {Um café/Um suco de frutas*/Um chá} | “Un succo di frutta” é um suco de frutas.
 
 // Aula 70: Uso do imperativo
 # 70
@@ -144,7 +165,10 @@ L: Giulia, ___ attenzione! [fare, tu] = fai / fa' | Fare com tu: fai ou fa'. | G
 M: O médico diz «Mi dica». Ele está falando: {com Lei, formal*/com tu/com voi} | Dica é o imperativo formal de dire; com tu é dimmi.
 E: Signore, va' dritto e gira a destra. => Signore, vada dritto e giri a destra. | Com signore, tudo no formal: vada, giri. | Senhor, vá reto e vire à direita.
 T: Espera um momento! => Aspetta un attimo! / Aspetta un momento! / Aspetta un secondo! | Tu em -are: aspetta.
+T: Como se dão ordens em italiano? => Come si danno gli ordini in italiano? / Come si danno ordini in italiano? | Com “gli ordini”, usamos “danno” no plural.
 F: Escreva um cartaz com seis regras para uma academia, usando voi, e um bilhete para um amigo com três pedidos.
+Q: ~3:04.4 > 3:21.9 | Quais formas coincidem com o presente no exemplo? {tu, noi e voi*/io, lui e loro/Lei e loro} | O professor destaca “tu”, “noi” e “voi” nesse grupo de verbos.
+Q: ~8:46.9 > 9:03.1 | Quais formas de “fare” são aceitas no imperativo com “tu”? {fai e fa’*/faccio e fate/faccia e fanno} | A forma curta “fa’” leva apóstrofo.
 
 // Aula 71: Guia definitivo do imperativo
 # 71
@@ -160,6 +184,8 @@ M: «Não fume!» para um amigo: {Non fumare!*/Non fuma!/Non fumi!} | Tu negativ
 E: Dottore, senti, ho una domanda. => Dottore, senta, ho una domanda. | Com o médico, o formal: senta. | Doutor, por favor, tenho uma pergunta.
 T: Vamos fazer uma pausa! => Facciamo una pausa! / Facciamo pausa! | Convite: noi no presente.
 F: Faça uma tabela com cinco verbos (guardare, bere, aprire, venire, finire) em tu, Lei, voi e tu negativo.
+Q: ~5:48.4 > 6:02.3 | Qual tempo serve de base ao imperativo indireto? {Presente do subjuntivo*/Futuro simples/Imperfeito} | A forma de cortesia “parli” vem do presente do subjuntivo.
+Q: ~17:07.2 > 17:20.7 | O que significa “bevilo” diante de uma xícara de café? {Prepare o café/Beba o café*/Compre o café} | “Bevi” é o imperativo e “lo” retoma o café.
 
 // Aula 72: Imperativo com pronomes
 # 72
@@ -175,6 +201,8 @@ M: Ao médico, você diz: {Mi scusi*/Scusami/Scusatemi} | Lei: pronome antes, mi
 E: Signora, siediti qui. => Signora, si sieda qui. / Signora, si accomodi qui. | Com signora, formal: si sieda. | Senhora, sente-se aqui.
 T: Me diz tudo! => Dimmi tutto! | Di' + mi = dimmi.
 F: Escreva seis pedidos com dimmi, dammi, fammi, aiutami, siediti e chiamami, e depois passe três deles para o formal.
+Q: ~2:14.6 > 2:36.9 | O que “ci” substitui em “Andateci!”? {Um lugar*/Uma quantidade/Uma pessoa} | Aqui “ci” retoma o destino, Matera.
+Q: ~6:55.3 > 7:17.1 | Na negativa, quantas posições são possíveis para o pronome no exemplo? {Uma/Duas*/Três} | Podemos dizer “non mangiarlo” ou “non lo mangiare”.
 
 // Aula 73: Comparativos
 # 73
@@ -190,6 +218,8 @@ M: Oggi mi sento ___. {meglio*/migliore/più bene} | Com verbo, o advérbio: meg
 E: Questo medico è più meglio. => Questo medico è migliore. / Questo medico è meglio. | Migliore e meglio já dizem «mais bom». | Este médico é melhor.
 T: Ela é mais alta do que eu. => È più alta di me. / Lei è più alta di me. | Depois de di, o pronome é me, te, lui, lei.
 F: Compare duas cidades, duas pessoas e dois esportes, usando più, meno, come, di e che.
+Q: ~8:36.0 > 9:02.6 | Que palavra marca o comparativo de superioridade? {meno/più*/come} | “Più” expressa superioridade e “meno” indica inferioridade.
+Q: ~15:54.0 > 16:23.0 | Como completar “Guidare è più comodo ___ camminare”? {di/che*/da} | Ao comparar dois verbos no infinitivo, usamos “che”.
 
 // Aula 74: Superlativos
 # 74
@@ -205,6 +235,8 @@ M: Qual está certo? {Il film è bellissimo*/Il film è molto bellissimo/Il film
 E: È la città più bella nel mondo. => È la città più bella del mondo. | O superlativo pede di: del mondo. | É a cidade mais bonita do mundo.
 T: É o melhor restaurante da cidade. => È il miglior ristorante della città. / È il ristorante migliore della città. | Il migliore + della.
 F: Fale do melhor, do pior e do mais bonito: um filme, um lugar, uma comida, uma pessoa.
+Q: ~5:44.1 > 6:17.1 | Como dizer que Linda é a melhor aluna da turma? {Linda è la più brava della classe*/Linda è meno brava/Linda è brava come me} | O artigo e “più” com um grupo de referência formam o superlativo relativo.
+Q: ~42:59.0 > 43:29.9 | A que equivale “simpaticissimo”? {Poco simpatico/Molto simpatico*/Meno simpatico} | O sufixo “-issimo” intensifica a qualidade.
 
 // Aula 75: Formação dos advérbios
 # 75
@@ -219,6 +251,8 @@ M: Qual é o advérbio de «facile»? {facilmente*/facilemente/facilamente} | -l
 E: Lui canta molto buono. => Lui canta molto bene. / Canta molto bene. | Com verbo, bene. Buono é para coisas. | Ele canta muito bem.
 T: Eu vou sempre à academia. => Vado sempre in palestra. / Io vado sempre in palestra. | Sempre depois do verbo; in palestra sem artigo.
 F: Escreva como você faz cinco coisas (dormir, dirigir, cozinhar...) com cinco advérbios diferentes.
+Q: ~2:57.1 > 3:02.0 | Qual é o advérbio formado a partir de “leggero”? {leggeramente/leggermente*/leggero} | A forma apresentada é “leggermente”, sem A antes do sufixo.
+Q: ~5:48.1 > 5:53.4 | Qual advérbio equivale a “all’improvviso”? {lentamente/raramente/improvvisamente*} | As duas formas expressam algo que acontece de repente.
 
 // Aula 76: Stare + gerundio e quiz
 # 76
@@ -234,6 +268,8 @@ M: «Estou viajando amanhã» é: {Parto domani*/Sto partendo domani/Sono parten
 E: Sono leggendo un libro. => Sto leggendo un libro. | O auxiliar é stare, nunca essere. | Estou lendo um livro.
 T: Estávamos falando de você. => Stavamo parlando di te. / Parlavamo di te. | Passado: stavamo + gerúndio.
 F: Olhe em volta e escreva o que seis pessoas (ou bichos) estão fazendo agora.
+Q: ~2:30.4 > 2:53.0 | Como dizer que Marta estava preparando uma festa ontem? {stava preparando*/starà preparando/starebbe preparando} | “Stava” situa a ação em andamento no passado.
+Q: ~5:29.7 > 5:50.8 | Que dois verbos a professora exclui da construção progressiva neste trecho? {fare e dire/essere e stare*/avere e dare} | A explicação evita formas como “sto stando”.
 
 // Aula 77: Futuro anteriore
 # 77
@@ -248,6 +284,8 @@ M: «Ele deve ter saído» é: {Sarà uscito*/Avrà uscito/Uscirà} | Uscire ped
 E: Appena avrò arrivato, ti scriverò. => Appena sarò arrivato, ti scriverò. / Appena sarò arrivata, ti scriverò. | Arrivare pede essere. | Assim que eu tiver chegado, escrevo para você.
 T: Quando eu tiver terminado, vou descansar. => Quando avrò finito, mi riposerò. / Quando avrò finito, riposerò. / Quando ho finito, mi riposo. | Primeiro termina (avrò finito), depois descansa.
 F: Escreva cinco planos com «quando avrò...» ou «appena sarò...» seguidos do futuro simples.
+Q: ~5:54.4 > 6:10.4 | Qual idioma a pessoa começará a estudar depois de aprender inglês? {Alemão*/Francês/Espanhol} | “Comincerò a studiare il tedesco” descreve a ação posterior.
+Q: ~10:52.6 > 11:09.1 | O que terá acontecido antes de assar a pizza? {O forno terá sido ligado*/A pizza terá sido servida/A cozinha terá sido limpa} | “Dopo che avrò acceso il forno” marca a primeira ação.
 
 // Aula 78: Futuro anteriore (prática)
 # 78
@@ -263,6 +301,8 @@ M: Anna sarà già ___. {arrivata*/arrivato/arrivare} | Com essere, concorda com
 E: Fino a venerdì avrò finito il libro. => Entro venerdì avrò finito il libro. | Prazo é entro; fino a é duração. | Até sexta terei terminado o livro.
 T: Eles já devem ter chegado. => Saranno già arrivati. / Saranno già arrivate. | Suposição: saranno + arrivati.
 F: Escreva o que você terá feito daqui a um mês, a um ano e a cinco anos, e duas suposições sobre um amigo que sumiu.
+Q: ~2:06.0 > 2:19.1 | Em “quando avrò finito gli esercizi”, o que vem primeiro? {Terminar os exercícios*/Começar a segunda atividade/Fazer as duas coisas ao mesmo tempo} | O futuro anterior indica o que já terá terminado.
+Q: ~5:58.1 > 6:12.6 | A que momento se refere a hipótese do exemplo? {A uma ação passada*/A uma ordem atual/A um hábito futuro} | O futuro anterior também pode expressar uma suposição sobre o passado.
 
 // Aula 79: Trapassato prossimo
 # 79
@@ -278,6 +318,8 @@ M: Qual frase mostra o que aconteceu primeiro? {Avevo già mangiato*/Ho mangiato
 E: Quando sono arrivato, Anna ha già uscito. => Quando sono arrivato, Anna era già uscita. | Aconteceu antes: trapassato, com essere. | Quando cheguei, a Anna já tinha saído.
 T: Eu já tinha comido. => Avevo già mangiato. / Io avevo già mangiato. | Già fica entre o auxiliar e o particípio.
 F: Escreva cinco frases com «quando sono arrivato/a...» e o que já tinha acontecido.
+Q: ~5:59.2 > 6:17.7 | Qual expressão indica o que a pessoa já tinha feito antes do jantar? {ho mangiato/avevo fatto*/farò} | “Avevo fatto” está no trapassato prossimo e indica a ação anterior.
+Q: ~18:26.6 > 18:46.0 | Como a pessoa diz que já tinha imprimido o documento? {avevo stampato*/ho stampato/stamperei} | “Avevo” mais “stampato” forma o trapassato prossimo.
 
 // Aula 80: Trapassato prossimo (uso)
 # 80
@@ -292,3 +334,5 @@ M: Ha detto che ___ già pagato. {aveva*/era/avrà} | Pagare com avere: aveva pa
 E: Non avevo mai stato a Roma. => Non ero mai stato a Roma. / Non ero mai stata a Roma. | Essere e stare pedem essere. | Eu nunca tinha ido a Roma.
 T: Ela tinha esquecido as chaves. => Aveva dimenticato le chiavi. / Si era dimenticata le chiavi. / Lei aveva dimenticato le chiavi. / Aveva dimenticato le sue chiavi. | Dimenticare com avere; dimenticarsi com essere.
 F: Conte um dia em que tudo deu errado e explique as causas com o trapassato (perché avevo..., perché ero...).
+Q: ~2:09.6 > 2:23.4 | Em que tempo se conjuga “avere” para formar o trapassato prossimo? {Presente/Imperfetto*/Futuro} | Usa-se o auxiliar no imperfeito seguido do particípio.
+Q: ~7:06.4 > 7:23.1 | Qual meio de transporte é descrito como mais cômodo e econômico? {O avião/O trem*/O carro} | A pergunta menciona ir a Milão “in treno”.

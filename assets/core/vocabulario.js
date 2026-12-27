@@ -11,7 +11,7 @@
   const MAX_ITENS = 3000, POR_SESSAO = 12;
   // forma flexionada -> base, quando a regra de sufixo não resolve
   const PARES = txt => txt.trim().split(/\s+/).map(x => x.split(':'));
-  const FORMAS = PARES(`mio:miei tuo:tuoi suo:suoi stesso:stessi spesa:spese permesso:permessi male:mal bene:ben migliore:miglior peggiore:peggior cosa:cos nessuno:nessun ciascuno:ciascun ecco:eccolo,eccola,eccoli,eccole,eccoci,eccomi figurarsi:figuri,figurati cavarsela:cavo salire:sali apparire:appare,appaiono,appaia,apparso
+  const FORMAS = PARES(`poco:po mio:miei tuo:tuoi suo:suoi stesso:stessi spesa:spese permesso:permessi male:mal bene:ben migliore:miglior peggiore:peggior cosa:cos nessuno:nessun ciascuno:ciascun ecco:eccolo,eccola,eccoli,eccole,eccoci,eccomi figurarsi:figuri,figurati cavarsela:cavo salire:sali apparire:appare,appaiono,appaia,apparso
 essere:sono,sei,è,siamo,siete,ero,eri,era,eravamo,eravate,erano,fui,fosti,fu,fummo,foste,furono,sia,siate,siano,fossi,fosse,fossimo,fossero,stato,stata,stati,state,sii
 avere:aver,ho,hai,ha,abbiamo,avete,hanno,abbia,abbiate,abbiano,ebbi,ebbe,ebbero,abbi
 andare:vado,vai,va,vanno,vada,vadano,vattene fare:faccio,fai,fa,facciamo,fanno,fate,faccia,facciate,facciano,facevo,facevi,faceva,facevamo,facevate,facevano,facendo,facessi,facesse,facessimo,facessero,feci,facesti,fece,facemmo,faceste,fecero,fammi,fallo,falla,fammelo
@@ -24,7 +24,7 @@ proporre:propongo,propone,proponi,proponiamo,propongono,proponeva,proposto,propo
 nascere:nacqui,nacque,nacquero crescere:crebbi,crebbe,crebbero conoscere:conobbi,conobbe,conobbero cadere:caddi,cadde,caddero rompere:ruppi,ruppe,ruppero vedere:vidi,vide,videro spegnere:spengo,spengono,spenga riuscire:riesco,riesci,riesce,riescono,riesca giocare:gioco,giochi suonare:suono
 uomo:uomini uovo:uova dito:dita braccio:braccia paio:paia mano:mani ala:ali bello:bel,bell,bei,begli buono:buon quello:quel,quell,quei,quegli santo:san,sant grande:gran dio:dei ginocchio:ginocchia labbro:labbra ciglio:ciglia centinaio:centinaia migliaio:migliaia lenzuolo:lenzuola`);
   // particípios irregulares (masculino singular): gera as quatro formas
-  const PARTICIPIOS = PARES(`messo:mettere preso:prendere scritto:scrivere letto:leggere visto:vedere chiesto:chiedere risposto:rispondere deciso:decidere chiuso:chiudere aperto:aprire offerto:offrire fatto:fare detto:dire venuto:venire
+  const PARTICIPIOS = PARES(`introdotto:introdurre concluso:concludere avvenuto:avvenire messo:mettere preso:prendere scritto:scrivere letto:leggere visto:vedere chiesto:chiedere risposto:rispondere deciso:decidere chiuso:chiudere aperto:aprire offerto:offrire fatto:fare detto:dire venuto:venire
 corso:correre perso:perdere rotto:rompere rimasto:rimanere scelto:scegliere tolto:togliere vinto:vincere vissuto:vivere nato:nascere accorto:accorgersi convinto:convincere pianto:piangere speso:spendere sceso:scendere acceso:accendere spento:spegnere successo:succedere permesso:permettere promesso:promettere discusso:discutere
 coperto:coprire scoperto:scoprire sofferto:soffrire cotto:cuocere mosso:muovere raccolto:raccogliere accolto:accogliere sorriso:sorridere riso:ridere deluso:deludere diviso:dividere espresso:esprimere iscritto:iscrivere descritto:descrivere spinto:spingere dipinto:dipingere corretto:correggere rivolto:rivolgere risolto:risolvere tratto:trarre attratto:attrarre distratto:distrarre difeso:difendere offeso:offendere sospeso:sospendere appeso:appendere cresciuto:crescere conosciuto:conoscere piaciuto:piacere`);
   // passato remoto irregular: radical da 1ª e da 3ª pessoa (misi, mise, misero)
@@ -35,6 +35,7 @@ coperto:coprire scoperto:scoprire sofferto:soffrire cotto:cuocere mosso:muovere 
   const IRREGULARES = Object.freeze((() => {
     const m = {}, poe = (f, b) => { if (!(f in m)) m[f] = b; };                                       // na dúvida vale o primeiro da lista
     for (const [b, fs] of FORMAS) for (const f of fs.split(',')) poe(f, b);
+    for (const [f, b] of PARES('far:fare vuol:volere poter:potere maggior:maggiore avviene:avvenire entrambe:entrambi cuoia:cuoio implicita:implicito')) poe(f, b);
     for (const [pp, b] of PARTICIPIOS) for (const v of 'oaie') poe(pp.slice(0, -1) + v, b);
     for (const [r, b] of REMOTO) for (const f of ['i', 'e', 'ero']) poe(r + f, b);
     for (const [r, b] of FUTURO) for (const f of 'ò ai à emo ete anno ei esti ebbe emmo este ebbero'.split(' ')) poe(r + f, b);

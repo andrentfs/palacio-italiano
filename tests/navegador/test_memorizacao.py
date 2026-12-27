@@ -127,8 +127,12 @@ def test_ditado_sem_youtube_cai_na_voz_sintetica(pagina):
 
 
 def test_atalhos_aparecem_na_revisao_so_com_aula_estudada(pagina):
-    p = pagina(estado=ESTADO, relogio=MANHA).abrir('revisao')
-    assert p.query_selector('#atalho-passeio') and p.query_selector('#atalho-ditado')
+    sem_ditado = {**ESTADO, 'aulas': {'1': ESTADO['aulas']['22']}}  # vídeo em português
+    p = pagina(estado=sem_ditado, relogio=MANHA).abrir('revisao')
+    assert p.query_selector('#atalho-passeio') and not p.query_selector('#atalho-ditado')
+    estado = {**ESTADO, 'aulas': {'21': {'status': 'concluido', 'data': '2026-12-01'}}}
+    r = pagina(estado=estado, relogio=MANHA).abrir('revisao')
+    assert r.query_selector('#atalho-ditado')
     q = pagina(estado={'v': 2, 'aulas': {}, 'videos': {}, 'erros': {}}, relogio=MANHA).abrir('revisao')
     assert not q.query_selector('#atalho-passeio')
 
@@ -164,3 +168,13 @@ def test_frase_do_aluno_entra_no_cartao_so_depois_de_tres_dias(pagina):
     p.wait_for_selector('#rvcard')
     qs = perguntas_do_cartao(p)
     assert 'F:3' in qs and len(qs) <= 3
+
+
+def test_ditado_real_indica_aula_e_toca_trecho_do_catalogo(pagina):
+    p = pagina(estado={'v': 2, 'aulas': {}, 'videos': {}, 'erros': {}}, relogio=MANHA).abrir('ditado')
+    p.wait_for_selector('#ditado a[href="#aula-21"]')
+    estado = {**ESTADO, 'aulas': {'21': ESTADO['aulas']['22']}}
+    pg = pagina(estado=estado, relogio=MANHA, init=YT_FALSO)
+    q = pg.abrir('ditado')
+    q.click('#dv-ouvir:not([disabled])')
+    assert q.evaluate('window.__yt.cargas[0].videoId') == '9qurTgAjiHk'
