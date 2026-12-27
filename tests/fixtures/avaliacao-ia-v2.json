@@ -5,7 +5,9 @@
     "id": "ia-exemplov2001",
     "modalidade": "revisao",
     "estado": "concluida",
-    "aulas": [1]
+    "aulas": [
+      1
+    ]
   },
   "exercicios": [
     {
@@ -13,13 +15,13 @@
       "aula": 1,
       "tipo": "traduzir",
       "resultado": "erro",
-      "enunciado": "Seus amigos trabalham todos os dias?",
-      "resposta": "Does your friends work every day?",
-      "esperada": "Do your friends work every day?",
-      "habilidade": "Do e does",
+      "enunciado": "Tenho vinte e um anos.",
+      "resposta": "Sono ventuno anni.",
+      "esperada": "Ho ventuno anni.",
+      "habilidade": "Essere e avere",
       "tipoErro": "Gramática",
-      "explicacao": "Your friends está no plural. Use do para fazer a pergunta.",
-      "acertoParcial": "Você usou o verbo work na forma base e escreveu every day corretamente."
+      "explicacao": "Idade vai com avere: ho ventuno anni.",
+      "acertoParcial": "Você escreveu ventuno corretamente."
     }
   ]
 }

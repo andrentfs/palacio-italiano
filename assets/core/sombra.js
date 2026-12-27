@@ -10,27 +10,27 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, 'sombra', function (raiz) {
   const legenda = () => (typeof module === 'object' && module.exports) ? require('./legenda.js') : raiz.Palacio.legenda;
   /* ---------- texto ---------- */
-  const UN = 'cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete veintiocho veintinueve'.split(' ');
-  const DEZ = ['', '', '', 'treinta', 'cuarenta', 'cincuenta', 'sesenta', 'setenta', 'ochenta', 'noventa'];
-  const CEM = ['', 'ciento', 'doscientos', 'trescientos', 'cuatrocientos', 'quinientos', 'seiscientos', 'setecientos', 'ochocientos', 'novecientos'];
+  const UN = 'zero uno due tre quattro cinque sei sette otto nove dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove'.split(' ');
+  const DEZ = ['', '', 'venti', 'trenta', 'quaranta', 'cinquanta', 'sessanta', 'settanta', 'ottanta', 'novanta'];
+  /** Número por extenso, sem acento: 21 ventuno, 28 ventotto, 23 ventitre, 200 duecento, 2026 duemilaventisei. */
   function extenso(n) {
-    if (n < 30) return UN[n];
-    if (n < 100) return DEZ[Math.floor(n / 10)] + (n % 10 ? ' y ' + UN[n % 10] : '');
-    if (n === 100) return 'cien';
-    if (n < 1000) return CEM[Math.floor(n / 100)] + (n % 100 ? ' ' + extenso(n % 100) : '');
-    if (n < 1e6) { const k = Math.floor(n / 1000); return (k === 1 ? 'mil' : extenso(k) + ' mil') + (n % 1000 ? ' ' + extenso(n % 1000) : ''); }
+    if (n < 20) return UN[n];
+    if (n < 100) { const d = DEZ[Math.floor(n / 10)], u = n % 10; return !u ? d : (u === 1 || u === 8 ? d.slice(0, -1) : d) + UN[u]; }
+    if (n < 1000) { const c = Math.floor(n / 100); return (c === 1 ? 'cento' : UN[c] + 'cento') + (n % 100 ? extenso(n % 100) : ''); }
+    if (n < 1e6) { const k = Math.floor(n / 1000); return (k === 1 ? 'mille' : extenso(k) + 'mila') + (n % 1000 ? extenso(n % 1000) : ''); }
     return String(n);
   }
   const semAcento = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   /** Minúsculas, sem acento nem pontuação, números por extenso (o reconhecedor escreve "6:30" e "10"). */
   function norm(s) {
     return semAcento(String(s == null ? '' : s).toLowerCase())
-      .replace(/\b(\d{1,2})[:.](\d{2})\b(?!\d)/g, (_, h, m) => ` ${extenso(+h)}${+m === 0 ? '' : +m === 30 ? ' y media' : +m === 15 ? ' y cuarto' : ' y ' + extenso(+m)} `)
+      .replace(/\b(\d{1,2})[:.](\d{2})\b(?!\d)/g, (_, h, m) => ` ${extenso(+h)}${+m === 0 ? '' : +m === 30 ? ' e mezza' : +m === 15 ? ' e un quarto' : ' e ' + extenso(+m)} `)
       .replace(/\d+/g, d => d.length > 6 ? ` ${d.split('').map(x => UN[+x]).join(' ')} ` : ` ${extenso(+d)} `)
       .replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
   }
-  // o reconhecedor troca letras que soam iguais: vaca/baca, hola/ola, calle/caye; e escolhe entre un, una e uno
-  const som = w => (w === 'una' || w === 'uno' ? 'un' : w.replace(/^h/, '').replace(/v/g, 'b').replace(/ll/g, 'y').replace(/z(?=[ei])/g, 'c'));
+  // o reconhecedor troca palavras que soam iguais: ho/o, hanno/anno; e escolhe entre un, uno e una.
+  // Consoante dupla NÃO é igualada: pala e palla são palavras diferentes, e ouvir isso faz parte do italiano.
+  const som = w => (w === 'una' || w === 'uno' ? 'un' : w.replace(/^h/, ''));
   function distancia(a, b) {
     if (Math.abs(a.length - b.length) > 1) return 2;
     let p = Array.from({ length: b.length + 1 }, (_, i) => i);
@@ -63,21 +63,22 @@
 
   /* ---------- trechos ---------- */
   const POR_AULA = 6, MARGEM = 0.25, MARGEM_FIM = 0.4, AFASTAMENTO = 8, POUCAS = 3, SOBRA = 3.5;
-  const VAZIAS = new Set('yo tu el ella usted nosotros ellos ellas la los las lo un una unos unas a al de del en y e o u que se me te le nos os les es son soy esta estan mi mis su sus muy no con por para como si'.split(' '));
+  const VAZIAS = new Set('io tu lui lei noi voi loro il lo la i gli le l un uno una di a da in con su per tra fra e o che si mi ti ci vi ne del dello della dei degli delle al allo alla ai agli alle dal nel nella sul sulla e sono sei ha ho hai mio mia tuo tua suo sua molto non come se'.split(' '));
   const uteis = t => norm(t).split(' ').filter(w => w && !VAZIAS.has(w));
   const aspasFechadas = t => (t.match(/["“”]/g) || []).length % 2 === 0;      // aspas abertas: a legenda cortou a frase no meio
   // tradução que começa em minúscula é resto da frase anterior; endereço de site não se repete em voz alta
-  const inteira = (en, pt) => aspasFechadas(en) && !/^[a-zà-ú]/.test(String(pt || '').trim()) && !/www\.|\.com\b|\bsuscr|únete|inscríbete|aprende español con/i.test(en);
+  const inteira = (en, pt) => aspasFechadas(en) && !/^[a-zà-ú]/.test(String(pt || '').trim()) && !/www\.|\.com\b|\biscriv|\bcanale\b|learnamo/i.test(en);
   /** Frase inteira, curta o bastante para repetir de uma vez: de 4 a 12 palavras e de 1,5 a 7 s. */
   function serve(l) {
     const en = String(l[3] || '').trim(), n = en.split(/\s+/).length, d = l[2] - l[1];
-    return n >= 4 && n <= 12 && d >= 1.5 && d <= 7 && /^["“'¿¡]*[A-ZÁÉÍÓÚÑ]/.test(en) && /[.?!]["”']?$/.test(en) && !/[[\]♪<>]|\.\.\.|…/.test(en) && inteira(en, l[4]);
+    return n >= 4 && n <= 12 && d >= 1.5 && d <= 7 && /^["“'«]*[A-ZÀÈÉÌÒÙ]/.test(en) && /[.?!]["”'»]?$/.test(en) && !/[[\]♪<>]|\.\.\.|…/.test(en) && inteira(en, l[4]);
   }
   /**
    * Até 6 trechos da aula, na ordem do vídeo: os do ditado (já escolhidos à mão) e, para completar, frases da legenda que
    * mostram a regra da aula. Sem nenhum, os exemplos da aula, para a voz do navegador ler (vid null).
    */
   function trechos(aula, doDitado, linhas) {
+    if (aula.video && aula.video.lingua === 'pt') doDitado = linhas = [];      // o professor fala português: valem os exemplos, com a voz do navegador
     const vocab = new Set(uteis([...(aula.regra || []).flat(), ...(aula.exemplos || [])].join(' '))), vid = aula.video && aula.video.id;
     const dd = (doDitado || []).filter((t, i, ts) => t.vid === vid && inteira(t.en, t.pt) && ts.findIndex(x => norm(x.en) === norm(t.en)) === i), certas = dd.filter(t => !t.folga);
     // as que tocam certinho; com menos de três, também as que têm um pouco de outra frase junto (a tela avisa)

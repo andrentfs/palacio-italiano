@@ -11,13 +11,13 @@
   const DIAS_MINIMOS = 3;
   const PREFIXO = 'F:';
   // palavras que não servem de lacuna: pronomes, artigos e verbos de ligação muito comuns
-  const POUCO_UTEIS = new Set('yo tú tu él ella usted nosotros vosotros ellos ellas el la los las un una unos unas a al de del en y e o u que se me te le nos os les lo es son soy está están mi mis su sus muy no con por para'.split(' '));
+  const POUCO_UTEIS = new Set('io tu lui lei noi voi loro il lo la i gli le l un uno una di a da in con su per tra fra e o che si mi ti ci vi ne del dello della dell dei degli delle al allo alla all ai agli alle dal dalla nel nella nell sul sulla è sono sei siamo siete ha ho hai mio mia tuo tua suo sua molto non c d'.split(' '));
 
   const ref = aulaId => `${PREFIXO}${aulaId}`;
   const aulaDe = r => (typeof r === 'string' && r.startsWith(PREFIXO) && /^\d+$/.test(r.slice(2))) ? +r.slice(2) : null;
 
   const normalizar = t => String(t).replace(/[’‘ʼ`]/g, "'");
-  const palavras = t => normalizar(t).match(/[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+/g) || [];
+  const palavras = t => normalizar(t).match(/[A-Za-zÀÈÉÌÍÒÓÙÚàèéìíòóùú]+/g) || [];
   /** Número inteiro estável do texto (identifica a versão da frase). */
   function hash32(txt) { let h = 2166136261; for (const c of String(txt)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return (h >>> 0) % 2147483646 + 1; }
 
@@ -42,7 +42,7 @@
   /** Troca a primeira ocorrência da palavra (inteira) por ___. */
   function mascarar(frase, alvo) {
     const f = String(frase);
-    const re = new RegExp(`(^|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])(${alvo.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "['’]")})(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])`, 'i');
+    const re = new RegExp(`(^|[^A-Za-zÀÈÉÌÍÒÓÙÚàèéìíòóùú])(${alvo.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "['’]")})(?![A-Za-zÀÈÉÌÍÒÓÙÚàèéìíòóùú])`, 'i');
     const m = re.exec(f);
     if (!m) return null;
     const ini = m.index + m[1].length;

@@ -21,7 +21,7 @@ def montar():
         k, sep, v = linha.partition('\t')
         if not sep or not v.strip():
             erros.append(f'linha {n}: "{k}" sem tradução')
-        if not re.fullmatch(r"[a-záéíóúüñ]+", k):
+        if not re.fullmatch(r"[a-zàèéìíòóùú]+", k):
             erros.append(f'linha {n}: "{k}" não é uma palavra em minúsculas')
         if k in d:
             erros.append(f'linha {n}: "{k}" repetida')

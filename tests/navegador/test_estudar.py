@@ -48,7 +48,7 @@ def rever(p, cartoes):
 def test_sessao_inteira_conduz_resume_e_oferece_copia_e_lembrete(estudar):
     p = estudar()
     p.wait_for_selector('.est-plano li:nth-child(4)')
-    assert [x.split('\n')[0] for x in p.locator('.est-plano li').all_inner_texts()] == ['Rever 2 aulas', f'Aula 2: {AULAS[4]["titulo"]}', f'Conversa: {D["conversas"][0]["titulo"]}', 'Falar da sua vida']
+    assert [x.split('\n')[0] for x in p.locator('.est-plano li').all_inner_texts()] == ['Rever 2 aulas', f'Aula 4: {AULAS[4]["titulo"]}', f'Conversa: {D["conversas"][0]["titulo"]}', 'Falar da sua vida']
     p.click('[data-act=es-ir]')
     p.wait_for_selector('.guia-in')                                     # o endereço muda antes de a tela ser desenhada
     assert p.evaluate('location.hash') == '#revisar'
@@ -56,7 +56,7 @@ def test_sessao_inteira_conduz_resume_e_oferece_copia_e_lembrete(estudar):
     rever(p, 2)
     p.wait_for_function("/Feito/.test(document.querySelector('#guia').innerText)")
     p.click('#guia [data-act=es-prox]')
-    p.wait_for_function("location.hash === '#aula-2'")
+    p.wait_for_function("location.hash === '#aula-4'")
     p.click('#guia [data-act=es-prox]')                                  # pula a aula
     p.wait_for_function("location.hash === '#falar-conversa-1'")
     p.evaluate('Palacio.ocioso()')
@@ -68,11 +68,11 @@ def test_sessao_inteira_conduz_resume_e_oferece_copia_e_lembrete(estudar):
         p.click('[data-act=fl-cv-segue]')
     p.wait_for_function("/Feito/.test(document.querySelector('#guia').innerText)")
     p.click('#guia [data-act=es-prox]')
-    p.wait_for_function("location.hash === '#falar-minuto-aula-5'")
+    p.wait_for_function("location.hash === '#falar-minuto-aula-3'")
     assert AULAS[3]['tarefa'].split(' ', 1)[1] in p.inner_text('.fl-tema')
-    p.evaluate("__dizer.push('mi hermana tiene un perro y un coche viejo')")
+    p.evaluate("__dizer.push('mia sorella ha un cane e una macchina vecchia')")
     p.click('[data-act=fl-mn-ir]')
-    p.wait_for_function("/coche viejo/.test(document.querySelector('#fl-vivo').textContent)")
+    p.wait_for_function("/macchina vecchia/.test(document.querySelector('#fl-vivo').textContent)")
     p.click('[data-act=fl-mn-parar]')
     p.wait_for_function("/Terminar/.test(document.querySelector('#guia').innerText) && /Feito/.test(document.querySelector('#guia').innerText)")
     p.click('#guia [data-act=es-prox]')
@@ -80,7 +80,7 @@ def test_sessao_inteira_conduz_resume_e_oferece_copia_e_lembrete(estudar):
     assert p.locator('#guia').is_hidden()
     txt = p.inner_text('.est-fim')
     assert all(AULAS[int(i)]['titulo'] in txt for i in salvo(p)['fsrs']['cartoes'] if 'cartao' in salvo(p)['fsrs']['cartoes'][i])
-    assert 'falas em voz alta' in txt and f'Ficou para depois: Aula 2: {AULAS[4]["titulo"]}' in txt and 'Amanhã:' in txt
+    assert 'falas em voz alta' in txt and f'Ficou para depois: Aula 2: {AULAS[3]["titulo"]}' in txt and 'Amanhã:' in txt
     s = salvo(p)
     assert s['estudo']['atual'] is None and sum(d['n'] for d in s['estudo']['dias'].values()) == 1
     assert s['fala']['minutos'][0]['tema'] == 1003 and len(s['fsrs']['revlog']) == 2
@@ -169,13 +169,13 @@ def test_trilha_de_ti_entra_na_sessao(estudar):
     assert salvo(p)['fala']['trilha'] == 'ti'
     p.click('.nav [data-nav=palacio]')
     p.wait_for_selector('.est-plano')
-    assert 'La reunión diaria' in p.inner_text('.est-plano')
+    assert 'La riunione del mattino' in p.inner_text('.est-plano')
 
 
 def test_aula_concluida_oferece_falar_da_propria_vida(estudar):
     p = estudar('aula-3')
     p.click('[data-act=step][data-n="4"]')
-    p.click('a[href="#falar-minuto-aula-5"]')
+    p.click('a[href="#falar-minuto-aula-3"]')
     p.wait_for_selector('.fl-tema')
     assert 'Fale da sua vida' in p.inner_text('.fl')
 
@@ -239,3 +239,68 @@ def test_tempo_de_conversa_conta_no_dia_e_o_fim_oferece_o_proximo_bloco(estudar)
     p.click('[data-act=es-outra]')
     p.wait_for_selector('.guia-in')
     assert salvo(p)['estudo']['atual']['minutos'] == 50
+
+
+def avaliacao(sid):
+    return 'Resumo.\n```json\n' + json.dumps({'schema': 'palacio/avaliacao-ia', 'versao': 2, 'sessao': {'id': sid, 'modalidade': 'conversacao', 'estado': 'concluida', 'aulas': [1]},
+                                               'exercicios': [{'ordem': 1, 'aula': 1, 'resultado': 'independente', 'resposta': 'I am ready'}]}) + '\n```'
+
+
+def test_conversa_com_ia_entra_na_sessao_soma_no_dia_e_leva_a_avaliacao(estudar):
+    """ADR 0045: só com a opção marcada no plano; estimativa do site, uma vez por dia."""
+    p = estudar(estado=estado(**com_plano(conversa=True)), relogio=SEGUNDA)
+    p.wait_for_selector('.est-dia')
+    assert p.locator('.est-plano li').last.inner_text().split('\n')[0] == 'Conversar com a IA'
+    p.click('[data-act=es-ir]')
+    p.wait_for_selector('.guia-in')
+    p.evaluate("location.hash = '#conversar-ia'")
+    p.wait_for_selector('.ci-passos')
+    assert 'Conta 5 minutos' in p.inner_text('.ci')
+    texto = p.input_value('.ci-passos textarea')
+    assert 'Clique no ChatGPT ou no Claude para começar' in p.inner_text('.ci') and 'em tempo real' in texto
+    assert 'conversa guiada' in texto and '"modalidade":"conversacao"' in texto
+    p.click('[data-act=ci-fim]')
+    p.wait_for_selector('#ci-texto')
+    h = salvo(p)['plano']['hoje']
+    assert h['conversa'] == 300 and 300 <= h['ativo'] < 330
+    sid = __import__('re').search(r'"id":"(ia-[a-z0-9]{12})"', texto).group(1)
+    p.fill('#ci-texto', avaliacao(sid))
+    p.click('[data-act=ci-avaliar]')
+    p.wait_for_selector('#ai-confirmar')
+    p.click('#ai-confirmar')
+    p.wait_for_selector('#ai-msg')
+    s = salvo(p)
+    assert s['conversaIa'] == {'v': 1, 'n': 1, 'ultima': '2026-12-07'} and s['plano']['hoje']['conversa'] == 300, 'importar depois não conta de novo'
+
+
+def test_importar_a_avaliacao_ja_conta_a_conversa_do_dia(estudar):
+    p = estudar('avaliacoes', estado=estado(**com_plano(conversa=True)), relogio=SEGUNDA)
+    p.fill('#ai-texto', avaliacao('ia-abcdef123456'))
+    p.click('#ai-conferir')
+    p.click('#ai-confirmar')
+    p.wait_for_selector('#ai-msg')
+    assert '5 minutos estimados' in p.inner_text('#ai-msg') and salvo(p)['plano']['hoje']['conversa'] == 300
+
+
+def test_sem_a_opcao_no_plano_a_conversa_com_ia_nao_entra_nem_conta(estudar):
+    p = estudar(estado=estado(**com_plano()), relogio=SEGUNDA)
+    p.wait_for_selector('.est-dia')
+    assert 'Conversar com a IA' not in p.inner_text('.est-plano')
+    p.evaluate("location.hash = '#conversar-ia'")
+    p.wait_for_selector('.ci-passos')
+    assert p.locator('[data-act=ci-fim]').count() == 0 and 'desligada no seu plano' in p.inner_text('.ci')
+    p.evaluate("location.hash = '#avaliacoes'")
+    p.wait_for_selector('#ai-texto')
+    p.fill('#ai-texto', avaliacao('ia-abcdef123456'))
+    p.click('#ai-conferir')
+    p.click('#ai-confirmar')
+    p.wait_for_selector('#ai-msg')
+    s = salvo(p)
+    assert 'conversaIa' not in s and s['plano']['hoje']['conversa'] == 0
+
+
+def test_conversa_com_ia_no_celular_nao_estoura(estudar):
+    p = estudar('conversar-ia', estado=estado(**com_plano(conversa=True)), relogio=SEGUNDA)
+    p.set_viewport_size({'width': 360, 'height': 740})
+    p.wait_for_selector('.ci-passos')
+    assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')

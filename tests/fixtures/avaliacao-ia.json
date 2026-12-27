@@ -5,11 +5,26 @@
     "id": "ia-exemplo00001",
     "modalidade": "revisao",
     "estado": "concluida",
-    "aulas": [1]
+    "aulas": [
+      1
+    ]
   },
   "exercicios": [
-    {"ordem": 1, "aula": 1, "resultado": "erro", "enunciado": "She ___ here. (work)", "resposta": "work", "evidencia": "Faltou o -s da terceira pessoa."},
-    {"ordem": 2, "aula": 1, "resultado": "independente", "enunciado": "He ___ coffee. (like)", "resposta": "likes"}
+    {
+      "ordem": 1,
+      "aula": 1,
+      "resultado": "erro",
+      "enunciado": "L'alfabeto italiano ___ ventuno lettere. (avere)",
+      "resposta": "è",
+      "evidencia": "Trocou o auxiliar: usou essere no lugar de avere."
+    },
+    {
+      "ordem": 2,
+      "aula": 1,
+      "resultado": "independente",
+      "enunciado": "Come ___ scrive il tuo nome?",
+      "resposta": "si"
+    }
   ],
-  "resumo": "Exemplo fictício de revisão do presente simples."
+  "resumo": "Exemplo fictício de revisão do alfabeto."
 }

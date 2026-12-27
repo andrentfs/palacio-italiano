@@ -5,12 +5,11 @@ que o trecho certo é pedido e que nada vai para fora sem o aluno pedir.
 """
 import json
 
-from conftest import RAIZ
+from legendas_falsas import DITADOS
 
 MANHA = '2026-12-06T13:00:00Z'
 FONTES = {'fonts.googleapis.com', 'fonts.gstatic.com'}
-DITADOS = json.loads((RAIZ / 'data' / 'ditados.json').read_text(encoding='utf-8'))
-ESTADO = {'v': 2, 'aulas': {str(i): {'status': 'concluido', 'data': '2026-12-01'} for i in (2, 3, 4)}, 'videos': {}, 'erros': {}}
+ESTADO = {'v': 2, 'aulas': {str(i): {'status': 'concluido', 'data': '2026-12-01'} for i in (22, 23, 24)}, 'videos': {}, 'erros': {}}
 
 YT_FALSO = """
 window.__yt = {cargas: [], taxas: []};
@@ -60,7 +59,7 @@ def test_passeio_sem_aulas_estudadas_mostra_aviso(pagina):
 
 
 def test_ditado_toca_so_o_trecho_limita_ouvidas_e_registra_com_origem_video(pagina):
-    pg = pagina(estado=ESTADO, relogio=MANHA, init=YT_FALSO)
+    pg = pagina(estado=ESTADO, relogio=MANHA, init=YT_FALSO, legendas=True)
     p = pg.abrir('ditado')
     p.wait_for_selector('#dv-ouvir:not([disabled])')
     t_id = None
@@ -84,34 +83,35 @@ def test_ditado_toca_so_o_trecho_limita_ouvidas_e_registra_com_origem_video(pagi
 
 
 def test_ditado_nao_corta_a_fala_e_diz_que_parte_escrever(pagina):
-    # aula 42: a frase divide a linha da legenda com outra; o trecho tem de tocar até o fim da linha (8:29,2)
-    pg = pagina(estado={**ESTADO, 'aulas': {'42': ESTADO['aulas']['2']}}, relogio=MANHA, init=YT_FALSO)
+    # aula 42: a frase divide a linha da legenda com outra; o trecho tem de tocar até o fim da linha
+    t = DITADOS['aulas']['42'][0]; ws = t['en'].split()
+    pg = pagina(estado={**ESTADO, 'aulas': {'42': ESTADO['aulas']['22']}}, relogio=MANHA, init=YT_FALSO, legendas=True)
     p = pg.abrir('ditado')
     p.wait_for_selector('#dv-ouvir:not([disabled])')
-    assert '5 palavras' in p.inner_text('#dv-parte') and 'Tú' in p.inner_text('#dv-parte')
+    assert f'{len(ws)} palavras' in p.inner_text('#dv-parte') and ws[0] in p.inner_text('#dv-parte')
     assert not p.locator('.dv-video').is_visible() and p.locator('.dv-capa').is_visible()
     p.evaluate('__yt.p.passo = 0')
     p.click('#dv-ouvir')
     assert p.locator('.dv-video').is_visible()
     p.wait_for_timeout(200)
-    p.evaluate('__yt.p.t = 508.9'); p.wait_for_timeout(250)
+    p.evaluate(f"__yt.p.t = {t['fim'] - .3}"); p.wait_for_timeout(250)
     assert p.evaluate('__yt.p.st') == 1, 'ainda está falando'
-    p.evaluate('__yt.p.t = 509.4')
+    p.evaluate(f"__yt.p.t = {t['fim'] + .2}")
     p.wait_for_selector('#dv-ouvir:not([disabled])')
     assert p.evaluate('__yt.p.st') == 2 and not p.locator('.dv-video').is_visible()
-    p.fill('#dv-resp', 'tú también juegas al baloncesto')
+    p.fill('#dv-resp', t['en'].lower())
     p.click('[data-act=dv-conferir]')
     p.wait_for_selector('#dv-res.ok')
 
 
 def test_ditado_acertando_a_frase_conta_certo(pagina):
-    pg = pagina(estado=ESTADO, relogio=MANHA, init=YT_FALSO)
+    pg = pagina(estado=ESTADO, relogio=MANHA, init=YT_FALSO, legendas=True)
     p = pg.abrir('ditado')
     p.wait_for_selector('#dv-ouvir:not([disabled])')
     p.click('#dv-ouvir')
     # descobre o trecho atual pela carga pedida ao player
     c = p.evaluate('window.__yt.cargas[0]')
-    alvo = next(t for a in ('2', '3', '4') for t in DITADOS['aulas'].get(a, []) if abs(t['ini'] - c['startSeconds']) < 1e-6 and t['vid'] == c['videoId'])
+    alvo = next(t for a in ('22', '23', '24') for t in DITADOS['aulas'].get(a, []) if abs(t['ini'] - c['startSeconds']) < 1e-6 and t['vid'] == c['videoId'])
     p.fill('#dv-resp', alvo['en'])
     p.click('[data-act=dv-conferir]')
     p.wait_for_selector('#dv-res')
@@ -136,7 +136,7 @@ def test_atalhos_aparecem_na_revisao_so_com_aula_estudada(pagina):
 def estado_com_frase(dias_atras):
     t = '2026-12-%02dT12:00:00Z' % (6 - dias_atras)
     return {'v': 2, 'videos': {}, 'erros': {}, 'eventos': [], 'revisaoAtual': None,
-            'aulas': {'3': {'status': 'concluido', 'data': '2026-11-28', 'frase': 'I would like an ice cream, please.', 'veredito': 'correta',
+            'aulas': {'3': {'status': 'concluido', 'data': '2026-11-28', 'frase': 'Vorrei un gelato, per favore.', 'veredito': 'correta',
                             'correcoes': [{'t': t, 'origem': 'local', 'motivo': 'ok', 'assistida': False}]}},
             'fsrs': {'cartoes': {'3': {'pendente': True, 'desde': '2026-11-28', 'origem': 'aula'}}, 'revlog': []}}
 

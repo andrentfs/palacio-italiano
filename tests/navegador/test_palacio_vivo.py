@@ -3,10 +3,11 @@ nivelamento, escuta e player sem nada por cima. O player do YouTube é falso (o 
 import json
 
 import pytest
-from conftest import RAIZ
+
+from legendas_falsas import CURSO_L, legenda
 
 MANHA = '2026-12-06T13:00:00Z'
-CURSO = {a['id']: a for a in json.loads((RAIZ / 'data/curso.json').read_text(encoding='utf-8'))['aulas']}
+CURSO = {a['id']: a for a in CURSO_L['aulas']}
 VAZIO = {'v': 2, 'aulas': {}, 'videos': {}, 'erros': {}, 'eventos': [], 'fsrs': {'cartoes': {}, 'revlog': []}, 'revisaoAtual': None}
 FEITA = {'viu': True, 'pratica': True, 'status': 'concluido', 'data': '2026-12-01', 'voz': {}}
 
@@ -41,8 +42,8 @@ def sem_sobra(p):
 
 
 def test_nada_fica_por_cima_do_player_e_a_legenda_fica_embaixo(pagina):
-    pg = pagina(init=PLAYER)
-    p = pg.abrir('aula-3')
+    pg = pagina(init=PLAYER, legendas=True)
+    p = pg.abrir('aula-23')
     p.wait_for_function('window.yt')
     for t in (0, 30):
         p.evaluate(f'yt.t = {t}; yt.st = 1')
@@ -56,17 +57,17 @@ def test_nada_fica_por_cima_do_player_e_a_legenda_fica_embaixo(pagina):
 
 
 def test_pausa_com_pergunta_nunca_prende_o_video_e_pode_ser_desligada(pagina):
-    pg = pagina(init=PLAYER)
-    p = pg.abrir('aula-3')
+    pg = pagina(init=PLAYER, legendas=True)
+    p = pg.abrir('aula-23')
     p.wait_for_function('window.yt')
-    pausa = CURSO[3]['paradas'][0]
+    pausa = CURSO[23]['paradas'][0]
     p.evaluate(f"yt.t = {pausa['t'] + .2}; yt.st = 1")
     p.wait_for_selector('#parada:not([hidden]) .opts')
     assert p.evaluate('yt.st') == 2
     p.evaluate(f"yt.st = 1; yt.t = {pausa['fim'] + .5}")          # só deu play, sem responder nem pular
     p.wait_for_selector('#parada .fb')
     p.evaluate("document.querySelector('[data-pausas]').click()")
-    outra = CURSO[3]['paradas'][1]
+    outra = CURSO[23]['paradas'][1]
     p.evaluate(f"yt.st = 1; yt.t = {outra['t'] + .2}")
     p.wait_for_timeout(700)
     assert p.evaluate('yt.st') == 1, 'com a opção desligada, o vídeo segue'
@@ -74,7 +75,7 @@ def test_pausa_com_pergunta_nunca_prende_o_video_e_pode_ser_desligada(pagina):
 
 @pytest.mark.parametrize('aula', [46, 131, 104])
 def test_aula_nova_pausa_pergunta_e_confere_a_aposta(pagina, aula):
-    p = pagina(init=PLAYER).abrir(f'aula-{aula}')
+    p = pagina(init=PLAYER, legendas=True).abrir(f'aula-{aula}')
     p.wait_for_function('window.yt')
     for q in next(a for a in CURSO.values() if a['id'] == aula)['paradas']:
         p.evaluate(f"yt.t = {q['t'] + .1}; yt.st = 1")
@@ -86,41 +87,40 @@ def test_aula_nova_pausa_pergunta_e_confere_a_aposta(pagina, aula):
 
 
 def test_tocar_na_palavra_traduz_guarda_com_a_frase_e_volta_no_dia_seguinte(pagina):
-    pg = pagina(init=PLAYER, relogio=MANHA)
-    p = pg.abrir('aula-3')
+    pg = pagina(init=PLAYER, relogio=MANHA, legendas=True)
+    p = pg.abrir('aula-23')
     p.wait_for_function('window.yt')
-    legenda = json.loads((RAIZ / f"data/legendas/{CURSO[3]['video']['id']}.json").read_text(encoding='utf-8'))
-    linha = next(x for x in legenda if 'garganta' in x[3].lower())
+    linha = next(x for x in legenda(23) if 'schiena' in x[3].lower())
     p.evaluate(f'yt.t = {linha[1] + .1}; yt.st = 1')
     pg.ctx.clock.run_for(600)
-    p.click('#vcap .pal:text-is("garganta")')
+    p.click('#vcap .pal:text-is("schiena")')
     p.wait_for_selector('#consulta')
-    assert 'garganta' in p.inner_text('#consulta') and p.evaluate('yt.st') == 2, 'o vídeo pausa para ler'
+    assert 'schiena' in p.inner_text('#consulta') and p.evaluate('yt.st') == 2, 'o vídeo pausa para ler'
     p.click('#cx-guardar')
     p.wait_for_selector('.consulta-ok')
-    item = pg.estado()['vocab']['itens']['garganta']
-    assert item['en'] == linha[3] and item['aula'] == 3 and item['ini'] < item['fim'] and item['cartao'] is None
+    item = pg.estado()['vocab']['itens']['schiena']
+    assert item['en'] == linha[3] and item['aula'] == 23 and item['ini'] < item['fim'] and item['cartao'] is None
     pg.abrir('palavras')
     assert not p.locator('a[href="#palavras-treino"]').count(), 'no mesmo dia ainda não mede memória'
     pg.ctx.clock.fast_forward(24 * 3600 * 1000)
     pg.abrir('revisao'); p.reload(); p.wait_for_selector('#atalho-palavras')
     p.click('#atalho-palavras')
     p.wait_for_selector('#ans')
-    assert 'garganta' not in p.inner_text('#palavras-treino .pv-frase').lower()
-    p.fill('#ans', 'boca'); p.click('[data-act=pv-check]')
+    assert 'schiena' not in p.inner_text('#palavras-treino .pv-frase').lower()
+    p.fill('#ans', 'spalla'); p.click('[data-act=pv-check]')
     p.wait_for_selector('#pv-aviso')
-    p.fill('#ans', 'garganta'); p.keyboard.press('Enter')
+    p.fill('#ans', 'schiena'); p.keyboard.press('Enter')
     p.wait_for_selector('#pv-fb')
     e = pg.estado()
-    assert e['vocab']['itens']['garganta']['cartao']['dueAt'] and e['vocab']['itens']['garganta']['n'] == 1
+    assert e['vocab']['itens']['schiena']['cartao']['dueAt'] and e['vocab']['itens']['schiena']['n'] == 1
     assert e['fsrs'] == {'cartoes': {}, 'revlog': []}, 'palavra não mexe na agenda das aulas'
     p.click('#nextbtn'); p.wait_for_selector('#pv-fim')
     assert '1 de 1' in p.inner_text('#palavras-treino')
 
 
 def test_repetir_a_frase_em_circulo(pagina):
-    pg = pagina(init=PLAYER)
-    p = pg.abrir('aula-3')
+    pg = pagina(init=PLAYER, legendas=True)
+    p = pg.abrir('aula-23')
     p.wait_for_function('window.yt')
     p.evaluate('yt.t = 50; yt.st = 1'); p.wait_for_selector('#vcap .pal')
     p.click('#lin-rep')
@@ -141,11 +141,11 @@ def test_treino_dos_erros_abate_o_erro_e_nao_muda_a_agenda(pagina):
     antes = pg.estado()['fsrs']
     p.click('#atalho-treino')
     p.wait_for_selector('#treino')
-    errada = p.locator('[data-act=tr-opt]:not([data-v="Raspado, igual ao j"])').first
+    errada = p.locator('[data-act=tr-opt]:not([data-v="brus-KÊT-ta"])').first
     errada.click()
     p.wait_for_selector('#tr-fb.no')
     p.click('#nextbtn')
-    p.click('[data-act=tr-opt][data-v="Raspado, igual ao j"]')
+    p.click('[data-act=tr-opt][data-v="brus-KÊT-ta"]')
     p.wait_for_selector('#tr-fb.ok')
     p.click('#nextbtn')
     p.wait_for_selector('#tr-fim')
@@ -155,24 +155,24 @@ def test_treino_dos_erros_abate_o_erro_e_nao_muda_a_agenda(pagina):
     assert e['fsrs'] == antes
     p.click('[data-act=tr-de-novo]')
     p.wait_for_selector('#treino .opts')
-    p.click('[data-act=tr-opt][data-v="Raspado, igual ao j"]'); p.wait_for_selector('#tr-fb.ok')
+    p.click('[data-act=tr-opt][data-v="brus-KÊT-ta"]'); p.wait_for_selector('#tr-fb.ok')
     assert pg.estado()['erros'].get('a003-x2', 0) == 1, 'acerto de primeira abate um'
 
 
 def test_depois_da_resposta_so_oferece_o_professor_se_ele_diz_a_frase(pagina):
-    pg = pagina(estado=estado((1, 3), erros={'a003-x1': 1}), relogio=MANHA, init=PLAYER + VOZ)
+    pg = pagina(estado=estado((1, 3), erros={'a003-x1': 1}), relogio=MANHA, init=PLAYER + VOZ, legendas=True)
     p = pg.abrir('treino')
-    p.fill('#ans', 'jirafa'); p.press('#ans', 'Enter')
+    p.fill('#ans', 'chiavi'); p.press('#ans', 'Enter')
     p.wait_for_selector('[data-clipe]')
     assert not p.locator('[data-act=clipe]').count(), 'o professor não diz esta frase'
     p.click('[data-clipe] [data-act=say]')
-    assert p.evaluate('__falas')[0][0] == 'La jirafa come hojas verdes.'
+    assert p.evaluate('__falas')[0][0] == 'Dove sono le chiavi?'
 
 
 def test_trecho_do_professor_toca_a_frase_e_sai_da_tela_no_fim(pagina):
-    pg = pagina(estado=estado((141,), erros={'a141-x1': 1}), relogio=MANHA, init=PLAYER)
+    pg = pagina(estado=estado((23,), erros={'a023-x1': 1}), relogio=MANHA, init=PLAYER, legendas=True)
     p = pg.abrir('treino')
-    p.fill('#ans', 'cántaros'); p.press('#ans', 'Enter')
+    p.fill('#ans', 'uscita'); p.press('#ans', 'Enter')
     p.click('[data-act=clipe]')
     p.wait_for_function('window.yt && yt.st === 1')
     assert p.locator('.clipe-player').is_visible() and not p.locator('.clipe-fim').is_visible()
@@ -182,7 +182,7 @@ def test_trecho_do_professor_toca_a_frase_e_sai_da_tela_no_fim(pagina):
         p.evaluate('yt.t += 20')
         p.wait_for_selector('.clipe-fim')
         assert not p.locator('.clipe-player').is_visible() and p.evaluate('yt.st') == 2, 'terminou: o painel fica no lugar do player'
-        assert 'llueve a cántaros' in p.inner_text('.clipe-fim')
+        assert "dov'è l'uscita" in p.inner_text('.clipe-fim')
         p.click(f'[data-act=clipe-repetir][data-taxa="{taxa}"]')
         assert p.locator('.clipe-player').is_visible() and p.evaluate('[yt.t, yt.st]') == [ini, 1], 'repete do mesmo ponto'
 
@@ -196,7 +196,7 @@ def test_nivelamento_muda_o_ponto_de_partida_sem_criar_evidencia(pagina):
         if p.query_selector('#nv-fim'):
             break
         p.click('[data-act=nv-opt][data-v=""]')
-    assert 'Sua Casa' in p.inner_text('#nivelamento')
+    assert 'Casa Tua' in p.inner_text('#nivelamento')
     pg.abrir('nivelamento'); p.reload(); p.wait_for_selector('.nv-ops')
     p.click('[data-v=bastante]')
     respostas = {e['frase']: e['resposta'] for a in CURSO.values() for e in a['exercicios'] if e['tipo'] == 'escolha'}
@@ -262,7 +262,10 @@ def test_sequencia_conta_dia_de_revisao_e_escuta_soma_minutos(pagina):
 
 def test_escuta_conta_so_com_o_video_tocando(pagina):
     pg = pagina(init=PLAYER, relogio=MANHA)
-    p = pg.abrir('aula-3')
+    p = pg.abrir('aula-3')                               # vídeo em português não soma horas de escuta (ADR 0033)
+    p.evaluate('yt.st = 1'); pg.ctx.clock.run_for(31000); p.evaluate('yt.st = 2')
+    assert not (pg.estado() or {}).get('escuta')
+    p = pg.abrir('aula-23')
     pg.ctx.clock.run_for(5000)
     assert not (pg.estado() or {}).get('escuta')
     p.evaluate('yt.st = 1'); pg.ctx.clock.run_for(31000); p.evaluate('yt.st = 2')
@@ -270,7 +273,7 @@ def test_escuta_conta_so_com_o_video_tocando(pagina):
     assert 28 <= seg <= 32
 
 
-ROTAS = ['palacio', 'aula-1', 'aula-13', 'revisao', 'passeio', 'palavras', 'treino', 'nivelamento', 'ditado', 'progresso', 'mais', 'plano', 'prompts']
+ROTAS = ['palacio', 'aula-1', 'aula-21', 'revisao', 'passeio', 'palavras', 'treino', 'nivelamento', 'ditado', 'progresso', 'mais', 'plano', 'prompts']
 
 
 @pytest.mark.parametrize('largura', [320, 390, 820, 1280])
@@ -306,8 +309,8 @@ def test_progresso_exportado_com_as_novidades_volta_inteiro(pagina):
 
 
 def test_video_parado_sai_da_tela_em_vez_de_ser_coberto(pagina):
-    pg = pagina(init=PLAYER)
-    p = pg.abrir('aula-3')
+    pg = pagina(init=PLAYER, legendas=True)
+    p = pg.abrir('aula-23')
     p.wait_for_function('window.yt')
     p.wait_for_timeout(1200)
     assert p.locator('.video').is_visible(), 'antes do primeiro play, o player do YouTube está à vista'
@@ -326,7 +329,7 @@ def test_video_parado_sai_da_tela_em_vez_de_ser_coberto(pagina):
         p.evaluate(f'yt.st = 2; yt.t = {t}'); p.wait_for_timeout(180)
         assert p.locator('.video').is_visible()
     # pergunta: entra no lugar do vídeo
-    pausa = CURSO[3]['paradas'][0]
+    pausa = CURSO[23]['paradas'][0]
     p.evaluate(f"yt.st = 1; yt.t = {pausa['t'] + .2}")
     p.wait_for_selector('#parada:not([hidden]) .opts')
     p.wait_for_function("getComputedStyle(document.querySelector('.video')).display === 'none'")

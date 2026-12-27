@@ -1,0 +1,223 @@
+// Ambiente 6 — Aeroporto, Stazione e Hotel. Aulas 96 a 110.
+
+// Aula 96: Si impersonale e si passivante
+# 96
+C: No portão de embarque não há funcionário, só placas que falam sozinhas: «Si entra da qui», «Si parla inglese», «Si vendono biglietti». Ninguém assina. Se a coisa vendida está no plural, a placa também vai para o plural: si vendE, si vendONO.
+A: Placa sem dono = si entra, si parte ; Placa com uma coisa = si vende un biglietto ; Placa com várias = si vendono biglietti
+R: impessoal = si + 3ª pessoa: qui si mangia bene ; passivante singular = si parla italiano ; passivante plural = si parlano molte lingue ; adjetivo no plural = quando si è stanchi ; equivalente = la gente, uno, noi
+P: si vendono = si VÉN-do-no ; si mangia = si MÁN-dja ; biglietti = bi-LHÉT-ti
+X: Da qui si vede tutta la pista. | In aereo non si fuma. | Si vendono biglietti all'ultimo minuto. | Quando si viaggia, si impara molto.
+Y: Daqui se vê a pista toda. | No avião não se fuma. | Vendem-se bilhetes de última hora. | Quando a gente viaja, aprende muito.
+L: In Svizzera si ___ quattro lingue. [parlare] = parlano | Lingue é plural: si parlano. | Na Suíça se falam quatro línguas.
+L: Come si ___ questa parola in italiano? [dire] = dice | Singular: si dice. | Como se diz esta palavra em italiano?
+M: Qui ___ molto bene. {si mangia*/si mangiano/mangia si} | Sem objeto no plural: si mangia.
+E: Si vende biglietti qui. => Si vendono biglietti qui. / Qui si vendono biglietti. | Biglietti é plural: si vendono. | Vendem-se bilhetes aqui.
+T: Come-se bem na Itália. => In Italia si mangia bene. / Si mangia bene in Italia. | Si impessoal, igual ao «se» do português.
+F: Escreva seis placas ou regras para um aeroporto usando si.
+
+// Aula 97: Forma impessoal (si)
+# 97
+C: Na poltrona do avião, a voz do comandante fala para todo mundo e para ninguém: «Si parte tra dieci minuti. Quando si è pronti, si allacciano le cinture». Quem é «si»? Todos os passageiros ao mesmo tempo.
+A: Voz no alto-falante = si parte ; Passageiros prontos = quando si è pronti ; Cintos juntos = si allacciano le cinture
+R: si + verbo = todos, em geral: si parte, si arriva ; si è + adjetivo no plural = si è felici, si è stanchi ; com modal = si può, si deve, non si può ; toscano e fala = noi si va (nós vamos) ; perguntar = Si può? (posso? pode?)
+P: si può = si PUÓ ; si allacciano = si al-LÁT-tcha-no ; cinture = tchin-TÚ-re
+X: Si può entrare? | Quando si è stanchi, si sbaglia. | Non si deve correre in corridoio. | Si arriva a Roma alle sei.
+Y: Pode entrar? | Quando a gente está cansado, erra. | Não se deve correr no corredor. | Chega-se a Roma às seis.
+L: Scusi, ___ può fumare qui? [se] = si | Si può = pode-se. | Com licença, pode fumar aqui?
+M: Quando si è ___, si dorme bene. {stanchi*/stanco/stanca} | Depois de si è, o adjetivo vai para o masculino plural.
+E: Quando si è giovane, si viaggia di più. => Quando si è giovani, si viaggia di più. | Si è + plural: giovani. | Quando se é jovem, viaja-se mais.
+T: Não se pode entrar. => Non si può entrare. / Non si può entrare! | Si può + infinitivo.
+F: Escreva cinco conselhos gerais para quem viaja de avião, com si deve, si può e quando si è.
+
+// Aula 98: Si impersonale no passado
+# 98
+C: No balcão do check-in, um painel conta o verão passado: «Si È partiti tardi, si È mangiato bene, si È dormito poco». No passado, todo SI viaja com ESSERE. Se o verbo já era de ESSERE, a mala vai no plural: partitI, arrivatI, statI.
+A: Balcão do ESSERE = si è sempre com essere ; Mala no plural = si è partiti, si è arrivati ; Mala neutra = si è mangiato, si è dormito
+R: verbos com avere = si è + particípio em -o: si è mangiato bene ; verbos com essere = si è + particípio em -i: si è arrivati tardi ; reflexivos = ci si è alzati presto ; com objeto = concorda: si sono visti molti turisti ; na fala = abbiamo mangiato é mais comum
+P: si è partiti = si É par-TÍ-ti ; si è mangiato = si É man-DJÁ-to
+X: Ieri si è mangiato benissimo. | Si è arrivati in ritardo. | Si è parlato del viaggio. | Si sono viste molte valigie perse.
+Y: Ontem se comeu muito bem. | Chegou-se com atraso. | Falou-se da viagem. | Viram-se muitas malas perdidas.
+L: Ieri sera si ___ parlato troppo. [auxiliar] = è | Si no passado sempre com essere. | Ontem à noite se falou demais.
+M: Si è ___ tardi per colpa della nebbia. {partiti*/partito/partita} | Partire já pede essere: particípio no plural, -i.
+E: Ieri si ha mangiato bene. => Ieri si è mangiato bene. | O auxiliar é essere, mesmo com mangiare. | Ontem se comeu bem.
+T: Falou-se muito da viagem. => Si è parlato molto del viaggio. / Si è molto parlato del viaggio. | Parlare: si è parlato, em -o.
+F: Conte uma festa ou viagem em grupo com cinco frases em si è..., escolhendo -o ou -i.
+
+// Aula 99: Forma impessoal reflexiva (ci si)
+# 99
+C: No painel de voos, dois SI tentam aparecer lado a lado: «si si alza». O painel pisca e corrige sozinho: CI SI alza. Dois gêmeos iguais não podem embarcar juntos, então o primeiro veste a roupa de CI.
+A: Gêmeos barrados = si si não existe ; Gêmeo disfarçado = ci si alza, ci si sveglia ; Painel corrigido = ci si diverte, ci si abitua
+R: reflexivo + impessoal = ci si: ci si alza presto ; presente = ci si diverte, ci si annoia, ci si abitua ; passado = ci si è alzati, ci si è divertiti ; adjetivo no plural = ci si sente stanchi ; significado = a gente se..., as pessoas se...
+P: ci si alza = tchi si ÁL-tsa ; ci si abitua = tchi si a-BÍ-tua ; ci si diverte = tchi si di-VÉR-te
+X: In vacanza ci si alza tardi. | A tutto ci si abitua. | In aereo ci si annoia spesso. | Alla festa ci si è divertiti.
+Y: Nas férias a gente se levanta tarde. | A tudo a gente se acostuma. | No avião a gente muitas vezes fica entediado. | Na festa a gente se divertiu.
+L: In vacanza ___ si sveglia tardi. [a gente se] = ci | Si + si vira ci si. | Nas férias a gente acorda tarde.
+M: «A gente se diverte» (em geral) é: {Ci si diverte*/Si si diverte/Si ci diverte} | O primeiro si vira ci.
+E: A Roma si si diverte molto. => A Roma ci si diverte molto. | Si si não existe. | Em Roma a gente se diverte muito.
+T: A gente se acostuma a tudo. => Ci si abitua a tutto. / A tutto ci si abitua. | Abituarsi a: ci si abitua.
+F: Descreva um dia de férias típico com cinco verbos reflexivos em ci si.
+
+// Aula 100: Aprofundamento: preposições
+# 100
+C: Da janela do quarto de hotel, cada preposição mora em um andar iluminado. IN acende para lugares que nos envolvem (in camera, in montagna). A acende para pontos e atividades (al mare, a letto, a scuola). DA acende na casa das pessoas e na utilidade das coisas (dal parrucchiere, occhiali da sole).
+A: Andar IN = in camera, in montagna, in macchina ; Andar A = al mare, a letto, a piedi ; Andar DA = da Marco, occhiali da sole
+R: in = in montagna, in campagna, in banca, in biblioteca ; a = al mare, al lago, a teatro, a casa, a letto ; da = utilidade e valor: tazza da caffè, un biglietto da dieci euro ; di = material e conteúdo: tazza di caffè (com café), tavolo di legno ; verbos = cominciare a, finire di, provare a, cercare di
+P: montagna = mon-TÁ-nha ; occhiali = ok-KIÁ-li ; provare = pro-VÁ-re
+X: D'estate andiamo in montagna. | Hai gli occhiali da sole? | Ho cominciato a fare le valigie. | Cerca di dormire un po'.
+Y: No verão vamos para a montanha. | Você está com os óculos de sol? | Comecei a fazer as malas. | Tente dormir um pouco.
+L: Una tazza ___ caffè, bella calda. [com café dentro] = di | Conteúdo: di. Tazza da caffè é a xícara própria para café. | Uma xícara de café, bem quente.
+L: Ho finito ___ lavorare alle sei. [de] = di | Finire di + verbo; cominciare a + verbo. | Terminei de trabalhar às seis.
+M: Andiamo ___ mare o in montagna? {al*/in/nel} | Al mare, mas in montagna.
+E: Ho cominciato di studiare. => Ho cominciato a studiare. | Cominciare pede a. | Comecei a estudar.
+T: Você está com os óculos de sol? => Hai gli occhiali da sole? / Hai preso gli occhiali da sole? | Utilidade: da.
+F: Escreva quatro lugares com in, quatro com a e quatro objetos com da + utilidade.
+
+// Aula 101: Guia avançado de preposições
+# 101
+C: No portão de embarque, cada verbo só passa acompanhado da sua preposição, como um passaporte carimbado: DIPENDE DA, PENSARE A, PARLARE DI, INNAMORARSI DI, RIUSCIRE A. Quem chega com a preposição do português («sonhar com», «apaixonar-se por») volta para a fila.
+A: Passaporte DI = innamorarsi di, sognare di, fidarsi di ; Passaporte A = riuscire a, pensare a, partecipare a ; Passaporte DA = dipendere da, essere lontano da
+R: verbos com di = parlare di, accorgersi di, innamorarsi di, avere paura di ; verbos com a = pensare a, giocare a, rinunciare a, riuscire a ; com da = dipende da te, essere diverso da ; con, per = sposarsi con, partire per ; adjetivos = pronto a, felice di, bravo a
+P: innamorarsi = in-na-mo-RÁR-si ; dipende = di-PÉN-de ; riuscire = riu-XÍ-re
+X: Dipende da te, non da me. | Mi sono innamorato di una romana. | Domani partiamo per Palermo. | Sono felice di vederti.
+Y: Depende de você, não de mim. | Eu me apaixonei por uma romana. | Amanhã partimos para Palermo. | Estou feliz por ver você.
+L: Dipende ___ prezzo del volo. [do] = dal | Dipendere da + il = dal. | Depende do preço do voo.
+L: Si è innamorata ___ un pilota. [por] = di | Innamorarsi di. | Ela se apaixonou por um piloto.
+M: Giochi ___ tennis? {a*/di/con} | Giocare a + esporte ou jogo: giocare a tennis, a carte.
+E: Penso in te ogni giorno. => Penso a te ogni giorno. | Pensar em = pensare a. | Penso em você todo dia.
+T: Depende de você. => Dipende da te. / Dipende da Lei. | Dipendere da.
+F: Escolha oito verbos da aula e escreva uma frase verdadeira sobre você com cada um.
+
+// Aula 102: Sapere vs conoscere
+# 102
+C: Na poltrona do avião, dois passageiros conversam. SAPERE tem um manual na mão: sabe fatos, horários, como se faz. CONOSCERE tem um álbum de fotos: conhece pessoas, cidades, restaurantes. SAPERE responde a «que, onde, como»; CONOSCERE dá abraços.
+A: Manual na mão = so che, so dove, so nuotare ; Álbum de fotos = conosco Marco, conosco Roma ; Notícia no alto-falante = ho saputo che...
+R: sapere + frase = so che parti, non so dove sia, sai che ore sono? ; sapere + verbo = so cucinare (sei fazer) ; conoscere + pessoa, lugar = conosco tua sorella, conosci Napoli? ; passado = ho saputo (fiquei sabendo), ho conosciuto (conheci) ; habilidade ou possibilidade = so nuotare (aprendi), posso nuotare (dá agora)
+P: so = SÓ ; sappiamo = sap-PIÁ-mo ; conosci = ko-NÔ-xi ; conosciuto = ko-no-XÚ-to
+X: Sai a che ora parte il volo? | Conosco bene Palermo. | Non so guidare la moto. | Dove hai conosciuto tuo marito?
+Y: Você sabe a que horas sai o voo? | Conheço bem Palermo. | Não sei dirigir moto. | Onde você conheceu o seu marido?
+L: ___ un buon ristorante qui vicino? [você conhece] = Conosci | Lugar: conoscere. | Você conhece um bom restaurante aqui perto?
+L: Mia figlia ___ nuotare. [sabe] = sa | Habilidade: sapere + verbo. | A minha filha sabe nadar.
+M: Non ___ dove sia il gate. {so*/conosco/posso} | Informação: sapere.
+E: Sai Venezia? È bellissima. => Conosci Venezia? È bellissima. | Cidade se conhece: conoscere. | Você conhece Veneza? É lindíssima.
+T: Eu não sei cozinhar. => Non so cucinare. / Io non so cucinare. | Saber fazer: sapere + infinitivo.
+F: Escreva três coisas que você sabe fazer, três que sabe sobre a Itália e três pessoas ou lugares que conhece.
+
+// Aula 103: Volerci vs metterci
+# 103
+C: No balcão do check-in, dois relógios. O primeiro está na parede e serve para todo mundo: CI VUOLE un'ora, CI VOGLIONO due ore. O segundo está no pulso de cada passageiro: IO CI METTO un'ora, TU CI METTI due. Parede é regra geral; pulso é o seu tempo.
+A: Relógio de parede = ci vuole, ci vogliono ; Relógio de pulso = ci metto, ci metti ; Mala esquecida = ci vuole il passaporto (é preciso)
+R: volerci singular = ci vuole un'ora ; volerci plural = ci vogliono due ore ; metterci = ci metto, ci metti, ci mette, ci mettiamo, ci mettete, ci mettono ; passado = ci è voluta un'ora, ci sono volute due ore; ci ho messo un'ora ; também coisas = ci vuole pazienza, ci vogliono due uova
+P: ci vuole = tchi VUÓ-le ; ci vogliono = tchi VÓ-lho-no ; ci metto = tchi MÊT-to
+X: Per Roma ci vogliono tre ore. | Io ci metto dieci minuti a piedi. | Per viaggiare ci vuole il passaporto. | Quanto ci hai messo?
+Y: Para Roma são necessárias três horas. | Eu levo dez minutos a pé. | Para viajar é preciso passaporte. | Quanto tempo você levou?
+L: In treno ci ___ due ore. [são necessárias] = vogliono | Due ore é plural: ci vogliono. | De trem são necessárias duas horas.
+L: Io ci ___ mezz'ora per arrivare al lavoro. [levo] = metto | A pessoa é o sujeito: ci metto. | Levo meia hora para chegar ao trabalho.
+M: Per questa torta ___ tre uova. {ci vogliono*/ci vuole/ci mettono} | Quantidade necessária, no plural.
+E: Io ci voglio un'ora per vestirmi. => Io ci metto un'ora per vestirmi. / Ci metto un'ora per vestirmi. / Io ci metto un'ora a vestirmi. / Ci metto un'ora a vestirmi. | Com uma pessoa: metterci. | Levo uma hora para me vestir.
+T: É preciso ter paciência. => Ci vuole pazienza. / Bisogna avere pazienza. | Ci vuole + singular.
+F: Diga quanto tempo leva (ci vuole) e quanto você leva (ci metto) para cinco trajetos ou tarefas.
+
+// Aula 104: Dire vs parlare vs raccontare
+# 104
+C: No painel de voos, três destinos. DIRE leva palavras exatas em uma mala pequena: dico «ciao», dico la verità. PARLARE leva conversa: parlo con te, parlo di calcio, parlo italiano. RACCONTARE leva histórias, com começo, meio e fim.
+A: Mala pequena = dire una cosa, dire che ; Poltrona de conversa = parlare con, di ; Livro de bordo = raccontare una storia
+R: dire = dico, dici, dice, diciamo, dite, dicono: dire qualcosa a qualcuno ; parlare = parlare con, a qualcuno; parlare di qualcosa; parlare una lingua ; raccontare = contar uma história, uma piada: raccontare una barzelletta ; não confundir = contare é contar números ; expressões = dire la verità, dire una bugia, dico sul serio
+P: dico = DÍ-ko ; diciamo = di-TCHÁ-mo ; raccontare = rak-kon-TÁ-re ; bugia = bu-DJÍ-a
+X: Dimmi la verità. | Di che cosa parlate? | Raccontami del tuo viaggio. | Dico sul serio, non scherzo.
+Y: Diga-me a verdade. | Do que vocês estão falando? | Conte-me da sua viagem. | Falo sério, não estou brincando.
+L: Il nonno ci ___ sempre storie di guerra. [conta] = racconta | História: raccontare. | O vovô sempre nos conta histórias de guerra.
+L: Il capitano ___ che partiamo tra poco. [diz] = dice | Dire che + frase. | O comandante diz que partimos daqui a pouco.
+M: Maria ___ tre lingue. {parla*/dice/racconta} | Língua: parlare.
+E: Lui mi ha parlato che arriva domani. => Lui mi ha detto che arriva domani. / Mi ha detto che arriva domani. | «Que» + frase pede dire. | Ele me disse que chega amanhã.
+T: Conte-me tudo! => Raccontami tutto! / Dimmi tutto! / Mi racconti tutto! | Contar uma história: raccontare.
+F: Escreva duas frases com dire, duas com parlare e duas com raccontare sobre a sua última viagem.
+
+// Aula 105: Congiuntivo presente e passato
+# 105
+C: Da janela do quarto de hotel, você vê neblina. Com sol (certeza), o verbo é normal: «So che È aperto». Com neblina (opinião, desejo, dúvida, medo), o verbo muda de roupa: «Penso che SIA aperto». Se a neblina é de ontem, a roupa é SIA STATO, ABBIA CHIUSO.
+A: Sol na janela = so che è: indicativo ; Neblina = penso che sia: congiuntivo ; Neblina de ontem = penso che abbia chiuso
+R: regulares = parli, prenda, dorma, finisca (eu, tu e ele são iguais) ; essere, avere = sia, abbia ; irregulares = vada, faccia, venga, possa, voglia, dica, stia ; passado = abbia + particípio, sia + particípio ; depois de = penso che, credo che, spero che, voglio che, è importante che, ho paura che
+P: sia = SÍ-a ; abbia = ÁB-bia ; faccia = FÁT-tcha ; vada = VÁ-da
+X: Penso che l'hotel sia pieno. | Spero che tu stia bene. | Voglio che voi veniate con me. | Credo che Luca abbia già prenotato.
+Y: Acho que o hotel está cheio. | Espero que você esteja bem. | Quero que vocês venham comigo. | Acredito que o Luca já tenha reservado.
+L: Spero che il volo ___ in orario. [essere] = sia | Spero che + congiuntivo: sia. | Espero que o voo esteja no horário.
+L: Credo che loro ___ ragione. [avere] = abbiano | Loro: abbiano. | Acho que eles têm razão.
+M: So che Marco ___ a Pisa. {è*/sia/fosse} | So che = certeza: indicativo.
+E: Voglio che tu vieni con me. => Voglio che tu venga con me. | Vontade sobre outra pessoa: congiuntivo. | Quero que você venha comigo.
+T: Acho que ela está cansada. => Penso che sia stanca. / Credo che sia stanca. / Penso che lei sia stanca. / Credo che lei sia stanca. | Opinião: penso che + congiuntivo. O português usa indicativo aqui.
+F: Escreva duas opiniões, dois desejos e duas dúvidas com penso che, spero che e non credo che.
+
+// Aula 106: Congiuntivo imperfetto e trapassato
+# 106
+C: No portão de embarque, o relógio volta no tempo e a neblina vai junto. «Pensavo che FOSSE tardi», «Vorrei che TU VENISSI». Todas as formas têm um duplo S, como dois passaportes colados: parlaSSi, prendeSSi, dormiSSi. Se o voo já tinha partido antes, usa-se FOSSE PARTITO.
+A: Relógio para trás = pensavo che + imperfetto ; Dois passaportes = -assi, -essi, -issi ; Voo já perdido = pensavo che fosse partito
+R: formar = parlassi, parlassi, parlasse, parlassimo, parlaste, parlassero ; essere, dare, stare = fossi, dessi, stessi ; fare, dire, bere = facessi, dicessi, bevessi ; trapassato = avessi, fossi + particípio ; depois de = pensavo che, volevo che, vorrei che, magari!, come se
+P: fosse = FÔS-se ; parlassi = par-LÁS-si ; venissi = ve-NÍS-si ; facessero = fa-TCHÊS-se-ro
+X: Pensavo che fosse più lontano. | Vorrei che tu restassi. | Credevo che fossero già partiti. | Magari avessi più tempo!
+Y: Eu pensava que fosse mais longe. | Eu queria que você ficasse. | Eu acreditava que eles já tivessem partido. | Quem me dera ter mais tempo!
+L: Vorrei che tu ___ con me. [venire] = venissi | Vorrei che + imperfetto do congiuntivo. | Eu queria que você viesse comigo.
+L: Pensavo che l'aereo ___ già partito. [essere] = fosse | Antes de outro passado: fosse partito. | Eu pensava que o avião já tivesse partido.
+M: Magari ___ vero! {fosse*/sia/sarebbe} | Desejo difícil: magari + imperfetto do congiuntivo.
+E: Volevo che tu vieni alla festa. => Volevo che tu venissi alla festa. | Verbo principal no passado pede venissi. | Eu queria que você viesse à festa.
+T: Eu pensava que você fosse italiano. => Pensavo che tu fossi italiano. / Pensavo che fossi italiano. / Credevo che tu fossi italiano. / Credevo che fossi italiano. | Tu fossi; o português faz igual.
+F: Escreva três coisas que você pensava e estavam erradas (pensavo che...) e três desejos com vorrei che ou magari.
+
+// Aula 107: Revisão dos 4 tempos do congiuntivo
+# 107
+C: Na poltrona do avião, a telinha mostra quatro janelas. Em cima, a frase começa com PENSO: sia (agora), sia stato (antes). Embaixo, começa com PENSAVO: fosse (naquela hora), fosse stato (antes daquela hora). Quatro janelas, dois andares.
+A: Andar de cima = penso che sia, sia stato ; Andar de baixo = pensavo che fosse, fosse stato ; Botão da telinha = olhe o verbo principal
+R: penso + mesma hora = penso che parta ; penso + antes = penso che sia partito ; pensavo + mesma hora = pensavo che partisse ; pensavo + antes = pensavo che fosse partito ; vorrei = funciona como passado: vorrei che partisse
+P: sia partito = SÍ-a par-TÍ-to ; partisse = par-TÍS-se ; fosse stato = FÔS-se STÁ-to
+X: Credo che dorma ancora. | Credo che abbia dormito male. | Credevo che dormisse. | Credevo che avesse dormito qui.
+Y: Acho que ele ainda está dormindo. | Acho que ele dormiu mal. | Eu achava que ele estivesse dormindo. | Eu achava que ele tivesse dormido aqui.
+L: Penso che ieri Anna ___ stata in ritardo. [essere] = sia | Presente + antes: sia stata. | Acho que ontem a Anna se atrasou.
+L: Pensavo che Marco ___ già mangiato. [avere] = avesse | Passado + antes: avesse mangiato. | Eu achava que o Marco já tivesse comido.
+M: Pensavo che lui ___ francese. {fosse*/sia/è} | Pensavo pede imperfetto: fosse.
+E: Penso che ieri lui parta alle otto. => Penso che ieri lui sia partito alle otto. / Penso che lui ieri sia partito alle otto. | Penso (presente) + fato anterior: sia partito. | Acho que ontem ele partiu às oito.
+T: Acho que ela já partiu. => Penso che sia già partita. / Credo che sia già partita. / Penso che lei sia già partita. / Credo che lei sia già partita. | Presente + antes: congiuntivo passato.
+F: Pegue uma frase (Marco è a casa) e escreva as quatro versões: penso che (agora, antes) e pensavo che (na hora, antes).
+
+// Aula 108: Guia de conjugação do congiuntivo
+# 108
+C: No balcão do check-in, três esteiras rodam com malas trocadas. As malas de -ARE recebem etiqueta I (parlI). As de -ERE e -IRE recebem etiqueta A (prendA, dormA). O funcionário explica: «a vogal troca de esteira». NOI e VOI têm etiqueta única: -IAMO, -IATE.
+A: Esteira ARE = parli, parli, parli, parlino ; Esteira ERE e IRE = prenda, dorma, prendano ; Etiqueta única = -iamo, -iate
+R: -are = parli, parli, parli, parliamo, parliate, parlino ; -ere = prenda (x3), prendiamo, prendiate, prendano ; -ire = dorma (x3), dormano; finisca (x3), finiscano ; irregulares = saem do «io»: vengo → venga, dico → dica, faccio → faccia ; especiais = sia, abbia, dia, stia, sappia
+P: parlino = PÁR-li-no ; prendano = PRÉN-da-no ; sappia = SÁP-pia ; finisca = fi-NÍS-ka
+X: È meglio che io parta subito. | Spero che trovino la valigia. | Non credo che Paolo lo sappia. | Bisogna che voi finiate il lavoro.
+Y: É melhor que eu parta logo. | Espero que encontrem a mala. | Não acho que o Paolo saiba disso. | É preciso que vocês terminem o trabalho.
+L: Spero che loro ___ la valigia. [trovare] = trovino | -are: loro -ino. | Espero que eles encontrem a mala.
+L: È meglio che tu ___ la verità. [dire] = dica | Dico → dica. | É melhor que você diga a verdade.
+M: Bisogna che io ___ subito. {vada*/vado/andi} | Andare: vada.
+E: Non credo che lui sa la risposta. => Non credo che lui sappia la risposta. / Non credo che sappia la risposta. | Sapere: sappia. | Não acho que ele saiba a resposta.
+T: É preciso que você faça o check-in. => Bisogna che tu faccia il check-in. / È necessario che tu faccia il check-in. / Bisogna che faccia il check-in. | Fare: faccia.
+F: Conjugue no congiuntivo presente parlare, mettere, aprire, andare e fare, e escreva uma frase com cada um.
+
+// Aula 109: Congiuntivo na conversação
+# 109
+C: No painel de voos passam frases prontas do dia a dia, em letras amarelas: «Che io sappia...», «Spero che vada tutto bene», «Non importa che...», «Magari fosse così!», «Che vinca il migliore!». Quem decora o painel já usa o congiuntivo sem pensar na regra.
+A: Letras amarelas = frases prontas ; Sorriso do painel = che vada bene! ; Dedos cruzados = magari!, spero di sì
+R: pelo que sei = che io sappia ; desejo = che tu possa riposare!, che vada bene! ; mesma pessoa = usa di + infinitivo: spero di arrivare presto ; secondo me = com indicativo: secondo me è tardi ; é, parece = è probabile che, sembra che, può darsi che
+P: può darsi = puó DÁR-si ; che io sappia = ke Í-o SÁP-pia ; magari = ma-GÁ-ri
+X: Che io sappia, il bar chiude alle dieci. | Spero di arrivare in tempo. | Può darsi che piova domani. | Secondo me è una buona idea.
+Y: Que eu saiba, o bar fecha às dez. | Espero chegar a tempo. | Pode ser que chova amanhã. | Na minha opinião, é uma boa ideia.
+L: Può darsi che ___ più tardi. [arrivare, eles] = arrivino | Può darsi che + congiuntivo: arrivino. | Pode ser que cheguem mais tarde.
+L: Spero ___ trovare un taxi. [de, mesma pessoa] = di | Mesmo sujeito: spero di + infinitivo. | Espero encontrar um táxi.
+M: Secondo me ___ troppo caro. {è*/sia/fosse} | Secondo me vai com indicativo.
+E: Spero che io arrivo in tempo. => Spero di arrivare in tempo. | Mesma pessoa nos dois verbos: di + infinitivo. | Espero chegar a tempo.
+T: Pode ser que chova. => Può darsi che piova. / Può essere che piova. / Forse piove. | Può darsi che + congiuntivo.
+F: Escreva um diálogo de seis falas com che io sappia, può darsi che, spero di e secondo me.
+
+// Aula 110: Concordância dos tempos no congiuntivo
+# 110
+C: Da janela do quarto de hotel você vê duas fileiras de bondes. Os do trilho PRESENTE (penso, credo, spero) engatam vagões SIA e SIA STATO. Os do trilho PASSADO (pensavo, credevo, vorrei) engatam FOSSE e FOSSE STATO. Trocar de trilho descarrila a frase.
+A: Trilho do presente = credo che sia, sia stato ; Trilho do passado = credevo che fosse, fosse stato ; Desvio VORREI = vorrei che fosse
+R: presente, futuro + mesma hora ou depois = congiuntivo presente ; presente + antes = congiuntivo passato ; passado + mesma hora = congiuntivo imperfetto ; passado + antes = congiuntivo trapassato ; passado + depois = condicional passado: credevo che sarebbe venuto
+P: credevo = kre-DÊ-vo ; sarebbe = sa-RÉB-be ; stato = STÁ-to
+X: Credo che il treno parta alle otto. | Credevo che il treno partisse alle otto. | Speravo che avessi capito. | Immaginavo che sarebbe finita così.
+Y: Acho que o trem sai às oito. | Eu achava que o trem saísse às oito. | Eu esperava que você tivesse entendido. | Eu imaginava que terminaria assim.
+L: Credevo che il museo ___ aperto. [essere] = fosse | Credevo pede imperfetto. | Eu achava que o museu estivesse aberto.
+L: È strano che ieri non ___ telefonato. [avere, ele] = abbia | Presente + antes: abbia telefonato. | É estranho que ontem ele não tenha ligado.
+M: Speravo che tu ___. {venissi*/venga/verrai} | Speravo está no passado: venissi.
+E: Credevo che lui sia già arrivato. => Credevo che lui fosse già arrivato. / Credevo che fosse già arrivato. | Trilho do passado: fosse arrivato. | Eu achava que ele já tivesse chegado.
+T: Eu esperava que você viesse. => Speravo che tu venissi. / Speravo che venissi. / Speravo che saresti venuto. / Speravo che saresti venuta. | Speravo che + imperfetto.
+F: Transforme cinco opiniões suas de hoje (credo che) em opiniões que você tinha no passado (credevo che).

@@ -30,10 +30,10 @@ AFASTAMENTO = 12.0
 MARGEM = 0.25    # segundos antes do trecho, para não cortar a fala
 MARGEM_FIM = 0.4 # e depois dele: a legenda costuma sumir um pouco antes de a pessoa terminar
 SOBRA, TOL = 3.5, 0.35
-LETRAS = "A-Za-zÁÉÍÓÚÜÑáéíóúüñ"
-FORA = re.compile(r"escuela de español|saber más|premium|cursos? online|suscr|necesitas un complemento|mejorar tu español|burbuja|perdértelo|únete|inscríbete|aprende español con|_", re.I)
-POUCO_UTEIS = set("el la los las un una unos unas de del a al en y e o u que se es son no lo le su mi tu me te con por para como muy más".split())
-FIM_RUIM = set("sobre sin desde hasta entre cada ni puede pueden usar decir quiero dice tenemos utilizamos utilizar tener mm eh algunos nos el la los las un una unos unas de del a al en y e o u que se lo le su mi tu me te con por para como muy más si porque pero cuando es son".split())
+LETRAS = "A-Za-zÀÈÉÌÍÒÓÙÚàèéìíòóùú"
+FORA = re.compile(r"\biscriv|\bcanale\b|\bcampanell|learnamo|vaporetto|patreon|instagram|\blink\b|sottotitoli|_", re.I)
+POUCO_UTEIS = set("il lo la i gli le l un uno una di del della dei a al alla in nel con su per da e o che si è sono non mi ti ci vi ne io tu suo mio come molto più".split())
+FIM_RUIM = set("il lo la i gli le l un uno una di del dello della dei degli delle a al allo alla ai agli alle in nel nella con su sul sulla per da dal dalla e o che si mi ti ci vi ne io come molto più se ma perché quando è sono ho ha senza tra fra ogni può possono usare dire voglio diciamo abbiamo usiamo avere eh alcuni".split())
 
 
 def hash32(txt):
@@ -81,9 +81,9 @@ def frases(cues, comuns):
 
     for w in ws:
         m = re.search(f"[{LETRAS}]+", w[0])
-        novo = w[0][0] in "¿¡" or (m and m[0][0].isupper() and m[0].lower() in comuns)
-        if novo and w[0][0] not in "¿¡" and cur and re.sub(r"\W", "", cur[-1][0]).lower() in FIM_RUIM:
-            novo = False          # "En España", "la U": maiúscula no meio da frase
+        novo = bool(m and m[0][0].isupper() and m[0].lower() in comuns)
+        if novo and cur and re.sub(r"\W", "", cur[-1][0]).lower() in FIM_RUIM:
+            novo = False          # "la Rai", "a Roma": maiúscula no meio da frase
         if cur and (novo or w[1] - cur[-1][2] > 1.2):
             fecha(False)
         cur.append(w)
@@ -105,11 +105,9 @@ def candidatas(cues, comuns):
         if FORA.search(txt):
             continue
         prim = palavras(txt)[0]
-        if not (prim[0].isupper()) or (len(prim) > 2 and prim.isupper()) or ws[-1].lower() in FIM_RUIM or any(len(w) == 1 and w.lower() not in "aeoyu" for w in ws):
+        if not (prim[0].isupper()) or (len(prim) > 2 and prim.isupper()) or ws[-1].lower() in FIM_RUIM or any(len(w) == 1 and w.lower() not in "aeoilcdsmtvèéò" for w in ws):
             continue
         txt = txt.strip(" ,")
-        if "¿" in txt and "?" not in txt or "¡" in txt and "!" not in txt or "?" in txt and "¿" not in txt:
-            continue
         if txt[-1] not in ".?!":
             txt += "."
         pt = ""
@@ -148,7 +146,7 @@ def montar():
     leg = {}
     for a in curso["aulas"]:
         arq = ROOT / "data" / "legendas" / f"{a['video']['id']}.json"
-        if arq.exists():
+        if arq.exists() and a["video"].get("lingua") != "pt":         # aulas em português não servem de ditado
             leg[a["id"]] = json.loads(arq.read_text(encoding="utf-8"))
     comuns = minusculas(leg.values())
     out, sem = {}, []

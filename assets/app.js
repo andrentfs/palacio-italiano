@@ -451,7 +451,7 @@ function perm(n, seed) {
   return a;
 }
 // O reconhecedor pode escrever números por extenso ou em algarismos; em italiano a comparação de fala
-// só normaliza o texto (minúsculas, sem pontuação, sem ¿¡).
+// só normaliza o texto (minúsculas, sem pontuação).
 function textoFalado(texto) { return canon(texto); }
 function compareWords(target, heard) {
   const t = textoFalado(target).split(' '), h = textoFalado(heard).split(' ').filter(Boolean);
@@ -731,6 +731,57 @@ function promptsAcao(act, b) {
   else if (act === 'pr-baixar') promptsBaixar();
 }
 
+/* ---------- conversar com a IA (ADR 0045) ----------
+   O prompt sai do mesmo motor da seção Prompts. O tempo é uma estimativa do site: soma quando a pessoa diz que terminou ou importa a avaliação. */
+const CI = { texto: null, chave: '' };
+function conversaIaTexto() {
+  const n = P.conversaIa.degrau(ST), min = P.conversaIa.minutos(ST), chave = `${today()}|${EPOCA}|${min}|${n}|${doneCount()}`;
+  if (CI.chave !== chave) {
+    const config = { ...P.sessao.PADRAO, modalidade: 'conversacao', foco: 'auto', duracao: min, contexto: PR.config.contexto || P.sessao.PADRAO.contexto, idioma: 'misto', nivel: n ? 'adequado' : 'mais_facil', retorno: true };
+    CI.texto = P.prompts.gerar(ST, DATA, config, new Date(), { sessaoId: novoIdSessao() }).texto; CI.chave = chave;
+  }
+  return CI.texto;
+}
+/** Conta a conversa de hoje no plano, se a opção estiver marcada. Devolve os minutos somados. */
+function conversaIaFeita() {
+  if (GRAVAR_BLOQUEADO) return 0;
+  const min = P.conversaIa.registrar(ST, today());
+  if (min) { CI.chave = ''; save(); renderMeta(); }
+  return min;
+}
+function renderConversaIa() {
+  const C = P.conversaIa, ligada = C.ligada(ST), feita = C.feitaEm(ST, today()), min = C.minutos(ST);
+  const topo = `<section class="band hero"><div class="wrap ci"><h1 id="ci-t" tabindex="-1">Conversar com a IA</h1>`;
+  if (feita && ligada) {
+    app.innerHTML = `${topo}<p class="lead">Conversa de hoje feita. Ela já entrou no seu plano.</p>
+      <div class="panel"><h2>Traga a avaliação</h2><p>Copie a última resposta da IA e cole aqui. Os erros mostram qual aula reforçar e ajudam a escolher o assunto da próxima conversa. É opcional.</p>
+      <label for="ci-texto" class="sr-only">Resposta da IA com a avaliação</label><textarea id="ci-texto" class="wide" rows="6" spellcheck="false" autocomplete="off" placeholder="Cole a resposta da IA"></textarea>
+      <div class="row"><button class="btn honey" data-act="ci-avaliar">Conferir a avaliação</button><a class="btn ghost" href="#plano">Ver meu plano</a></div></div></div></section>`;
+    return;
+  }
+  conversaIaTexto();
+  app.innerHTML = `${topo}<p class="lead">Use o que você estudou em uma conversa de verdade, no ChatGPT ou no Claude. ${ligada ? `Conta ${min} minutos no seu plano de hoje.` : `Reserve uns ${min} minutos.`}</p>
+    <ol class="ci-passos">
+      <li class="panel"><h2>Clique no ChatGPT ou no Claude para começar</h2><p>A conversa acontece lá, em tempo real. O pedido já vai pronto, com as suas aulas e os seus erros recentes. Se ele não for enviado sozinho, toque em enviar.</p>
+        <div class="row">${P.promptsTela.destinos('ci-abrir', 'Abrir no')}<button class="btn ghost" data-act="ci-copiar">Copiar o pedido</button></div>
+        <details><summary>Ver o pedido</summary><textarea class="wide" readonly rows="10" aria-label="Pedido para a IA">${esc(CI.texto)}</textarea></details></li>
+      <li class="panel"><h2>Responda e siga conversando</h2><p>A IA pergunta, você responde em italiano, e ela continua até o fim. Pode ser digitando ou pelo modo de voz do aplicativo. Quando acabar, ela manda um resumo e um bloco com a avaliação: copie essa resposta.</p></li>
+      <li class="panel"><h2>Volte aqui</h2>${ligada ? `<p>Toque em Terminei para somar os ${min} minutos no seu dia.</p><button class="btn honey" data-act="ci-fim">Terminei a conversa</button>`
+        : `<p>A conversa com IA está desligada no seu plano, então o tempo dela não é contado.</p><div class="row"><a class="btn" href="#plano">Abrir meu plano</a><a class="btn ghost" href="#avaliacoes">Importar a avaliação</a></div>`}</li>
+    </ol></div></section>`;
+}
+function conversaIaAcao(act, b) {
+  if (act === 'ci-abrir') abrirPrompt(b, conversaIaTexto(), true);
+  else if (act === 'ci-copiar') copy(conversaIaTexto(), b);
+  else if (act === 'ci-fim') {
+    const min = conversaIaFeita(); renderConversaIa(); avFocar('#ci-t');
+    if (min) { toast(`${min} minutos somados no plano de hoje.`); anunciar(`${min} minutos somados no plano de hoje.`); }
+  } else if (act === 'ci-avaliar') {
+    const t = $('#ci-texto').value; if (!t.trim()) { avFocar('#ci-texto'); return toast('Cole a resposta da IA primeiro.'); }
+    AV.texto = t.slice(0, P.avaliacoes.LIMITES.entrada + 1); AV.arquivo = ''; avConferir(); location.hash = 'avaliacoes';
+  }
+}
+
 /* ---------- Avaliações de IA (F3, ADR 0012) ----------
    Fluxo: entrada (texto colado ou arquivo) → validação → prévia → confirmação explícita → gravação.
    O conteúdo é externo e não confiável: só vira texto na tela (esc) e nunca é executado nem seguido como instrução.
@@ -815,6 +866,7 @@ function avImportar() {
       if (!res) return false;
       if (res.resultado === 'nova') {
         avMensagem('ok', 'Avaliação importada como relato externo, não verificado. Nenhuma revisão espaçada foi criada ou alterada e o seu progresso de estudo não mudou.');
+        if (pv.dados.modalidade === 'conversacao' && pv.dados.exercicios.length) { const min = conversaIaFeita(); if (min) AV.mensagem.texto += ` A conversa entrou no plano de hoje: ${min} minutos estimados.`; }
         if (pv === AV.previa) { AV.previa = null; AV.texto = ''; AV.arquivo = ''; AV.erroEntrada = null; }
       } else if (res.resultado === 'duplicada') { avMensagem('aviso', 'Esta avaliação já estava importada, com o mesmo conteúdo. Nada mudou e nada foi contado de novo.'); if (pv === AV.previa) AV.previa = null; }
       else if (res.resultado === 'conflito') avMensagem('erro', 'Já existe uma avaliação com este id e conteúdo diferente. Nada foi alterado. Exclua a anterior no histórico se quiser importar esta.');
@@ -911,7 +963,7 @@ function renderMeta() {
   const seq = streak(), dias = seq === 1 ? 'dia' : 'dias';
   $('#meta').innerHTML = `<span class="geral" title="${esc(env.nome)}">Dia <b>${d}</b>/${DAYS}</span><span title="Aulas concluídas hoje">Hoje <b>${feitas}/${dayLessons(d).length}</b></span><span class="seq" title="Sequência: ${seq} ${dias}">${FLAME}<span class="sr-only">Sequência: </span><b>${seq}</b><span class="sr-only"> ${dias}</span></span>`;
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
-  const secao = /^((dia|aula)-|estudo-fim)/.test(h) ? 'palacio' : /^(revisar|ditado|treino|passeio|palavras)/.test(h) ? 'revisao' : /^(falar|sombra)/.test(h) ? 'falar' : h;
+  const secao = /^((dia|aula)-|estudo-fim)/.test(h) ? 'palacio' : /^(revisar|ditado|treino|passeio|palavras)/.test(h) ? 'revisao' : /^(falar|sombra|conversar)/.test(h) ? 'falar' : h;
   // celular: Palavras tem aba própria e o que não cabe na barra fica em Mais
   const aba = /^palavras/.test(h) ? 'palavras' : /^(plano|prompts|avaliacoes|nivelamento)$/.test(h) ? 'mais' : secao;
   const devidas = RV().resumo(ST, new Date(), aulaExiste).disponiveis + P.vocabulario.resumo(ST, new Date()).disponiveis;
@@ -929,7 +981,8 @@ function contextoPlano(p, agora) {
   const m = P.aprendizagem.analisar(ST,DATA,agora,30);
   const aberto = m.habilidades.find(h=>h.abertas)?.retomar;
   const alvo = aberto || m.aulas.find(a=>a.ia.erros)?.id;
-  const sinais = { revisoes:m.resumo.disponiveis, parcial:ST.revisaoAtual ? A.dia(p,chave).revisao : 0, alvo, externo:!aberto, concluidas:m.concluidas };
+  const sinais = { revisoes:m.resumo.disponiveis, parcial:ST.revisaoAtual ? A.dia(p,chave).revisao : 0, alvo, externo:!aberto, concluidas:m.concluidas,
+    conversa:{ min:P.conversaIa.minutos(ST), feita:P.conversaIa.feitaEm(ST,chave) } };
   const calcular = (plano,sim) => A.montar(plano,percurso(),ST.aulas,P.duracoes.segundos,agora,sinais,sim);
   return { sinais, calcular };
 }
@@ -1315,6 +1368,13 @@ function vincularVelocidade(seletor, plano) {
 }
 
 
+/* Em que língua é o vídeo. Na primeira aula em italiano, como assistir sem se perder. */
+function avisoLingua(l) {
+  if (emPortugues(l)) return '<p class="small muted lingua">Vídeo em português: aqui você monta a base antes de ouvir tudo em italiano.</p>';
+  const primeira = LESSONS.find(x => !emPortugues(x)), cc = l.video.legenda ? '' : ' A legenda do YouTube vem ligada: se aparecer em outra língua, escolha italiano no botão CC do player.';
+  if (l !== primeira) return `<p class="small muted lingua">Vídeo em italiano.${cc}</p>`;
+  return `<div class="panel lingua"><h3>Daqui em diante, os vídeos são em italiano</h3><p>Você não precisa entender tudo. Leia a regra antes, assista uma vez sem parar e pesque só as palavras que já conhece. Na segunda vez, use 0,75x.${cc}</p></div>`;
+}
 function stepWatch(l, s) {
   const url = `https://www.youtube.com/watch?v=${videoId(l)}`;
   const vbox = inArtifact
@@ -1325,7 +1385,7 @@ function stepWatch(l, s) {
         <div class="video"><div id="yt"></div></div>
         <div class="troca" id="troca" hidden></div>
         ${l.video.legenda ? `<div class="vleg" id="vleg">
-          <div class="vcap" id="vcap" lang="it" aria-live="off"><span class="vcap-vazia">A legenda aparece aqui. Toque em uma palavra para ver a tradução.</span></div>
+          <div class="vcap" id="vcap" lang="${emPortugues(l) ? 'pt-BR' : 'it'}" aria-live="off"><span class="vcap-vazia">A legenda aparece aqui.${emPortugues(l) ? '' : ' Toque em uma palavra para ver a tradução.'}</span></div>
           ${l.video.traducao ? `<div class="vpt" id="vpt" lang="pt-BR" hidden><span class="vpt-tag">${FLAG_BR} Tradução</span><span id="vpt-t"></span></div>` : ''}
         </div>` : ''}
         <div class="vctl">
@@ -1340,7 +1400,7 @@ function stepWatch(l, s) {
         ${(l.paradas || []).length ? '<div class="parada" id="parada" hidden></div>' : ''}
       </div>`;
   return `${vbox}
-    ${paradasHTML(l, s)}
+    ${avisoLingua(l)}${paradasHTML(l, s)}
     <div class="watch">${inArtifact ? '' : `<div class="meter" aria-label="Quanto do vídeo foi assistido"><i id="pct" style="width:${s.pct}%"></i></div><span class="small" id="pcttxt">${s.pct}% assistido</span>`}
       <button class="btn" data-act="viu" ${s.viu ? 'disabled' : ''}>${s.viu ? 'Vídeo assistido ✓' : 'Já assisti: liberar exercícios'}</button></div>
     <div class="panel" style="margin-top:16px"><h3>Exemplos-chave</h3>
@@ -1476,7 +1536,7 @@ function stepSentence(l, s) {
     ${ai.dica_palacio ? `<p>${esc(ai.dica_palacio)}</p>` : ''}</div>` : '';
   return `<div class="panel correcao"><h2>Sua frase</h2>
     <p><label for="frase"><b>${esc(l.tarefa)}</b></label></p>
-    <textarea id="frase" aria-describedby="frase-aviso" placeholder="Escribe tu frase en español…">${esc(s.frase)}</textarea>
+    <textarea id="frase" aria-describedby="frase-aviso" placeholder="Scrivi la tua frase in italiano…">${esc(s.frase)}</textarea>
     <div id="frase-aviso" role="status"></div>
     <div class="row"><button class="btn honey" data-act="eval-local" ${v?'hidden':''}>Verificar resposta</button>${canRecord() ? `<button class="btn ghost" data-act="frase-falar">${ICON.mic} Dizer em vez de escrever</button>` : ''}</div>
     <div id="evalout" tabindex="-1" role="status">${avaliacao || retornoLocal(l,s)}</div>
@@ -1994,15 +2054,16 @@ function fimRevisaoHTML() {
 /* Regras do YouTube (ADR 0041): nada fica por cima do player, os controles são os dele e o play sempre funciona.
    A legenda própria, a tradução e as perguntas ficam embaixo do vídeo. */
 const caps = {};
-// O treino é de ouvido: a legenda em italiano fica sempre na tela. A tradução pode ficar junto em qualquer aula, mas
+const emPortugues = l => l.video.lingua === 'pt';       // aulas 1 a 20: vídeo em português, sem palavra tocável nem hora de escuta (ADR 0033)
+// As aulas 1 a 20 são em português; da 21 em diante o treino é de ouvido: a legenda em italiano fica sempre na tela. A tradução pode ficar junto em qualquer aula, mas
 // só vem ligada nas primeiras; depois começa desligada em cada aula e o aluno liga se quiser (ADR 0034).
-const ULTIMA_COM_APOIO = 20;
+const ULTIMA_COM_APOIO = 48;
 const TRAD_KEY = 'palacio-it-traducao', AVISO_KEY = 'palacio-it-aviso-sem-traducao';
 const lerPref = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
 const gravarPref = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* sem armazenamento */ } };
 const comApoio = l => l.num <= ULTIMA_COM_APOIO;
-let tradInicio = lerPref(TRAD_KEY) !== '0';   // aulas 1 a 20: começa ligada, quem está ali ainda não conhece as palavras
-const tradNaAula = new Set();                 // da 21 em diante: vale só para a aula em que o aluno ligou
+let tradInicio = lerPref(TRAD_KEY) !== '0';   // até a 48 (fim do A1): começa ligada, quem está ali ainda conhece poucas palavras
+const tradNaAula = new Set();                 // da 49 em diante: vale só para a aula em que o aluno ligou
 const ptJunto = l => !!l.video.traducao && (comApoio(l) ? tradInicio : tradNaAula.has(l.id));
 function traducaoHTML(l) {
   if (!l.video.traducao) return '';
@@ -2013,7 +2074,7 @@ function mudarTraducao(l, liga) {
   else if (liga) tradNaAula.add(l.id); else tradNaAula.delete(l.id);
   pintarTraducao(l, textoPt(l));
 }
-/* Recado no primeiro play depois da aula 20: aparece uma vez, no lugar do vídeo pausado, e ele segue com a escolha do aluno. */
+/* Recado no primeiro play depois da aula 48: aparece uma vez, no lugar do vídeo pausado, e ele segue com a escolha do aluno. */
 let avisoVisto = lerPref(AVISO_KEY) === '1';
 function pedirSemTraducao(l) {
   if (avisoVisto || comApoio(l) || !l.video.traducao || !$('#troca')) return false;
@@ -2060,7 +2121,7 @@ function vcaption(l, t) {
   if (v) linhaAtual = v.i;
   else if (c.length && (P.legenda.indice(c, t, lim) !== linhaAtual)) linhaAtual = P.legenda.indice(c, t, lim);
   const linha = c[linhaAtual] || null, chave = linha ? linha[3] : '';
-  if (chave !== capTxt) { capTxt = chave; if (linha) box.innerHTML = `<span class="vcap-t">${palavrasHTML(linha[3])}</span>`; }
+  if (chave !== capTxt) { capTxt = chave; if (linha) box.innerHTML = `<span class="vcap-t">${emPortugues(l) ? esc(linha[3]) : palavrasHTML(linha[3])}</span>`; }
   box.classList.toggle('passou', !v);
   if (ptFrase && ptFrase !== linha) fecharTraducao();   // a frase passou: volta a ser só italiano
   pintarTraducao(l, linha ? linha[4] || '' : '');
@@ -2106,7 +2167,7 @@ function mountPlayer(l) {
   const s = S(l.id);
   const velocidade = vincularVelocidade($('#vtaxa'), ST.plano?.config.velocidade);
   player = new YT.Player('yt', {
-    videoId: videoId(l), playerVars: { rel: 0, controls: 1, fs: 0, cc_load_policy: l.video.legenda ? 0 : 1, cc_lang_pref: 'it', hl: 'pt-BR', playsinline: 1 },
+    videoId: videoId(l), playerVars: { rel: 0, controls: 1, fs: 0, cc_load_policy: l.video.legenda ? 0 : 1, cc_lang_pref: emPortugues(l) ? 'pt' : 'it', hl: 'pt-BR', playsinline: 1 },
     events: {
       onError: () => { const box = $('.video'); if (box) box.outerHTML = `<div class="vlink"><h3>${esc(l.video.nome)}</h3><p>Este vídeo não pôde ser carregado agora. <a href="https://www.youtube.com/watch?v=${encodeURIComponent(videoId(l))}" target="_blank" rel="noopener noreferrer">Tentar no YouTube ↗</a></p></div>`; },
       onReady: e => {
@@ -2129,7 +2190,7 @@ function mountPlayer(l) {
     const pctAnterior = s.pct || 0;
     P.plano.marcarTrecho(seen, dur, ultimoTempo, t, player.getPlaybackRate?.() || 1);
     ultimoTempo = t;
-    if (!document.hidden && !GRAVAR_BLOQUEADO) { P.escuta.somar(ST, today(), 1); if (++ouvindo % 30 === 0) save(); }   // ADR 0040
+    if (!document.hidden && !GRAVAR_BLOQUEADO && !emPortugues(l)) { P.escuta.somar(ST, today(), 1); if (++ouvindo % 30 === 0) save(); }   // ADR 0040
     s.seen = seen.join(''); s.pct = seen.filter(x => x === '1').length;
     const bar = $('#pct'), txt = $('#pcttxt'); if (bar) bar.style.width = s.pct + '%'; if (txt) txt.textContent = s.pct + '% assistido';
     if (s.pct >= 80 && !s.viu) {
@@ -2357,6 +2418,7 @@ const ESTUDAR = P.telaEstudar({ $, esc, toast, app, anunciar: t => anunciar(t), 
   proximasAulas: () => { const ls = LESSONS.filter(l => !done(l.id)).slice(0, 6), n = nextLesson(); if (!n) return [];
     const p = ST.plano || { config: P.plano.padrao(), tempos: {} }, { lista } = P.plano.tarefas(p, LESSONS, ST.aulas, P.duracoes.segundos);
     return [n, ...ls.filter(l => l.id !== n.id)].map(l => ({ id: l.id, min: lista.filter(x => x.id === l.id).reduce((t, x) => t + x.min, 0) })); },
+  conversaIa: () => P.conversaIa.ligada(ST) && !P.conversaIa.feitaEm(ST, today()) ? P.conversaIa.minutos(ST) : 0,
   plano: () => resumoPlano(), dur: n => P.planoTela.dur(n), data: d => P.planoTela.data(d),
   /** A pausa entre blocos conta como intervalo do plano, até o tamanho combinado. */
   pausar: seg => { if (!ST.plano) return; const p = ST.plano, ch = today(); if (p.hoje.data !== ch) p.hoje = P.plano.novoDia(ch);
@@ -2697,6 +2759,7 @@ document.addEventListener('click', async ev => {
   if (act === 'clipe') { clipeAbrir(b); return; }
   if (act === 'clipe-repetir') { clipeTocar(+b.dataset.taxa); return; }
   if (act.startsWith('pr-')) { promptsAcao(act, b); return; }
+  if (act.startsWith('ci-')) { conversaIaAcao(act, b); return; }
   if (act.startsWith('ai-')) { avaliacoesAcao(act, b); return; }
   // prática da aula: a ação vale só para a questão, a posição e a versão que a tela mostra
   if (PRATICA_ACOES.has(act) && l && s && s.fila && !telaDaPraticaAtual(s)) {
@@ -3073,6 +3136,7 @@ function renderPlano(editar = false, indice = 0) {
       $('[data-pl-dia="'+d.plDia+'"]').focus({preventScroll:true});
     }
     const x = r.semana[0].itens[+d.plIr || 0];
+    if (d.plFinal==='conversa') { conversaIaFeita(); renderPlano(); return; }
     if (d.plFinal && x.tipo===d.plFinal) {
       const hoje={...A.dia(p,chave)};
       const k=x.tipo==='pausa'?'intervalos':x.tipo;
@@ -3082,10 +3146,7 @@ function renderPlano(editar = false, indice = 0) {
     }
     if (d.act?.startsWith('es-')) return;
     if (d.plIr==null || e.ctrlKey || e.metaKey || e.shiftKey) return;
-    if (x.tipo==='conversa') {
-      PR.config={...PR.config,modalidade:'conversacao',foco:'auto',duracao:x.min>=15?15:x.min>=10?10:5};
-      PR.texto=PR.gerada=null; PR.aviso='';
-    } else if (x.id) {
+    if (x.id) {
       const l=BYID.get(x.id);
       reforcoPlano=x.tipo==='reforco' ? {id:x.id,epoca:EPOCA} : null;
       curStep[x.id]=reforcoPlano?1:firstOpenStep(l);
@@ -3145,6 +3206,7 @@ function render() {
   else if ((m = h.match(/^sombra(?:-(\d+))?$/))) SOMBRA.render(+m[1] || null);
   else if (/^falar/.test(h)) FALAR.render(h);
   else if (h === 'estudo-fim') ESTUDAR.renderFim();
+  else if (h === 'conversar-ia') renderConversaIa();
   else if (h === 'treino') renderTreino();
   else if (h === 'palavras') renderPalavras();
   else if (h === 'palavras-treino' || h === 'palavras-livre') renderPalavrasTreino();
@@ -3158,7 +3220,7 @@ function render() {
   renderMeta();
 }
 /* navegação sem recarregar: troca dias no lugar, mantém a rolagem e anima só o que mudou */
-const viewKind = h => /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || /^palavras/.test(h) ? h : 'palacio';
+const viewKind = h => /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'conversar-ia' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || /^palavras/.test(h) ? h : 'palacio';
 let lastHash = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
 window.addEventListener('hashchange', () => {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');

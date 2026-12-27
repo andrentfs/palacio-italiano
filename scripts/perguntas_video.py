@@ -16,8 +16,8 @@ import build_curso as B
 
 ROOT = B.ROOT
 CURSO = {a["id"]: a for a in json.loads((ROOT / "data/curso.json").read_text(encoding="utf-8"))["aulas"]}
-PISTA = re.compile(r"\b(significa\w*|quiere decir|se dice|se llama|diferencia|diferente|pasado|presente|futuro|porque|en vez|recuerda|cuidado|atención|error|correct\w|incorrect\w|pregunta|formal|informal|se usa|usamos|utilizamos|verbo|sustantivo|adjetivo|contrario|igual que|se pronuncia\w*|suena\w*|nunca|siempre|subjuntivo|indicativo)\b", re.I)
-VAZIAS = set("el la los las un una unos unas de del a al en y o que se es son por para con no lo le me te nos os su mi tu muy más como si pero este esta esto ese esa eso yo él ella hay ha he".split())
+PISTA = re.compile(r"\b(significa\w*|vuol dire|si dice|si chiama|differenza|diverso|passato|presente|futuro|perché|invece|ricorda\w*|attenzione|errore|corrett\w|sbagliat\w|domanda|formale|informale|si usa|usiamo|utilizziamo|verbo|sostantivo|aggettivo|contrario|uguale|si pronuncia\w*|suono|mai|sempre|congiuntivo|indicativo|plurale|singolare|maschile|femminile|vogale|consonante|ausiliare|participio)\b", re.I)
+VAZIAS = set("il lo la i gli le l un uno una di del della dei a al alla in nel nella e o che si è sono per da con non mi ti ci vi ne io tu lui lei suo mio molto più come se ma questo questa quello ha ho c".split())
 
 
 def linhas(n):
@@ -25,7 +25,7 @@ def linhas(n):
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
 
 
-def palavras(s): return re.findall(r"[a-záéíóúüñ]+", s.lower())
+def palavras(s): return re.findall(r"[a-zà-ú]+", s.lower())
 def incerto(x): return x[5] if len(x) > 5 else [x[1], x[2]]
 
 

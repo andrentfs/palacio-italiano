@@ -8,14 +8,14 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, 'nivelamento', function (raiz) {
   // quatro questões por ambiente, dos temas que mais separam quem já sabe de quem precisa da aula
   const QUESTOES = Object.freeze([
-    ['a013-x2', 'a017-x2', 'a019-x2', 'a030-x2'],
-    ['a034-x2', 'a044-x2', 'a042-x2', 'a065-x2'],
-    ['a125-x2', 'a037-x8', 'a127-x2', 'a068-x2'],
-    ['a083-x2', 'a084-x2', 'a086-x2', 'a079-x2'],
-    ['a090-x2', 'a094-x2', 'a091-x2', 'a093-x2'],
-    ['a102-x7', 'a104-x8', 'a107-x2', 'a103-x8'],
-    ['a136-x2', 'a143-x2', 'a145-x2', 'a147-x2'],
-    ['a150-x2', 'a156-x2', 'a155-x2', 'a161-x2'],
+    ['a008-x2', 'a012-x2', 'a014-x2', 'a019-x2'],
+    ['a026-x2', 'a032-x2', 'a038-x2', 'a037-x2'],
+    ['a049-x2', 'a053-x2', 'a054-x2', 'a060-x2'],
+    ['a063-x2', 'a066-x2', 'a072-x2', 'a080-x2'],
+    ['a082-x2', 'a085-x2', 'a089-x2', 'a094-x2'],
+    ['a096-x2', 'a103-x2', 'a106-x2', 'a110-x2'],
+    ['a113-x2', 'a117-x2', 'a120-x2', 'a127-x2'],
+    ['a132-x2', 'a133-x2', 'a137-x2', 'a139-x2'],
   ]);
   const PASSA = 3, FALHA = 2;                    // passa com 3 certas; para com 2 erradas
   const INICIO = Object.freeze({ pouco: 2, bastante: 4 });

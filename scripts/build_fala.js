@@ -12,7 +12,7 @@ conteudo/conversas-*.txt
     N: fala do personagem | tradução
     T: objetivo em português | chaves | resposta-modelo || outra resposta
   As chaves são grupos separados por ";" (todos precisam aparecer); dentro do grupo, "/" separa alternativas.
-  "manzana*" aceita o começo da palavra; "num:6" pede ao menos 6 algarismos ou números falados.
+  "mel*" aceita o começo da palavra; "num:6" pede ao menos 6 algarismos ou números falados.
   Toda resposta-modelo tem de passar pelas próprias chaves: o script para se alguma não passar.
 
 conteudo/sons.txt    # id | título | erro comum ; C: como fazer ; D: pares ; P: palavras ; F: frase ; L: trava-língua
@@ -33,7 +33,7 @@ function conversas() {
       if (k === 'P') { const [nome, quem, voz] = partes(v, '|'); if (!/^[fm]$/.test(voz)) falha(`${onde}: voz`); Object.assign(cur, { nome, quem, voz }); }
       else if (k === 'S') cur.situacao = v;
       else if (k === 'O') cur.sei = v;
-      else if (k === 'N') { const [es, pt] = partes(v, '|'); if (!es || !pt) falha(`${onde}: esperado "italiano | português"`); cur.turnos.push({ es, pt }); }
+      else if (k === 'N') { const [it, pt] = partes(v, '|'); if (!it || !pt) falha(`${onde}: esperado "italiano | português"`); cur.turnos.push({ it, pt }); }
       else if (k === 'T') {
         const p = v.split(' | '); if (p.length !== 3) falha(`${onde}: T precisa de objetivo | chaves | modelo`);
         const chaves = partes(p[1], ';').map(g => partes(g, '/').map(a => a.startsWith('num:') ? a : F.norm(a) + (a.endsWith('*') ? '*' : '')));
@@ -60,7 +60,7 @@ function sons() {
     return s;
   });
 }
-const temas = () => ler('temas.txt').trim().split('\n').map(l => { const [n, es, pt, d] = partes(l, '|'); return { id: +n, es, pt, comecos: partes(d, ';') }; });
+const temas = () => ler('temas.txt').trim().split('\n').map(l => { const [n, it, pt, d] = partes(l, '|'); return { id: +n, it, pt, comecos: partes(d, ';') }; });
 
 const d = { v: 1, conversas: conversas(), sons: sons(), temas: temas() }, txt = JSON.stringify(d) + '\n', alvo = path.join(RAIZ, 'data', 'fala.json');
 if (process.argv.includes('--verifica')) { if (!fs.existsSync(alvo) || fs.readFileSync(alvo, 'utf8') !== txt) falha('data/fala.json está desatualizado: rode node scripts/build_fala.js'); }

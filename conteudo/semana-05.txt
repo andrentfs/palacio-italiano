@@ -1,0 +1,221 @@
+// Ambiente 5 — Ufficio a Milano. Aulas 81 a 95.
+
+// Aula 81: Trapassato prossimo (nível B1)
+# 81
+C: Na porta da recepção, a recepcionista preenche a ficha de um visitante atrasado: «Il signor Rossi è arrivato alle dieci, ma la riunione ERA già FINITA e tutti SE N'ERANO ANDATI». Em cada linha da ficha há um carimbo: PRIMA (antes).
+A: Ficha do atrasado = è arrivato ; Carimbo PRIMA = la riunione era finita ; Cadeiras vazias = tutti erano andati via
+R: ordem dos fatos = trapassato (primeiro), passato prossimo (depois) ; auxiliar no imperfetto = avevo, ero ; dopo aver + particípio = mesma pessoa: dopo aver mangiato, sono uscito ; appena = appena avevo finito, è arrivato il capo ; mai, ancora = non aveva ancora firmato
+P: firmato = fir-MÁ-to ; riunione = riu-NIÔ-ne ; dopo aver = DÔ-po a-VÊR
+X: La riunione era già finita. | Non avevo ancora letto la mail. | Dopo aver parlato con il capo, ho firmato. | Il cliente aveva cambiato idea.
+Y: A reunião já tinha terminado. | Eu ainda não tinha lido o e-mail. | Depois de falar com o chefe, assinei. | O cliente tinha mudado de ideia.
+L: Non ___ ancora letto la mail quando mi hai chiamato. [eu tinha] = avevo | Trapassato: avevo + letto. | Eu ainda não tinha lido o e-mail quando você me ligou.
+M: «Depois de comer, saí» é: {Dopo aver mangiato, sono uscito*/Dopo mangiato, sono uscito/Dopo di mangiare, ero uscito} | Dopo + aver ou essere + particípio, com a mesma pessoa.
+E: Quando il capo ha chiamato, io ho già finito. => Quando il capo ha chiamato, io avevo già finito. / Quando il capo ha chiamato, avevo già finito. | O que veio antes vai no trapassato. | Quando o chefe ligou, eu já tinha terminado.
+T: A reunião já tinha começado. => La riunione era già cominciata. / La riunione era già iniziata. | Cominciare sem objeto: era cominciata.
+F: Conte um dia de trabalho confuso usando três vezes o trapassato e uma vez «dopo aver...».
+
+// Aula 82: Resumo: partículas CI e NE
+# 82
+C: Na cadeira giratória gira uma dupla de estagiários. CI aponta para um LUGAR ou para uma coisa com A: «ci vado, ci penso». NE carrega uma QUANTIDADE ou uma coisa com DI: «ne voglio due, ne parlo». Quando a cadeira para, você olha a preposição e escolhe o estagiário.
+A: Estagiário CI = lugar ou a: ci vado, ci penso ; Estagiário NE = quantidade ou di: ne prendo due, ne parlo ; Cadeira que para = olhe a preposição
+R: ci = lá: Vai a Roma? Sì, ci vado. ; ci = a isso, nisso: Pensi al lavoro? Ci penso. ; ne = disso, deles: Quanti ne vuoi? ; ne = disso, a respeito: Ne parliamo domani. ; posição = antes do verbo, ou colado no infinitivo: andarci, parlarne
+P: ci penso = tchi PÉN-so ; ne parlo = ne PÁR-lo ; parlarne = par-LÁR-ne
+X: Vai in ufficio? Sì, ci vado subito. | Ne parliamo nella riunione. | Quante copie vuoi? Ne voglio tre. | Non ci credo!
+Y: Você vai ao escritório? Sim, já vou. | Falamos disso na reunião. | Quantas cópias você quer? Quero três. | Não acredito nisso!
+L: Quanti caffè bevi? ___ bevo tre. [deles] = Ne | Quantidade: ne. | Quantos cafés você toma? Tomo três.
+L: Vieni alla riunione? Sì, ___ vengo. [a ela, lá] = ci | Lugar já citado: ci. | Você vem à reunião? Sim, venho.
+M: Pensi al progetto? Sì, ___ penso sempre. {ci*/ne/lo} | Pensare a: ci.
+E: Quante copie vuoi? Voglio tre. => Quante copie vuoi? Ne voglio tre. | Número sem o nome pede ne. | Quantas cópias você quer? Quero três.
+T: Não acredito nisso! => Non ci credo! / Io non ci credo! / Non ci credo. | Credere a: ci.
+F: Responda com ci ou ne: Vai spesso al cinema? Quanti fratelli hai? Pensi al futuro? Parli mai di politica?
+
+// Aula 83: Partícula CI (lugar)
+# 83
+C: Na mesa de reunião há um mapa e um alfinete vermelho chamado CI. Alguém pergunta «Vai a Torino?», e você finca o alfinete: «Ci vado domani». Não precisa repetir a cidade: o alfinete já está lá.
+A: Alfinete no mapa = ci: lá, para lá ; Alfinete no passado = ci sono stato, ci sono andata ; Alfinete colado = voglio andarci
+R: substitui = a, in, da + lugar: ci vado, ci abito, ci torno ; pergunta = Ci vieni anche tu? ; passado = Ci sono stato due volte. ; infinitivo = andarci, tornarci ; não serve = para «de lá», que é ne: ne sono uscito
+P: ci vado = tchi VÁ-do ; andarci = an-DÁR-tchi ; ci sono stato = tchi SÔ-no STÁ-to
+X: Torino? Ci abito da dieci anni. | Ci andiamo in treno. | A Venezia non ci sono mai stato. | Vorrei tornarci presto.
+Y: Turim? Moro lá há dez anos. | Vamos para lá de trem. | Nunca estive em Veneza. | Eu gostaria de voltar lá em breve.
+L: Bologna è bella: ___ vado ogni mese. [lá] = ci | Ci = lá, para lá. | Bolonha é bonita: vou lá todo mês.
+M: «Eu gostaria de voltar lá» é: {Vorrei tornarci*/Vorrei ci tornare/Vorrei tornarne} | Ci cola no fim do infinitivo.
+E: Sei mai stato a Milano? Sì, sono stato due volte. => Sei mai stato a Milano? Sì, ci sono stato due volte. | O lugar precisa voltar na resposta, com ci. | Você já esteve em Milão? Sim, estive duas vezes.
+T: Vou lá amanhã. => Ci vado domani. / Domani ci vado. / Ci andrò domani. | Lá, já citado: ci.
+F: Fale de quatro cidades que você conhece ou quer conhecer, usando ci em cada frase.
+
+// Aula 84: Todas as regras da partícula CI
+# 84
+C: No quadro branco, alguém desenhou um polvo chamado CI. Cada braço segura uma função: lugar, «a isso», «com isso», «um ao outro», c'è, ci vuole, ci metto, ci sento. É muito braço, mas a cabeça é uma só.
+A: Braço do lugar = ci vado ; Braço do assunto = ci penso, ci conto, ci tengo ; Braço dos verbos fixos = ci vuole, ci metto, ci sento
+R: a + coisa = pensarci, crederci, tenerci, riuscirci ; con, su + coisa = ci gioco, ci conto ; tempo e necessidade = ci vuole, ci vogliono, ci metto ; sentidos = ci vedo, ci sento (enxergo, escuto) ; expressões = Ci sto! (topo!), Non c'entra! (não tem nada a ver)
+P: ci tengo = tchi TÉN-go ; ci riesco = tchi RIÉS-ko ; non c'entra = non TCHÊN-tra
+X: Ci conto, non dimenticare! | Non ci riesco da sola. | Ci tengo molto a questo lavoro. | Questo non c'entra niente.
+Y: Conto com isso, não esqueça! | Não consigo sozinha. | Este trabalho é muito importante para mim. | Isso não tem nada a ver.
+L: È difficile, non ___ riesco. [conseguir isso] = ci | Riuscire a: ci riesco. | É difícil, não consigo.
+M: Um colega propõe um almoço e você topa. O que diz? {Ci sto!*/Ci sono!/Ci metto!} | Ci sto = topo, estou dentro.
+M: «Senza occhiali non ci vedo» quer dizer: {Sem óculos não enxergo*/Sem óculos não vou lá/Não vejo você sem óculos} | Ci vedo = enxergo.
+E: Tengo molto a questo progetto, conto su. => Tengo molto a questo progetto, ci conto. | Contare su isso: ci conto. | Este projeto é muito importante para mim, conto com ele.
+T: Não consigo! => Non ci riesco! / Non ce la faccio! / Non riesco! / Non ci riesco. / Non ce la faccio. | Riuscirci ou farcela.
+F: Escreva uma frase com cada expressão: ci penso, ci tengo, ci riesco, ci sto, non c'entra.
+
+// Aula 85: Partícula NE partitivo
+# 85
+C: Pela janela com relógio de ponto passa um carrinho de café. A cada pergunta «quanti?», o entregador mostra os dedos e diz NE: «Ne prendo uno, ne bevo tre, non ne voglio». O nome da coisa ficou no carrinho; na frase só anda o NE com o número.
+A: Dedos do entregador = ne + número ; Copo vazio = non ne voglio, nessuno ; Bandeja concordando = ne ho mangiati tre
+R: quantidade = Quanti ne vuoi? Ne voglio due. ; pouco, muito = ne ho pochi, ne ho molte ; nada = non ne ho, non ne ho nessuno ; tudo = com lo, la, li, le: li prendo tutti ; no passado concorda = ne ho comprate due (mele)
+P: ne ho = ne Ó ; quanti ne vuoi = KUÁN-ti ne VUÓI ; nessuno = nes-SÚ-no
+X: Belle queste penne, ne prendo due. | Hai una sigaretta? No, non ne ho. | Quante mail hai scritto? Ne ho scritte dieci. | I biscotti? Li ho mangiati tutti.
+Y: Bonitas estas canetas, levo duas. | Você tem um cigarro? Não, não tenho. | Quantos e-mails você escreveu? Escrevi dez. | Os biscoitos? Comi todos.
+L: Hai dei fogli? Sì, ___ ho molti. [deles] = ne | Quantidade: ne ho molti. | Você tem folhas? Sim, tenho muitas.
+L: Ho comprato delle mele. ___ ho mangiate due. [delas] = Ne | Ne + particípio concordando com mele. | Comprei maçãs. Comi duas.
+M: I biscotti? ___ ho mangiati tutti. {Li*/Ne/Gli} | «Todos» não é uma parte: usa-se li.
+E: Quanti figli hai? Ho due. => Quanti figli hai? Ne ho due. | Número sem o nome pede ne. | Quantos filhos você tem? Tenho dois.
+T: Não tenho nenhum. => Non ne ho nessuno. / Non ne ho. | Non ne ho nessuno, com dupla negação.
+F: Responda com ne: Quanti libri leggi all'anno? Quanti caffè bevi? Quante lingue parli? Hai dei cugini?
+
+// Aula 86: Guia completo da partícula NE
+# 86
+C: Na porta da recepção, o porteiro NE controla tudo que tem DI. Pacotes (quantidade), fofocas (parlare DI), opiniões (pensare DI) e saídas (uscire DA): «Ne ho due, ne parlano tutti, che ne pensi? ne esco». Sem DI ou DA na etiqueta, ele não deixa passar.
+A: Pacotes com número = ne ho due ; Fofoca na portaria = ne parlano tutti, che ne pensi? ; Porta de saída = ne esco, me ne vado
+R: quantidade = ne prendo tre ; di + coisa = parlarne, averne bisogno, averne voglia, ricordarsene ; opinião = Che ne pensi? Che ne dici? ; saída, origem = uscirne, venirne fuori ; expressões = me ne vado, non ne posso più (não aguento mais)
+P: che ne pensi = ke ne PÉN-si ; me ne vado = me ne VÁ-do ; bisogno = bi-ZÔ-nho
+X: Che ne pensi di questa proposta? | Ne ho davvero bisogno. | Non ne posso più di questa riunione. | Ne parlano tutti in ufficio.
+Y: O que você acha desta proposta? | Preciso mesmo disso. | Não aguento mais esta reunião. | Todo mundo fala disso no escritório.
+L: Che ___ dici di andare a pranzo? [disso] = ne | Che ne dici di...? = que tal...? | Que tal irmos almoçar?
+M: «Não aguento mais» é: {Non ne posso più*/Non ci posso più/Non lo posso più} | Expressão fixa com ne.
+E: Il computer? Ci ho bisogno. => Il computer? Ne ho bisogno. | Aver bisogno DI: ne. | O computador? Preciso dele.
+T: O que você acha? => Che ne pensi? / Cosa ne pensi? / Che ne dici? / Tu che ne pensi? | Pensare DI algo, opinião: ne. Pensare A: ci.
+F: Peça a opinião de alguém sobre três coisas com che ne pensi e responda usando ne.
+
+// Aula 87: Uso prático de NE
+# 87
+C: Na cadeira giratória, a chefe faz compras pelo telefone. «Le penne? Ne prendo dieci. La carta? Ne basta una scatola. Il caffè? Non ne abbiamo più!». A cada volta da cadeira, um NE cai em cima de um item da lista.
+A: Lista da chefe = ne prendo dieci ; Caixa que basta = ne basta una ; Prateleira vazia = non ne abbiamo più
+R: no mercado = Ne vorrei mezzo chilo. ; quantidade certa = ne basta uno, ne servono due ; acabou = non ce n'è più, non ce ne sono più ; ce n'è, ce ne sono = tem (disso): Ce n'è uno. Ce ne sono tre. ; infinitivo = comprarne, prenderne
+P: ce n'è = tche NÉ ; ce ne sono = tche ne SÔ-no ; mezzo chilo = MÉD-dzo KÍ-lo
+X: Quanto formaggio? Ne vorrei due etti. | C'è ancora latte? No, non ce n'è più. | Quante sedie ci sono? Ce ne sono otto. | Ne basta una, grazie.
+Y: Quanto queijo? Eu queria duzentos gramas. | Ainda tem leite? Não, não tem mais. | Quantas cadeiras tem? Tem oito. | Uma basta, obrigado.
+L: Quante stampanti ci sono? ___ ne sono due. [tem] = Ce | Ci + ne = ce ne: ce ne sono. | Quantas impressoras tem? Tem duas.
+L: Quanto prosciutto? Ne vorrei due ___. [duzentos gramas] = etti | Un etto = cem gramas. | Quanto presunto? Eu queria duzentos gramas.
+M: «Não tem mais» (leite) é: {Non ce n'è più*/Non c'è ne più/Non ne c'è più} | Ci + ne + è = ce n'è.
+E: Ci ne sono tre. => Ce ne sono tre. | Antes de ne, ci vira ce. | Tem três.
+T: Quantas você quer? => Quante ne vuoi? / Quante ne vuole? / Tu quante ne vuoi? | Quante + ne + verbo.
+F: Escreva um diálogo no mercado com cinco itens, usando ne vorrei, ne basta e non ce n'è più.
+
+// Aula 88: Teste prático: CI e NE
+# 88
+C: Na mesa de reunião, um quiz com duas campainhas. Campainha azul (CI) quando a pergunta tem A, IN, SU ou lugar. Campainha vermelha (NE) quando tem DI, DA ou número. Quem aperta errado paga o café.
+A: Campainha azul = ci: a, in, su, lugar ; Campainha vermelha = ne: di, da, número ; Café do perdedor = expressões fixas
+R: pensare a = ci penso (fico pensando) ; pensare di = che ne pensi? (opinião) ; occuparsi di = me ne occupo io ; abituarsi a = mi ci abituo ; andarsene = me ne vado, te ne vai, se ne va
+P: me ne occupo = me ne ÓK-ku-po ; mi ci abituo = mi tchi a-BÍ-tu-o ; se ne va = se ne VÁ
+X: Non preoccuparti, me ne occupo io. | Al freddo mi ci abituo piano piano. | È tardi, me ne vado. | Ci ho pensato tutta la notte.
+Y: Não se preocupe, eu cuido disso. | Com o frio vou me acostumando aos poucos. | É tarde, vou embora. | Pensei nisso a noite toda.
+L: Il contratto? Me ___ occupo io. [disso] = ne | Occuparsi DI: ne. | O contrato? Eu cuido disso.
+L: Sei andata dal capo? Sì, ___ sono andata ieri. [lá] = ci | Lugar ou pessoa com da: ci. | Você foi falar com o chefe? Sim, fui ontem.
+M: È tardi, ___ vado! {me ne*/mi ne/me ci} | Andarsene: me ne vado = vou embora.
+E: Al nuovo orario non me ne abituo. => Al nuovo orario non mi ci abituo. / Al nuovo orario non mi abituo. | Abituarsi A: ci. | Não me acostumo com o novo horário.
+T: Eu cuido disso. => Me ne occupo io. / Ci penso io. / Ci penso io! / Me ne occupo io! | Ci penso io também é «deixa comigo».
+F: Escreva dez perguntas curtas para um colega responder só com ci ou ne.
+
+// Aula 89: Pronomes combinados (me lo, gliela...)
+# 89
+C: No quadro branco, uma tabela com imãs. Quando MI, TI, CI, VI encontram LO, LA, LI, LE ou NE, o I se assusta e vira E: ME LO, TE LA, CE NE. Já GLI e LE se abraçam e viram um bloco só: GLIELO, GLIELA, GLIENE.
+A: I assustado = mi + lo vira me lo ; Abraço do quadro = gli ou le + lo vira glielo ; Ordem dos ímãs = pessoa primeiro, coisa depois
+R: me lo, te lo, ce lo, ve lo = o I vira E ; glielo, gliela, glieli, gliele = a ele, a ela, a eles, tudo junto ; com ne = me ne, te ne, gliene ; ordem = a quem + o quê: te lo dico ; no passado = concorda: te l'ho detto, gliel'ho data
+P: me lo = ME lo ; glielo = LHIÊ-lo ; gliene = LHIÊ-ne ; te l'ho detto = te LÓ DÉT-to
+X: Il file? Te lo mando subito. | Le chiavi? Gliele porto io. | Me lo puoi spiegare? | Gliene ho parlato ieri.
+Y: O arquivo? Eu mando para você já. | As chaves? Eu levo para ele. | Você pode me explicar isso? | Falei com ele sobre isso ontem.
+L: La password? ___ dico dopo. [a digo a você] = Te la | Ti + la = te la. | A senha? Digo para você depois.
+L: Anna vuole il report: ___ mando ora. [o mando a ela] = glielo | Le + lo = glielo. | A Anna quer o relatório: mando para ela agora.
+M: «Você pode me explicar isso?» é: {Me lo puoi spiegare?*/Mi lo puoi spiegare?/Lo mi puoi spiegare?} | Mi antes de lo vira me, e a pessoa vem primeiro.
+E: Il libro? Le lo do domani. => Il libro? Glielo do domani. | Le + lo sempre vira glielo. | O livro? Dou para ela amanhã.
+T: Eu já te disse. => Te l'ho già detto. / Te l'ho detto. / Te l'ho detto già. | Ti + lo + ho = te l'ho.
+F: Responda com pronomes combinados: Mi presti la penna? Dai il libro a Marco? Mandi le foto a Giulia?
+
+// Aula 90: Guia definitivo: pronomi combinati
+# 90
+C: Pela janela com relógio de ponto, um entregador sobe com pacotes. Às vezes ele vai na frente do verbo: «Te lo porto». Às vezes gruda atrás do infinitivo e do imperativo: «portarTELO», «portaMELO!». Se o cliente é formal, volta para a frente: «Me lo porti, per favore».
+A: Entregador na frente = te lo porto ; Entregador grudado = portartelo, portamelo! ; Cliente de gravata = me lo porti, per favore
+R: verbo conjugado = antes: te lo dico ; infinitivo = colado: dirtelo, mandarglielo ; modal = os dois: te lo posso dire, posso dirtelo ; imperativo tu, voi = colado: dimmelo, daglielo ; imperativo Lei = antes: me lo dica ; reflexivo = me lo ricordo, se la prende
+P: dirtelo = DÍR-te-lo ; dimmelo = DÍM-me-lo ; mandarglielo = man-DÁR-lhie-lo
+X: Posso dirtelo dopo la riunione? | Dimmelo subito, per favore. | Non me lo ricordo. | Signora, me lo ripeta, per favore.
+Y: Posso dizer isso a você depois da reunião? | Diga-me já, por favor. | Não me lembro disso. | Senhora, repita para mim, por favor.
+L: È un segreto, non posso dir___. [dizê-lo a você] = telo | Dire + ti + lo = dirtelo. | É um segredo, não posso contar para você.
+M: Para um amigo: «Me dá isso!» {Dammelo!*/Mi dallo!/Dami lo!} | Da' + mi + lo = dammelo.
+E: Dimmi lo adesso! => Dimmelo adesso! | Os dois pronomes colam juntos: dimmelo. | Diga-me isso agora!
+T: Não me lembro disso. => Non me lo ricordo. / Io non me lo ricordo. | Ricordarsi: me lo ricordo.
+L: Hai dato i documenti a Paolo? Sì, ___ ho dati. [os dei a ele] = glieli | Gli + li = glieli; o particípio concorda. | Você deu os documentos ao Paolo? Sim, dei.
+F: Escreva três pedidos com dammelo, dimmelo, mandamelo e passe todos para o formal.
+
+// Aula 91: 5 erros com pronomi combinati
+# 91
+C: Na porta da recepção, cinco crachás com erro voltam para o visitante: MI LO, LE LO, GLI HO DATO LO, SE LO DICO (a ele), TE LE HO DETTO. O segurança risca e entrega os certos: ME LO, GLIELO, GLIEL'HO DATO, GLIELO DICO, TE L'HO DETTO.
+A: Crachá riscado = mi lo não existe ; Crachá novo = me lo, glielo ; Crachá do SE = se lo só no reflexivo: se lo compra
+R: erro 1 = mi lo → me lo ; erro 2 = le lo, gli lo → glielo ; erro 3 = se lo para «a ele» → glielo ; erro 4 = esquecer a concordância: le foto? te le ho mandate ; erro 5 = trocar a ordem: lo me dai → me lo dai
+P: gliel'ho dato = lhiê-LÓ DÁ-to ; te le ho mandate = te le Ó man-DÁ-te ; se lo compra = se lo KÔM-pra
+X: Le foto? Te le ho già mandate. | Il regalo a Sara? Gliel'ho dato ieri. | Marco vuole un'auto e se la compra. | Me lo dai un passaggio?
+Y: As fotos? Já mandei para você. | O presente da Sara? Dei a ela ontem. | O Marco quer um carro e compra para ele. | Você me dá uma carona?
+L: Le foto? Te le ho ___. [mandare] = mandate | O particípio concorda com le foto. | As fotos? Mandei para você.
+M: «Eu disse isso a ela» é: {Gliel'ho detto*/Se lo ho detto/Le l'ho detto} | A ela + isso = glielo. No espanhol seria se lo; em italiano, não.
+E: Il capo vuole il file? Se lo mando subito. => Il capo vuole il file? Glielo mando subito. | A ele + o = glielo. Se é só reflexivo. | O chefe quer o arquivo? Mando para ele agora.
+T: Você me dá isso? => Me lo dai? / Me la dai? / Mi dai questo? | Pessoa primeiro: me lo.
+F: Escreva os cinco erros da aula do jeito errado e corrija cada um com uma frase sua.
+
+// Aula 92: Pronomi combinati em história
+# 92
+C: Na cadeira giratória, a colega conta uma fofoca em capítulos: «Paolo ha comprato un anello. A chi LO dà? LO dà a Marta: GLIELO dà venerdì. E Marta? SE LO mette subito!». A cada volta da cadeira, dois pronomes trocam de lugar com os personagens.
+A: Anel na caixinha = lo: a coisa ; Marta de surpresa = glielo dà: a ela ; Anel no dedo = se lo mette
+R: seguir a história = pergunte sempre quem e o quê ; dar = glielo dà ; vestir, pôr = se lo mette ; contar = me l'ha raccontato lei ; pedir = gliel'ha chiesto in ginocchio
+P: anello = a-NÉL-lo ; se lo mette = se lo MÊT-te ; raccontato = rak-kon-TÁ-to
+X: L'anello? Glielo dà venerdì sera. | Marta se lo mette subito. | Chi te l'ha raccontato? | Me l'ha detto una collega.
+Y: O anel? Ele dá a ela na sexta à noite. | A Marta põe na hora. | Quem contou isso a você? | Uma colega me contou.
+L: Chi te l'ha detto? ___ l'ha detto Anna. [a mim] = Me | Mi + lo + ha = me l'ha. | Quem disse isso a você? A Anna me disse.
+M: Marta riceve un cappello e ___ mette. {se lo*/glielo/si lo} | Mettersi: se lo mette, porque si vira se.
+E: Paolo compra i fiori e gli la dà a Marta. => Paolo compra i fiori e li dà a Marta. / Paolo compra i fiori e glieli dà. | I fiori = li; a Marta = gli: glieli. Não se repete a pessoa. | O Paolo compra as flores e dá para a Marta.
+T: Quem contou isso a você? => Chi te l'ha detto? / Chi te l'ha raccontato? | Ti + lo + ha = te l'ha.
+F: Invente uma pequena história de presente (quem, o quê, para quem) em seis frases, com quatro pronomes combinados.
+
+// Aula 93: Pronomes relativos (che, cui, il quale)
+# 93
+C: Na mesa de reunião, um clipe de papel chamado CHE une duas folhas: «il collega CHE lavora qui». Quando há uma preposição no meio, o clipe não aguenta e entra um grampo: CUI. «Il collega CON CUI lavoro». Para contratos, usa-se um grampo dourado: IL QUALE.
+A: Clipe = che: sujeito e objeto ; Grampo = a cui, di cui, con cui ; Grampo dourado = il quale, la quale, formal
+R: che = sem preposição, nunca muda: il libro che leggo ; preposição + cui = a cui, di cui, con cui, per cui, in cui ; lugar e tempo = in cui ou dove: la città in cui vivo ; il cui, la cui = cujo, cuja: l'uomo il cui figlio... ; chi = quem, aquele que: chi arriva tardi
+P: cui = KÚI ; il quale = il KUÁ-le ; per cui = per KÚI
+X: Il collega che lavora con me è sardo. | La persona a cui ho scritto non risponde. | È il motivo per cui sono qui. | Chi arriva tardi resta fuori.
+Y: O colega que trabalha comigo é da Sardenha. | A pessoa para quem escrevi não responde. | É o motivo pelo qual estou aqui. | Quem chega tarde fica de fora.
+L: È la collega con ___ lavoro. [quem] = cui | Depois de preposição: cui. | É a colega com quem trabalho.
+L: Il film ___ ho visto era lungo. [que] = che | Sem preposição: che. | O filme que eu vi era longo.
+M: «A cidade em que moro» é: {La città in cui vivo*/La città in che vivo/La città cui vivo in} | Preposição + cui, nunca preposição + che.
+E: La persona con chi parlo è il capo. => La persona con cui parlo è il capo. / La persona con la quale parlo è il capo. | Com antecedente (la persona), use cui. | A pessoa com quem falo é o chefe.
+T: É a pessoa de quem falei. => È la persona di cui ho parlato. / È la persona di cui parlavo. / È la persona di cui ti ho parlato. | Parlare di: di cui.
+F: Defina seis pessoas ou objetos do seu trabalho com che e com preposição + cui.
+
+// Aula 94: Pronomes relativos che e cui
+# 94
+C: No quadro branco há duas colunas. CHE: sem nada na frente, serve para todos. CUI: sempre com uma preposição de mãos dadas. Alguém tentou escrever «di che» e o apagador apagou sozinho.
+A: Coluna CHE = la ragazza che canta, la canzone che ascolto ; Coluna CUI = la ragazza di cui parlo ; Apagador automático = di che e con che, relativos, não existem
+R: teste = o verbo pede preposição? cui. Não pede? che. ; verbos com di = avere bisogno, parlare, fidarsi: la persona di cui mi fido ; verbos com a = pensare, scrivere, tenere: il progetto a cui tengo ; tempo = il giorno in cui sei nato ; quello che, ciò che = o que, aquilo que: non capisco quello che dici
+P: di cui mi fido = di KÚI mi FÍ-do ; quello che = KUÊL-lo ke ; ciò che = TCHÓ ke
+X: Ecco i documenti di cui hai bisogno. | Ricordo il giorno in cui ti ho conosciuto. | Non capisco quello che dici. | È una persona di cui mi fido.
+Y: Aqui estão os documentos de que você precisa. | Lembro do dia em que conheci você. | Não entendo o que você diz. | É uma pessoa em quem confio.
+L: Ecco il libro ___ cui ti ho parlato. [de] = di | Parlare di: di cui. | Aqui está o livro de que falei com você.
+L: Non capisco quello ___ dici. [que] = che | Quello che = o que. | Não entendo o que você diz.
+M: È una persona ___ mi fido. {di cui*/che/a cui} | Fidarsi di: di cui.
+E: Il giorno che in ho cominciato era lunedì. => Il giorno in cui ho cominciato era lunedì. | Tempo: in cui. | O dia em que comecei era segunda.
+T: Eu não entendo o que ele diz. => Non capisco quello che dice. / Non capisco ciò che dice. / Non capisco cosa dice. / Io non capisco quello che dice. | O que = quello che ou ciò che.
+F: Complete sobre você: Il giorno in cui..., La persona a cui..., Una cosa di cui..., Il lavoro che...
+
+// Aula 95: Condizionale passato
+# 95
+C: Pela janela com relógio de ponto, você olha o ônibus que já foi embora. «SAREI PARTITO prima, AVREI PRESO quel treno...». O relógio não volta: o condicional passado é o tempo de tudo que não aconteceu. E também do que alguém tinha prometido: «Ha detto che SAREBBE VENUTO».
+A: Ônibus perdido = avrei preso, sarei partito ; Relógio que não volta = desejo que não aconteceu ; Promessa no bilhete = ha detto che sarebbe venuto
+R: formar = avrei, sarei + particípio ; não realizado = Sarei venuto, ma ero malato. ; lamento = Avrei dovuto chiamare. ; futuro no passado = Ha detto che avrebbe chiamato. (disse que ligaria) ; notícia não confirmada = Avrebbero rubato un quadro.
+P: avrebbe = a-VRÉB-be ; sarebbe venuto = sa-RÉB-be ve-NÚ-to ; avrei dovuto = a-VRÉI do-VÚ-to
+X: Sarei venuto, ma avevo una riunione. | Avresti potuto avvisarmi! | Ha detto che avrebbe chiamato. | Non l'avrei mai immaginato.
+Y: Eu teria vindo, mas tinha uma reunião. | Você poderia ter me avisado! | Ele disse que ligaria. | Eu nunca teria imaginado.
+L: Ha detto che ___ venuto alle nove. [viria] = sarebbe | Futuro visto do passado: sarebbe venuto. O português usa «viria». | Ele disse que viria às nove.
+L: ___ potuto avvisarmi! [você poderia ter] = Avresti | Avresti potuto + infinitivo. | Você poderia ter me avisado!
+M: Ieri Anna ha promesso che mi ___. {avrebbe aiutato*/aiuterebbe/aiuterà ieri} | Promessa contada no passado: condicional passado, e não o simples.
+E: Ha detto che verrebbe alla riunione, ma non è venuto. => Ha detto che sarebbe venuto alla riunione, ma non è venuto. | O futuro no passado pede o condicional passado. | Ele disse que viria à reunião, mas não veio.
+T: Eu teria feito a mesma coisa. => Avrei fatto la stessa cosa. / Io avrei fatto la stessa cosa. / Avrei fatto lo stesso. | Fare com avere: avrei fatto.
+F: Escreva três coisas que você teria feito de outro jeito e duas promessas que alguém não cumpriu (ha detto che...).

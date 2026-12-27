@@ -13,7 +13,7 @@
 
   /* ---------- texto ---------- */
   const { norm, som, comparar } = dep('sombra');
-  const canon = t => norm(t).split(' ').map(som).join(' ');     // "vaca" e "baca" soam igual: contam como a mesma palavra
+  const canon = t => norm(t).split(' ').map(som).join(' ');     // "ho" e "o" soam igual: contam como a mesma palavra
   /** O reconhecedor devolve várias hipóteses: vale a melhor. */
   function melhor(alvos, hipoteses) {
     let b = null;
@@ -22,10 +22,11 @@
   }
 
   /* ---------- conversas ---------- */
-  const NUMS = new Set('cero un uno una dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho diecinueve veinte treinta cuarenta cincuenta sesenta setenta ochenta noventa cien ciento doscientos trescientos cuatrocientos quinientos seiscientos setecientos ochocientos novecientos'.split(' '));
-  /** Quantos algarismos ou números falados há na frase: "612 345" tem 6; "seis uno dos" tem 3. */
-  const numeros = t => (String(t).match(/\d/g) || []).length + norm(String(t).replace(/\d/g, ' ')).split(' ').filter(w => NUMS.has(w) || /^veinti/.test(w)).length;
-  /** `alt` já vem normalizada pelo build: "ticket*" aceita o começo da palavra; "num:6" pede ao menos 6 números. */
+  const UNID = 'uno due tre quattro cinque sei sette otto nove', NUMS = new Set(`zero un una ${UNID} dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove venti trenta quaranta cinquanta sessanta settanta ottanta novanta cento`.split(' '));
+  const COMPOSTO = new RegExp(`^(?:vent|trent|quarant|cinquant|sessant|settant|ottant|novant)[ia]?(?:${UNID.replace(/ /g, '|')})$`);
+  /** Quantos algarismos ou números falados há na frase: "333 456" tem 6; "sei uno due" tem 3. */
+  const numeros = t => (String(t).match(/\d/g) || []).length + norm(String(t).replace(/\d/g, ' ')).split(' ').filter(w => NUMS.has(w) || COMPOSTO.test(w)).length;
+  /** `alt` já vem normalizada pelo build: "bigliett*" aceita o começo da palavra; "num:6" pede ao menos 6 números. */
   function temChave(alt, dito) {
     if (alt.startsWith('num:')) return numeros(dito) >= +alt.slice(4);
     return alt.endsWith('*') ? ` ${norm(dito)}`.includes(' ' + alt.slice(0, -1)) : ` ${canon(dito)} `.includes(` ${canon(alt)} `);
@@ -35,7 +36,7 @@
     const hs = [].concat(hipoteses).filter(x => x && x.trim());
     let b = { ok: false, tem: 0, ouvido: hs[0] || '' };
     for (const h of hs) {
-      if (turno.es && comparar(turno.es, h).score >= 90 && melhor(turno.modelos, h).score < 90) continue;      // só repetiu o que a pessoa disse ("¡Hasta luego!" pode)
+      if (turno.it && comparar(turno.it, h).score >= 90 && melhor(turno.modelos, h).score < 90) continue;      // só repetiu o que a pessoa disse ("Ciao!" pode)
       const tem = turno.chaves.filter(g => g.some(a => temChave(a, h))).length;
       if (tem > b.tem) b = { ok: tem === turno.chaves.length, tem, ouvido: h };
       if (b.ok) break;
@@ -88,9 +89,9 @@
     for (const a of aulas) {
       const s = estado.aulas[a.id];
       if (!(s && s.pratica) && !dep('passeio').jaEstudada(estado, a.id)) continue;
-      (a.exemplos_pt || []).forEach((pt, i) => { if (pt && a.exemplos[i] && a.exemplos[i].split(' ').length <= 12) out.push({ id: `E:${a.id}:${i}`, pt, es: [a.exemplos[i]], de: `Aula ${a.num}` }); });
+      (a.exemplos_pt || []).forEach((pt, i) => { if (pt && a.exemplos[i] && a.exemplos[i].split(' ').length <= 12) out.push({ id: `E:${a.id}:${i}`, pt, it: [a.exemplos[i]], de: `Aula ${a.num}` }); });
     }
-    for (const c of conversas || []) if (f.conversas && f.conversas[c.id]) c.turnos.forEach((t, i) => out.push({ id: `C:${c.id}:${i}`, pt: t.meta, es: t.modelos, de: c.titulo, turno: t }));
+    for (const c of conversas || []) if (f.conversas && f.conversas[c.id]) c.turnos.forEach((t, i) => out.push({ id: `C:${c.id}:${i}`, pt: t.meta, it: t.modelos, de: c.titulo, turno: t }));
     return out;
   }
   /** Sessão: primeiro as vencidas (mais atrasadas antes), depois as novas (as mais recentes do curso antes). */

@@ -12,13 +12,13 @@ const CURSO = ler('curso.json').aulas, DITADOS = ler('ditados.json').aulas;
 const legenda = a => { try { return ler(`legendas/${a.video.id}.json`); } catch (e) { return []; } };
 
 test('comparar: número, hora, acento e som igual não contam como erro', () => {
-  for (const [alvo, ouvido] of [['Son las 8:15.', 'son las ocho y cuarto'], ['Hay 42 libros.', 'hay cuarenta y dos libros'], ['¿Dónde está la vaca?', 'donde esta la baca'], ['Una hora y media.', 'un ora y media'], ['Cuesta 205 euros.', 'cuesta doscientos cinco euros']]) assert.strictEqual(S.comparar(alvo, ouvido).score, 100, alvo);
+  for (const [alvo, ouvido] of [['Sono le 8:15.', 'sono le otto e un quarto'], ['Ci sono 42 libri.', 'ci sono quarantadue libri'], ['Ho una casa.', 'o una casa'], ['Un’ora e mezza.', 'un ora e mezza'], ['Costa 205 euro.', 'costa duecentocinque euro']]) assert.strictEqual(S.comparar(alvo, ouvido).score, 100, alvo);
 });
 test('comparar: marca a palavra que faltou e a quase certa, na palavra original', () => {
-  const r = S.comparar('Ella trabaja en un banco.', 'ella trabaje en banco');
-  assert.deepStrictEqual(r.palavras.map(x => [x.w, x.r]), [['Ella', 2], ['trabaja', 1], ['en', 2], ['un', 0], ['banco.', 2]]);
+  const r = S.comparar('Lei lavora in un ufficio.', 'lei lavoro in ufficio');
+  assert.deepStrictEqual(r.palavras.map(x => [x.w, x.r]), [['Lei', 2], ['lavora', 1], ['in', 2], ['un', 0], ['ufficio.', 2]]);
   assert.ok(r.score > 50 && r.score < 100);
-  assert.strictEqual(S.comparar('Buenos días.', '').score, 0);
+  assert.strictEqual(S.comparar('Buongiorno.', '').score, 0);
 });
 test('melhor: vale a melhor hipótese do reconhecedor, e nada ouvido não quebra', () => {
   assert.strictEqual(S.melhor('I like tea.', ['I like tee', 'I like tea']).ouvido, 'I like tea');
@@ -34,13 +34,15 @@ test('trechos: todas as aulas têm frases, dentro do vídeo certo, inteiras e na
     ts.forEach((t, i) => { assert.strictEqual(t.vid, a.video.id); assert.ok(t.fim > t.ini && t.ini >= 0); if (i) assert.ok(t.ini >= ts[i - 1].ini); assert.ok(!/www\.|\.com\b/.test(t.en)); });
     assert.strictEqual(new Set(ts.map(t => S.norm(t.en))).size, ts.length, `aula ${a.num}: frase repetida`);
   }
-  assert.ok(doVideo >= 120, `só ${doVideo} aulas com a voz do professor`);
+  const comLegenda = CURSO.filter(a => a.video.lingua === 'it' && legenda(a).length).length;      // sem legenda, valem os exemplos com a voz do navegador
+  assert.ok(doVideo >= comLegenda * .8, `só ${doVideo} de ${comLegenda} aulas com a voz do professor`);
+  assert.ok(CURSO.filter(a => a.video.lingua === 'pt').every(a => !S.trechos(a, DITADOS[a.id], legenda(a))[0].vid), 'aula em português não oferece a voz do professor');
 });
 test('trechos: legenda cortada no meio, música e resto de frase ficam de fora', () => {
-  const a = { video: { id: 'v' }, exemplos: ['Estoy aquí.'], regra: [] };
-  const l = (es, pt, i) => [i * 20, i * 20, i * 20 + 3, es, pt];
-  const ts = S.trechos(a, [], [l('y entonces vamos a la', 'e então', 0), l('[Música] Me gusta esta canción.', 'Música', 1), l('"Quisiera un té, por favor.', '"Eu quero', 2), l('Trabaja en un banco.', 'trabalha num banco', 3), l('¿Ella trabaja en un banco?', 'Ela trabalha num banco?', 4)]);
-  assert.deepStrictEqual(ts.map(t => t.en), ['¿Ella trabaja en un banco?']);
+  const a = { video: { id: 'v' }, exemplos: ['Sono qui.'], regra: [] };
+  const l = (it, pt, i) => [i * 20, i * 20, i * 20 + 3, it, pt];
+  const ts = S.trechos(a, [], [l('e allora andiamo alla', 'e então', 0), l('[Musica] Mi piace questa canzone.', 'Música', 1), l('"Vorrei un tè, per favore.', '"Eu quero', 2), l('Lavora in un ufficio.', 'trabalha num banco', 3), l('Lei lavora in un ufficio?', 'Ela trabalha num banco?', 4)]);
+  assert.deepStrictEqual(ts.map(t => t.en), ['Lei lavora in un ufficio?']);
 });
 test('trechos: a fala nunca é cortada: todo trecho começa e termina em limite conhecido da legenda', () => {
   for (const a of CURSO) {

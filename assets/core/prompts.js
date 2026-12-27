@@ -91,7 +91,10 @@
     const L = [];
     L.push(`### Aula ${num(aula.id)} — ${aula.titulo} (${num(aula.id) === aula.id ? '' : `no JSON, "aula": ${aula.id}; `}Dia ${aula.dia}${amb ? `, ambiente "${amb.nome}"` : ''})`);
     L.push(`Regra: ${dados.cortar(aula.regra.map(r => r.join(': ')).join('; '), o.regraMax)}`);
-    if (o.exemplos > 0) L.push(`Exemplos do curso: ${(aula.exemplos || []).slice(0, o.exemplos).join(' | ')}`);
+    // na avaliação, um exemplo que também é resposta de exercício entregaria a resposta
+    const chave = s => String(s).toLowerCase().replace(/[^\p{L}\d]+/gu, ' ').trim(), respostas = new Set(o.semRespostas ? aula.exercicios.flatMap(e => [].concat(e.resposta || [])).map(chave) : []);
+    const exs = (aula.exemplos || []).filter(e => !respostas.has(chave(e))).slice(0, o.exemplos);
+    if (exs.length) L.push(`Exemplos do curso: ${exs.join(' | ')}`);
     L.push(`Evidências: ${linhaEvidencia(f, qs).join('; ')}.`);
     if (o.externas && ext) L.push(linhaExterna(ext));
     const hist = o.hist > 0 ? historicos(qs, o.hist) : [];
@@ -118,6 +121,7 @@
       '1. Faça UMA pergunta ou fala por vez e espere minha resposta. Comece simples.',
       '2. Corrija de forma contextualizada: primeiro continue a conversa, depois mostre a forma mais natural e explique o motivo em uma frase.',
       '3. Se eu usar uma estrutura que ainda não estudei, aceite se for compreensível e avise com gentileza.',
+      '4. Conduza como uma conversa em tempo real, por texto ou por voz: comece já na primeira mensagem, use falas curtas, reaja ao que eu disser e puxe a próxima pergunta até completar as trocas. Por voz, entregue o resumo e a avaliação por escrito, sem ler código em voz alta.',
     ],
     avaliacao: c => [
       'Estratégia: avaliação de conhecimento com perguntas novas, sem revelar as respostas antes.',
@@ -160,7 +164,7 @@
       exemplos: 4, questoes: mod === 'revisao' || mod === 'tutor' ? nQuest : 0,
       cena: mod === 'palacio' || mod === 'tutor' || mod === 'revisao', frase: mod === 'revisao' || mod === 'conversacao' || mod === 'tutor',
       fraseMax: dados.MAX_TEXTO, hist: 3, histFrase: mod !== 'avaliacao',     // na avaliação a frase da questão pode conter a resposta
-      regraMax: Infinity, externas: true,
+      regraMax: Infinity, externas: true, semRespostas: mod === 'avaliacao',
     };
   }
   /** Reduções do conteúdo secundário, da menos para a mais importante. `quando` evita declarar uma redução que não mudaria nada. */

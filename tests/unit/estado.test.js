@@ -7,6 +7,8 @@ const E = require('../../assets/core/estado.js');
 
 const RAIZ = path.resolve(__dirname, '../..');
 const curso = JSON.parse(fs.readFileSync(path.join(RAIZ, 'data/curso.json'), 'utf8'));
+// as pausas dentro do vídeo dependem das legendas; a migração é testada com o mapa que elas teriam
+Object.assign(curso.legado, { 'P:1:0': 'a001-p1', 'P:1:1': 'a001-p2', 'P:1:2': 'a001-p3', 'P:4:0': 'a004-p1', 'P:4:1': 'a004-p2' });
 const v1 = () => JSON.parse(fs.readFileSync(path.join(RAIZ, 'tests/fixtures/progresso-v1.json'), 'utf8'));
 const AGORA = '2026-12-06T15:00:00.000Z';
 
@@ -100,7 +102,7 @@ test('apostas da v1 passam a valer pelo ID da pausa; o registro original fica', 
   const { estado } = E.migrar(v1(), curso.legado, AGORA);
   const a1 = estado.aulas['1'];
   assert.deepEqual(a1.apostas, v1().aulas['1'].apostas);
-  assert.deepEqual(a1.apostasId, { 'a001-p1': 'ganha um S', 'a001-p2': '', 'a001-p3': 'has' });
+  assert.deepEqual(a1.apostasId, { 'a001-p1': 'si', 'a001-p2': '', 'a001-p3': 'ha' });
   assert.deepEqual(a1.reveladasId, ['a001-p1', 'a001-p2', 'a001-p3']);
   const de_novo = E.migrar(estado, curso.legado, AGORA).estado;
   assert.deepEqual(de_novo.aulas['1'], a1, 'idempotente');

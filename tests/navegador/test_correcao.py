@@ -13,29 +13,29 @@ def abrir(pagina, **kw):
 def resposta(frase, **kw):
     return json.dumps(dict(dict(aula=1, frase=frase, cumpriu_tarefa=False, gramatica_correta=True,
         natural=True, veredito='incorreta', explicacao='<img src=x onerror=alert(1)>',
-        versao_nativa="She doesn't run.", dica_palacio='Porta'), **kw))
+        versao_nativa="Mi chiamo Ana, con una enne.", dica_palacio='Porta'), **kw))
 
 
-def test_local_exige_tarefa_e_edicao_invalida(pagina):
+def test_local_aponta_portuliano_mas_nao_aprova_sozinho(pagina):
     pg,p = abrir(pagina)
-    p.fill('#frase','She runs.')
+    p.fill('#frase','Me chiamo Ana.')
     p.click('[data-act=eval-local]')
-    assert "doesn't" in p.inner_text('#evalout')
+    assert 'mi chiamo' in p.inner_text('#evalout')
     assert p.locator('.steps [data-n="4"]').is_disabled()
-    p.fill('#frase','She doesn’t run.')
+    p.fill('#frase','Mi chiamo Ana.')
+    assert p.inner_text('#evalout') == '', 'mudar a frase tira a correção velha'
     p.click('[data-act=eval-local]')
-    assert p.locator('.steps [data-n="4"]').is_enabled()
-    p.fill('#frase','She sings.')
-    assert p.locator('.steps [data-n="4"]').is_disabled()
-    assert not pg.estado()['aulas']['1']['veredito']
+    assert 'Não encontrei nenhum erro comum' in p.inner_text('#evalout')
+    assert p.locator('.steps [data-n="4"]').is_disabled(), 'sem aviso não é o mesmo que aprovado'
+    assert pg.estado()['aulas']['1']['veredito'] != 'correta'
 
 
 def test_json_e_reescrita_sem_afetar_fsrs(pagina):
     pg,p = abrir(pagina,mobile=True)
-    frase='She runs.'
+    frase='Mi chiamo Ana.'
     p.fill('#frase',frase)
     p.click('#frase-importar summary')
-    p.fill('#frase-json',resposta('He runs.'))
+    p.fill('#frase-json',resposta('Mi chiamo Eva.'))
     p.click('[data-act=eval-import]')
     assert 'não corresponde' in p.inner_text('#frase-erro')
     antes=pg.estado()
@@ -49,11 +49,10 @@ def test_json_e_reescrita_sem_afetar_fsrs(pagina):
     p.click('[data-act=eval-retry]')
     assert p.input_value('#frase') == ''
     assert p.inner_text('#evalout') == ''
-    p.fill('#frase',"She doesn't run.")
+    p.fill('#frase',"Mi chiamo Ana, con una enne.")
     p.click('[data-act=eval-local]')
     p.click('[data-nav=progresso]:visible')
     p.wait_for_selector('text=Produção de frases')
-    assert 'Acerto com ajuda' in p.inner_text('.ap')
     assert pg.estado()['fsrs']==antes['fsrs']
     assert pg.estado()['eventos']==antes['eventos']
 
@@ -61,7 +60,7 @@ def test_json_e_reescrita_sem_afetar_fsrs(pagina):
 def test_prompt_compartilhado_so_apos_confirmar(pagina):
     pg,p=abrir(pagina)
     p.evaluate("window.abertas=[]; window.open=(...args)=>window.abertas.push(args); void 0")
-    p.fill('#frase',"She doesn't sing.")
+    p.fill('#frase',"Mi chiamo Ana.")
     p.once('dialog',lambda d:d.dismiss())
     p.click('[data-servico=claude]')
     assert p.evaluate('abertas')==[]
@@ -71,13 +70,13 @@ def test_prompt_compartilhado_so_apos_confirmar(pagina):
         url,alvo,opts=p.evaluate('abertas.at(-1)')
         assert alvo=='_blank' and 'noreferrer' in opts
         assert urlparse(url).hostname==host
-        assert "She doesn't sing." in parse_qs(urlparse(url).query)['q'][0]
+        assert "Mi chiamo Ana." in parse_qs(urlparse(url).query)['q'][0]
     assert not p.locator('a[href*="?q="]').count()
 
 
 def test_colar_correcao_positiva_e_persistir_sem_duplicar(pagina):
     pg,p=abrir(pagina)
-    frase="He doesn't cook on Mondays."
+    frase="Mi chiamo Ana, con due enne."
     p.fill('#frase',frase)
     p.click('#frase-importar summary')
     texto=resposta(frase,cumpriu_tarefa=True,veredito='correta',explicacao='Certo.',versao_nativa=frase)
@@ -93,7 +92,7 @@ def test_colar_correcao_positiva_e_persistir_sem_duplicar(pagina):
     pg.abrir('aula-1')
     p.click('.steps [data-n="3"]')
     assert 'Certo.' in p.inner_text('#evalout')
-    p.fill('#frase','He cooks.')
+    p.fill('#frase','Mi chiamo Eva.')
     assert not p.locator('#evalout .tag').count()
     assert pg.estado()['aulas']['1']['ai'] is None
 
@@ -101,45 +100,41 @@ def test_colar_correcao_positiva_e_persistir_sem_duplicar(pagina):
 def test_correcao_atrasada_nao_libera_outra_frase(pagina):
     pg,p=abrir(pagina,init="""window.claude={use:async n=>n==='sample'?
         {json:()=>new Promise(resolve=>{window.responder=resolve})}:null}""")
-    frase="She doesn't run."
+    frase="Mi chiamo Ana, con una enne."
     p.fill('#frase',frase)
     p.click('[data-act=eval]')
     p.wait_for_function("typeof responder==='function'")
-    p.fill('#frase','She runs.')
+    p.fill('#frase','Mi chiamo Eva.')
     p.evaluate('r=>window.responder(r)',json.loads(resposta(frase,cumpriu_tarefa=True,veredito='correta')))
     p.wait_for_selector('[data-act=eval]:enabled')
     assert not pg.estado()['aulas']['1']['veredito']
     assert p.locator('.steps [data-n="4"]').is_disabled()
 
 
-def test_duas_falhas_ajuda_e_recuperacao(pagina):
+def test_ajuda_da_ia_e_recuperacao_contam_separado(pagina):
     pg,p=abrir(pagina)
     assert not p.locator('[data-act=verdict]').count()
-    p.fill('#frase',"Doesn't he works at night every day")
-    p.click('[data-act=eval-local]')
-    aviso=p.inner_text('#evalout')
-    assert 'pergunta' in aviso and '“works” por “work”' in aviso
-    assert not p.locator('[data-act=eval-skip]').count()
+    def colar(frase, **kw):
+        p.fill('#frase', frase)
+        if not p.locator('#frase-json').is_visible(): p.click('#frase-importar summary')
+        p.fill('#frase-json', resposta(frase, explicacao='x', **kw))
+        p.click('[data-act=eval-import]')
+        p.wait_for_selector('#evalout .tag')
+    colar('Io chiamo Ana.', gramatica_correta=False)
     assert p.locator('.steps [data-n="4"]').is_disabled()
-    p.click('[data-act=eval-example]')
-    assert p.is_visible('#frase-modelo')
-    pg.estado()
-    p.reload()
-    p.fill('#frase',"He doesn't work at night.")
-    p.click('[data-act=eval-local]')
-    assert 'Acerto com ajuda' in p.inner_text('#frase-proximo')
     p.click('[data-act=eval-retry]')
-    p.fill('#frase',"She doesn't read every day.")
-    p.click('[data-act=eval-local]')
+    colar('Mi chiamo Ana.', cumpriu_tarefa=True, veredito='correta')
     assert p.locator('.steps [data-n="4"]').is_enabled()
+    ultimas = pg.estado()['aulas']['1']['correcoes']
+    assert len(ultimas) == 2 and ultimas[-1]['assistida'] is True, 'depois de ver o exemplo da IA, o acerto é com ajuda'
     p.click('[data-nav=progresso]:visible')
-    p.wait_for_selector('text=Recuperação sem ajuda')
-    assert '1 sem ajuda · 1 com ajuda' in p.inner_text('.ap')
+    p.wait_for_selector('text=Produção de frases')
+    assert '0 sem ajuda · 1 com ajuda' in p.inner_text('.ap')
 
 
 def test_frase_desconhecida_nao_conta_acerto(pagina):
     pg,p=abrir(pagina)
-    p.fill('#frase',"He doesn't usually go jogging before breakfast.")
+    p.fill('#frase',"Mi chiamo Ana e abito vicino al mare.")
     p.click('[data-act=eval-local]')
     assert p.locator('.steps [data-n="4"]').is_disabled()
     p.click('[data-act=eval-skip]')
@@ -150,17 +145,3 @@ def test_frase_desconhecida_nao_conta_acerto(pagina):
     p.click('[data-nav=progresso]:visible')
     p.wait_for_selector('text=Não avaliada')
     assert '0 sem ajuda · 0 com ajuda' in p.inner_text('.ap')
-
-
-def test_repetir_modelo_nao_prova_recuperacao(pagina):
-    pg,p=abrir(pagina)
-    p.fill('#frase','She works.')
-    p.click('[data-act=eval-local]')
-    p.click('[data-act=eval-example]')
-    modelo=p.inner_text('#frase-modelo')
-    for _ in range(2):
-        p.click('[data-act=eval-retry]')
-        p.fill('#frase',modelo.lower())
-        p.click('[data-act=eval-local]')
-        assert 'Acerto com ajuda' in p.inner_text('#frase-proximo')
-    assert pg.estado()['aulas']['1']['correcoes'][-1]['assistida']

@@ -1,0 +1,295 @@
+// Ambiente 1 — Casa Tua. Aulas 1 a 20. Os vídeos são em português: a base antes da imersão.
+// O número depois de # é o id permanente da aula (conteudo/ids-aulas.tsv).
+
+// Aula 1: Alfabeto passo a passo
+# 1
+C: Ao abrir a porta de entrada, você encontra 21 letras de madeira penduradas no batente. J, K, W, X e Y chegaram de viagem e esperam do lado de fora, de mala na mão. O H está sentado no capacho com um dedo na boca: ele nunca fala.
+A: 21 letras no batente = alfabeto italiano ; Cinco letras de mala = J, K, W, X, Y são estrangeiras ; H calado no capacho = não se pronuncia
+R: alfabeto = 21 letras ; letras estrangeiras = j, k, w, x, y (jeans, yogurt, taxi) ; h = muda; diferencia ho (tenho) de o (ou) ; soletrar = Come si scrive? (como se escreve?) ; nomes das letras = a, bi, ci, di, e, effe, gi, acca, i, elle, emme, enne...
+P: acca = ÁK-ka ; ci = TCHI ; gi = DJI ; zeta = DZÉ-ta
+X: L'alfabeto italiano ha ventuno lettere. | Come si scrive il tuo nome? | La lettera acca è muta. | Mi chiamo Anna, con due enne.
+Y: O alfabeto italiano tem vinte e uma letras. | Como se escreve o seu nome? | A letra H é muda. | Eu me chamo Anna, com dois enes.
+L: L'alfabeto italiano ha ___ lettere. [21] = ventuno / 21 | São 21 letras próprias; J, K, W, X e Y só aparecem em palavras estrangeiras. | O alfabeto italiano tem vinte e uma letras.
+M: Qual destas letras NÃO faz parte do alfabeto italiano tradicional? {K*/Q/Z} | K, J, W, X e Y só aparecem em palavras de fora: ketchup, jeans, taxi.
+E: Come se scrive il tuo nome? => Come si scrive il tuo nome? | O «se» do português aqui é si: come si scrive, come si dice. | Como se escreve o seu nome?
+T: O H é mudo. => L'acca è muta. / La lettera acca è muta. / La acca è muta. / L'h è muta. | O nome da letra é acca, e as letras são femininas: la acca, l'acca.
+F: Soletre o seu nome e o seu sobrenome em italiano, em voz alta, e escreva a frase «Mi chiamo... e si scrive...».
+
+// Aula 2: Alfabeto e fonética
+# 2
+C: No sofá da sala, sete vogais cantoras ensaiam. O E e o O se dividem em dois: um abre a boca de um jeito largo (È, Ò), o outro fecha em biquinho (É, Ó). Nenhuma delas usa o nariz, e a última nota nunca some: o O final é sempre «ô», jamais «u».
+A: Sete cantoras no sofá = sete sons de vogal ; Nariz tampado = nada de vogal nasal ; Última nota inteira = o final é O, nunca U
+R: 5 letras = 7 sons (a, è, é, i, ò, ó, u) ; final em o = soa O de verdade: gatto, libro, tutto ; final em e = soa E de verdade: notte, sole, cane ; sem som nasal = canto se diz «kan-to», com N claro ; regra geral = o italiano se lê quase como se escreve
+P: gatto = GÁT-to (nunca «gátu») ; notte = NÓT-te (nunca «nóti») ; bene = BÉ-ne ; canto = KÁN-to (sem nariz)
+X: Il gatto dorme sul divano. | La notte è bella e calma. | Canto una canzone italiana. | Il pane è sul tavolo.
+Y: O gato dorme no sofá. | A noite é bonita e calma. | Eu canto uma canção italiana. | O pão está na mesa.
+L: Il ___ dorme sul divano. [gato] = gatto | Dois T e O final bem claro: GÁT-to. | O gato dorme no sofá.
+M: Como termina a palavra «notte»? {Com E claro: NÓT-te*/Com som de I: NÓT-ti/Sem vogal: NÓT} | No Brasil o E final vira I; em italiano ele continua E.
+E: Il gatu dorme. => Il gatto dorme. | O final é O, na fala e na escrita, e o T é duplo. | O gato dorme.
+T: A noite é bonita. => La notte è bella. | Notte termina em E, e bella tem dois L.
+F: Leia em voz alta, sem deixar o final virar I ou U: gatto, libro, notte, cane, sole, tutto. Depois escreva uma frase com duas delas.
+
+// Aula 3: Pronúncia: ch, gh, sc, h
+# 3
+C: Na mesa de centro, uma chave (chiave) e um copo cheio de gelo (ghiaccio) dançam de mãos dadas com um H de borracha. O H não fala, mas endurece quem toca nele: C vira K, G vira o G de «guerra». Do lado, um peixe (pesce) pede silêncio: «xxxi!».
+A: Chave com H de borracha = chi e che soam KI e KE ; Copo de gelo = ghi e ghe soam GUI e GUE ; Peixe que pede silêncio = sci e sce soam XI e XE
+R: che, chi = KE, KI (che, chiave, perché) ; ghe, ghi = GUE, GUI (ghiaccio, spaghetti) ; sce, sci = XE, XI (pesce, sci) ; sche, schi = SKE, SKI (bruschetta, maschio) ; h sozinho = mudo (ho, hanno, hotel)
+P: chiave = KIÁ-ve ; ghiaccio = GUIÁT-tcho ; pesce = PÊ-xe ; bruschetta = brus-KÊT-ta
+X: Dove sono le chiavi? | Vorrei un bicchiere d'acqua con ghiaccio. | Il pesce è fresco. | Mangio una bruschetta al pomodoro.
+Y: Onde estão as chaves? | Eu queria um copo de água com gelo. | O peixe está fresco. | Eu como uma bruschetta de tomate.
+L: Dove sono le ___? [chaves] = chiavi | CHI soa KI: KIÁ-vi. | Onde estão as chaves?
+M: Como se diz «bruschetta»? {brus-KÊT-ta*/bru-XÊT-ta/brus-TCHÊT-ta} | SCHE soa SKE, porque o H endurece o C.
+E: Mangio gli spagetti. => Mangio gli spaghetti. | Sem o H, GE soaria DJE. O H guarda o som de GUE. | Eu como espaguete.
+T: O peixe está fresco. => Il pesce è fresco. | SCE soa XE: PÊ-xe. Aqui o italiano usa è, não um verbo «estar».
+F: Escreva uma lista de compras com cinco palavras que tenham CH, GH ou SC, e leia em voz alta.
+
+// Aula 4: Saudações básicas
+# 4
+C: Na estante com TV, um sol e uma lua apresentam o jornal. O sol diz «Buongiorno!» até o começo da tarde e, na despedida, «Buona giornata!». Quando escurece, a lua assume: «Buonasera!» ao chegar, «Buona serata!» ao sair e «Buonanotte!» só para quem vai dormir.
+A: Sol apresentador = buongiorno ao chegar ; Lua de microfone = buonasera ao chegar ; Travesseiro na estante = buonanotte só para dormir
+R: ao chegar, de dia = buongiorno ; ao chegar, no fim da tarde e à noite = buonasera ; ao sair = buona giornata, buona serata ; antes de dormir = buonanotte ; a qualquer hora, entre amigos = ciao
+P: buongiorno = buon-DJÓR-no ; buonasera = buo-na-SÊ-ra ; giornata = djor-NÁ-ta ; buonanotte = buo-na-NÓT-te
+X: Buongiorno, signora Rossi! | Grazie e buona giornata! | Buonasera, un tavolo per due. | Vado a dormire, buonanotte!
+Y: Bom dia, senhora Rossi! | Obrigado e tenha um bom dia! | Boa noite, uma mesa para dois. | Vou dormir, boa noite!
+L: Vado a dormire, ___! [boa noite, ao deitar] = buonanotte / buona notte | Buonanotte é só para quem vai dormir. | Vou dormir, boa noite!
+M: São oito da noite e você entra em um restaurante. O que diz? {Buonasera*/Buonanotte/Buona giornata} | Ao chegar à noite: buonasera. Buonanotte seria «vou dormir».
+E: Buonanotte, un tavolo per due. => Buonasera, un tavolo per due. | Para cumprimentar à noite use buonasera. | Boa noite, uma mesa para dois.
+T: Obrigado e tenha um bom dia! => Grazie e buona giornata! / Grazie, buona giornata! | Buona giornata é a despedida; buongiorno é o cumprimento.
+F: Escreva o que você diria ao porteiro de manhã, ao garçom à noite e a alguém da família antes de dormir.
+
+// Aula 5: Saudações formais e informais
+# 5
+C: Na janela com relógio, dois vizinhos se cumprimentam. Um usa gravata: «Salve! Come sta?». O outro está de chinelo: «Ciao! Come stai?». O relógio bate e os dois se despedem: a gravata diz «Arrivederci!», o chinelo diz «Ciao ciao, a dopo!».
+A: Vizinho de gravata = Lei: come sta? arrivederci ; Vizinho de chinelo = tu: come stai? ciao ; Relógio da despedida = a dopo, a domani, a presto
+R: informal = Ciao! Come stai? ; formal = Buongiorno! Come sta? ; serve para os dois = Salve! ; responder = Bene, grazie. E tu? / E Lei? ; despedir-se = arrivederci (formal), ciao (informal), a dopo, a domani, a presto
+P: ciao = TCHÁ-o ; come stai = KÔ-me STÁI ; arrivederci = ar-ri-ve-DÊR-tchi ; salve = SÁL-ve
+X: Ciao Marco, come stai? | Buongiorno dottore, come sta? | Sto bene, grazie, e tu? | Arrivederci, a domani!
+Y: Oi, Marco, como você está? | Bom dia, doutor, como o senhor está? | Estou bem, obrigado, e você? | Até logo, até amanhã!
+L: Buongiorno signora, come ___? [está, formal] = sta | Com Lei (formal) o verbo é sta. Com tu é stai. | Bom dia, senhora, como a senhora está?
+M: Você encontra o seu médico na rua. O que diz? {Buongiorno, come sta?*/Ciao, come stai?/Buonanotte, come sta?} | Com quem se trata por Lei: buongiorno e come sta.
+E: Sono bene, grazie. => Sto bene, grazie. | Para saúde e ânimo o italiano usa stare: sto bene. | Estou bem, obrigado.
+T: Até amanhã! => A domani! / Ci vediamo domani! | A + dia ou momento: a domani, a lunedì, a dopo.
+F: Escreva dois diálogos de quatro falas: um com um amigo (tu) e um com uma vizinha idosa (Lei).
+
+// Aula 6: Apresentação pessoal
+# 6
+C: Você abre a porta e um carteiro sorridente entrega um crachá em branco: «Piacere!». Você escreve com letras grandes: Mi chiamo..., Sono brasiliano, Abito a..., Ho ... anni. A cada linha preenchida, o carteiro aperta a sua mão com mais força.
+A: Crachá em branco = mi chiamo ; Aperto de mão = piacere ; Bolo com velinhas na entrada = ho ... anni
+R: nome = Mi chiamo Ana / Sono Ana ; origem = Sono brasiliano, sono brasiliana, vengo dal Brasile ; cidade = Abito a Goiânia ; idade = Ho trent'anni (com AVERE) ; ao conhecer alguém = Piacere! Molto piacere!
+P: mi chiamo = mi KIÁ-mo ; piacere = pia-TCHÊ-re ; brasiliano = bra-zi-LIÁ-no ; abito = Á-bi-to
+X: Mi chiamo Laura e sono brasiliana. | Vengo dal Brasile e abito a Goiânia. | Ho trentadue anni. | Piacere di conoscerti!
+Y: Eu me chamo Laura e sou brasileira. | Eu venho do Brasil e moro em Goiânia. | Tenho trinta e dois anos. | Prazer em conhecer você!
+L: ___ trentadue anni. [tenho] = Ho | Idade vai com avere: ho trentadue anni. | Tenho trinta e dois anos.
+M: Como se diz «eu moro em Milão»? {Abito a Milano*/Abito in Milano/Moro a Milano} | Cidade vai com a: abito a Milano. Moro, em italiano, é «moreno».
+E: Io sono trenta anni. => Io ho trenta anni. / Ho trent'anni. / Io ho trent'anni. / Ho trenta anni. | Em italiano a idade se tem: avere, como em português. | Eu tenho trinta anos.
+T: Eu sou brasileiro. => Sono brasiliano. / Io sono brasiliano. | O pronome io é opcional: o verbo já mostra quem fala.
+L: Vengo ___ Brasile. [do] = dal | Da + il vira dal: vengo dal Brasile. | Eu venho do Brasil.
+F: Escreva a sua apresentação em cinco frases: nome, nacionalidade, cidade, idade e uma coisa que você faz.
+
+// Aula 7: Primeiros passos: essere e chiamarsi
+# 7
+C: No sofá, duas irmãs dividem as almofadas. A primeira, Essere, borda nas dela: SONO, SEI, È. A segunda, Chiamarsi, prende um espelhinho antes de cada nome: MI chiamo, TI chiami, SI chiama. Sem o espelhinho, a frase cai do sofá.
+A: Almofadas bordadas = sono, sei, è ; Espelhinho = mi, ti, si antes do verbo ; Etiqueta com pergunta = come ti chiami?
+R: essere = io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono ; chiamarsi = mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano ; perguntar informal = Come ti chiami? ; perguntar formal = Come si chiama?
+P: sei = SÊI ; è = É (aberto) ; ti chiami = ti KIÁ-mi ; siamo = si-Á-mo
+X: Come ti chiami? | Lei si chiama Giulia ed è italiana. | Noi siamo studenti. | Mi chiamo Paolo, e tu?
+Y: Como você se chama? | Ela se chama Giulia e é italiana. | Nós somos estudantes. | Eu me chamo Paolo, e você?
+L: Come ti ___? [chama, com tu] = chiami | Tu pede ti chiami. | Como você se chama?
+M: Lei ___ italiana. {è*/e/ha} | È, com acento, é o verbo. E, sem acento, é a conjunção «e».
+E: Io chiamo Paolo. => Io mi chiamo Paolo. / Mi chiamo Paolo. | Sem o mi, a frase diz «eu ligo para o Paolo». | Eu me chamo Paolo.
+T: Nós somos estudantes. => Siamo studenti. / Noi siamo studenti. | Noi siamo; sem artigo antes da profissão.
+F: Apresente três pessoas da sua família com si chiama e è.
+
+// Aula 8: Artigos definidos (il, lo, la, i, gli, le)
+# 8
+C: Na mesa de centro, um tabuleiro com peças de artigo. IL é uma peça comum e serve para quase todo masculino. LO é uma peça torta, que só encaixa em palavras difíceis de começar: STudente, ZAino, PSicologo, GNomo, Yogurt. L' é um ímã que gruda em vogal.
+A: Peça comum = il, plural i ; Peça torta = lo, plural gli ; Ímã de vogal = l'amico, l'amica
+R: masculino comum = il libro, i libri ; masculino com s + consoante, z, ps, gn, y = lo studente, gli studenti ; masculino com vogal = l'amico, gli amici ; feminino = la casa, le case ; feminino com vogal = l'amica, le amiche
+P: gli = LHI ; lo studente = lo stu-DÉN-te ; lo zaino = lo DZÁI-no ; gli amici = LHI a-MÍ-tchi
+X: Lo studente apre il libro. | Gli amici arrivano alle otto. | Lo zaino è sotto il tavolo. | Le case del centro sono belle.
+Y: O estudante abre o livro. | Os amigos chegam às oito. | A mochila está embaixo da mesa. | As casas do centro são bonitas.
+L: ___ zaino è nuovo. [a mochila: qual artigo?] = Lo | Zaino começa com Z: lo zaino, gli zaini. | A mochila é nova.
+L: ___ amici di Marco sono simpatici. [os] = Gli | Masculino plural com vogal: gli. | Os amigos do Marco são simpáticos.
+M: ___ libro è sul divano. {Il*/Lo/L'} | Libro começa com uma consoante simples: il libro.
+M: ___ studenti parlano italiano. {Gli*/I/Le} | S + consoante: lo studente, gli studenti.
+E: Il studente legge. => Lo studente legge. | S + consoante pede lo. | O estudante lê.
+T: Os livros estão na mesa. => I libri sono sul tavolo. / I libri stanno sul tavolo. | Il libro, i libri. Estar em um lugar, aqui, é essere.
+F: Escreva dez objetos da sua sala com o artigo certo, no singular e no plural.
+
+// Aula 9: Artigos indefinidos (un, uno, un', una)
+# 9
+C: Na estante, quatro porta-retratos numerados. UN tem um gato simples. UNO tem um espelho torto (uno specchio) e um zoológico. UNA mostra uma casa. No último, UN' vem com um apóstrofo pendurado como brinco: só amigas e ideias podem usar.
+A: Porta-retrato do gato = un para quase todo masculino ; Espelho torto = uno com s + consoante e z ; Brinco de apóstrofo = un' só no feminino com vogal
+R: masculino comum e com vogal = un gatto, un amico (sem apóstrofo) ; masculino com s + consoante, z, ps, gn = uno specchio, uno zio ; feminino = una casa ; feminino com vogal = un'amica, un'idea
+P: uno specchio = u-no SPÉK-kio ; un'idea = u-ni-DÊ-a ; uno zio = u-no DZÍ-o ; un amico = u-na-MÍ-ko
+X: Ho un amico a Roma. | C'è uno specchio in bagno. | Giulia è un'amica di mia sorella. | Ho un'idea per stasera.
+Y: Tenho um amigo em Roma. | Tem um espelho no banheiro. | A Giulia é uma amiga da minha irmã. | Tenho uma ideia para hoje à noite.
+L: Compro ___ specchio per il bagno. [um] = uno | S + consoante: uno specchio. | Eu compro um espelho para o banheiro.
+M: Marta è ___ amica di Laura. {un'*/un/uno} | Feminino com vogal: un'amica, com apóstrofo.
+E: Marco è un'amico di Roma. => Marco è un amico di Roma. | No masculino não há apóstrofo: un amico. | Marco é um amigo de Roma.
+T: Eu tenho uma ideia. => Ho un'idea. / Io ho un'idea. | Idea é feminina e começa com vogal: un'idea.
+F: Escreva oito frases curtas com «ho» + un, uno, una ou un' e coisas que você tem.
+
+// Aula 10: Singular e plural dos substantivos
+# 10
+C: Pela janela, o vento troca a última letra de tudo. O gattO vira gattI, a casA vira casE, o canE vira canI. Só três coisas seguram firme no parapeito e não mudam: a cittÀ com acento, o baR estrangeiro e a foto, que é apelido.
+A: Vento na janela = a última vogal muda ; Cidade, bar e foto no parapeito = não mudam ; Relógio com dois H = amiche, laghi guardam o som
+R: o → i = libro, libri ; a → e = casa, case ; e → i (os dois gêneros) = cane, cani; notte, notti ; não mudam = città, caffè, bar, foto, cinema ; ca, ga → che, ghe = amica, amiche; riga, righe
+P: gatti = GÁT-ti ; case = KÁ-ze ; amiche = a-MÍ-ke ; città = tchit-TÁ
+X: I gatti dormono sulle sedie. | Le città italiane sono antiche. | Due caffè e due bicchieri d'acqua. | Le mie amiche hanno tre cani.
+Y: Os gatos dormem nas cadeiras. | As cidades italianas são antigas. | Dois cafés e dois copos de água. | As minhas amigas têm três cachorros.
+L: Ho due ___ e un cane. [gatos] = gatti | O vira I: gatto, gatti. | Tenho dois gatos e um cachorro.
+M: Qual é o plural de «la città»? {le città*/le citte/le cittàs} | Palavra com acento no final não muda; quem mostra o plural é o artigo.
+E: Le mie amice sono a Roma. => Le mie amiche sono a Roma. | O H guarda o som de K: amica, amiche. | As minhas amigas estão em Roma.
+T: Dois cafés, por favor. => Due caffè, per favore. / Due caffè, per piacere. | Caffè não muda no plural.
+L: Le ___ sono lunghe in inverno. [noites] = notti | E vira I: notte, notti. | As noites são longas no inverno.
+F: Escolha dez objetos da casa e escreva cada um no singular e no plural, com artigo.
+
+// Aula 11: Pronomes pessoais sujeito
+# 11
+C: Atrás da porta há seis casacos pendurados, cada um com um nome: IO, TU, LUI/LEI, NOI, VOI, LORO. O casaco LEI tem duas versões: um comum, para «ela», e um elegante, com L maiúsculo, para tratar alguém com respeito. Na maioria dos dias ninguém veste casaco: o verbo já basta.
+A: Seis casacos = io, tu, lui, lei, noi, voi, loro ; Casaco elegante = Lei formal ; Cabide vazio = o pronome quase sempre some
+R: io = eu ; tu = você, com amigos ; lui, lei = ele, ela ; Lei = o senhor, a senhora (verbo na 3ª pessoa) ; noi = nós ; voi = vocês ; loro = eles, elas
+P: io = Í-o ; lui = LÚ-i ; lei = LÉ-i ; voi = VÓI
+X: Io sono di Goiânia, e tu? | Lei è la signora Bianchi? | Noi parliamo e voi ascoltate. | Loro abitano a Torino.
+Y: Eu sou de Goiânia, e você? | A senhora é a senhora Bianchi? | Nós falamos e vocês escutam. | Eles moram em Turim.
+L: ___ siete brasiliani? [vocês] = Voi | Voi = vocês: voi siete. | Vocês são brasileiros?
+M: Como você trata um cliente que não conhece? {Lei*/Tu/Voi} | Lei, com o verbo na terceira pessoa: Lei è, Lei ha.
+E: Tu è italiano? => Tu sei italiano? / Sei italiano? | Com tu o verbo é sei. É a confusão com o «você é» do português. | Você é italiano?
+T: Eles moram em Turim. => Loro abitano a Torino. / Abitano a Torino. | Loro serve para eles e elas; cidade vai com a.
+F: Escreva uma frase com cada pronome (io, tu, lui, lei, noi, voi, loro). Depois leia tudo sem os pronomes.
+
+// Aula 12: Presente: essere e avere
+# 12
+C: No sofá, dois gêmeos disputam o controle remoto. ESSERE diz quem as coisas são e onde estão. AVERE guarda tudo no bolso: idade, fome, sede, frio. Quando AVERE abre o bolso, sai um H mudo de ho, hai, ha e hanno.
+A: Gêmeo que aponta = essere: quem é, onde está ; Gêmeo dos bolsos = avere: idade, fome, frio ; H mudo que cai do bolso = ho, hai, ha, hanno
+R: essere = sono, sei, è, siamo, siete, sono ; avere = ho, hai, ha, abbiamo, avete, hanno ; avere fame, sete, sonno = estar com fome, sede, sono ; avere freddo, caldo, paura, fretta = estar com frio, calor, medo, pressa ; essere stanco, contento = estar cansado, contente
+P: ho = Ó ; hai = ÁI ; abbiamo = ab-bi-Á-mo ; hanno = ÁN-no
+X: Ho fame e ho sete. | Noi abbiamo una casa piccola. | Marta è stanca ma contenta. | I bambini hanno freddo.
+Y: Estou com fome e com sede. | Nós temos uma casa pequena. | A Marta está cansada, mas contente. | As crianças estão com frio.
+L: Noi ___ due figli. [temos] = abbiamo | Noi abbiamo, com dois B. | Nós temos dois filhos.
+L: Tu ___ molto simpatico. [é] = sei | Tu sei. | Você é muito simpático.
+M: Os meninos estão com frio: «I bambini ___ freddo». {hanno*/sono/stanno} | Frio, fome e sono vão com avere: hanno freddo.
+M: Marta ___ stanca. {è*/ha/sta con} | Com adjetivo, essere: è stanca.
+E: Sono con fame. => Ho fame. / Io ho fame. | Em italiano a fome se tem: ho fame. | Estou com fome.
+T: Você está com sono? => Hai sonno? / Tu hai sonno? | Hai sonno, com avere.
+F: Escreva como você está agora em quatro frases: duas com essere (adjetivos) e duas com avere (fome, sede, frio, sono...).
+
+// Aula 13: Essere vs stare
+# 13
+C: Na mesa de centro há duas gavetas. A gaveta ESSERE é enorme e guarda quase tudo: ser, estar em um lugar, estar cansado. A gaveta STARE é pequena e tem só três coisas: um termômetro (sto bene, sto male), um relógio correndo (sto mangiando) e uma cadeira de quem fica parado (sto a casa).
+A: Gaveta enorme = essere para ser e para quase todo estar ; Termômetro = sto bene, sto male ; Relógio correndo = sto mangiando
+R: essere = identidade, lugar e estado: sono a casa, sono stanco ; stare = saúde e ânimo: sto bene ; stare + gerúndio = ação de agora: sto leggendo ; stare = ficar, permanecer: oggi sto a casa ; presente de stare = sto, stai, sta, stiamo, state, stanno
+P: sto = STÓ ; stiamo = sti-Á-mo ; stanno = STÁN-no ; leggendo = led-DJÉN-do
+X: Come stai? Sto benissimo. | Il telefono è sul tavolo. | Sono stanco ma sto bene. | Oggi sto a casa e studio.
+Y: Como você está? Estou ótimo. | O telefone está na mesa. | Estou cansado, mas estou bem. | Hoje fico em casa e estudo.
+L: Oggi non ___ bene, ho la febbre. [estou] = sto | Saúde vai com stare. | Hoje não estou bem, estou com febre.
+M: Dove ___ il telefono? {è*/sta bene/ha} | Lugar das coisas: essere. Dov'è, dove è.
+E: Sto stanco oggi. => Sono stanco oggi. / Oggi sono stanco. | Com adjetivo, o italiano usa essere: sono stanco. | Estou cansado hoje.
+T: Estou em casa. => Sono a casa. / Sono in casa. / Sto a casa. | Sono a casa diz onde você está; sto a casa também pode dizer «vou ficar em casa».
+F: Escreva cinco frases com «estar» em português e traduza cada uma, escolhendo entre essere e stare.
+
+// Aula 14: Verbos regulares (-are, -ere, -ire)
+# 14
+C: Na TV da estante passa um programa de culinária com três panelas: ARE (parlare), ERE (scrivere), IRE (dormire). O chef joga o mesmo tempero nas três: O para mim, I para você, IAMO para nós. Em algumas panelas de IRE ele ainda põe uma pitada de ISC: finISCo, capISCo.
+A: Três panelas = -are, -ere, -ire ; Tempero igual = -o, -i, -iamo ; Pitada de ISC = finisco, capisco
+R: parlare = parlo, parli, parla, parliamo, parlate, parlano ; scrivere = scrivo, scrivi, scrive, scriviamo, scrivete, scrivono ; dormire = dormo, dormi, dorme, dormiamo, dormite, dormono ; capire = capisco, capisci, capisce, capiamo, capite, capiscono ; -care e -gare = cerchi, paghi (o H guarda o som)
+P: parlano = PÁR-la-no ; scrivono = SKRÍ-vo-no ; capisco = ka-PÍS-ko ; capisci = ka-PÍ-xi
+X: Io parlo portoghese e italiano. | Lucia scrive una mail al capo. | I bambini dormono già. | Non capisco questa parola.
+Y: Eu falo português e italiano. | A Lucia escreve um e-mail para o chefe. | As crianças já estão dormindo. | Não entendo esta palavra.
+L: Noi ___ italiano. [parlare] = parliamo | Noi termina sempre em -iamo. | Nós falamos italiano.
+L: Lui non ___ la domanda. [capire] = capisce | Capire leva -isc-: capisce, com som de X. | Ele não entende a pergunta.
+M: Loro ___ in un ristorante. {lavorano*/lavorono/lavoran} | Verbo em -are com loro: -ano, lavorano. A força fica no «vo»: la-VÔ-ra-no.
+E: I bambini dormeno. => I bambini dormono. | Verbo em -ire e -ere com loro: -ono. | As crianças dormem.
+T: Você fala português? => Parli portoghese? / Tu parli portoghese? | Tu termina em -i: parli.
+M: Tu ___ sempre il conto. {paghi*/pagi/paga} | O H guarda o som de GUI: paghi.
+F: Conjugue em voz alta um verbo de cada grupo (lavorare, leggere, aprire) e escreva uma frase com cada um.
+
+// Aula 15: Prática: verbos regulares
+# 15
+C: Pela janela, o dia passa em câmera rápida, e cada hora do relógio acende um verbo: às 7 mi alzo e preparo il caffè, às 9 prendo l'autobus, ao meio-dia mangio, às 18 torno a casa, às 23 dormo. Quem erra a terminação faz o ponteiro parar.
+A: Relógio de verbos = um verbo por hora ; Xícara das sete = preparo il caffè ; Ponteiro que para = a terminação mostra a pessoa
+R: rotina no presente = lavoro dalle nove alle cinque ; ação de agora também = Che fai? Preparo la cena. ; futuro próximo com hora = Domani parto alle sei. ; negativa = non antes do verbo: non lavoro il sabato ; pergunta = mesma ordem, só muda a entonação: Lavori domani?
+P: prendo = PRÉN-do ; lavori = la-VÔ-ri ; torniamo = tor-ni-Á-mo ; prendono = PRÉN-do-no
+X: Prendo l'autobus alle nove. | Voi mangiate a casa o fuori? | Domani parto alle sei. | Non lavoriamo il sabato.
+Y: Pego o ônibus às nove. | Vocês comem em casa ou fora? | Amanhã eu parto às seis. | Não trabalhamos aos sábados.
+L: Marco e Anna ___ il treno ogni giorno. [prendere] = prendono | Loro em -ere: -ono. | O Marco e a Anna pegam o trem todo dia.
+L: Voi ___ in ufficio? [lavorare] = lavorate | Voi em -are: -ate. | Vocês trabalham no escritório?
+M: Tu ___ la porta, per favore? {apri*/apre/aprono} | Tu termina em -i: apri.
+E: Io no lavoro il sabato. => Io non lavoro il sabato. / Non lavoro il sabato. | A negação antes do verbo é non. No é só a resposta. | Eu não trabalho aos sábados.
+T: Amanhã eu parto às seis. => Domani parto alle sei. / Parto domani alle sei. | O presente serve para o futuro próximo.
+F: Descreva o seu dia em seis frases, cada uma com um verbo regular diferente e uma hora.
+
+// Aula 16: Verbo andare no presente
+# 16
+C: A porta de entrada está cheia de sapatos prontos para sair. O tênis diz VADO, a sandália diz VAI, a bota diz VA. Os sapatos em par andam regulares: ANDIAMO, ANDATE. No tapete, três setas: A para cidade e casa, IN para país, DA para a casa de alguém.
+A: Sapatos na porta = vado, vai, va, vanno ; Par de sapatos iguais = andiamo, andate ; Três setas no tapete = a, in, da
+R: andare = vado, vai, va, andiamo, andate, vanno ; a + cidade, casa, scuola = vado a Roma, a casa ; in + país, meio de transporte = vado in Italia, in treno ; da + pessoa = vado dal medico, da Marco ; andare a + verbo = vado a fare la spesa
+P: vado = VÁ-do ; vanno = VÁN-no ; andiamo = an-di-Á-mo ; vai = VÁI
+X: Vado a casa a piedi. | Andiamo in Italia a luglio. | Loro vanno al cinema stasera. | Vai a fare la spesa?
+Y: Vou para casa a pé. | Vamos à Itália em julho. | Eles vão ao cinema hoje à noite. | Você vai fazer compras?
+L: Noi ___ al mare domani. [vamos] = andiamo | Noi andiamo é regular. | Nós vamos à praia amanhã.
+M: Quest'estate vado ___ Italia. {in*/a/per} | País vai com in; cidade vai com a.
+E: Vado mangiare con Laura. => Vado a mangiare con Laura. | Entre andare e outro verbo vai a. | Vou comer com a Laura.
+T: Eu vou ao médico. => Vado dal medico. / Io vado dal medico. | Ir à casa ou ao consultório de alguém é da: dal medico.
+L: I miei amici ___ a Roma in treno. [vão] = vanno | Loro vanno, com dois N. | Os meus amigos vão a Roma de trem.
+F: Escreva para onde você vai esta semana: cinco frases com vado a, vado in e vado da.
+
+// Aula 17: Números de 0 a 10.000
+# 17
+C: No sofá, uma fila de galinhas numeradas. De 1 a 16 cada uma tem nome próprio; a partir de 17 elas trocam de lugar (diciassette, diciotto, diciannove). Nas dezenas, UNO e OTTO são tão gulosos que comem a vogal da vizinha: ventuno, ventotto. No fim, MILLE bota um ovo e vira DUEMILA.
+A: Galinhas com nome = 1 a 16 próprios ; UNO e OTTO gulosos = ventuno, ventotto ; Ovo do MILLE = duemila, tremila
+R: 0 a 10 = zero, uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci ; 11 a 19 = undici, dodici, tredici, quattordici, quindici, sedici, diciassette, diciotto, diciannove ; dezenas = venti, trenta, quaranta, cinquanta, sessanta, settanta, ottanta, novanta ; perdem a vogal = ventuno, ventotto, trentuno ; 100, 1.000, 2.000 = cento, mille, duemila
+P: undici = ÚN-di-tchi ; diciassette = di-tchas-SÉT-te ; ventuno = ven-TÚ-no ; duemila = due-MÍ-la
+X: Il biglietto costa ventotto euro. | Ho cento messaggi da leggere. | Questa casa ha duecento anni. | L'affitto è di mille euro.
+Y: O bilhete custa vinte e oito euros. | Tenho cem mensagens para ler. | Esta casa tem duzentos anos. | O aluguel é de mil euros.
+L: Il biglietto costa ___ euro. [21] = ventuno / ventun | Venti perde o I antes de uno: ventuno. | O bilhete custa vinte e um euros.
+M: Como se diz 2.000? {duemila*/duemille/due mil} | Mille só vale para 1.000; no plural é mila.
+E: Ho ventiotto anni. => Ho ventotto anni. | Venti perde o I antes de otto: ventotto. | Tenho vinte e oito anos.
+T: O aluguel custa mil euros. => L'affitto costa mille euro. | Euro não muda no plural, e mille vai sem «um».
+L: Diciassette, ___, diciannove. [18] = diciotto | Diciotto, com dois T. | Dezessete, dezoito, dezenove.
+F: Escreva por extenso a sua idade, o número da sua casa, o ano em que você nasceu e o preço de três coisas.
+
+// Aula 18: Dias, meses e estações
+# 18
+C: Na mesa de centro, um calendário de pano com sete meias (os dias, quase todas com acento no final: lunedì, martedì...) e quatro toalhinhas coloridas (as estações). A meia de domingo é a única cor-de-rosa: LA domenica. Todas as letras são minúsculas, até as dos meses.
+A: Sete meias = os dias, com acento em -dì ; Meia cor-de-rosa = la domenica é feminina ; Quatro toalhinhas = primavera, estate, autunno, inverno
+R: dias = lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica ; sem preposição = lunedì vado (nesta segunda) ; hábito = il lunedì studio (toda segunda) ; meses = gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre ; estações = in primavera, in estate, in autunno, in inverno
+P: lunedì = lu-ne-DÍ ; giovedì = djo-ve-DÍ ; luglio = LÚ-lho ; gennaio = djen-NÁI-o
+X: Lunedì ho lezione di italiano. | La domenica pranzo con la famiglia. | Il mio compleanno è a giugno. | In estate fa molto caldo.
+Y: Na segunda tenho aula de italiano. | Aos domingos almoço com a família. | O meu aniversário é em junho. | No verão faz muito calor.
+L: ___ domenica pranzo con i miei. [todo domingo: qual artigo?] = La | Domenica é feminina, e o artigo mostra hábito. | Aos domingos almoço com os meus pais.
+M: «Todas as quintas» é: {il giovedì*/in giovedì/giovedì prossimo} | Artigo + dia = hábito. Sem artigo é só a próxima quinta.
+E: In lunedì vado al mercato. => Lunedì vado al mercato. / Il lunedì vado al mercato. | Dia da semana não leva in. | Na segunda vou ao mercado.
+T: Eu nasci em julho. => Sono nato a luglio. / Sono nata a luglio. / Io sono nato a luglio. / Io sono nata a luglio. / Sono nato in luglio. / Sono nata in luglio. | Mês vai com a (ou in). Nascere pede essere: sono nato, sono nata.
+F: Escreva a sua semana: uma frase para cada dia, usando «il» ou «la» para o que você faz sempre.
+
+// Aula 19: Como dizer as horas
+# 19
+C: Na TV da estante, um relógio gigante apresenta o programa. Quase sempre ele fala no plural: «Sono le tre!». Só três convidados sozinhos falam no singular: È l'una, È mezzogiorno, È mezzanotte. Nos intervalos, ele corta uma pizza: E UN QUARTO, E MEZZA, MENO UN QUARTO.
+A: Relógio no plural = sono le tre ; Três convidados sozinhos = è l'una, è mezzogiorno, è mezzanotte ; Pizza cortada = e un quarto, e mezza, meno un quarto
+R: perguntar = Che ore sono? Che ora è? ; responder = Sono le due. È l'una. ; frações = e un quarto (15), e mezza (30), meno un quarto (45) ; a que horas = A che ora? Alle otto. All'una. ; intervalo = dalle nove alle cinque
+P: che ore sono = ke Ó-re SÔ-no ; mezza = MÉD-dza ; mezzogiorno = med-dzo-DJÓR-no ; quarto = KUÁR-to
+X: Che ore sono? Sono le sette e mezza. | Il film comincia alle nove. | È l'una e un quarto. | Lavoro dalle nove alle cinque.
+Y: Que horas são? São sete e meia. | O filme começa às nove. | É uma e quinze. | Trabalho das nove às cinco.
+L: Il treno parte ___ otto. [às] = alle | A + le vira alle: alle otto. | O trem sai às oito.
+M: São 13h. O que você diz? {È l'una*/Sono l'una/Sono le una} | Uma hora é singular: è l'una.
+E: È le tre e mezza. => Sono le tre e mezza. | A partir das duas, plural: sono le. | São três e meia.
+T: A que horas você acorda? => A che ora ti svegli? / A che ora ti alzi? | A che ora, no singular.
+L: Sono le dieci meno un ___. [quinze para as dez] = quarto | Meno un quarto = quinze para. | São quinze para as dez.
+F: Escreva a hora em que você faz cinco coisas do dia, usando alle, all' e dalle... alle.
+
+// Aula 20: Preposições simples (di, a, da, in, con, su, per, tra/fra)
+# 20
+C: Pela janela com relógio, oito passarinhos pousam no fio, cada um com uma placa: DI, A, DA, IN, CON, SU, PER, TRA. Tra e Fra são gêmeos idênticos. O DA é o mais viajado: conta de onde veio, há quanto tempo e na casa de quem está.
+A: Oito passarinhos no fio = di, a, da, in, con, su, per, tra ; Gêmeos idênticos = tra e fra ; Passarinho de mochila = da: origem, tempo, casa de alguém
+R: di = de quem, de que: la casa di Anna, di legno ; a = cidade, hora, para quem: a Roma, alle tre, a Marco ; da = origem, desde, casa de alguém: da Milano, da due anni, da Lucia ; in = país, lugar, transporte: in Italia, in ufficio, in treno ; con, su, per, tra/fra = com, sobre, para, entre ou daqui a
+P: di = DI (nunca «dji») ; tra = TRÁ ; con = KÔN ; per = PÉR
+X: Studio italiano da due mesi. | Il treno arriva tra dieci minuti. | Questo regalo è per te. | Vado a Firenze con mia sorella.
+Y: Estudo italiano há dois meses. | O trem chega daqui a dez minutos. | Este presente é para você. | Vou a Florença com a minha irmã.
+L: Studio italiano ___ due mesi. [há] = da | Tempo que começou no passado e continua: da + presente. | Estudo italiano há dois meses.
+M: Il treno arriva ___ dieci minuti. {tra*/da/di} | Daqui a = tra ou fra.
+E: Questa è la macchina da Paolo. => Questa è la macchina di Paolo. | Posse é di. Da seria «vem do Paolo». | Este é o carro do Paolo.
+T: Este presente é para você. => Questo regalo è per te. | Destinatário: per + te.
+L: La casa ___ Anna è grande. [da, posse] = di | Posse: di + nome. | A casa da Anna é grande.
+F: Escreva oito frases sobre a sua vida, uma com cada preposição: di, a, da, in, con, su, per, tra.

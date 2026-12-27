@@ -11,26 +11,26 @@ const RAIZ = path.resolve(__dirname, '../..');
 const curso = JSON.parse(fs.readFileSync(path.join(RAIZ, 'data/curso.json'), 'utf8'));
 const aula1 = curso.aulas.find(a => a.id === 1);
 // horários locais: o intervalo conta dias de calendário do aparelho (o teste vale em qualquer fuso)
-const OK = { frase: "La mañana es muy bonita", veredito: 'correta', correcoes: [{ t: new Date(2026, 11, 10, 12).toISOString(), origem: 'local', motivo: 'ok', assistida: false }] };
+const OK = { frase: "La lettera acca è muta", veredito: 'correta', correcoes: [{ t: new Date(2026, 11, 10, 12).toISOString(), origem: 'local', motivo: 'ok', assistida: false }] };
 const em = (d, h = 12) => new Date(2026, 11, d, h);
 
 test('a palavra escondida é a primeira da frase que aparece na regra da aula', () => {
-  assert.equal(Fr.palavraAlvo("La mañana es muy bonita", aula1), "mañana");
-  assert.equal(Fr.palavraAlvo('Vamos a un hotel en Madrid', aula1), 'hotel');
+  assert.equal(Fr.palavraAlvo("La lettera acca è muta", aula1), "lettera");
+  assert.equal(Fr.palavraAlvo('Ho una casa con due piani', aula1), 'due');
 });
 
 test('sem palavra da regra, escolhe a mais longa que sirva; frase curta demais não vira lacuna', () => {
-  assert.equal(Fr.palavraAlvo('Mi hermano juega al fútbol hoy', { regra: [], exemplos: [] }), 'hermano');
-  assert.equal(Fr.palavraAlvo('Yo soy Ana', aula1), null);                 // 3 palavras: curta demais
-  assert.equal(Fr.palavraAlvo('Yo soy de la', { regra: [], exemplos: [] }), null);
+  assert.equal(Fr.palavraAlvo('Mio fratello gioca a calcio oggi', { regra: [], exemplos: [] }), 'fratello');
+  assert.equal(Fr.palavraAlvo('Io sono Ana', aula1), null);                 // 3 palavras: curta demais
+  assert.equal(Fr.palavraAlvo('Io sono di la', { regra: [], exemplos: [] }), null);
 });
 
 test('mascarar troca só a palavra inteira, mantendo maiúsculas e o resto', () => {
-  assert.equal(Fr.mascarar("La mañana es muy bonita", "mañana"), 'La ___ es muy bonita');
-  assert.equal(Fr.mascarar('Estudias mucho. Estudia más', 'estudia'), 'Estudias mucho. ___ más');
-  assert.equal(Fr.mascarar('El español', 'español'), 'El ___');
-  assert.equal(Fr.mascarar('Las españolas', 'español'), null);            // não é palavra inteira
-  assert.equal(Fr.mascarar('Está aquí', 'est'), null);                    // acento não separa palavra
+  assert.equal(Fr.mascarar("La lettera acca è muta", "lettera"), 'La ___ acca è muta');
+  assert.equal(Fr.mascarar('Studiate molto. Studia di più', 'studia'), 'Studiate molto. ___ di più');
+  assert.equal(Fr.mascarar('L’amico', 'amico'), 'L’___');
+  assert.equal(Fr.mascarar('Gli amiconi', 'amico'), null);            // não é palavra inteira
+  assert.equal(Fr.mascarar('È città', 'citt'), null);                    // acento não separa palavra
 });
 
 test('só uma frase aprovada e sem ajuda gera exercício', () => {
@@ -50,11 +50,11 @@ test('só uma frase aprovada e sem ajuda gera exercício', () => {
 test('o exercício é uma lacuna comum, com a frase do aluno na explicação e versão pelo texto', () => {
   const ex = Fr.exercicio(aula1, OK);
   assert.equal(ex.tipo, 'lacuna');
-  assert.equal(ex.frase, 'La ___ es muy bonita');
-  assert.deepEqual(ex.resposta, ["mañana"]);
-  assert.match(ex.explica, /La mañana es muy bonita/);
+  assert.equal(ex.frase, 'La ___ acca è muta');
+  assert.deepEqual(ex.resposta, ["lettera"]);
+  assert.match(ex.explica, /La lettera acca è muta/);
   assert.ok(Number.isInteger(ex.v) && ex.v > 0);
-  assert.notEqual(Fr.exercicio(aula1, { ...OK, frase: "La mañana es muy fría" }).v, ex.v);
+  assert.notEqual(Fr.exercicio(aula1, { ...OK, frase: "La lettera acca è chiara" }).v, ex.v);
 });
 
 test('intervalo mínimo: antes de 3 dias de calendário a frase não volta', () => {

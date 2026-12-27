@@ -3,39 +3,44 @@ const F = require('../../assets/core/fala.js'), P = require('../../assets/core/p
 const D = JSON.parse(fs.readFileSync(path.join(__dirname, '../../data/fala.json'))), C = JSON.parse(fs.readFileSync(path.join(__dirname, '../../data/curso.json')));
 
 test('números do reconhecedor viram palavras', () => {
-  assert.equal(F.norm('Me levanto a las 6:30'), 'me levanto a las seis y media');
-  assert.equal(F.norm('Son 205 €, ¿no?'), 'son doscientos cinco no');
-  assert.equal(F.norm('1999'), 'mil novecientos noventa y nueve');
-  assert.equal(F.norm('500'), 'quinientos');
+  assert.equal(F.norm('Mi alzo alle 6:30'), 'mi alzo alle sei e mezza');
+  assert.equal(F.norm('Sono 205 €, no?'), 'sono duecentocinque no');
+  assert.equal(F.norm('1999'), 'millenovecentonovantanove');
+  assert.equal(F.norm('21 e 28'), 'ventuno e ventotto');                    // perdem a vogal
+  assert.equal(F.norm('2023'), 'duemilaventitre');
+  assert.equal(F.numeros('333 4567'), 7); assert.equal(F.numeros('tre tre tre ventotto'), 4);
 });
 test('comparar: certa, quase e faltou', () => {
-  assert.equal(F.comparar('¿Dónde está el baño?', 'donde esta el baño').score, 100);
-  const r = F.comparar('Vivo en una ciudad pequeña', 'bibo en una pequeñas');
+  assert.equal(F.comparar("Dov'è il bagno?", 'dov è il bagno').score, 100);
+  const r = F.comparar('Abito in una città piccola', 'abito in un piccolo');
   assert.deepEqual(r.palavras.map(x => x.r), [2, 2, 2, 0, 1]);
-  assert.equal(F.comparar('Hoy es lunes', '').score, 0);
-  assert.equal(F.comparar('Son las 8:15', 'son las ocho y cuarto').score, 100);
+  assert.equal(F.comparar('Oggi è lunedì', '').score, 0);
+  assert.equal(F.comparar('Sono le 8:15', 'sono le otto e un quarto').score, 100);
+  assert.ok(F.comparar('Mio nonno', 'mio nono').score < 100, 'consoante dupla faz diferença');
 });
 test('toda resposta-modelo das conversas é aceita, e a de outra fala não', () => {
   assert.equal(D.conversas.length, 40);
   for (const c of D.conversas) for (const t of c.turnos) {
     for (const m of t.modelos) assert.ok(F.avaliarTurno(t, [m]).ok, `${c.id}: ${m}`);
-    assert.ok(!F.avaliarTurno(t, ['el perro verde salta']).ok, `${c.id}: aceita qualquer coisa em "${t.meta}"`);
+    assert.ok(!F.avaliarTurno(t, ['la giraffa verde salta']).ok, `${c.id}: aceita qualquer coisa em "${t.meta}"`);
     assert.ok(!F.avaliarTurno(t, []).ok);
-    if (F.melhor(t.modelos, t.es).score < 90) assert.ok(!F.avaliarTurno(t, [t.es]).ok, `${c.id}: aceita a pergunta repetida em "${t.es}"`);
-    for (const m of [...t.modelos, t.es]) assert.deepEqual(P.verificar(m), [], `portuliano falso em: ${m}`);
+    if (F.melhor(t.modelos, t.it).score < 90) assert.ok(!F.avaliarTurno(t, [t.it]).ok, `${c.id}: aceita a pergunta repetida em "${t.it}"`);
+    for (const m of [...t.modelos, t.it]) assert.deepEqual(P.verificar(m), [], `portuliano falso em: ${m}`);
   }
 });
 test('conversa aceita jeitos diferentes de dizer', () => {
-  const cafe = D.conversas[1].turnos[0];
-  assert.ok(F.avaliarTurno(cafe, ['quisiera un café con leche']).ok);
-  assert.ok(!F.avaliarTurno(cafe, ['un té']).ok);
-  const tel = D.conversas[3].turnos[4];
-  assert.ok(F.avaliarTurno(tel, ['es el 612 345 678']).ok);
-  assert.ok(F.avaliarTurno(tel, ['612345678']).ok);
+  const caffe = D.conversas[1].turnos[0];
+  assert.ok(F.avaliarTurno(caffe, ['per me un cappuccino']).ok);
+  assert.ok(!F.avaliarTurno(caffe, ['un tè']).ok);
+  const tel = D.conversas[19].turnos[4];
+  assert.ok(F.avaliarTurno(tel, ['è il 333 456 789']).ok);
+  assert.ok(F.avaliarTurno(tel, ['333456789']).ok);
+  assert.ok(!F.avaliarTurno(tel, ['non ho il telefono']).ok);
 });
 test('portuliano: acha os erros comuns', () => {
-  const casos = { 'Yo gusto de café': 'me gusta', 'Eu vou viajar em avião': 'yo', 'Soy cansado': 'estoy cansado', 'Voy viajar mañana': 'voy a viajar', 'En el lunes trabajo': 'el lunes', 'La gente hablan mucho': 'singular',
-    'Tengo muito trabajo': 'mucho', 'Me gusta los perros': 'gustan', 'Estoy con hambre': 'tengo hambre', 'Un viaje e una casa': 'y', 'Si tendría dinero viajaría': 'tuviera', 'Quiero que vienes': 'subjuntivo', 'La viaje fue buena': 'el viaje' };
+  const casos = { 'Io gosto de caffè': 'mi piace', 'Eu vou in aereo': 'io', 'Sto stanco': 'sono stanco', 'Vado mangiare fuori': 'vado a mangiare', 'In lunedì lavoro': 'lunedì', 'La gente parlano molto': 'singular', 'Tenho molto lavoro': 'ho',
+    'Mi piace i cani': 'piacciono', 'Sono con fame': 'avere', 'Ho andato al mare': 'essere', 'Se avrei tempo viaggerei': 'se avessi', 'Voglio che tu vieni': 'congiuntivo', 'La viaggio è lunga': 'il viaggio', 'La mia madre cucina': 'mia madre', 'Io sono trenta anni': 'ho',
+    'Vado in la cucina': 'nella', 'Ho un’amico': 'un amico', 'Qual’è il tuo nome?': 'qual è', "C'e un bar": 'c’è', 'Più migliore di me': 'migliore' };
   for (const [t, s] of Object.entries(casos)) assert.ok(P.verificar(t).some(a => a.sugestao.includes(s)), `${t} -> ${JSON.stringify(P.verificar(t))}`);
 });
 test('portuliano: nenhum alarme falso nos exemplos do curso', () => {
@@ -54,7 +59,7 @@ test('frases de memória: sobe e volta de caixa', () => {
 test('sessão: vencidas antes, até 6 novas, só de aulas praticadas', () => {
   const st = E.vazio(); for (const a of C.aulas.slice(0, 4)) st.aulas[a.id] = { status: 'concluido' };
   const todas = F.frases(st, C.aulas, D.conversas);
-  assert.ok(todas.length >= 12 && todas.every(x => x.pt && x.es[0]));
+  assert.ok(todas.length >= 12 && todas.every(x => x.pt && x.it[0]));
   assert.equal(F.sessao(st, todas, '2026-12-22T15:00:00Z').length, 6);
   F.responder(st, todas[0].id, false, '2026-12-20T15:00:00Z');
   const s = F.sessao(st, todas, '2026-12-22T15:00:00Z'); assert.equal(s[0].id, todas[0].id); assert.equal(s.length, 7);
@@ -65,7 +70,7 @@ test('estrelas, sequência e minuto', () => {
   assert.deepEqual(st.fala.conversas[1].estrelas, 3); assert.equal(st.fala.conversas[1].n, 2);
   F.contar(st, '2026-12-20'); F.contar(st, '2026-12-21', { n: 2, s: 9.6 });
   assert.equal(F.sequencia(st, '2026-12-22'), 2); assert.equal(st.fala.dias['2026-12-21'].s, 10);
-  const m = F.registrarMinuto(st, 1, 'Me llamo Ana y me gusta el café', 30, '2026-12-22T10:00:00Z'); assert.equal(m.porMinuto, 16); assert.equal(m.diferentes, 7);
+  const m = F.registrarMinuto(st, 1, 'Mi chiamo Ana e amo tanto il caffè', 30, '2026-12-22T10:00:00Z'); assert.equal(m.porMinuto, 16); assert.equal(m.diferentes, 8);
   assert.equal(F.proximaConversa(st, D.conversas).id, 2);
   assert.ok(F.valido(st.fala));
 });

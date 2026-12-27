@@ -16,7 +16,7 @@ class SR {
   abort() {}
 }
 window.SpeechRecognition = window.webkitSpeechRecognition = SR;
-Object.defineProperty(window, 'speechSynthesis', { value: { cancel() {}, getVoices() { return [{ lang: 'it-IT', name: 'Google español' }]; }, speak(u) { __falas.push(u.text); setTimeout(() => u.onend && u.onend(), 5); } } });
+Object.defineProperty(window, 'speechSynthesis', { value: { cancel() {}, getVoices() { return [{ lang: 'it-IT', name: 'Google italiano' }]; }, speak(u) { __falas.push(u.text); setTimeout(() => u.onend && u.onend(), 5); } } });
 window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
 """
 SEM_MIC = 'window.SpeechRecognition = window.webkitSpeechRecognition = undefined;'
@@ -47,10 +47,10 @@ def test_conversa_inteira_por_voz_com_ajuda_e_estrelas(falar):
     p = falar('#falar-conversa-2')
     p.click('[data-act=fl-cv-comecar]')
     for i, t in enumerate(D['conversas'][1]['turnos']):
-        p.wait_for_function('t => __falas.includes(t)', arg=t['es'])
+        p.wait_for_function('t => __falas.includes(t)', arg=t['it'])
         if i == 1:
             dizer(p, 'eu não sei', '.fl-res.no')
-            assert 'Em vez de “eu”, yo.' in p.inner_text('.fl-avisos')
+            assert 'Em vez de “eu”, io.' in p.inner_text('.fl-avisos')
             p.click('[data-act=fl-cv-ajuda]')
             p.click('[data-act=fl-cv-ver]')
             assert t['modelos'][0] in p.inner_text('.fl-vez')
@@ -60,7 +60,7 @@ def test_conversa_inteira_por_voz_com_ajuda_e_estrelas(falar):
     f = fala(p)
     assert f['conversas']['2']['estrelas'] == 1          # viu uma resposta
     assert f['cartoes']['C:2:1']['caixa'] == 0           # e ela volta nas frases de memória
-    assert sum(d['n'] for d in f['dias'].values()) == 7
+    assert sum(d['n'] for d in f['dias'].values()) == len(D['conversas'][1]['turnos']) + 1
     assert p.evaluate('(async () => Palacio.estado.validarCompleto(await Palacio.depuracao.salvo()))()') == []
 
 
@@ -90,7 +90,7 @@ def test_frases_de_memoria_erro_repete_e_contestacao(falar):
     p = falar('#falar-frases', estado=estado)
     p.wait_for_selector('#fl-mic')
     assert '1 de 4' in p.inner_text('.fl-cab')
-    dizer(p, 'cualquier cosa', '.fl-res.no')
+    dizer(p, 'qualunque cosa', '.fl-res.no')
     assert '1 de 5' in p.inner_text('.fl-cab')           # a errada volta no fim
     p.click('[data-act=fl-fr-certo]')
     assert '1 de 4' in p.inner_text('.fl-cab')
@@ -104,22 +104,22 @@ def test_frases_de_memoria_erro_repete_e_contestacao(falar):
 
 
 def test_som_pede_a_palavra_exata(falar):
-    p = falar('#falar-som-rr')
+    p = falar('#falar-som-doppie')
     p.click('[data-act=fl-sn-ouvir]')
-    dizer(p, 'pero', '#fl-res.no')                       # perro dito como pero não passa
-    dizer(p, 'perro', '#fl-res.ok')
-    assert fala(p)['sons']['rr']['dizer'] == 1
+    dizer(p, 'nono', '#fl-res.no')                       # nonno dito como nono não passa
+    dizer(p, 'nonno', '#fl-res.ok')
+    assert fala(p)['sons']['doppie']['dizer'] == 1
 
 
 def test_minuto_mede_aponta_portuliano_e_registra(falar):
     p = falar('#falar-minuto-3')
-    p.evaluate("__dizer.push('hoy estoy bien y mañana voy trabajar')")
+    p.evaluate("__dizer.push('oggi sto bene e domani vado lavorare')")
     p.click('[data-act=fl-mn-ir]')
-    p.wait_for_function("/trabajar/.test(document.querySelector('#fl-vivo').textContent)")
+    p.wait_for_function("/lavorare/.test(document.querySelector('#fl-vivo').textContent)")
     p.click('[data-act=fl-mn-parar]')
     p.wait_for_selector('.fl-numeros')
     assert p.inner_text('.fl-numeros b') == '7'
-    assert 'voy a trabajar' in p.inner_text('.fl-avisos')
+    assert 'vado a lavorare' in p.inner_text('.fl-avisos')
     assert fala(p)['minutos'][0]['palavras'] == 7
 
 
@@ -154,7 +154,7 @@ def test_nenhuma_tela_estoura_no_celular(falar):
 
 
 def test_etapa_falar_da_aula_de_memoria_e_concluir_sem_cobranca(falar):
-    estado = {'v': 2, 'aulas': {'1': {'status': 'pendente', 'viu': True, 'pratica': True, 'fila': None, 'pos': 0, 'erradas': [], 'frase': 'Hola.', 'veredito': 'correta', 'ai': None, 'voz': {}}}, 'videos': {}, 'erros': {}}
+    estado = {'v': 2, 'aulas': {'1': {'status': 'pendente', 'viu': True, 'pratica': True, 'fila': None, 'pos': 0, 'erradas': [], 'frase': 'Ciao.', 'veredito': 'correta', 'ai': None, 'voz': {}}}, 'videos': {}, 'erros': {}}
     p = falar('#aula-1', estado=estado)
     p.click('[data-act=step][data-n="4"]')
     aula = CURSO['aulas'][0]
@@ -172,10 +172,10 @@ def test_portuliano_na_sua_frase_avisa_mas_nao_tranca(falar):
     estado = {'v': 2, 'aulas': {'1': {'status': 'pendente', 'viu': True, 'pratica': True, 'fila': None, 'pos': 0, 'erradas': [], 'frase': '', 'veredito': '', 'ai': None, 'voz': {}}}, 'videos': {}, 'erros': {}}
     p = falar('#aula-1', estado=estado)
     p.click('[data-act=step][data-n="3"]')
-    p.evaluate("__dizer.push('yo gusto de la mañana')")
+    p.evaluate("__dizer.push('io gusto della mattina')")
     p.click('[data-act=frase-falar]')
-    p.wait_for_function("document.querySelector('#frase').value === 'Yo gusto de la mañana'")
+    p.wait_for_function("document.querySelector('#frase').value === 'Io gusto della mattina'")
     p.click('[data-act=eval-local]')
-    assert 'me gusta' in p.inner_text('#evalout')
+    assert 'mi piace' in p.inner_text('#evalout')
     p.click('[data-act=eval-skip]')
     p.wait_for_selector('[data-act=done]')

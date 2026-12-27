@@ -10,30 +10,50 @@
   const dep = n => (typeof module === 'object' && module.exports) ? require(`./${n}.js`) : raiz.Palacio[n];
   const MAX_ITENS = 3000, POR_SESSAO = 12;
   // forma flexionada -> base, quando a regra de sufixo não resolve
-  const IRREGULARES = Object.freeze(Object.fromEntries(`ser:seré,seréis,soy,eres,es,somos,sois,son,era,eras,éramos,erais,eran,fuiste,fuimos,fuisteis,sea,seas,seamos,seáis,sean,sé,sido,siendo,sería,serías,seríamos,serían,será,serás,seremos,serán
-estar:estoy,estás,está,estamos,estáis,están,esté,estés,estemos,estéis,estén
-ir:vamos,vámonos,irás,iremos,iréis,irán,irías,irían,voy,vas,va,vais,van,vaya,vayas,vayamos,vayáis,vayan,iba,ibas,íbamos,ibais,iban,ve,vete,yendo,ido,id,fuera,fueras,fuéramos,fuerais,fueran,fuese,fueses,fuesen,irá,iré,iría
-haber:he,has,ha,hemos,habéis,han,haya,hayas,hayamos,hayáis,hayan,había,hubo,hube,hubiera,hubieras,hubiéramos,hubierais,hubieran,hubiese,hubieses,hubiéramos,habrá,habré,habrás,habremos,habréis,habrán,habría,habrías,habríamos,habríais,habrían
-hacer:hago,haz,hecho,hecha,hechos,hechas,hizo ver:veo,ves,ve,vemos,veis,ven,vea,veas,veamos,vean,visto,vista,vistos,vistas,vio,vi,vimos,visteis,vieron,viste,viendo,viera,vieran,veáis,verás,veremos,veía,veían,veíamos dar:doy,das,da,damos,dais,dan,di,dio,diste,dimos,dieron,dé,des,den,diera,dieras,dieran,dado,dada,dados,dadas,daba,daban,dabas,dando
-saber:sé,sepa,sepas,sepamos,sepan caber:quepo,quepa oír:oímos,oís,oía,oigo,oyes,oye,oyen,oiga,oigas,oyó,oído,oyendo reír:río,ríe,ríen,ríes,riendo,rio,rió,rieron,reído caer:caigo,caiga traer:traigo,traiga valer:valgo,valga
-decir:digo,dice,dices,dicen,diga,digas,digamos,digan,di,dicho,dicha,dichos,dije,dijo,diciendo poner:pon,puesto,puesta,puestas tener:ten venir:ven salir:sal
-escribir:escrito,escrita,escritos,escritas abrir:abierto,abierta,abiertos,abiertas romper:roto,rota,rotos,rotas morir:muerto volver:vuelto,vuelta devolver:devuelto cubrir:cubierto descubrir:descubierto,descubierta resolver:resuelto describir:descrito freír:frito satisfacer:satisfecho,satisfecha,satisface,satisfaga
-oler:huelo,hueles,huele,huelen,huela errar:yerra jugar:juego,juegas,juega,juegan,juegue,juegues,jueguen,juegas poder:puedo,puedes,puede,podemos,podéis,pueden,pueda,puedas,podamos,podáis,puedan soler:suele,sueles,suelen sentir:siento,siente,sientes,sienten`
-    .split(/\s+/).flatMap(x => { const [b, fs] = x.split(':'); return fs.split(',').map(f => [f, b]); }).reverse()));      // na dúvida vale o primeiro verbo da lista
+  const PARES = txt => txt.trim().split(/\s+/).map(x => x.split(':'));
+  const FORMAS = PARES(`mio:miei tuo:tuoi suo:suoi stesso:stessi spesa:spese permesso:permessi male:mal bene:ben migliore:miglior peggiore:peggior cosa:cos nessuno:nessun ciascuno:ciascun ecco:eccolo,eccola,eccoli,eccole,eccoci,eccomi figurarsi:figuri,figurati cavarsela:cavo salire:sali apparire:appare,appaiono,appaia,apparso
+essere:sono,sei,è,siamo,siete,ero,eri,era,eravamo,eravate,erano,fui,fosti,fu,fummo,foste,furono,sia,siate,siano,fossi,fosse,fossimo,fossero,stato,stata,stati,state,sii
+avere:aver,ho,hai,ha,abbiamo,avete,hanno,abbia,abbiate,abbiano,ebbi,ebbe,ebbero,abbi
+andare:vado,vai,va,vanno,vada,vadano,vattene fare:faccio,fai,fa,facciamo,fanno,fate,faccia,facciate,facciano,facevo,facevi,faceva,facevamo,facevate,facevano,facendo,facessi,facesse,facessimo,facessero,feci,facesti,fece,facemmo,faceste,fecero,fammi,fallo,falla,fammelo
+stare:sto,stai,sta,stanno,stia,stiano,stessi,stesse,stessimo,stessero,stetti,stette,stettero,stammi dare:do,dò,dai,dà,danno,dia,diano,dessi,desse,dessero,diedi,diede,diedero,dammi,dammelo,daccelo
+dire:dico,dici,dice,diciamo,dite,dicono,dica,diciate,dicano,dicevo,dicevi,diceva,dicevamo,dicevate,dicevano,dicendo,dicessi,dicesse,dicessero,dissi,dicesti,disse,dissero,dimmi,dillo,digli,dimmelo,diglielo venire:vieni,viene,vengono potere:posso,puoi,può,possiamo,possono,possa,possiate,possano
+volere:voglio,vuoi,vuole,vogliamo,vogliono,voglia,vogliate,vogliano,volli,volle,vollero dovere:devo,devi,deve,dobbiamo,devono,debba,debbano,debbo,debbono sapere:so,sai,sa,sappiamo,sanno,sappia,sappiate,sappiano,seppi,seppe,seppero
+uscire:esco,esci,esce,escono,esca,escano bere:bevo,bevi,beve,beviamo,bevete,bevono,beva,bevano,bevevo,bevevi,beveva,bevevamo,bevevano,bevendo,bevuto,bevessi,bevesse,bevvi,bevve,bevvero tenere:tieni,tiene,tengono sedere:siedo,siedi,siede,siedono,sieda,siedano,siediti
+rimanere:rimani,rimane scegliere:scegli,sceglie togliere:togli,toglie cogliere:cogli,coglie morire:muoio,muori,muore,muoiono,muoia,morto,morta,morti,morte piacere:piace,piaci,piacciono,piaccia,piacciano,piaccio,piaciuto,piaciuta,piaciuti,piaciute,piacque,piacquero
+proporre:propongo,propone,proponi,proponiamo,propongono,proponeva,proposto,proposta,propose porre:pongo,pone,poni,pongono,posto,pose tradurre:traduco,traduci,traduce,traducono,tradotto,tradotta,tradusse,traduceva produrre:produco,produce,producono,prodotto,produsse condurre:conduco,conduce,conducono,condotto,condusse
+nascere:nacqui,nacque,nacquero crescere:crebbi,crebbe,crebbero conoscere:conobbi,conobbe,conobbero cadere:caddi,cadde,caddero rompere:ruppi,ruppe,ruppero vedere:vidi,vide,videro spegnere:spengo,spengono,spenga riuscire:riesco,riesci,riesce,riescono,riesca giocare:gioco,giochi suonare:suono
+uomo:uomini uovo:uova dito:dita braccio:braccia paio:paia mano:mani ala:ali bello:bel,bell,bei,begli buono:buon quello:quel,quell,quei,quegli santo:san,sant grande:gran dio:dei ginocchio:ginocchia labbro:labbra ciglio:ciglia centinaio:centinaia migliaio:migliaia lenzuolo:lenzuola`);
+  // particípios irregulares (masculino singular): gera as quatro formas
+  const PARTICIPIOS = PARES(`messo:mettere preso:prendere scritto:scrivere letto:leggere visto:vedere chiesto:chiedere risposto:rispondere deciso:decidere chiuso:chiudere aperto:aprire offerto:offrire fatto:fare detto:dire venuto:venire
+corso:correre perso:perdere rotto:rompere rimasto:rimanere scelto:scegliere tolto:togliere vinto:vincere vissuto:vivere nato:nascere accorto:accorgersi convinto:convincere pianto:piangere speso:spendere sceso:scendere acceso:accendere spento:spegnere successo:succedere permesso:permettere promesso:promettere discusso:discutere
+coperto:coprire scoperto:scoprire sofferto:soffrire cotto:cuocere mosso:muovere raccolto:raccogliere accolto:accogliere sorriso:sorridere riso:ridere deluso:deludere diviso:dividere espresso:esprimere iscritto:iscrivere descritto:descrivere spinto:spingere dipinto:dipingere corretto:correggere rivolto:rivolgere risolto:risolvere tratto:trarre attratto:attrarre distratto:distrarre difeso:difendere offeso:offendere sospeso:sospendere appeso:appendere cresciuto:crescere conosciuto:conoscere piaciuto:piacere`);
+  // passato remoto irregular: radical da 1ª e da 3ª pessoa (misi, mise, misero)
+  const REMOTO = PARES(`mis:mettere pres:prendere scriss:scrivere less:leggere chies:chiedere rispos:rispondere decis:decidere chius:chiudere cors:correre pers:perdere rimas:rimanere scels:scegliere tols:togliere vins:vincere viss:vivere pians:piangere spes:spendere sces:scendere acces:accendere spens:spegnere success:succedere permis:permettere promis:promettere venn:venire tenn:tenere vol:volare pos:porre rac:raccontare sorris:sorridere ris:ridere mors:mordere moss:muovere raccols:raccogliere accols:accogliere corress:correggere divis:dividere`).filter(([r]) => !/^(vol|rac)$/.test(r));
+  // radicais do futuro e do condicional, e do presente com -g- (vengo, vengano)
+  const FUTURO = PARES(`sar:essere avr:avere andr:andare far:fare star:stare dar:dare dir:dire verr:venire potr:potere vorr:volere dovr:dovere sapr:sapere vedr:vedere vivr:vivere cadr:cadere berr:bere terr:tenere rimarr:rimanere usci:uscire porr:porre proporr:proporre tradurr:tradurre produrr:produrre condurr:condurre`).filter(([r]) => r !== 'usci');
+  const COM_G = PARES('veng:venire teng:tenere rimang:rimanere salg:salire scelg:scegliere tolg:togliere colg:cogliere raccolg:raccogliere accolg:accogliere mantieng:mantenere mantien:mantenere ottien:ottenere contien:contenere otteng:ottenere manteng:mantenere conteng:contenere diveng:divenire valg:valere');
+  const IRREGULARES = Object.freeze((() => {
+    const m = {}, poe = (f, b) => { if (!(f in m)) m[f] = b; };                                       // na dúvida vale o primeiro da lista
+    for (const [b, fs] of FORMAS) for (const f of fs.split(',')) poe(f, b);
+    for (const [pp, b] of PARTICIPIOS) for (const v of 'oaie') poe(pp.slice(0, -1) + v, b);
+    for (const [r, b] of REMOTO) for (const f of ['i', 'e', 'ero']) poe(r + f, b);
+    for (const [r, b] of FUTURO) for (const f of 'ò ai à emo ete anno ei esti ebbe emmo este ebbero'.split(' ')) poe(r + f, b);
+    for (const [r, b] of COM_G) for (const f of 'o i e a ono ano iamo iate'.split(' ')) poe(r + f, b);
+    return m;
+  })());
   // terminações do verbo (sem acento) -> grupos do infinitivo em que elas existem
   const FINS = [
-    ['ar', 'o as a amos ais an e aste o asteis aron aba abas abamos abais aban are aras ara aremos areis aran aria arias ariamos ariais arian es emos eis en aramos arais ase ases asemos aseis asen ad ando ado ada ados adas'],
-    ['er', 'o es e emos eis en i iste io imos isteis ieron ia ias iamos iais ian ere eras era eremos ereis eran eria erias eriamos eriais erian a as amos ais an iera ieras ieramos ierais ieran iese ieses iesemos ieseis iesen ed iendo ido ida idos idas yo yeron yendo yera yeran yese eron era eras eran eramos'],
-    ['ir', 'o es e imos is en i iste io isteis ieron ia ias iamos iais ian ire iras ira iremos ireis iran iria irias iriamos iriais irian a as amos ais an iera ieras ieramos ierais ieran iese ieses iesemos ieseis iesen id iendo ido ida idos idas yo yeron yendo yera yeran eron era eras eran eramos yes ye yen ya yas yan yamos'],
+    ['are', 'o i a iamo ate ano avo avi ava avamo avate avano ai asti ammo aste arono ero erai era eremo erete eranno erei eresti erebbe eremmo ereste erebbero ino iate assi asse assimo assero ato ata ati ate ando ante anti'],
+    ['ere', 'o i e iamo ete ono evo evi eva evamo evate evano ei esti emmo este erono etti ette ettero ero erai era eremo erete eranno erei eresti erebbe eremmo ereste erebbero a iate ano essi esse essimo essero uto uta uti ute endo ente enti'],
+    ['ire', 'o i e iamo ite ono isco isci isce iscono isca iscano ivo ivi iva ivamo ivate ivano ii isti immo iste irono iro irai ira iremo irete iranno irei iresti irebbe iremmo ireste irebbero a iate ano issi isse issimo issero ito ita iti ite endo ente enti'],
   ].flatMap(([inf, fs]) => fs.split(' ').map(f => [f, inf])).sort((a, b) => b[0].length - a[0].length);
-  // radicais irregulares: tuv(o) -> ten(er), dir(é) -> dec(ir)
-  const RADICAIS = Object.freeze({ tuv: 'ten', teng: 'ten', tien: 'ten', tendr: 'ten', estuv: 'est', anduv: 'and', pud: 'pod', podr: 'pod', pus: 'pon', pong: 'pon', pondr: 'pon', sup: 'sab', sabr: 'sab', quis: 'quer', querr: 'quer', hic: 'hac', hag: 'hac', har: 'hac', haz: 'hac', vin: 'ven', veng: 'ven', vien: 'ven', vendr: 'ven', dij: 'dec', dig: 'dec', dir: 'dec', dic: 'dec',
-    traj: 'tra', traig: 'tra', caig: 'ca', salg: 'sal', saldr: 'sal', valg: 'val', valdr: 'val', cabr: 'cab', cup: 'cab', oig: 'o', hub: 'hab', habr: 'hab', cay: 'ca', le: 'le', cre: 'cre' });
-  const ADJETIVOS = new Set('limpio seco completo activo fijo solo bajo lleno sano corto junto extraño loco primero tercero'.split(' '));
-  const PRONOME = /^(.{2,}?)(?:(?:me|te|se|nos|os)(?:lo|la|los|las|le|les)|me|te|se|nos|os|lo|la|los|las|le|les)$/;
+  const ADJETIVOS = new Set('libero completo stanco fisso fermo pulito esatto vario'.split(' '));
+  const INVARIAVEIS = new Set('entro prego meno verso contro sotto dentro dopo'.split(' '));
+  const PRON = '(?:me|te|se|ce|ve|glie)(?:lo|la|li|le|ne)|mi|ti|si|ci|vi|lo|la|li|le|gli|ne';
+  const COM_PRONOME = new RegExp(`^(.{1,}?(?:[aei]r|ndo)|.{3,}[aei])(${PRON})$`);
 
   const limpar = p => String(p).normalize('NFC').toLowerCase();
-  const semAcento = s => s.normalize('NFD').replace(/([aeiou])[\u0301\u0308]/g, '$1').normalize('NFC');      // tira ´ e ¨, mantém o ñ
+  const semAcento = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   /** Quebra a frase em pedaços tocáveis (palavras) e o resto (espaço, pontuação), sem perder nada do texto. */
   function dividir(texto) {
     const r = [], re = /\d[\d\p{L}]*|\p{L}+/gu;      // 1º e 90s ficam inteiros e não são palavra
@@ -45,46 +65,36 @@ oler:huelo,hueles,huele,huelen,huela errar:yerra jugar:juego,juegas,juega,juegan
   }
 
   const tem = (dic, k) => Object.prototype.hasOwnProperty.call(dic, k);
-  /** Infinitivos possíveis de um radical: desfaz a troca de vogal (pued- → pod-) e de grafia (busqu- → busc-). */
+  /** Infinitivos possíveis de um radical: desfaz o H de cerchi e devolve o I de mangi e comincerò. */
   function infinitivos(rad, inf) {
-    const rs = [rad], g = (re, por) => { for (const r of [...rs]) if (re.test(r)) rs.push(r.replace(re, por)); };
-    if (inf === 'ar') { g(/qu$/, 'c'); g(/gu$/, 'g'); g(/c$/, 'z'); } else { g(/zc$/, 'c'); g(/uj$/, 'uc'); g(/j$/, 'g'); g(/z$/, 'c'); g(/g$/, 'gu'); g(/y$/, ''); }
-    g(/ie(?=(?:[^aeiou]+|gu|qu)$)/, 'e'); g(/ue(?=(?:[^aeiou]+|gu|qu)$)/, 'o'); if (inf === 'ir') { g(/i(?=(?:[^aeiou]+|gu|qu)$)/, 'e'); g(/u(?=[^aeiou]+$)/, 'o'); }
-    return rs.flatMap(r => [r + inf, ...(inf === 'ir' ? [r + 'ír'] : [])]);
+    const r = rad.replace(/([cg])h$/, '$1'), rs = [r + inf];
+    if (inf === 'are') rs.push(r + 'iare');
+    return rs.flatMap(x => [x, x.slice(0, -1) + 'si']);                    // alzo é de alzare ou alzarsi: o dicionário decide
   }
   /** Candidatas à forma base, da mais provável para a menos. O dicionário decide qual existe. */
   function bases(p, fundo = 0) {
     const c = [], s = semAcento(p), irr = tem(IRREGULARES, p) ? [IRREGULARES[p]] : [];
-    // fijaos, sentaos: imperativo de vosotros com o pronome
-    if (/[ae]os$/.test(p)) c.push(p.slice(0, -2) + 'r', p.slice(0, -2) + 'rse');
-    if (/ces$/.test(p)) c.push(p.slice(0, -3) + 'z');
-    if (/[^aeiouáéíóú]es$|[íú]es$/.test(p)) { const w = p.slice(0, -2); c.push(w, w.replace(/([aeiou])(?=[ns]$)/, v => 'áéíóú'['aeiou'.indexOf(v)]), semAcento(w)); }
-    if (/s$/.test(p)) c.push(p.slice(0, -1));
-    // feminino: "nueva" é de nuevo, mas "usa" é de usar e não de uso; quando existem os dois, vale o verbo, menos nestes adjetivos
-    const fem = /as?$/.test(p) ? p.replace(/as?$/, '') : '', FEM = fem && [fem + 'o', fem, fem.replace(/o(?=[nrs]$)/, 'ó').replace(/e(?=s$)/, 'é').replace(/a(?=n$)/, 'á')];
-    if (fem && (ADJETIVOS.has(fem + 'o') || /[ai]d$/.test(fem))) c.push(fem + 'o');
+    if (/issim[oaie]$/.test(p)) { const a = p.slice(0, -6).replace(/([cg])h$/, '$1'); c.push(a + 'o', a + 'e', a + 'a'); }
+    if (/mente$/.test(p)) { const a = p.slice(0, -5); c.push(a.replace(/a$/, 'o'), a + 'e', a); }
+    // nome e adjetivo: plural e feminino
+    if (/chi$/.test(p)) c.push(p.slice(0, -2) + 'o'); if (/ghi$/.test(p)) c.push(p.slice(0, -2) + 'o');
+    if (/[cg]he$/.test(p)) c.push(p.slice(0, -2) + 'a', p.slice(0, -2) + 'o');
+    if (/[cg]e$/.test(p)) c.push(p.slice(0, -1) + 'ia');
+    if (/i$/.test(p)) c.push(...[p.slice(0, -1) + 'o', p.slice(0, -1) + 'e', p + 'o'].filter(x => !INVARIAVEIS.has(x)));
+    if (/e$/.test(p)) c.push(p.slice(0, -1) + 'a', p.slice(0, -1) + 'o');
+    if (/a$/.test(p) && ADJETIVOS.has(p.slice(0, -1) + 'o')) c.push(p.slice(0, -1) + 'o');
     // verbo
-    for (const [f, inf] of FINS) {
-      if (!s.endsWith(f)) continue;
-      const rad = s.slice(0, s.length - f.length);
-      // supong- → supon-, obtuv- → obten-: o radical irregular pode ter prefixo
-      for (let k = 0; k <= Math.max(0, rad.length - 3); k++) { const r = rad.slice(k); if (tem(RADICAIS, r)) { for (const i of ['er', 'ir', 'ar']) c.push(rad.slice(0, k) + RADICAIS[r] + i, rad.slice(0, k) + RADICAIS[r] + 'ír'); break; } }
-      const comTil = p.slice(0, p.length - f.length);                 // ñ e ü continuam no radical
-      if (rad.length >= 2) c.push(...infinitivos(comTil, inf), ...infinitivos(rad, inf));
-    }
-    if (fem) c.push(...FEM);
-    // dímelo, levantarse, comprándolo: tira os pronomes colados
-    const m = fundo < 1 && PRONOME.exec(p);
+    for (const [f, inf] of FINS) if (s.endsWith(f) && s.length - f.length >= 2) c.push(...infinitivos(s.slice(0, s.length - f.length), inf));
+    if (/[aei]re$/.test(p)) c.push(p.slice(0, -1) + 'si');
+    // "lavora" é de lavorare, não de lavoro: o feminino em -a só entra depois do verbo, menos nos ADJETIVOS acima
+    if (/a$/.test(p)) c.push(p.slice(0, -1) + 'o'); if (/i$/.test(p)) c.push(p.slice(0, -1) + 'a');
+    // parlarne, alzarsi, guardandolo, prendilo, andarsene: tira os pronomes colados
+    const m = fundo < 1 && COM_PRONOME.exec(p);
     if (m) {
-      const v = m[1], w = semAcento(v), curto = /^(?:di|da|de|ve)$/.test(w);
-      if (w === 'di') c.unshift('decir'); else if (curto || /^(?:haz|pon|ten|ven|sal)$/.test(w)) c.unshift(...bases(w, fundo + 1));
-      if (v.length >= 3) for (const x of new Set([v, w])) { if (/[aeií]r$/.test(x)) { if (!/^l/.test(p.slice(v.length))) c.unshift(x + 'se'); c.push(x); } c.push(x, ...bases(x, fundo + 1)); }
+      const v = m[1];
+      if (/[aei]r$/.test(v)) c.push(...(/^(?:mi|ti|si|ci|vi)$/.test(m[2]) ? [v + 'si', v + 'e'] : [v + 'e', v + 'si']), v + 'sene', v + 'cela', ...bases(v + 'e', fundo + 1)); else c.push(...bases(v, fundo + 1));
     }
-    if (/mente$/.test(p)) { const a = p.slice(0, -5); c.push(a, a.replace(/a$/, 'o')); }
-    if (/[ií]sim[oa]s?$/.test(p)) { const a = p.replace(/[ií]sim[oa]s?$/, ''); c.push(a + 'o', a + 'e', a, a.replace(/qu$/, 'c') + 'o'); }
-    if (/[ieu]t[oa]s?$/.test(p) && /(?:c|)it[oa]s?$/.test(p)) { const a = p.replace(/c?it[oa]s?$/, ''); c.push(a + 'o', a + 'a', a + 'e', a, a.replace(/qu$/, 'c') + 'o', a.replace(/qu$/, 'c') + 'a'); }
-    if (fem) c.push(fem + 'e');                                       // jefa, presidenta
-    return [...new Set([...irr, ...c.filter(x => x.length > 2)])].filter(x => x !== p);
+    return [...new Set([...irr, ...irr.map(x => x.slice(0, -1) + 'si'), ...c.filter(x => x.length > 2)])].filter(x => x !== p);
   }
   /** @returns {{forma, base, traducao}|null} null = não está no dicionário (a tela mostra só a frase traduzida). */
   function procurar(dic, palavra) {
@@ -99,7 +109,7 @@ oler:huelo,hueles,huele,huelen,huela errar:yerra jugar:juego,juegas,juega,juegan
   const OBJ = x => !!x && typeof x === 'object' && !Array.isArray(x);
   const TXT = (x, n) => typeof x === 'string' && x.length <= n;
   const INT = (n, min = 0) => Number.isInteger(n) && n >= min;
-  const chaveValida = k => /^[a-záéíóúüñ]+$/.test(k) && k.length <= 40;
+  const chaveValida = k => /^[a-zàèéìíòóùú]+$/.test(k) && k.length <= 40;
   function itemValido(i) {
     if (!OBJ(i)) return false;
     const c = i.cartao;

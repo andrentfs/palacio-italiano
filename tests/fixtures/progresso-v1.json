@@ -8,7 +8,7 @@
    "pos": 0,
    "primeira": 0,
    "pratica": true,
-   "frase": "She works every day.",
+   "frase": "Il mio nome si scrive con la acca.",
    "veredito": "correta",
    "ai": null,
    "voz": {
@@ -17,9 +17,9 @@
    "status": "concluido",
    "data": "2026-11-28",
    "apostas": {
-    "0": "ganha um S",
+    "0": "si",
     "1": "",
-    "2": "has"
+    "2": "ha"
    },
    "reveladas": [
     0,
@@ -35,7 +35,7 @@
    "pos": 0,
    "primeira": 0,
    "pratica": true,
-   "frase": "I am a engineer.",
+   "frase": "Io sono ingegnere informatico.",
    "veredito": "pouco_natural",
    "ai": null,
    "voz": {},

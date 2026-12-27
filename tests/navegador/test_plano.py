@@ -1,4 +1,7 @@
 """Planejamento opcional, com progresso isolado em cada teste."""
+from legendas_falsas import legenda
+
+
 def configurar(pg):
     p = pg.abrir('plano')
     assert pg.estado() is None
@@ -14,7 +17,7 @@ def test_plano_simulacao_hoje_e_navegacao(pagina):
     p = configurar(pg)
     antes = pg.estado()
     assert antes['plano']['config']['velocidade'] == 1.25
-    assert 'Present Simple' in p.inner_text('.pl-hoje')
+    assert 'Alfabeto passo a passo' in p.inner_text('.pl-hoje')
     assert p.locator('.pl-pausa').count() == 2
     p.click('[data-pl-dia="1"]')
     assert p.locator('#pl-hoje').count() == 0
@@ -197,14 +200,11 @@ PLAYER_TOCANDO = PLAYER.replace('getPlayerState() {return 2;}', """getPlayerStat
 
 def test_nao_entendi_traduz_so_a_frase(pagina):
     """A legenda em italiano não desliga; a tradução pausa o vídeo, vale para uma frase e some depois."""
-    pg = pagina(init=PLAYER_TOCANDO)
+    pg = pagina(init=PLAYER_TOCANDO, legendas=True)
     p = pg.abrir('aula-31')
     p.wait_for_function('window.videoTeste')
-    frase = p.evaluate("""async () => {
-      const c = (await (await fetch('data/curso.json')).json()).aulas.find(a => a.id === 31);
-      const l = await (await fetch(`data/legendas/${c.video.id}.json`)).json();
-      const f = l[5]; videoTeste.t = f[1] + 0.2; videoTeste.st = 1; return f;
-    }""")
+    frase = legenda(31)[5]
+    p.evaluate('f => { videoTeste.t = f[1] + 0.2; videoTeste.st = 1; }', frase)
     p.wait_for_function("t => document.querySelector('#vcap').textContent === t", arg=frase[3])
     assert not p.locator('[data-act=cc]').count()
     assert p.locator('#vpt').is_hidden()
@@ -229,11 +229,11 @@ def test_nao_entendi_traduz_so_a_frase(pagina):
 
 def test_perguntas_durante_o_video(pagina):
     """Toda aula com legenda pausa e pergunta; a legenda parada não mostra a fala que responde."""
-    pg = pagina(init=PLAYER_TOCANDO)
+    pg = pagina(init=PLAYER_TOCANDO, legendas=True)
     p = pg.abrir('aula-1')
     aulas = p.evaluate("async () => (await (await fetch('data/curso.json')).json()).aulas")
     assert [a['num'] for a in aulas if not a.get('paradas')] == [a['num'] for a in aulas if not a['video'].get('legenda')]
-    for num in (11, 48, 92, 121, 148):
+    for num in (3, 21, 48, 92, 131):
         a = next(x for x in aulas if x['num'] == num)
         p = pg.abrir(f'aula-{a["id"]}')
         p.wait_for_function('window.videoTeste')
@@ -258,8 +258,8 @@ def test_perguntas_durante_o_video(pagina):
 
 
 def test_traducao_na_tela_ligada_no_comeco_e_opcional_depois(pagina):
-    """Até a aula 20 vem ligada e a escolha fica guardada; depois começa desligada em cada aula, com um recado no primeiro play."""
-    pg = pagina(init=PLAYER_TOCANDO)
+    """Até a aula 48 (fim do A1) vem ligada e a escolha fica guardada; depois começa desligada em cada aula, com um recado no primeiro play."""
+    pg = pagina(init=PLAYER_TOCANDO, legendas=True)
     p = pg.abrir('aula-1')
     aulas = p.evaluate("async () => (await (await fetch('data/curso.json')).json()).aulas")
     def tocar(num):
@@ -270,7 +270,7 @@ def test_traducao_na_tela_ligada_no_comeco_e_opcional_depois(pagina):
         p.evaluate('t => { videoTeste.t = t; videoTeste.st = 1; }', f[1] + 0.2)
         p.wait_for_function("t => document.querySelector('#vcap').textContent === t", arg=f[3])
         return f
-    f = tocar(20)
+    f = tocar(48)
     assert p.is_checked('#vtrad') and p.inner_text('#vpt-t') == f[4]
     assert p.evaluate('videoTeste.st') == 1            # não pausa
     p.click('[data-act=pt]')                           # o Não entendi continua: pausa e mostra a tradução
@@ -279,10 +279,10 @@ def test_traducao_na_tela_ligada_no_comeco_e_opcional_depois(pagina):
     assert p.inner_text('#vpt-t') == f[4]
     p.uncheck('#vtrad')
     assert p.locator('#vpt').is_hidden()
-    tocar(19)
+    tocar(47)
     assert not p.is_checked('#vtrad') and p.locator('#vpt').is_hidden()
     p.check('#vtrad')
-    f = tocar(21)
+    f = tocar(49)
     assert not p.is_checked('#vtrad') and p.locator('#vpt').is_hidden()
     assert not p.locator('#semtrad').count()
     p.evaluate('videoTeste.eventos.onStateChange({data: 1})')   # primeiro play: vem o recado, no lugar do vídeo
@@ -292,8 +292,8 @@ def test_traducao_na_tela_ligada_no_comeco_e_opcional_depois(pagina):
     p.click('[data-act=semtrad-com]')                  # pode preferir com a tradução, só nesta aula
     assert not p.locator('#semtrad').count() and p.evaluate('videoTeste.st') == 1
     assert p.is_checked('#vtrad') and p.locator('#vpt').is_visible()
-    p.evaluate("location.hash = 'aula-22'")
-    p.wait_for_function("document.querySelector('.crumbs').textContent.includes('Aula 22 de')")
+    p.evaluate("location.hash = 'aula-50'")
+    p.wait_for_function("document.querySelector('.crumbs').textContent.includes('Aula 50 de')")
     assert not p.is_checked('#vtrad') and p.locator('#vpt').is_hidden()
     p.evaluate('videoTeste.st = 1; videoTeste.eventos.onStateChange({data: 1})')      # o recado é uma vez só
     assert not p.locator('#semtrad').count() and p.evaluate('videoTeste.st') == 1
@@ -320,8 +320,8 @@ def test_topo_em_uma_linha_e_titulo_sem_empurrar_os_botoes(pagina):
 
 def test_esconder_o_painel_aumenta_o_video_sem_reiniciar(pagina):
     """Esconder a coluna da direita: vídeo e textos crescem, o player é o mesmo, a dúvida digitada fica e a escolha vale nas outras aulas."""
-    pg = pagina(init=PLAYER)
-    p = pg.abrir('aula-3')
+    pg = pagina(init=PLAYER_TOCANDO, legendas=True)
+    p = pg.abrir('aula-23')
     p.set_viewport_size({'width': 1440, 'height': 900})
     p.wait_for_function('window.videoTeste')
     p.evaluate('window.mesmoPlayer = videoTeste')
@@ -343,7 +343,7 @@ def test_esconder_o_painel_aumenta_o_video_sem_reiniciar(pagina):
     p.reload()
     p.wait_for_selector('.vctl [data-act=painel]')
     assert p.locator('#painel').is_hidden()
-    pg.abrir('aula-3')
+    pg.abrir('aula-23')
     p.click('.vctl [data-act=painel]')
     assert p.locator('#painel').is_visible() and p.locator('.vctl [data-act=painel]').is_hidden()
 

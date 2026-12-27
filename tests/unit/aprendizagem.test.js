@@ -8,13 +8,13 @@ const curso = require('../../data/curso.json');
 const modelo = require('../fixtures/avaliacao-ia.json');
 const agora = new Date(2026, 11, 11, 15);
 const instante = (dia, hora = 10) => new Date(2026, 11, dia, hora).toISOString();
-const tentativa = (t, extra) => ({ k: 'tentativa', q: 'a001-x8', v: 1, aula: 1, t, ok: false, ...extra });
+const tentativa = (t, extra) => ({ k: 'tentativa', q: 'a001-x2', v: 1, aula: 1, t, ok: false, ...extra });
 
 function comIA(estado, id, dia) {
   const raw = structuredClone(modelo);
   raw.sessao.id = id;
-  raw.dificuldades = [{ aula: 1, descricao: 'Distinguir do e does.' }, { aula: 1, descricao: 'Escolha entre do e does' }];
-  raw.recuperacoes = [{ aula: 1, descricao: 'Usou does após orientação.' }];
+  raw.dificuldades = [{ aula: 1, descricao: 'Distinguir essere e avere.' }, { aula: 1, descricao: 'Escolha entre essere e avere' }];
+  raw.recuperacoes = [{ aula: 1, descricao: 'Usou o auxiliar certo após orientação.' }];
   raw.exercicios.push({ ordem: 3, aula: 1, resultado: 'nao_avaliado' });
   const v = IA.validar(raw, { curso, agora: instante(dia) });
   assert.ok(v.ok, v.erros.join(' '));
@@ -33,13 +33,13 @@ test('sete dias locais, ajuda, contestação, pulo e versões seguem a prática'
   const e = E.vazio();
   e.eventos = [tentativa(instante(4, 23)), tentativa(instante(5, 0)), tentativa(instante(6), { ok: true, assist: true }),
     tentativa(instante(7), { contestada: true }), tentativa(instante(8), { v: 9 }),
-    tentativa(instante(9), { k: 'pulou', motivo: 'sem-voz' }), tentativa(instante(10), { k: 'pulou', q: 'a001-x9' }),
+    tentativa(instante(9), { k: 'pulou', motivo: 'sem-voz' }), tentativa(instante(10), { k: 'pulou', q: 'a001-x3' }),
     tentativa(instante(11, 16)), tentativa(instante(10), { q: 'desconhecida' })];
   const m = A.analisar(e, curso, agora, 7);
   assert.deepEqual(m.app, { independentes: 1, assistidos: 1, erros: 2, naoAvaliados: 0 });
   assert.equal(A.taxa(m.app), 25);
   assert.equal(m.atividade.length, 4);
-  assert.equal(m.habilidades[0].nome, 'Do e does');
+  assert.equal(m.habilidades[0].nome, curso.aulas[0].titulo);
   assert.equal(m.habilidades[0].recuperadas, 1);
   assert.equal(m.habilidades[0].abertas, 1);
   assert.equal(A.analisar(e, curso, agora, 0).app.erros, 3);
@@ -66,8 +66,8 @@ test('sessões de IA têm denominador próprio, recorrência por sessão e exclu
   assert.equal(m.sessoes[0].id, 'ia-bbbbbbbbbbbb');
   assert.equal(m.resumo.disponiveis, 1);
   assert.equal(m.revisoes, 1);
-  assert.equal(m.externas.find(h => h.nome === 'Do e does').dificuldades, 2);
-  assert.equal(m.externas.find(h => h.nome === 'Do e does').recuperacoes, 2);
+  assert.equal(m.externas.find(h => h.nome === 'Essere e avere').dificuldades, 2);
+  assert.equal(m.externas.find(h => h.nome === 'Essere e avere').recuperacoes, 2);
   assert.equal(A.analisar(e, curso, agora, 7).sessoes.length, 1);
   const sem = IA.excluir(e, 'ia-bbbbbbbbbbbb').estado;
   assert.equal(A.analisar(sem, curso, agora, 7).externas.length, 0);
@@ -76,12 +76,12 @@ test('sessões de IA têm denominador próprio, recorrência por sessão e exclu
 
 test('as categorias vêm de pistas no relato, sem interpretar respostas ou elogios', () => {
   const grupos = evidencia => A.classificarErro({ resultado: 'erro', evidencia }).map(x => x.grupo);
-  assert.deepEqual(grupos('Verbo base correto, mas auxiliar escrito incorretamente.'), ['Ortografia']);
+  assert.deepEqual(grupos('Verbo correto, mas palavra escrita incorretamente.'), ['Ortografia']);
   assert.deepEqual(grupos('Erro de interpretação do enunciado.'), ['Interpretação']);
   assert.deepEqual(grupos('Erro de vocabulário.'), ['Vocabulário']);
-  assert.deepEqual(grupos('Verbo base correto.'), []);
+  assert.deepEqual(grupos('Verbo correto.'), []);
   assert.deepEqual(grupos('Sem detalhes.'), []);
-  assert.deepEqual(A.classificarErro({ resultado: 'erro', resposta: 'do does' }), []);
+  assert.deepEqual(A.classificarErro({ resultado: 'erro', resposta: 'essere avere' }), []);
 });
 
 test('relatório sintético: 1 de 8, quatro categorias, sem falsa recorrência', () => {
@@ -105,7 +105,7 @@ test('F6: no mapa externo o diagnóstico v2 prevalece sobre as palavras da evid�
   const r = IA.montarRegistro(v, agora.toISOString());
   const erro = r.dados.exercicios[0];
   erro.evidencia = 'Ortografia incorreta.';
-  assert.deepEqual(A.classificarErro(erro), [{ grupo:'Gramática', nome:'Do e does' }]);
+  assert.deepEqual(A.classificarErro(erro), [{ grupo:'Gramática', nome:'Essere e avere' }]);
   r.dados.exercicios.push({ ...erro, ordem: 2 }, { ...erro, ordem: 3, tipoErro: 'Interpretação' });
   const temas = A.mapaExterno([r]);
   assert.deepEqual(temas.map(x => [x.grupo, x.dificuldades]), [['Gramática', 1], ['Interpretação', 1]]);

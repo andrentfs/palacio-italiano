@@ -7,14 +7,31 @@
 
 O lote mostrado por "proximo" são as primeiras N frases ainda sem tradução daquele vídeo;
 "grava" casa o array, na ordem, com essas mesmas frases e confere a quantidade.
-Regras de tradução: ver SISTEMA em scripts/traduzir_legendas.py e TRADUCAO.md.
+Regras de tradução: TRADUCAO.md. Nenhuma API é chamada (ADR 0001).
 """
 import json, pathlib, sys
-sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from traduzir_legendas import ROOT, PT_DIR, pendentes, carregar_feito
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+PT_DIR = ROOT / "legendas" / "pt"
 
 CURSO = json.loads((ROOT / "data" / "curso.json").read_text(encoding="utf-8"))
 
+
+
+def pendentes(curso):
+    """Vídeos em italiano com legenda própria."""
+    vistos, out = set(), []
+    for a in curso["aulas"]:
+        v = a["video"]["id"]
+        if v in vistos or not a["video"].get("legenda") or a["video"].get("lingua") == "pt": continue
+        vistos.add(v); out.append((v, a["id"]))
+    return out
+
+
+def carregar_feito(v):
+    f = PT_DIR / f"{v}.tsv"
+    if not f.exists(): return {}
+    return dict(ln.split("\t", 1) for ln in f.read_text(encoding="utf-8").splitlines() if "\t" in ln)
 
 def frases(v):
     return [x for x in json.loads((ROOT / "data" / "legendas" / f"{v}.json").read_text(encoding="utf-8"))]

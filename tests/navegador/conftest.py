@@ -17,6 +17,8 @@ from urllib.parse import urlparse
 import pytest
 from playwright.sync_api import sync_playwright
 
+import legendas_falsas
+
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
 KEY = 'palacio-italiano-v1'
 NUM = {a['id']: a['num'] for a in json.loads((RAIZ / 'data/curso.json').read_text(encoding='utf-8'))['aulas']}
@@ -110,7 +112,7 @@ def texto_exportado(p, botao='[data-act=export]'):
 class Pagina:
     """Uma aba com estado inicial controlado e registro de requisições externas."""
 
-    def __init__(self, navegador, servidor, estado=None, mobile=False, relogio=None, fuso='America/Sao_Paulo', texto_bruto=None, caminho='', init=None, chave=None):
+    def __init__(self, navegador, servidor, estado=None, mobile=False, relogio=None, fuso='America/Sao_Paulo', texto_bruto=None, caminho='', init=None, chave=None, legendas=False):
         opts = {'viewport': {'width': 390, 'height': 844}, 'is_mobile': True, 'has_touch': True} if mobile else {}
         opts['timezone_id'] = fuso
         self.ctx = navegador.new_context(**opts)
@@ -124,6 +126,9 @@ class Pagina:
             host = urlparse(route.request.url).hostname
             if host in ('127.0.0.1', 'localhost'):
                 self.locais.append(urlparse(route.request.url).path)
+                falso = legendas_falsas.resposta_para(urlparse(route.request.url).path) if legendas else None
+                if falso is not None:
+                    return route.fulfill(status=200, content_type='application/json', body=json.dumps(falso))
                 return route.continue_()
             self.externos.add(host)
             return route.abort()
@@ -206,45 +211,6 @@ def servidor_pages(tmp_path_factory):
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     yield f'http://127.0.0.1:{srv.server_address[1]}'
     srv.shutdown()
-
-
-@pytest.fixture(scope='session')
-def servidor_duas_versoes(tmp_path_factory):
-    """Mesma origem servindo a versão nova (/novo/) e a publicada antes desta etapa (/antigo/),
-    para testar uma aba antiga aberta durante a migração."""
-    import subprocess
-    raiz = tmp_path_factory.mktemp('versoes')
-    antigo = raiz / 'antigo-worktree'
-    subprocess.run(['git', '-C', str(RAIZ), 'worktree', 'add', '-f', '--detach', str(antigo), '77f0674'], check=True, capture_output=True)
-    (raiz / 'novo').symlink_to(RAIZ, target_is_directory=True)
-    (raiz / 'antigo').symlink_to(antigo, target_is_directory=True)
-    handler = functools.partial(_Silencioso, directory=str(raiz))
-    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler)
-    srv.daemon_threads = True
-    threading.Thread(target=srv.serve_forever, daemon=True).start()
-    yield f'http://127.0.0.1:{srv.server_address[1]}'
-    srv.shutdown()
-    subprocess.run(['git', '-C', str(RAIZ), 'worktree', 'remove', '--force', str(antigo)], capture_output=True)
-
-
-@pytest.fixture(scope='session')
-def servidor_v2_antigo(tmp_path_factory):
-    """Mesma origem servindo a versão nova (/novo/) e a versão 2 em localStorage (/antigo/,
-    commit 0972053, a auditada), para testar uma aba v2 que continua aberta depois da migração
-    para o IndexedDB."""
-    import subprocess
-    raiz = tmp_path_factory.mktemp('v2')
-    antigo = raiz / 'antigo-worktree'
-    subprocess.run(['git', '-C', str(RAIZ), 'worktree', 'add', '-f', '--detach', str(antigo), '0972053'], check=True, capture_output=True)
-    (raiz / 'novo').symlink_to(RAIZ, target_is_directory=True)
-    (raiz / 'antigo').symlink_to(antigo, target_is_directory=True)
-    handler = functools.partial(_Silencioso, directory=str(raiz))
-    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler)
-    srv.daemon_threads = True
-    threading.Thread(target=srv.serve_forever, daemon=True).start()
-    yield f'http://127.0.0.1:{srv.server_address[1]}'
-    srv.shutdown()
-    subprocess.run(['git', '-C', str(RAIZ), 'worktree', 'remove', '--force', str(antigo)], capture_output=True)
 
 
 @pytest.fixture

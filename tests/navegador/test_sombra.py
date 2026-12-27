@@ -1,6 +1,7 @@
 """ADR 0042 no navegador: ouvir o professor, repetir, comparar. Player do YouTube e microfone são falsos."""
 import json
 
+from legendas_falsas import legenda
 from test_palacio_vivo import PLAYER, VOZ, estado, sem_sobra
 
 # reconhecedor falso: devolve window.__diz assim que começa a ouvir
@@ -9,8 +10,8 @@ FALA = """window.SpeechRecognition = class { start() { setTimeout(() => { this.o
 SEM_FALA = "window.SpeechRecognition = window.webkitSpeechRecognition = undefined; window.MediaRecorder = undefined;"
 
 
-def abrir(pagina, rota='sombra-1', init=PLAYER + FALA, **k):
-    pg = pagina(init=init, **k)
+def abrir(pagina, rota='sombra-23', init=PLAYER + FALA, **k):
+    pg = pagina(init=init, legendas=True, **k)
     p = pg.abrir(rota)
     p.wait_for_selector('[data-act=sb-ouvir]:not([disabled])')
     return pg, p
@@ -28,14 +29,14 @@ def test_ouvir_repetir_e_ver_palavra_por_palavra(pagina):
     p.wait_for_selector('#sb-res.no')
     assert p.locator('.sb-frase .falta').count()
     s = pg.estado()
-    assert list(s['sombra']['dias'].values()) == [2] and s['sombra']['aulas']['1']['melhor'] == 100
+    assert list(s['sombra']['dias'].values()) == [2] and s['sombra']['aulas']['23']['melhor'] == 100
     assert not s['eventos'] and not s['fsrs']['cartoes'], 'falar não cria evidência nem mexe na agenda'
 
 
 def test_tocar_na_palavra_errada_fala_so_ela_e_depois_devagar(pagina):
     _, p = abrir(pagina, init=PLAYER + FALA + VOZ)
-    assert p.inner_text('.sb-frase') == 'Saludos a todos los amantes del español.'
-    p.evaluate("window.__diz = 'saludos a todos los del español'")
+    assert p.inner_text('.sb-frase') == legenda(23)[0][3]
+    p.evaluate('t => { window.__diz = t }', "dov'è la")
     p.click('#sb-mic')
     p.wait_for_selector('.sb-pal.falta')
     p.click('.sb-pal.falta')
@@ -89,11 +90,11 @@ def test_sem_microfone_o_aluno_escreve(pagina):
 
 
 def test_aula_sem_frases_na_legenda_usa_a_voz_do_navegador(pagina):
-    _, p = abrir(pagina, rota='sombra-2')
+    _, p = abrir(pagina, rota='sombra-2')                # aula em português: treina com os exemplos
     assert 'voz do navegador' in p.inner_text('#sb-aviso') and not p.evaluate('!!window.yt')
     p.click('[data-act=sb-ouvir]')                        # não quebra mesmo sem vozes instaladas
-    p.select_option('#sb-aula', '1')
-    p.wait_for_function("location.hash === '#sombra-1' && window.yt")
+    p.select_option('#sb-aula', '23')
+    p.wait_for_function("location.hash === '#sombra-23' && window.yt")
 
 
 def test_caminhos_ate_a_sombra_e_largura(pagina):
@@ -103,7 +104,7 @@ def test_caminhos_ate_a_sombra_e_largura(pagina):
     p.click('.ativs.hoje [href="#falar"]')
     p.click('.fl-duo [href="#sombra"]')
     p.wait_for_selector('#sb-aula')
-    assert p.input_value('#sb-aula') == '5', 'abre na última aula estudada'
+    assert p.input_value('#sb-aula') == '3', 'abre na última aula estudada'
     assert sem_sobra(p)
     pg.abrir('revisao'); assert p.locator('#atalho-sombra').count() == 1
     pg.abrir('mais'); assert p.locator('.mais [href="#sombra"]').is_visible()
