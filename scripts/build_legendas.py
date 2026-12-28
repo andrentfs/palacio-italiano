@@ -93,4 +93,17 @@ def chunks(W, cuts=(), pausas=(), *, manter_tempos=False):
     return res
 
 def convert(path, cuts=(), pausas=(), *, separar_blocos=False, manter_tempos=False):
-    return chunks(words_of(path.read_text(encoding="utf-8"), separar_blocos), cuts, pausas, manter_tempos=manter_tempos)
+    text = path.read_text(encoding="utf-8")
+    if separar_blocos and manter_tempos:
+        # Cada trecho selecionado tem tempo e tradução próprios, mesmo com várias frases.
+        words = []
+        for a, b, body in cues(text):
+            frase = clean(" ".join(body))
+            if not frase:
+                continue
+            if any(a < t < b for t in cuts):
+                raise ValueError(f"{path}: divida o trecho {a}–{b} na pausa da pergunta")
+            words.append([a, b, frase, True, a, b])
+    else:
+        words = words_of(text, separar_blocos)
+    return chunks(words, cuts, pausas, manter_tempos=manter_tempos)

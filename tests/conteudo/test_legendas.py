@@ -76,3 +76,17 @@ def test_exemplos_em_outros_idiomas_na_aula_de_falsos_amigos():
     assert por_frase[pt][6] == 'mul'
     assert por_frase["eh uno. I'm currently studying Italian."][6] == 'mul'
     assert len(por_frase['Io pretendo che questo lavoro venga fatto bene.']) < 7
+
+
+def test_trecho_longo_preserva_traducao_e_rejeita_corte_interno(tmp_path):
+    import build_legendas
+    import pytest
+
+    fonte = tmp_path / 'exemplo.vtt'
+    frase = 'Come stai oggi? Io sto bene e domani torno a casa con Marco.'
+    fonte.write_text(f'WEBVTT\n\n00:00:05.000 --> 00:00:12.000\n{frase}\n', encoding='utf-8')
+    opcoes = dict(separar_blocos=True, manter_tempos=True)
+    linhas = build_legendas.convert(fonte, **opcoes)
+    assert [linha[1:4] for linha in linhas] == [[5, 12, frase]]
+    with pytest.raises(ValueError, match='pausa da pergunta'):
+        build_legendas.convert(fonte, cuts=[8], **opcoes)

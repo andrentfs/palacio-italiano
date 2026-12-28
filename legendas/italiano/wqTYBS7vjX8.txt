@@ -1,28 +1,64 @@
+Ciao ragazzi, come state?
+Spero che bene.
+Il presente dei verbi regolari.
+Nell'italiano esistono tre coniugazioni.
+I verbi che finiscono in -are, come comprare.
+I verbi che finiscono in -ere, come scrivere.
+E i verbi che finiscono in -ire come aprire.
+E pulire.
+Verbi in -are.
 Io compro, tu compri.
 Lui, lei compra.
 Noi compriamo, voi comprate, loro comprano.
+Verbi che finiscono in -care e -gare.
 Io gioco, tu giochi.
 Lui, lei gioca, noi giochiamo.
 Giochiamo, voi giocate, loro giocano.
 Io pago, tu paghi.
-Lui, lei paga, noi paghiamo, voi pagate e loro pagano.
+Paghi.
+Lui, lei paga.
+Noi paghiamo, voi pagate e loro pagano.
+Giochi, giochiamo, paghi, paghiamo.
+Verbi in -ere.
 Io scrivo, tu scrivi, lui, lei scrive.
-Noi scriviamo, voi scrivete.
+Noi, noi scriviamo, voi scrivete.
 Scrivete, loro scrivono.
+Verbi in -ire.
 Io apro, tu apri, lui, lei apre.
 Noi apriamo, voi aprite e loro aprono.
 Io pulisco.
+Pulisco.
 Tu pulisci.
+Pulisco, pulisci.
+Pulisci.
 Lui, lei pulisce.
 Noi puliamo, voi pulite e loro puliscono.
+Pulisco, io pulisco, loro puliscono.
+Tu pulisci, lui, lei pulisce.
+Definire.
+Finire.
+Preferire.
+Proibire.
 Io capisco, io definisco, io finisco.
-Preferisce, io preferisco.
+Lui, lei preferisce, io preferisco.
 Proibire, proibisco, proibisce.
-Comprare: compro, compri, compra, compriamo, comprate, comprano.
+Comprare, compro, compri, compra, compriamo, comprate, comprano.
+Scrivere.
 Scrivo, scrivi, scrive, scriviamo, scrivete, scrivono.
+Aprire.
+Apro, apri, apre.
 Apriamo, aprite, aprono.
 Pulisco, pulisci, pulisce, puliamo, pulite e puliscono.
 Compro, scrivo, apro, pulisco.
-Compri, scrivi, apri.
+Compri, scrivi, apri, pulisci.
 Compriamo, scriviamo, apriamo, puliamo.
+Compra.
+Scrive.
+Apre.
+Comprare, comprate.
+Aprite.
+Comprano.
+Scrivere, scrivono.
+Aprire, aprono.
 Scrivono, aprono, puliscono.
+Ciao!
