@@ -2,3 +2,5 @@ Noi dormiamo, voi dormite.
 Io finisco.
 Tu finisci.
 Noi finiamo.
+Voi finite.
+Loro finiscono.

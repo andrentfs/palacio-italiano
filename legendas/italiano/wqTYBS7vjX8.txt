@@ -1,4 +1,28 @@
 Io compro, tu compri.
 Lui, lei compra.
 Noi compriamo, voi comprate, loro comprano.
+Io gioco, tu giochi.
+Lui, lei gioca, noi giochiamo.
+Giochiamo, voi giocate, loro giocano.
+Io pago, tu paghi.
 Lui, lei paga, noi paghiamo, voi pagate e loro pagano.
+Io scrivo, tu scrivi, lui, lei scrive.
+Noi scriviamo, voi scrivete.
+Scrivete, loro scrivono.
+Io apro, tu apri, lui, lei apre.
+Noi apriamo, voi aprite e loro aprono.
+Io pulisco.
+Tu pulisci.
+Lui, lei pulisce.
+Noi puliamo, voi pulite e loro puliscono.
+Io capisco, io definisco, io finisco.
+Preferisce, io preferisco.
+Proibire, proibisco, proibisce.
+Comprare: compro, compri, compra, compriamo, comprate, comprano.
+Scrivo, scrivi, scrive, scriviamo, scrivete, scrivono.
+Apriamo, aprite, aprono.
+Pulisco, pulisci, pulisce, puliamo, pulite e puliscono.
+Compro, scrivo, apro, pulisco.
+Compri, scrivi, apri.
+Compriamo, scriviamo, apriamo, puliamo.
+Scrivono, aprono, puliscono.
