@@ -151,7 +151,15 @@ def candidatas(cues, comuns, pt_bilingue=False):
             continue
         if (not pt or not pontuada) and (ini - de > TOL or ate - fim > TOL):
             continue              # pedaço sem tradução própria e com outra fala junto: em geral é meia frase
-        r.append({"ini": ini, "fim": fim, "de": de, "ate": ate, "folga": ini - de > TOL or ate - fim > TOL, "en": txt, "pt": pt, "ws": {w.lower() for w in ws}})
+        # A margem de reprodução pode ocupar silêncio, mas não a explicação em outro idioma.
+        inicio, final = max(0.0, de - MARGEM), ate + MARGEM_FIM
+        anterior, seguinte = linhas[0] - 1, linhas[-1] + 1
+        if anterior >= 0 and not permitida(cues[anterior], pt_bilingue):
+            inicio = max(inicio, min(de, cues[anterior][2]))
+        if seguinte < len(cues) and not permitida(cues[seguinte], pt_bilingue):
+            final = min(final, max(ate, cues[seguinte][1]))
+        r.append({"ini": ini, "fim": fim, "de": de, "ate": ate, "recorte": (inicio, final),
+                  "folga": ini - de > TOL or ate - fim > TOL, "en": txt, "pt": pt, "ws": {w.lower() for w in ws}})
     return r
 
 
@@ -194,8 +202,9 @@ def montar():
             continue
         itens = []
         for x in escolher(a, leg[a["id"]], comuns):
-            itens.append({"id": f"D:{a['id']}:{int(round(x['ini'] * 10))}", "vid": a["video"]["id"], "ini": round(max(0.0, x["de"] - MARGEM), 2),
-                          "fim": round(x["ate"] + MARGEM_FIM, 2), "en": x["en"], "pt": x["pt"], "v": hash32(x["en"]), **({"folga": True} if x["folga"] else {})})
+            inicio, final = x["recorte"]
+            itens.append({"id": f"D:{a['id']}:{int(round(x['ini'] * 10))}", "vid": a["video"]["id"], "ini": round(inicio, 2),
+                          "fim": round(final, 2), "en": x["en"], "pt": x["pt"], "v": hash32(x["en"]), **({"folga": True} if x["folga"] else {})})
         if itens:
             out[str(a["id"])] = itens
         else:

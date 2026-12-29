@@ -110,3 +110,11 @@ def test_lacuna_na_fala_ou_na_traducao_nao_vira_ditado():
     assert not textos([cue(1, 5, "Il professore mi ha detto m fare i compiti.", "O professor ___ fazer a tarefa.")])
     assert not textos([cue(1, 3, "Il professore mi ha detto", "O professor ___"),
                        cue(3, 5, "di fare i compiti.", "fazer a tarefa.")])
+
+
+def test_margem_do_ditado_para_antes_da_explicacao_em_outro_idioma():
+    linhas = [cue_tag(7, 9.9, "Repita comigo.", "pt"),
+              cue_tag(10, 13, "Lavoro in una banca grande.", "it"),
+              cue_tag(13.2, 15, "Agora é sua vez.", "pt")]
+    frase, = bd.candidatas(linhas, set(), True)
+    assert frase["recorte"] == (9.9, 13.2)

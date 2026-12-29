@@ -2,7 +2,7 @@ name: Gerar dados para conferência
 on:
   push:
     branches: [revisao/audio-01]
-    paths: ['.github/workflows/gerar-temporario.yml']
+    paths: ['scripts/build_ditados.py']
 permissions:
   contents: read
 jobs:
