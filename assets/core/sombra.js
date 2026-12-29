@@ -69,7 +69,7 @@
   const uteis = t => norm(t).split(' ').filter(w => w && !VAZIAS.has(w));
   const aspasFechadas = t => (t.match(/["“”]/g) || []).length % 2 === 0;      // aspas abertas: a legenda cortou a frase no meio
   // tradução que começa em minúscula é resto da frase anterior; endereço de site não se repete em voz alta
-  const inteira = (en, pt) => aspasFechadas(en) && !/^[a-zà-ú]/.test(String(pt || '').trim()) && !/www\.|\.com\b|\biscriv|\bcanale\b|learnamo/i.test(en);
+  const inteira = (en, pt) => !en.includes("__") && !String(pt || "").includes("__") && aspasFechadas(en) && !/^[a-zà-ú]/.test(String(pt || '').trim()) && !/www\.|\.com\b|\biscriv|\bcanale\b|learnamo/i.test(en);
   /** Frase inteira, curta o bastante para repetir de uma vez: de 4 a 12 palavras e de 1,5 a 7 s. */
   function serve(l) {
     const en = String(l[3] || '').trim(), n = en.split(/\s+/).length, d = l[2] - l[1];

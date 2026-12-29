@@ -123,6 +123,9 @@ def candidatas(cues, comuns, pt_bilingue=False):
         linhas = [i + off for i in linhas]          # índices de volta ao vídeo inteiro
         if (pontuadas and not pontuada) or txt.endswith("..."):
             continue
+        # Uma lacuna do exercício não é uma resposta que o aluno possa ouvir.
+        if "__" in txt or any("__" in q[3] or (len(q) > 4 and "__" in (q[4] or "")) for q in (cues[i] for i in linhas)):
+            continue
         ws, dur = palavras(txt), fim - ini
         if not (MIN_PAL <= len(ws) <= MAX_PAL and MIN_DUR <= dur <= MAX_DUR):
             continue
