@@ -46,11 +46,22 @@ test('trechos: legenda cortada no meio, música e resto de frase ficam de fora',
 });
 test('trechos: a fala nunca é cortada: todo trecho começa e termina em limite conhecido da legenda', () => {
   for (const a of CURSO) {
-    const ls = legenda(a), de = ls.map(l => l[5] ? l[5][0] : l[1]), ate = ls.flatMap(l => l[5] ? [l[5][1], ...(l[5][1] <= l[2] + .06 ? [l[2]] : [])] : [l[2]]);
+    const ls = legenda(a);
+    const outroIdioma = l => l && ['pt', 'mul', 'en'].includes(l[6]);
     for (const t of S.trechos(a, DITADOS[a.id], ls)) {
       if (!t.vid) continue;
-      assert.ok(de.some(x => Math.abs(Math.max(0, x - .25) - t.ini) < .02), `${a.num}: começo de "${t.en}"`);
-      assert.ok(ate.some(x => Math.abs(x + .4 - t.fim) < .02), `${a.num}: fim de "${t.en}"`);
+      const ditado = DITADOS[a.id]?.some(d => d.en === t.en && d.ini === t.ini && d.fim === t.fim);
+      assert.ok(ls.some((l, i) => {
+        const de = l[5]?.[0] ?? l[1], anterior = ls[i - 1];
+        const limite = ditado && outroIdioma(anterior) ? Math.min(de, anterior[2]) : 0;
+        return Math.abs(Math.max(limite, de - .25) - t.ini) < .02;
+      }), `${a.num}: começo de "${t.en}"`);
+      assert.ok(ls.some((l, i) => {
+        const ate = l[5]?.[1] ?? l[2], seguinte = ls[i + 1];
+        const limite = ditado && outroIdioma(seguinte) ? Math.max(ate, seguinte[1]) : Infinity;
+        return Math.abs(Math.min(limite, ate + .4) - t.fim) < .02 ||
+          (!ditado && ate <= l[2] + .06 && Math.abs(l[2] + .4 - t.fim) < .02);
+      }), `${a.num}: fim de "${t.en}"`);
     }
   }
 });
