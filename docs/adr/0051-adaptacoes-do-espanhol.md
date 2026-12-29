@@ -8,7 +8,13 @@ Proposta de 29/12/2026. Comparação por leitura entre o Palácio do Espanhol em
 
 Adotamos a preparação manual de conversas em seis modos. A prévia geral não lê o diário. O aluno pode abrir uma prévia específica para corrigir a entrada escolhida. Notas e diário integram o backup, por isso a exportação avisa quando há textos pessoais. A comparação de pronúncia usa gravações temporárias e preserva só a autoavaliação.
 
-Ampliamos as missões para seis cidades. O piloto de P3 oferece oito personagens, três histórias ramificadas e cinco atividades de leitura e escuta. A síntese depende de uma voz italiana local. Registramos o uso da transcrição para distinguir leitura apoiada de escuta. O desafio mensal guarda a primeira tentativa e alterna entre as cinco atividades. Simulados completos ficam para uma etapa posterior. A fala e a escrita livres não recebem nota automática.
+Ampliamos as missões para seis cidades. O piloto de P3 oferece oito personagens, três histórias ramificadas e cinco atividades de leitura e escuta. A síntese depende de uma voz italiana local. Registramos o uso da transcrição para distinguir leitura apoiada de escuta. O desafio mensal guarda a primeira tentativa e alterna entre as cinco atividades. A fala e a escrita livres não recebem nota automática.
+
+## Terceiro lote de P3
+
+Ampliamos a biblioteca para 12 leituras com episódios, cinco histórias e 13 personagens. O calendário mantém os desafios anteriores a janeiro de 2027 e passa a percorrer as 12 atividades em um ano. Os cinco simulados autorais cobrem A1 a C1. Os níveis orientam a escolha do material e não equivalem a um resultado de proficiência.
+
+Cada simulado registra apenas a data, o uso da transcrição e os acertos de leitura e escuta na primeira correção. Repetições mostram a correção atual sem substituir o resultado inicial. Os períodos de 7 e 30 dias separam os resultados com e sem transcrição. A fala é livre e a escrita usa um rascunho temporário. O aluno avalia ambas com critérios específicos da tarefa. A coleção de resultados é opcional para preservar backups anteriores.
 
 ## Gratuidade e hospedagem
 

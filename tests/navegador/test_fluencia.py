@@ -115,3 +115,52 @@ def test_historia_dois_finais_no_mesmo_dia(pagina):
     p.get_by_text('Davanti a casa.', exact=True).click()
     assert 'copia' in p.inner_text('#fu-caminho')
     assert len(pg.estado()['fluencia']['dias']) == 1
+
+
+def test_simulado_guarda_primeira_nota_sem_rascunho(pagina):
+    pg = pagina(mobile=True)
+    p = pg.abrir('simulados')
+    assert p.locator('.vj-lista a').count() == 5
+    for vez in range(2):
+        p.click('a[href="#simulados-corso"]')
+        p.fill('.fu textarea', 'Rascunho particular')
+        for valor in ['Martedì alle 17.', 'Una matita.', 'Nella sala blu.', 'Un gelato.']:
+            p.locator(f'#fu-prova input[value="{valor}"]').check()
+        if vez:
+            p.locator('input[value="Un film."]').check()
+        p.click('#fu-prova .honey')
+        p.wait_for_selector('#fu-resultado:has-text("Ouça o episódio")')
+        p.click('#fu-apoio summary')
+        p.wait_for_selector('#fu-apoio[open] p')
+        p.click('#fu-apoio summary')
+        p.click('#fu-prova .honey')
+        p.wait_for_selector('#fu-aviso:has-text("Salvo")')
+        assert f'Com transcrição · {2-vez}/2' in p.inner_text('#fu-resultado')
+        estado = pg.estado()
+        assert 'Rascunho particular' not in str(estado)
+        nota = estado['fluencia']['simulados']['corso']
+        assert nota['apoio'] and nota['leitura'] == nota['escuta'] == 2
+        assert not estado['fluencia']['desafios']
+        p.click('.vj-links a[href="#simulados"]')
+        p.wait_for_selector('.vj-lista a:has-text("4/4")')
+    p.click('.vj-links a[href="#fluencia"]')
+    p.wait_for_selector('tr:has-text("Simulados com transcrição") td:has-text("4/4")')
+
+
+def test_simulado_usa_apenas_voz_italiana_local(pagina):
+    pg = pagina(init="""window.SpeechSynthesisUtterance=class {constructor(text){this.text=text}};
+    Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{
+      getVoices:()=>[{lang:'it-IT',localService:false},{lang:'pt-BR',localService:true},
+                     {lang:'it-IT',localService:true}],
+      speak(u){window.vozEscolhida=u.voice; u.onstart(); u.onend()},
+      cancel(){}
+    }});""")
+    p = pg.abrir('simulados-bici')
+    p.click('#fu-ouvir')
+    p.wait_for_selector('#fu-audio:has-text("Fim do episódio")')
+    assert p.evaluate('window.vozEscolhida') == {'lang': 'it-IT', 'localService': True}
+    for nome in ['leitura', 'leitura1', 'escuta', 'escuta1']:
+        p.locator(f'input[name="{nome}"]').first.check()
+    p.click('#fu-prova .honey')
+    p.wait_for_selector('#fu-aviso:has-text("Salvo")')
+    assert not pg.estado()['fluencia']['simulados']['bici']['apoio']

@@ -1,7 +1,7 @@
 window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, today, doneCount, streak, focoProfessor, novoIdSessao, carregarFala}) {
   const P = window.Palacio, F = P.fluencia;
-  const nomes = {fluencia:'Minha fluência',memoria:'Memória da IA',personagens:'Personagens',pronuncia:'Laboratório de pronúncia',diario:'Diário',biblioteca:'Biblioteca'};
-  const rota = h=>/^(fluencia|memoria|diario|personagens|pronuncia|biblioteca|historia)(-[a-z]+)*$/.test(h);
+  const nomes = {fluencia:'Minha fluência',memoria:'Memória da IA',personagens:'Personagens',pronuncia:'Laboratório de pronúncia',diario:'Diário',biblioteca:'Biblioteca',simulados:'Simulados'};
+  const rota = h=>/^(fluencia|memoria|diario|personagens|pronuncia|biblioteca|simulados|historia)(-[a-z]+)*$/.test(h);
   const links = ()=>Object.entries(nomes).map(([h,n])=>`<a href="#${h}">${n}</a>`).join('');
   const $ = s=>app.querySelector(s);
   const dados = ()=>estado().fluencia || F.vazio();
@@ -263,18 +263,43 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
         <div class="vj-lista">${F.biblioteca.map(x=>`<a href="#biblioteca-${x.id}"><b>${x.nivel} · ${x.titulo}</b><span>Leitura, escuta, escrita e fala</span></a>`).join('')}</div>`);
       return;
     }
+    atividade(item, false, atual, mes);
+  }
+
+  function simulados(id) {
+    const item=F.simulados.find(x=>x.id===id);
+    if (item) return atividade(item, true);
+    pagina(nomes.simulados,`<p>Pratique quatro habilidades em italiano. Os níveis orientam a escolha do material. Estes simulados autorais não certificam proficiência.</p>
+      <p>Leitura e escuta valem dois pontos cada. A voz é sintética e local. Se usar a transcrição, o painel separa o resultado. Escrita e fala têm autoavaliação sem nota.</p>
+      <div class="vj-lista">${F.simulados.map(x=>{
+        const r=dados().simulados?.[x.id];
+        return `<a href="#simulados-${x.id}"><b>${x.nivel} · ${x.titulo}</b><span>${r?
+          'Primeira tentativa · '+r.dia.split('-').reverse().join('/')+' · '+(r.leitura+r.escuta)+'/4 · '+(r.apoio?'com':'sem')+' transcrição':'Começar'}</span></a>`;
+      }).join('')}</div>`);
+  }
+
+  function atividade(item, prova, atual, mes) {
     function pergunta(nome, [pergunta,...opcoes]) {
       return `<fieldset lang="it"><legend>${esc(pergunta)}</legend>${opcoes.slice().sort().map(x=>
         `<label><input type="radio" required name="${nome}" value="${esc(x)}"> ${esc(x)}</label>`).join('')}</fieldset>`;
     }
-    pagina(item.titulo,`<p>${item===atual?'Desafio do mês · Só a primeira tentativa fica no relatório.':'Prática livre'}</p>
-      <form id="fu-prova"><h2>Leitura</h2><p lang="it">${esc(item.texto)}</p>${pergunta('leitura',item.leitura)}
+    const grupos=['leitura','escuta'];
+    const questoes=grupos.flatMap(tipo=>(prova?item[tipo]:[item[tipo]]).map((q,i)=>({
+      tipo, nome:tipo+(i||''), q
+    })));
+    const bloco=tipo=>questoes.filter(x=>x.tipo===tipo).map(x=>pergunta(x.nome,x.q)).join('');
+    const titulo=prova?'Simulado '+item.nivel:item===atual?'Desafio do mês':'Prática livre';
+    pagina(item.titulo,`<p>${titulo}${prova||item===atual?' · Só a primeira tentativa fica no relatório.':''}</p>
+      <form id="fu-prova"><h2>Leitura</h2><p lang="it">${esc(item.texto)}</p>${bloco('leitura')}
       <h2>Escuta</h2>${btn('ouvir','Ouvir episódio com voz local')}<p id="fu-audio" role="status"></p>
       <details id="fu-apoio"><summary>Ler transcrição</summary><p lang="it">${esc(item.audio)}</p></details>
-      ${pergunta('escuta',item.escuta)}<button class="btn honey">Conferir respostas</button></form>
-      <div id="fu-resultado" role="status"></div><h2>Prática livre</h2>
-      <p>Escreva no <a href="#diario">diário</a> ou em seu caderno.</p><p lang="it">${esc(item.escrita)}</p>
-      <p>Responda em voz alta.</p><p lang="it">${esc(item.fala)}</p><a href="#biblioteca">Voltar à biblioteca</a>`);
+      ${bloco('escuta')}<button class="btn honey">Conferir respostas</button></form>
+      <div id="fu-resultado" role="status" tabindex="-1"></div>
+      <h2>Escrita</h2><p lang="it">${esc(item.escrita)}</p>
+      ${prova?`<label>Rascunho em italiano · o aplicativo não salva seu texto<textarea lang="it" rows="6" maxlength="4000" autocomplete="off"></textarea></label>`:'<p>Escreva no <a href="#diario">diário</a> ou em seu caderno.</p>'}
+      <h2>Fala</h2><p>Responda em voz alta.</p><p lang="it">${esc(item.fala)}</p>
+      ${prova?`<fieldset><legend>Autoavaliação sem nota</legend>${item.criterios.map(c=>`<label><input type="checkbox"> ${esc(c)}</label>`).join('')}</fieldset>
+      <a href="#simulados">Voltar aos simulados</a>`:'<a href="#biblioteca">Voltar à biblioteca</a>'}`);
     let apoio=false, ouviu=false, falando=false;
     limpar=()=>{ if (falando) window.speechSynthesis?.cancel(); };
     $('#fu-apoio').ontoggle=e=>{ if (e.target.open) apoio=true; };
@@ -296,12 +321,27 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
       const resultado=$('#fu-resultado');
       if (!ouviu && !apoio) { resultado.textContent='Ouça o episódio ou abra a transcrição antes de conferir.'; return; }
       const form=ev.currentTarget, respostas=new FormData(form);
-      const leitura=respostas.get('leitura')===item.leitura[1], escuta=respostas.get('escuta')===item.escuta[1];
+      const pontos={leitura:0,escuta:0};
       form.querySelector('button.honey').disabled=true;
-      form.querySelectorAll('fieldset').forEach(x=>x.disabled=true);
-      resultado.textContent='Leitura · '+(leitura?'Correto':'Resposta correta: '+item.leitura[1])+' — '+(apoio?'Com transcrição':'Escuta')+' · '+(escuta?'Correto':'Resposta correta: '+item.escuta[1]);
+      questoes.forEach(({tipo,nome,q},i)=>{
+        const ok=respostas.get(nome)===q[1];
+        if (ok) pontos[tipo]++;
+        const campo=form.querySelectorAll('fieldset')[i];
+        campo.disabled=true;
+        const retorno=document.createElement('p');
+        retorno.textContent=ok?'Correto':'Resposta correta: '+q[1];
+        campo.append(retorno);
+      });
+      const max=prova?2:1;
+      resultado.textContent=`Leitura · ${pontos.leitura}/${max} — ${apoio?'Com transcrição':'Escuta'} · ${pontos.escuta}/${max}`;
+      resultado.focus();
       await registrarPratica((f,dia)=>{
-        if (item===atual && dia.startsWith(mes)) f.desafios[mes] ||= {dia,leitura,escuta,apoio};
+        if (prova) {
+          f.simulados ||= {};
+          f.simulados[item.id] ||= {dia,...pontos,apoio};
+        } else if (item===atual && dia.startsWith(mes)) {
+          f.desafios[mes] ||= {dia,leitura:!!pontos.leitura,escuta:!!pontos.escuta,apoio};
+        }
       });
     };
   }
@@ -315,6 +355,7 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
       ['Dias com atividade',x=>x.ativos.size],['Aulas concluídas',x=>x.aulas],
       ['Escuta registrada',x=>Math.round(x.escuta/60)+' min'],['Falas e Sombra',x=>x.falas],
       ['Entradas no diário',x=>x.textos],['Acertos sem ajuda',x=>x.total?x.certas+'/'+x.total:'—'],
+      ['Simulados sem transcrição',x=>x.semApoio],['Simulados com transcrição',x=>x.comApoio],
     ];
     const vocab = Object.values(P.vocabulario.itens(e));
     const resumo = `${vocab.length} palavras guardadas · ${vocab.filter(i=>i.n>0).length} já revisadas`;
@@ -349,6 +390,7 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
     else if (area==='memoria') memoria();
     else if (area==='personagens') personagens(id);
     else if (area==='pronuncia') pronuncia(id);
+    else if (area==='simulados') simulados(id);
     else if (area==='biblioteca') biblioteca(id);
     else if (area==='historia') {
       const item=F.historias.find(x=>x.id===id);
