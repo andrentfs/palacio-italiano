@@ -95,3 +95,13 @@ test('aula 2 usa a despedida em italiano sem incluir as explicações em portugu
     assert.ok(falas.length && falas.every(l => l[6] === 'it'));
   }
 });
+
+test('lacunas na fala ou na tradução não viram modelo de pronúncia', () => {
+  const aula = { video: { id: 'v', lingua: 'it' }, exemplos: [] };
+  const en = 'Il professore mi ha detto ___ fare i compiti.';
+  const pt = 'O professor me disse ___ fazer a tarefa.';
+  const frase = 'Il professore mi ha detto di fare i compiti.';
+  const ditado = [{ vid: 'v', ini: 1, fim: 5, en: frase, pt }];
+  assert.deepStrictEqual(S.trechos(aula, ditado, [[1, 1, 5, en, ''], [15, 15, 19, frase, pt]]), []);
+  assert.strictEqual(S.trechos(aula, [], [[1, 1, 5, frase, '']])[0].en, frase);
+});

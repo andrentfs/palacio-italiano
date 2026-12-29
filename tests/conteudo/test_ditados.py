@@ -103,3 +103,10 @@ def test_escolher_inclui_aula_pt_bilingue_so_com_italiano():
     linhas = [cue_tag(10 + 6 * k, 13 + 6 * k, f"Lavoro a {n} tutti i giorni.", "it") for k, n in enumerate("casa Milano Torino Napoli".split())]
     assert bd.pt_bilingue(aula) and not bd.pt_bilingue({"video": {"lingua": "pt"}})
     assert {x["en"] for x in bd.escolher(aula, linhas, set())} <= {x[3] for x in linhas}
+
+
+def test_lacuna_na_fala_ou_na_traducao_nao_vira_ditado():
+    assert not textos([cue(1, 5, "Il professore mi ha detto ___ fare i compiti.")])
+    assert not textos([cue(1, 5, "Il professore mi ha detto m fare i compiti.", "O professor ___ fazer a tarefa.")])
+    assert not textos([cue(1, 3, "Il professore mi ha detto", "O professor ___"),
+                       cue(3, 5, "di fare i compiti.", "fazer a tarefa.")])

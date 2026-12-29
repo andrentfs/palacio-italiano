@@ -2,6 +2,7 @@
 import json
 
 import pytest
+from playwright.sync_api import expect
 
 from test_falar import CURSO, MIC, SEM_MIC, dizer, falar  # noqa: F401  (falar é fixture)
 
@@ -102,7 +103,7 @@ def test_sem_microfone_escreve_e_frase_e_texto_puro(falar):
 
 def test_vazio_e_enderecos_sem_treino(falar):
     p = falar('#falar')
-    assert p.locator(f'#fl-minhas a[href="#aula-{NUMS[0]}"]').count() == 1
+    expect(p.locator(f'#fl-minhas a[href="#aula-{NUMS[0]}"]')).to_have_count(1)
     p.evaluate("location.hash = 'falar-minhas-livres'")
     p.wait_for_selector('h1:has-text("Minhas frases")')
     q = falar(f'#falar-minhas-{NUMS[2]}', estado=estado())        # incorreta: mostra a lista, não o treino

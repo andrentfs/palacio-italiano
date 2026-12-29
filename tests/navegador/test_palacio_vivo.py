@@ -265,7 +265,14 @@ def test_escuta_conta_so_com_o_video_tocando(pagina):
     p = pg.abrir('aula-3')                               # vídeo em português não soma horas de escuta (ADR 0033)
     p.evaluate('yt.st = 1'); pg.ctx.clock.run_for(31000); p.evaluate('yt.st = 2')
     assert not (pg.estado() or {}).get('escuta')
-    p = pg.abrir('aula-23')
+    # A abertura em inglês de uma aula bilíngue também não conta.
+    p = pg.abrir('aula-27')
+    p.wait_for_function('window.yt')
+    p.evaluate('yt.t = 1; yt.st = 1')
+    pg.ctx.clock.run_for(31000)
+    p.evaluate('yt.st = 2')
+    assert not (pg.estado() or {}).get('escuta')
+    p = pg.abrir('aula-21')  # faixa em italiano
     pg.ctx.clock.run_for(5000)
     assert not (pg.estado() or {}).get('escuta')
     p.evaluate('yt.st = 1'); pg.ctx.clock.run_for(31000); p.evaluate('yt.st = 2')
@@ -382,7 +389,7 @@ def test_video_bilingue_so_oferece_dicionario_em_italiano(pagina):
     p.evaluate('yt.t = 1; yt.st = 1')
     p.wait_for_function("document.querySelector('#vcap').textContent.includes('Hello')")
     assert not p.query_selector('#vcap .pal')
-    assert 'italiano e inglês' in p.inner_text('.lingua')
+    assert 'italiano com trechos em outros idiomas' in p.inner_text('.lingua')
     p.evaluate('yt.t = 75; yt.st = 1')
     p.wait_for_selector('#vcap .pal', timeout=5000)
     assert not pg.erros_js

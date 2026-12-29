@@ -3,7 +3,7 @@
 Site estático e interativo para brasileiros aprenderem italiano com vídeos do YouTube e o **Método de Loci** (Palácio da Memória).
 São 144 aulas em 29 dias, com até cinco por dia, do alfabeto ao B2/C1. Com **Meu plano**, você define outro ritmo.
 
-As aulas 1 a 20 têm vídeo em português, para montar a base. Da 21 em diante, os vídeos são em italiano.
+As aulas 1 a 20 trazem explicações em português e exemplos em italiano. Da aula 21 em diante, há aulas em italiano e aulas que alternam italiano com outros idiomas, como inglês.
 
 | Ambiente | Aulas | O que você aprende |
 |---|---|---|
@@ -44,11 +44,11 @@ Sem Docker: `python3 -m http.server 8083` na raiz. Não abra o `index.html` dire
 
 ## Legendas
 
-Das 144 aulas, 128 têm uma faixa de legendas ou anotações ao longo do vídeo. As outras 16 oferecem apenas trechos selecionados, identificados como “Legenda parcial”. Nelas, o controle de legendas do YouTube continua disponível. Em “Só trechos em italiano”, o vídeo salta entre os exemplos selecionados. Os tempos e as transcrições automáticas podem conter erros.
+As 144 aulas têm uma faixa de legendas ou anotações ao longo do vídeo. A cobertura ainda requer revisão de áudio e sincronização. Em “Só trechos em italiano”, o vídeo salta entre os exemplos selecionados. Os tempos e as transcrições automáticas podem conter erros.
 
 Para consultar as listas de aulas com cobertura parcial e traduções pendentes, use `python3 scripts/cobertura_legendas.py --detalhes`. O relatório conta apenas as linhas disponíveis. Uma tradução de todos os exemplos não significa que o vídeo inteiro foi transcrito.
 
-As fontes são os canais indicados na [planilha](planilha/plano_estudos_italiano_144_aulas.csv). A [aula 21](https://www.youtube.com/watch?v=9qurTgAjiHk) foi o piloto. As aulas 24, 25, 26, 27 e 33 usam transcrições automáticas. A aula 26 termina com um exercício escrito sem fala. Nas aulas bilíngues, só as frases selecionadas em [legendas/italiano](legendas/italiano) entram na consulta ao dicionário e nos treinos de áudio.
+As fontes são os canais indicados na [planilha](planilha/plano_estudos_italiano_144_aulas.csv). A [aula 21](https://www.youtube.com/watch?v=9qurTgAjiHk) foi o piloto. O site identifica as transcrições automáticas. A aula 26 termina com um exercício escrito sem fala. Nas aulas bilíngues, só as frases selecionadas em [legendas/italiano](legendas/italiano) entram na consulta ao dicionário e nos treinos de áudio.
 
 Depois de estudar uma aula com trechos disponíveis, o atalho do ditado aparece na revisão. O áudio é reproduzido pelo YouTube. Onde faltam trechos, a voz do navegador lê os exemplos na Sombra.
 
