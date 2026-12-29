@@ -90,3 +90,15 @@ def test_trecho_longo_preserva_traducao_e_rejeita_corte_interno(tmp_path):
     assert [linha[1:4] for linha in linhas] == [[5, 12, frase]]
     with pytest.raises(ValueError, match='pausa da pergunta'):
         build_legendas.convert(fonte, cuts=[8], **opcoes)
+
+
+def test_aula_19_separa_exemplos_de_horas_da_explicacao_em_portugues():
+    linhas = json.loads((RAIZ / 'data/legendas/bvbdz48YWuQ.json').read_text(encoding='utf-8'))
+    assert [x[6] for x in linhas[:3]] == ['it', 'it', 'pt']
+    assert not linhas[2][4]
+    for frase, minimo in [('Mi scusi, che ore sono?', 6),
+                          ("È l'una meno quindici.", 1),
+                          ("È l'una meno un quarto.", 1)]:
+        exemplos = [x for x in linhas if x[3] == frase]
+        assert len(exemplos) >= minimo
+        assert all(x[6] == 'it' and x[4].strip() for x in exemplos)
