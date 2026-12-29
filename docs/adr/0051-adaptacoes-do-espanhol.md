@@ -4,6 +4,12 @@
 
 Proposta de 29/12/2026. Comparação por leitura entre o Palácio do Espanhol em `5674dff` e o Italiano em `ec7779c`. O primeiro lote implementa o treino em três dias, três missões com alternativas de texto, o acervo, a comparação de cópias e o download offline opcional. A sessão de dez minutos abaixo é um roteiro de uso sugerido.
 
+## Segundo lote e limites do piloto
+
+Adotamos a preparação manual de conversas em seis modos. A prévia geral não lê o diário. O aluno pode abrir uma prévia específica para corrigir a entrada escolhida. Notas e diário integram o backup, por isso a exportação avisa quando há textos pessoais. A comparação de pronúncia usa gravações temporárias e preserva só a autoavaliação.
+
+Ampliamos as missões para seis cidades. O piloto de P3 oferece oito personagens, três histórias ramificadas e cinco atividades de leitura e escuta. A síntese depende de uma voz italiana local. Registramos o uso da transcrição para distinguir leitura apoiada de escuta. O desafio mensal guarda a primeira tentativa e alterna entre as cinco atividades. Simulados completos ficam para uma etapa posterior. A fala e a escrita livres não recebem nota automática.
+
 ## Gratuidade e hospedagem
 
 O curso deve continuar gratuito para os alunos e sem custo adicional para quem o mantém. Todas as etapas abaixo devem funcionar no site estático do GitHub Pages, sem exigir servidor próprio, assinatura, chave de API ou conta de IA.

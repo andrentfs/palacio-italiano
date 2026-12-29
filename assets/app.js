@@ -1063,7 +1063,7 @@ function renderMeta() {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
   const secao = /^((dia|aula)-|estudo-fim)/.test(h) ? 'palacio' : /^(revisar|ditado|treino|passeio|palavras)/.test(h) ? 'revisao' : /^(falar|sombra|conversar)/.test(h) ? 'falar' : h;
   // celular: Palavras tem aba própria e o que não cabe na barra fica em Mais
-  const aba = /^palavras/.test(h) ? 'palavras' : /^(plano|prompts|avaliacoes|nivelamento|viagem(-[a-z]+)?|acervo|offline)$/.test(h) ? 'mais' : secao;
+  const aba = FLUENCIA.rota(h) ? 'mais' : /^palavras/.test(h) ? 'palavras' : /^(plano|prompts|avaliacoes|nivelamento|viagem(-[a-z]+)?|acervo|offline)$/.test(h) ? 'mais' : secao;
   const devidas = RV().resumo(ST, new Date(), aulaExiste).disponiveis + P.vocabulario.resumo(ST, new Date()).disponiveis;
   document.querySelectorAll('[data-selo]').forEach(x => { x.hidden = !devidas; x.textContent = devidas > 99 ? '99+' : devidas || ''; x.title = 'Para revisar agora'; });
   document.querySelectorAll('[data-nav]').forEach(a => {
@@ -1802,7 +1802,7 @@ function renderReview() {
         ${atalhosPrompt('mentor',(nextLesson() || LESSONS[0]).id,'Mentor de Áudio')}</div>
       <div class="panel"><h3>Seu progresso</h3>
         <p class="muted small">Fica salvo neste navegador. Copie para levar a outro aparelho.</p>
-        <p class="small" id="exp-aviso" role="note">${esc(P.avaliacoesTela.avisoExportacao(Object.keys((ST.avaliacoes || {}).sessoes || {}).length))}</p>
+        <p class="small" id="exp-aviso" role="note">${esc(P.avaliacoesTela.avisoExportacao(Object.keys((ST.avaliacoes || {}).sessoes || {}).length))}${ST.fluencia?.notas || Object.keys(ST.fluencia?.diario || {}).length ? ' A cópia também inclui os textos do diário e as notas para conversas.' : ''}</p>
         <div class="row"><button class="btn ghost" data-act="export" aria-describedby="exp-aviso">Copiar progresso</button><button class="btn ghost" data-act="download" aria-describedby="exp-aviso">Baixar arquivo</button><button class="btn ghost" data-act="reset">Apagar progresso</button></div>
         ${copiasGuardadasHTML()}
         <details><summary>Comparar cópias do progresso</summary>
@@ -1887,7 +1887,7 @@ function revisarHojeHTML() {
     v.total ? { id: 'atalho-palavras', href: v.disponiveis ? '#palavras-treino' : '#palavras', icone: 'palavras', n: v.disponiveis, titulo: 'Suas palavras', texto: v.disponiveis ? 'Complete a frase em que ela apareceu' : `${v.total} ${v.total === 1 ? 'guardada' : 'guardadas'}, nenhuma para hoje` }
       : a.estudou && { id: 'atalho-palavras', href: '#palavras', icone: 'palavras', titulo: 'Suas palavras', texto: 'Toque numa palavra dos exemplos ou da legenda para guardar' },
     a.erros && { id: 'atalho-treino', href: '#treino', icone: 'erros', n: a.erros, titulo: 'Treino dos erros', texto: 'Recupere cada questão em três dias diferentes' },
-    { id: 'atalho-viagem', href: '#viagem', icone: 'passeio', titulo: 'Vivere in Italia', texto: 'Três missões de viagem e o acervo de aulas' },
+    { id: 'atalho-viagem', href: '#viagem', icone: 'passeio', titulo: 'Vivere in Italia', texto: 'Missões de viagem e o acervo de aulas' },
     { id: 'atalho-falar', href: '#falar', icone: 'falar', titulo: 'Falar', texto: 'Conversas, frases de memória e um minuto livre' },
     a.estudou && { id: 'atalho-sombra', href: '#sombra', icone: 'falar', titulo: 'Sombra', texto: 'Ouça a frase e repita no mesmo ritmo' },
     a.ditado && { id: 'atalho-ditado', href: '#ditado', icone: 'ditado', titulo: 'Ditado do professor', texto: 'Ouça um trecho da aula e escreva' },
@@ -2569,6 +2569,21 @@ const FALAR = P.telaFalar({ $, esc, ICON, toast, anunciar: t => anunciar(t), app
   destinos: act => P.promptsTela.destinos(act), abrirPrompt: (b, t, privado) => abrirPrompt(b, t, privado), copiar: (t, b) => copy(t, b),
   redesenhar: () => { if (/^#falar/.test(location.hash)) render(); } });
 
+const FLUENCIA = P.criarFluencia({
+  app, estado: () => ST, curso: () => DATA, save, esc, copy, today, doneCount, streak,
+  novoIdSessao, carregarFala: FALAR.carregar,
+  focoProfessor() {
+    const pendentes = trPendentes().filter(x => x.erros > 0);
+    if (!pendentes.length) return null;
+    const aula = getEx(pendentes[0].ref).src;
+    return { aula, refs: pendentes.filter(x => getEx(x.ref).src.id === aula.id) };
+  }
+});
+window.addEventListener('pagehide', FLUENCIA.sair);
+window.addEventListener('pageshow', e => {
+  if (e.persisted && location.hash.startsWith('#pronuncia-')) FLUENCIA.tela(location.hash.slice(1));
+});
+
 /* ---------- estudar agora: a sessão guiada (ADR 0044); a tela e a barra ficam em assets/estudar.js ---------- */
 const fimDeAmanha = () => { const d = new Date(); d.setDate(d.getDate() + 1); d.setHours(23, 59, 59, 0); return d; };
 const ESTUDAR = P.telaEstudar({ $, esc, toast, app, anunciar: t => anunciar(t), estado: () => ST, falar: () => FALAR, hoje: () => today(), atividades: () => atividades(),
@@ -2853,7 +2868,7 @@ function mapaMemoriaHTML() {
   const soma = k => amb.reduce((n, a) => n + (a.contagem[k] || 0), 0), ap = soma('apagando');
   return P.treinosTela.mapaHTML(amb, ap ? `${ap === 1 ? '1 está desbotando' : `${ap} estão desbotando`}: revise para a cor voltar.` : 'Nada desbotando agora.');
 }
-const MAIS = [['viagem', 'Vivere in Italia', 'Resolva situações de viagem em italiano'], ['acervo', 'Acervo', 'Busque aulas e organize suas listas'], ['offline', 'Estudar offline', 'Guarde o curso neste aparelho'], ['palavras', 'Palavras', 'Palavras dos exemplos e dos vídeos'], ['sombra', 'Sombra', 'Ouça e repita as frases'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
+const MAIS = [['fluencia', 'Minha fluência', 'Evolução, diário, personagens e pronúncia'], ['memoria', 'Memória da IA', 'Prepare a próxima conversa'], ['viagem', 'Vivere in Italia', 'Resolva situações de viagem em italiano'], ['acervo', 'Acervo', 'Busque aulas e organize suas listas'], ['offline', 'Estudar offline', 'Guarde o curso neste aparelho'], ['palavras', 'Palavras', 'Palavras dos exemplos e dos vídeos'], ['sombra', 'Sombra', 'Ouça e repita as frases'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
 function renderMais() {
   app.innerHTML = `<section class="band"><div class="wrap"><h1>Mais</h1><div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
 }
@@ -3216,6 +3231,7 @@ function renderProgresso() {
   app.innerHTML = P.aprendizagemTela.html(m, { ...painel, fonte, proxima: nextLesson()?.id,
     titulos: new Map(LESSONS.map(l => [l.id, l.titulo])) });
   const raiz = $('.ap');
+  raiz.querySelector('h1')?.insertAdjacentHTML('afterend', '<p><a href="#fluencia">Minha fluência · Meta semanal, diário e pronúncia</a></p>');
   raiz.insertAdjacentHTML('afterend', `<section class="band escuta-sec"><div class="wrap">${P.treinosTela.escutaHTML(P.escuta.resumo(ST, today()), P.escuta.texto)}</div></section>`);
   $('#escuta-form').onsubmit = async e => {
     e.preventDefault();
@@ -3392,7 +3408,7 @@ function render() {
   if (!/^passeio/.test(h)) PS.hash = null;       // sair e voltar começa um passeio novo
   if (h !== 'ditado') dvEncerrar();
   if (!/^aula-/.test(h)) memoriaAula = null;
-  SOMBRA.sair(); FALAR.sair();
+  SOMBRA.sair(); FALAR.sair(); FLUENCIA.sair();
   if (h !== 'treino') TR.hash = null;
   if (!/^palavras-/.test(h)) PV.hash = null;
   if (h !== 'nivelamento') NV.hash = null;
@@ -3411,6 +3427,7 @@ function render() {
   else if (h === 'conversar-ia') renderConversaIa();
   else if (h === 'treino') renderTreino();
   else if (h === 'viagem' || h === 'acervo' || h.startsWith('viagem-')) P.abrirViagem({ app, h, aulas: LESSONS, estado: () => ST, save, esc });
+  else if (FLUENCIA.rota(h)) FLUENCIA.tela(h);
   else if (h === 'offline') P.offline.tela(app);
   else if (h === 'palavras') renderPalavras();
   else if (h === 'palavras-treino' || h === 'palavras-livre') renderPalavrasTreino();
@@ -3424,7 +3441,7 @@ function render() {
   renderMeta();
 }
 /* navegação sem recarregar: troca dias no lugar, mantém a rolagem e anima só o que mudou */
-const viewKind = h => /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'conversar-ia' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || h.startsWith('viagem') || h === 'acervo' || h === 'offline' || /^palavras/.test(h) ? h : 'palacio';
+const viewKind = h => FLUENCIA.rota(h) ? h : /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'conversar-ia' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || h.startsWith('viagem') || h === 'acervo' || h === 'offline' || /^palavras/.test(h) ? h : 'palacio';
 let lastHash = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
 window.addEventListener('hashchange', () => {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');

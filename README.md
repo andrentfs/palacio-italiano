@@ -37,11 +37,19 @@ Em **Falar**, repita quantas vezes quiser. Repetir a mesma frase antes do vencim
 
 Em **Revisão**, abra o treino de erros. Uma questão do curso volta em outros dias até você acertar de primeira e sem ajuda em três dias distintos. Um erro válido reinicia essa contagem. Depois de completar uma lacuna, você pode reconstruir a frase inteira sem alterar o resultado ou a agenda de revisão.
 
-Em **Revisão → Vivere in Italia**, pratique uma viagem de trem em Roma, uma visita em Firenze e um pedido no café em Bologna. As escolhas mudam o diálogo. Abra **Acervo** para buscar aulas e missões, criar listas e guardar favoritos.
+Em **Revisão → Vivere in Italia**, pratique uma viagem de trem em Roma, uma visita em Firenze, um pedido no café em Bologna e mais três missões em Milano, Napoli e Torino. As escolhas mudam o diálogo. Abra **Acervo** para buscar aulas e missões, criar listas e guardar favoritos.
 
 Em **Estudar offline**, baixe o material com conexão e aguarde a confirmação. Repita o download para atualizar a cópia. Os vídeos do YouTube continuam exigindo internet. O navegador pode remover os dados locais se faltar espaço.
 
 Para guardar seu progresso fora do navegador, use **Revisão → Seu progresso → Baixar arquivo**. A opção **Comparar cópias do progresso** mostra até dois arquivos ao lado do progresso atual. A importação é separada e substitui o progresso inteiro.
+
+## Minha fluência
+
+Abra **Mais → Minha fluência** para definir uma meta semanal e comparar períodos de 7 ou 30 dias. O painel separa dias de prática e acertos sem ajuda.
+
+- O diário oferece 365 propostas de escrita. O backup inclui os textos e as notas de conversa. Revise a prévia editável antes de copiar qualquer conteúdo para uma IA externa. Os oito personagens e as histórias funcionam sem conta ou serviço de IA.
+- O laboratório tem 14 exercícios de pronúncia. Compare até duas gravações de 20 segundos cada. Ao sair do exercício, o navegador descarta os áudios. O backup guarda apenas a autoavaliação da pronúncia.
+- A biblioteca reúne três histórias com escolhas e cinco atividades de A1 a C1. Para ouvir os episódios, use uma voz sintética italiana local ou acompanhe a transcrição. O desafio mensal alterna entre as cinco atividades e guarda a primeira tentativa, indicando se você abriu a transcrição. As duas questões de compreensão servem para praticar e não certificam nível.
 
 ## Rodar no computador
 

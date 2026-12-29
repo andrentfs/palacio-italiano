@@ -5,6 +5,7 @@ window.Palacio.abrirViagem = function ({ app, h, aulas, estado, save, esc }) {
   const viagem = h !== 'acervo';
   app.innerHTML = `<section class="band"><div class="wrap">
     <div class="row"><a href="#mais">Mais</a><a href="#${viagem ? 'acervo' : 'viagem'}">${viagem ? 'Acervo' : 'Vivere in Italia'}</a><a href="#offline">Estudar offline</a></div>
+    <p><a href="#fluencia">Minha fluência</a> · <a href="#personagens">Conversar com personagens</a></p>
     <h1>${viagem ? 'Vivere in Italia' : 'Acervo'}</h1>
     <div id="roteiro"></div><p role="status" id="viagem-aviso"></p></div></section>`;
   const tela = app.querySelector('#roteiro'), aviso = app.querySelector('#viagem-aviso');

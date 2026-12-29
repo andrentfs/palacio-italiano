@@ -21,6 +21,24 @@
       opcoes: [
         ['Due caffè, grazie.', 'Ogni caffè costa due euro.', 'Quanto pago in tutto?', 'Quattro euro.', 'Due euro.'],
         ['Un cappuccino, grazie.', 'Sono tre euro. Ha una banconota da dieci?', 'Quanto ricevo di resto se pago con dieci euro?', 'Sette euro.', 'Tre euro.']
+      ] },
+    { id: 'milano', cidade: 'Milano', titulo: 'Resolva uma troca de plataforma', aulas: [16, 19],
+      fala: 'Il treno per Como non parte più dal binario tre. Ha già il biglietto?',
+      opcoes: [
+        ['Sì, dove devo andare?', 'Attraversi il sottopassaggio e salga al binario sette.', 'Da quale binario parte il treno?', 'Dal sette.', 'Dal tre.'],
+        ['No, dove posso comprarlo?', 'La biglietteria è chiusa. Usi la macchina accanto al bar.', 'Dove posso acquistare il biglietto?', 'Alla macchina automatica.', 'In biglietteria.']
+      ] },
+    { id: 'napoli', cidade: 'Napoli', titulo: 'Escolha um quarto', aulas: [17, 18],
+      fala: 'Preferisce una camera con vista sul mare o sul cortile?',
+      opcoes: [
+        ['Sul mare, grazie.', 'Sono ottanta euro a notte, colazione esclusa.', 'Quanto costano due notti senza colazione?', 'Centosessanta euro.', 'Ottanta euro.'],
+        ['Sul cortile, per favore.', 'La camera è libera da venerdì fino a domenica mattina.', 'Quando devo lasciare la camera?', 'Domenica mattina.', 'Lunedì mattina.']
+      ] },
+    { id: 'torino', cidade: 'Torino', titulo: 'Combine um encontro', aulas: [18, 19],
+      fala: 'Quando ci vediamo in piazza Castello?',
+      opcoes: [
+        ['Ci vediamo martedì?', 'Martedì lavoro. Facciamo il giorno dopo, alla stessa ora?', 'Quale giorno propone?', 'Mercoledì.', 'Lunedì.'],
+        ['Sabato alle dieci?', 'Va bene sabato, ma arrivo con un quarto d’ora di ritardo.', 'A che ora arriva?', 'Alle dieci e un quarto.', 'Alle dieci meno un quarto.']
       ] }
   ];
   const vazio = () => ({ v: 1, favoritos: [], recentes: [], listas: [], concluidas: [] });

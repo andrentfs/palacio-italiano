@@ -473,7 +473,7 @@ Responda em português: (1) a minha fala reescrita em italiano natural, mantendo
     else if (h === 'falar-frases') abrirFrases();
     else if (h === 'falar-minhas') listaMinhas();
     else if ((m = /^falar-minhas-(\d+|livres|aprovadas)$/.exec(h))) abrirMinhas(m[1]);
-    else if ((m = /^falar-som-(\w+)$/.exec(h))) abrirSom(m[1]);
+    else if ((m = /^falar-som-([a-z-]+)$/.exec(h))) abrirSom(m[1]);
     else if ((m = /^falar-minuto-aula-(\d+)$/.exec(h))) abrirMinuto(DA_AULA + ((ctx.aulas().find(x => x.num === +m[1]) || {}).id || 0));
     else if ((m = /^falar-minuto(?:-(\d+))?$/.exec(h))) abrirMinuto(m[1] ? +m[1] : null);
     else inicio();

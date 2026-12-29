@@ -1192,3 +1192,30 @@ p.lingua{margin:12px 0 0}
 #cena p[lang]{border-left:4px solid var(--honey);padding:12px 16px;background:var(--bg2)}
 #cena p[lang] b{display:block;margin-top:8px}
 #comparacao{overflow-wrap:anywhere}
+.vj-links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 20px;font-weight:800}
+.vj-links a{text-underline-offset:4px;padding:6px 0}
+.vj{max-width:760px;overflow-wrap:anywhere}
+.vj .panel,.vj-lista{margin:22px 0}
+.vj .panel h2,.vj form{margin-top:22px}
+.vj-lista{display:grid;gap:12px}
+.vj-lista>*{display:grid;gap:4px;background:var(--card);color:var(--ink);text-align:left;text-decoration:none;border:2px solid var(--line);border-radius:var(--r);padding:16px 20px}
+.vj-lista b{font:600 21px Fredoka,sans-serif;color:var(--teal)}
+.vj-lista>*:hover,.vj-lista [aria-pressed=true]{background:var(--teal-bg);border-color:var(--teal)}
+.vj textarea{display:block;width:100%;border:1px solid var(--muted);background:var(--bg);padding:12px;border-radius:12px;margin:10px 0;resize:vertical}
+.vj summary{cursor:pointer;color:var(--teal);font-weight:700;padding:10px 0}
+.vj [role=status]{font-weight:700;color:var(--teal)}
+.fu [hidden]{display:none}
+.fu select{max-width:100%;padding:8px;background:var(--bg);color:var(--ink);font:inherit;border-radius:10px}
+.fu audio,.fu progress{display:block;width:100%;margin:12px 0;accent-color:var(--teal)}
+.fu blockquote{margin:10px 0 20px 12%;padding:12px 16px;background:var(--teal-bg);border-radius:var(--r);white-space:pre-wrap}
+.fu-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:16px 0;font-size:clamp(10px,3vw,15px);text-align:center}
+.fu-cal span{padding:8px 0;background:var(--bg2);border-radius:8px}
+.fu-cal .fu-ativo{background:var(--teal);color:var(--bg);font-weight:800}
+.fu table{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+.fu td,.fu th{padding:10px 4px;border-bottom:1px solid var(--line);text-align:center}
+.fu th:first-child{text-align:left;width:40%}
+.fu fieldset{display:grid;gap:8px;min-width:0;border:2px solid var(--line);border-radius:var(--r);padding:16px;margin:18px 0}
+.fu fieldset label{padding:10px;border-radius:10px;background:var(--bg2);cursor:pointer}
+.fu legend{font-weight:800;max-width:100%}
+.fu textarea{color:var(--ink);font:inherit}
+.fu .btn{max-width:100%;white-space:normal}
