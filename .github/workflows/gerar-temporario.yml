@@ -1,0 +1,55 @@
+name: Gerar dados para conferência
+on:
+  push:
+    branches: [revisao/legendas-pt-br-2]
+    paths: ['.github/workflows/gerar-temporario.yml']
+permissions:
+  contents: read
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: |
+          python scripts/build_curso.py planilha/*.csv
+          python scripts/build_ditados.py
+          node scripts/versionar.js
+          git diff --binary -- data index.html > gerados.patch
+      - name: Conferir alterações de texto e sincronização
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json, subprocess
+          def anterior(p):
+              return json.loads(subprocess.check_output(['git','show',f'HEAD:{p}']))
+          mudancas = arquivos = 0
+          for p in Path('data/legendas').glob('*.json'):
+              antes, depois = anterior(p), json.loads(p.read_text())
+              arquivos += antes != depois
+              for a,b in zip(antes,depois,strict=True):
+                  if a != b:
+                      assert a[:4]+a[5:] == b[:4]+b[5:] and b[4].strip(), (p,a,b)
+                      mudancas += 1
+          print(arquivos, 'faixas com alterações em', mudancas, 'ocorrências')
+          p = Path('data/ditados.json')
+          a,b = anterior(p)['aulas'], json.loads(p.read_text())['aulas']
+          assert a.keys() == b.keys()
+          pares = [pair for k in a for pair in zip(a[k],b[k],strict=True)]
+          print(len(pares), 'ditados, dos quais', sum(x!=y for x,y in pares), 'alterados')
+          for x,y in pares:
+              assert {**x, 'pt':y['pt']} == y, (x,y)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gerados
+          path: gerados.patch
+          retention-days: 1
