@@ -243,6 +243,10 @@ def main(argv=None):
                                      separar_blocos=base_pt or "Blocks: separate" in cabecalho, manter_tempos=parcial)
         tsv = ROOT / "legendas" / "pt" / f"{vid_id}.tsv"
         if not leg: fail(f"Legenda vazia para {vid_id}")
+        # Nos desafios orais, antecipar a legenda revela a resposta durante o silêncio.
+        if "Display: speech" in cabecalho:
+            for linha in leg:
+                linha[0] = max(linha[0], linha[1])
         lista = ROOT / "legendas" / "italiano" / f"{vid_id}.txt"
         italiano = set(lista.read_text(encoding="utf-8").splitlines()) if lista.exists() else set()
         trad = tsv.exists() and (not base_pt or bool(italiano))

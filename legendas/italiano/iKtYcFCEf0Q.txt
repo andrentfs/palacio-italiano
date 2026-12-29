@@ -1,13 +1,90 @@
-Zero, uno.
+Quanti anni hai?
+Quando sei nato?
+Va bene?
+Zero.
+Uno.
+Due.
+Tre.
+Quattro.
+Cinque.
+Sei.
+Sette.
+Otto.
+Nove.
+Dieci.
+Undici.
+Dodici.
+Tredici.
+Quattordici.
+Quindici.
 Sedici.
+Diciassette.
+Diciotto.
+Diciannove.
+Venti.
+Eccellente!
 Quanto costa questa borsa?
 Questa borsa costa venti euro.
 Quanto costano questi libri?
-Dieci.
-Venti.
+Questi libri costano quindici euro.
+Molto bene!
 Trenta.
 Quaranta.
+Cinquanta.
+Sessanta.
+Settanta.
+Ottanta.
 Novanta.
 Ventitré.
+Cinquantasei.
+Ottantanove.
+Trentadue.
+Quarantasei.
+Sessantasette.
+Settantanove.
+Ventuno.
+Cinquantotto.
+Ventotto.
+Quarantuno.
+Sessantotto.
+Settantuno.
+Ottantotto.
+Ho ventinove anni.
+Ho quarantadue anni.
+Ho settantasette anni.
 Andiamo avanti!
+Cento.
+Duecento.
+Trecento.
+Quattrocento.
+Cinquecento.
+Fiat Cinquecento.
+Seicento.
+Settecento.
+Ottocento.
+Novecento.
+Centosei.
+Duecentocinquantanove.
+Ottocentonovantasette.
+Centouno.
+Centootto.
+Duecentouno.
+Duecentootto.
+Mille.
+Duemila.
+Tremila.
+Quattromila.
+Cinquemila.
+Seimila.
+Settemila.
+Ottomila.
+Novemila.
+Millenovecentocinquanta.
+Milleduecentotrenta.
+Milleseicentottantanove.
+Duemilatré.
+Cinquemilaseicentonovantotto.
+Novemilaottocentosettantaquattro.
+Adesso tocca a te!
 Grazie mille!
+Ci vediamo!

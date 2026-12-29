@@ -102,3 +102,21 @@ def test_aula_19_separa_exemplos_de_horas_da_explicacao_em_portugues():
         exemplos = [x for x in linhas if x[3] == frase]
         assert len(exemplos) >= minimo
         assert all(x[6] == 'it' and x[4].strip() for x in exemplos)
+
+
+def test_aula_16_separa_pergunta_em_italiano_da_traducao_falada():
+    linhas = json.loads((RAIZ / 'data/legendas/ZYao8P3rhgg.json').read_text(encoding='utf-8'))
+    i = next(i for i, x in enumerate(linhas) if x[3] == 'Vós, onde ides?')
+    assert linhas[i][6] == 'pt' and not linhas[i][4]
+    assert [x[3] for x in linhas[i-2:i]] == ['Voi dove andate?'] * 2
+    assert all(x[6] == 'it' and x[2] <= linhas[i][1] for x in linhas[i-2:i])
+
+
+def test_aula_17_recupera_numeros_sem_ensinar_as_formas_incorretas():
+    linhas = json.loads((RAIZ / 'data/legendas/iKtYcFCEf0Q.json').read_text(encoding='utf-8'))
+    assert all('[Trecho pouco claro]' not in x[3] for x in linhas)
+    assert all(x[0] >= x[1] for x in linhas), 'A legenda antecipou a resposta do desafio'
+    italiano = {x[3] for x in linhas if x[6] == 'it' and x[4]}
+    assert {'Quanti anni hai?', 'Sedici.', 'Ventuno.', 'Ho settantasette anni.',
+            'Centootto.', 'Duemilatré.', 'Ci vediamo!'} <= italiano
+    assert not any(erro in frase.lower() for frase in italiano for erro in ('diciasei', 'ventiuno'))
