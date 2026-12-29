@@ -74,7 +74,9 @@
   function treinoHTML(m) {
     return casca('treino', `${barra('Treino ·', m.i, m.n)}
       <div class="ex"><div class="exhead"><div class="extag rev">${esc(m.tipoNome)} · aula ${P.numAula(m.aula.id)}: ${esc(m.aula.titulo)}</div></div>
+      ${m.dias == null ? '' : `<p class="small muted" id="tr-dias">Recuperação · ${m.dias}/3 dias. ${m.dias === 3 ? 'Meta alcançada!' : 'Acerte de primeira, sem ajuda, em três dias diferentes.'}</p>`}
       ${m.corpo}
+      ${m.reconstruir ? '<button class="btn ghost" data-act="tr-frase">Reconstruir a frase inteira</button>' : ''}
       ${m.fim ? `<div class="fb ${m.ok ? 'ok' : 'no'}" id="tr-fb" tabindex="-1">${m.contestada ? '<b>Resposta contestada.</b>' : m.ok ? '<b>Correto!</b>' : `<b>Ainda não.</b> Resposta: <b>${esc(m.certa)}</b>${/[.?!]$/.test(m.certa) ? '' : '.'}`} ${esc(m.explica)}${m.diffHTML ? `<div class="small" style="margin-top:4px">${m.diffHTML}</div>` : ''}${!m.ok ? '<div class="small" style="margin-top:6px">Ela volta no fim deste treino.</div>' : ''}</div>
         ${m.contestavel ? '<button class="btn ghost small" data-act="tr-contest" style="margin-top:8px">Minha resposta também estava certa</button>' : ''}${m.clipe || ''}` : ''}
       <div class="row">${m.fim ? `<button class="btn honey" data-act="tr-next" id="nextbtn">${m.ultima ? 'Ver resultado' : 'Próxima →'}</button>` : m.verificar ? '<button class="btn" data-act="tr-check">Verificar</button>' : ''}</div></div>`);

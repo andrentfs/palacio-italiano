@@ -33,6 +33,16 @@ Na prática, você pode recarregar a página depois de responder e retomar pelo 
 
 Em **Falar**, repita quantas vezes quiser. Repetir a mesma frase antes do vencimento mantém a data prevista. Se o microfone errar, você pode contestar a transcrição e rever a frase no dia seguinte.
 
+## Treino e viagem
+
+Em **Revisão**, abra o treino de erros. Uma questão do curso volta em outros dias até você acertar de primeira e sem ajuda em três dias distintos. Um erro válido reinicia essa contagem. Depois de completar uma lacuna, você pode reconstruir a frase inteira sem alterar o resultado ou a agenda de revisão.
+
+Em **Revisão → Vivere in Italia**, pratique uma viagem de trem em Roma, uma visita em Firenze e um pedido no café em Bologna. As escolhas mudam o diálogo. Abra **Acervo** para buscar aulas e missões, criar listas e guardar favoritos.
+
+Em **Estudar offline**, baixe o material com conexão e aguarde a confirmação. Repita o download para atualizar a cópia. Os vídeos do YouTube continuam exigindo internet. O navegador pode remover os dados locais se faltar espaço.
+
+Para guardar seu progresso fora do navegador, use **Revisão → Seu progresso → Baixar arquivo**. A opção **Comparar cópias do progresso** mostra até dois arquivos ao lado do progresso atual. A importação é separada e substitui o progresso inteiro.
+
 ## Rodar no computador
 
 ```bash

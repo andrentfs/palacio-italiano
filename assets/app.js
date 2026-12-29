@@ -449,7 +449,29 @@ async function importarArquivo(input) {
   const caixa = document.getElementById('importbox'); if (caixa) caixa.value = '';
   IMP = imp; desenharImportacao(true);
 }
-document.addEventListener('change', ev => { if (ev.target && ev.target.id === 'importarquivo') importarArquivo(ev.target); });
+async function compararCopias(input) {
+  const saida = $('#comparacao');
+  const arquivos = Array.from(input.files);
+  const vez = input.dataset.leitura = String(Number(input.dataset.leitura || 0) + 1);
+  saida.textContent = '';
+  if (!arquivos.length) return;
+  if (arquivos.length > 2) { saida.textContent = 'Escolha no máximo dois arquivos.'; return; }
+  const linha = (nome, m) => `<li><b>${esc(nome)}</b> · ${m.aulas} aulas concluídas · ${m.eventos} registros · ${m.revisoes} revisões · Última atividade: ${esc(m.ultima?.slice(0, 10) || 'sem data')}</li>`;
+  const resultados = await Promise.all(arquivos.map(async f => {
+    try {
+      const imp = analisarImportacao(await f.text(), f.name);
+      if (imp.resumo) return linha(f.name, imp.resumo) + (imp.situacao === 'integro' ? '' : '<li>Verifique os avisos na prévia de importação.</li>');
+    } catch { /* arquivo ilegível */ }
+    return `<li>${esc(f.name)} · Não foi possível comparar esta cópia.</li>`;
+  }));
+  if (input.isConnected && input.dataset.leitura === vez) {
+    saida.innerHTML = `<ul>${linha('Neste navegador', P.estado.resumoProgresso(ST))}${resultados.join('')}</ul>`;
+  }
+}
+document.addEventListener('change', ev => {
+  if (ev.target?.id === 'importarquivo') importarArquivo(ev.target);
+  if (ev.target?.id === 'comparar-copias') compararCopias(ev.target);
+});
 document.addEventListener('input', ev => {
   if (!ev.target || ev.target.id !== 'importbox') return;
   LEITURA_ARQUIVO++;
@@ -1041,7 +1063,7 @@ function renderMeta() {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
   const secao = /^((dia|aula)-|estudo-fim)/.test(h) ? 'palacio' : /^(revisar|ditado|treino|passeio|palavras)/.test(h) ? 'revisao' : /^(falar|sombra|conversar)/.test(h) ? 'falar' : h;
   // celular: Palavras tem aba própria e o que não cabe na barra fica em Mais
-  const aba = /^palavras/.test(h) ? 'palavras' : /^(plano|prompts|avaliacoes|nivelamento)$/.test(h) ? 'mais' : secao;
+  const aba = /^palavras/.test(h) ? 'palavras' : /^(plano|prompts|avaliacoes|nivelamento|viagem(-[a-z]+)?|acervo|offline)$/.test(h) ? 'mais' : secao;
   const devidas = RV().resumo(ST, new Date(), aulaExiste).disponiveis + P.vocabulario.resumo(ST, new Date()).disponiveis;
   document.querySelectorAll('[data-selo]').forEach(x => { x.hidden = !devidas; x.textContent = devidas > 99 ? '99+' : devidas || ''; x.title = 'Para revisar agora'; });
   document.querySelectorAll('[data-nav]').forEach(a => {
@@ -1783,6 +1805,12 @@ function renderReview() {
         <p class="small" id="exp-aviso" role="note">${esc(P.avaliacoesTela.avisoExportacao(Object.keys((ST.avaliacoes || {}).sessoes || {}).length))}</p>
         <div class="row"><button class="btn ghost" data-act="export" aria-describedby="exp-aviso">Copiar progresso</button><button class="btn ghost" data-act="download" aria-describedby="exp-aviso">Baixar arquivo</button><button class="btn ghost" data-act="reset">Apagar progresso</button></div>
         ${copiasGuardadasHTML()}
+        <details><summary>Comparar cópias do progresso</summary>
+          <label>Escolha até dois arquivos para comparar sem importar.
+            <input type="file" id="comparar-copias" multiple accept=".json,application/json,text/plain" style="max-width:100%">
+          </label><div id="comparacao" role="status"></div>
+          <p class="small">Para restaurar, selecione o arquivo desejado no campo de importação abaixo.</p>
+        </details>
         <label class="small" for="importarquivo" style="display:block;margin-top:10px">Importar de um arquivo baixado</label>
         <input type="file" id="importarquivo" accept=".json,application/json,text/plain" style="max-width:100%">
         <textarea id="importbox" aria-label="Progresso copiado para importar" placeholder="Ou cole aqui um progresso copiado e toque em Importar" style="margin-top:10px;min-height:70px"></textarea>
@@ -1858,7 +1886,8 @@ function revisarHojeHTML() {
     a.estudou && { id: 'atalho-passeio', href: '#passeio', icone: 'passeio', titulo: 'Passeio pelo Palácio', texto: 'Ande pelo cômodo e lembre o que guardou em cada móvel' },
     v.total ? { id: 'atalho-palavras', href: v.disponiveis ? '#palavras-treino' : '#palavras', icone: 'palavras', n: v.disponiveis, titulo: 'Suas palavras', texto: v.disponiveis ? 'Complete a frase em que ela apareceu' : `${v.total} ${v.total === 1 ? 'guardada' : 'guardadas'}, nenhuma para hoje` }
       : a.estudou && { id: 'atalho-palavras', href: '#palavras', icone: 'palavras', titulo: 'Suas palavras', texto: 'Toque numa palavra dos exemplos ou da legenda para guardar' },
-    a.erros && { id: 'atalho-treino', href: '#treino', icone: 'erros', n: a.erros, titulo: 'Treino dos erros', texto: 'Só o que você errou, até acertar' },
+    a.erros && { id: 'atalho-treino', href: '#treino', icone: 'erros', n: a.erros, titulo: 'Treino dos erros', texto: 'Recupere cada questão em três dias diferentes' },
+    { id: 'atalho-viagem', href: '#viagem', icone: 'passeio', titulo: 'Vivere in Italia', texto: 'Três missões de viagem e o acervo de aulas' },
     { id: 'atalho-falar', href: '#falar', icone: 'falar', titulo: 'Falar', texto: 'Conversas, frases de memória e um minuto livre' },
     a.estudou && { id: 'atalho-sombra', href: '#sombra', icone: 'falar', titulo: 'Sombra', texto: 'Ouça a frase e repita no mesmo ritmo' },
     a.ditado && { id: 'atalho-ditado', href: '#ditado', icone: 'ditado', titulo: 'Ditado do professor', texto: 'Ouça um trecho da aula e escreva' },
@@ -2658,7 +2687,9 @@ function renderTreino() {
     focar('#tr-fim'); return;
   }
   const { ex: e, src } = getEx(ref), f = TR.fim;
+  const dias = P.treino.recuperacoes(ST.eventos, new Map([[ref, e]]), new Date()).get(ref)?.dias || 0;
   app.innerHTML = T.treinoHTML({ i: s.pos, n: s.fila.length, tipoNome: TIPO[e.tipo], aula: { id: src.id, titulo: src.titulo },
+    dias: QBYID.has(ref) ? dias : null, reconstruir: e.tipo === 'lacuna' && f?.ok && !f.contestada,
     corpo: T.corpoHTML({ e, pre: 'tr', dado: f ? f.dado : TR.dado, fim: !!f, pick: TR.pick, ordem: e.tipo === 'ordem' ? perm(e.palavras.length, hash(ref)) : [] }),
     fim: !!f, ok: f && f.ok, contestada: f?.contestada, certa: expected(e), explica: e.explica || '', contestavel: f && !f.ok && CONTESTAVEIS.includes(e.tipo), verificar: T.PRECISA_VERIFICAR.includes(e.tipo),
     diffHTML: f && !f.ok && f.dado && COMPARA_PALAVRAS.includes(e.tipo) ? compareWords(expected(e), f.dado).html : '', ultima: s.pos + 1 >= s.fila.length });
@@ -2669,6 +2700,21 @@ function treinoAcao(act, b) {
   if (act === 'tr-de-novo') { TR.hash = null; render(); window.scrollTo(0, 0); return; }
   const s = TR.s, ref = s && P.treino.atual(s); if (!ref) return;
   const { ex: e, src } = getEx(ref);
+  if (act === 'tr-frase' && TR.fim?.ok && e.tipo === 'lacuna') {
+    clipeFechar();
+    $('#treino .ex').innerHTML = `<form id="tr-livre"><h2>Reconstrua a frase</h2>
+      <p>${esc(e.trad || e.frase)} · Prática livre, sem alterar a nota.</p>
+      <label>Frase em italiano<input type="text" required autocomplete="off" maxlength="500"></label>
+      <button class="btn" type="submit">Conferir frase</button><p role="status"></p></form>
+      <button class="btn ghost" data-act="tr-next">Continuar</button>`;
+    const form = $('#tr-livre'), campo = form.querySelector('input');
+    form.onsubmit = ev => {
+      ev.preventDefault();
+      const ok = e.resposta.some(r => sameText(campo.value, e.frase.replace('___', r)));
+      form.querySelector('[role=status]').textContent = ok ? 'Frase correta!' : 'Compare com o modelo: ' + expected(e);
+    };
+    campo.focus(); return;
+  }
   const responder = dado => {
     const ok = confere(e, dado), n = P.treino.responder(s, ok);
     evidencia({ k: 'tentativa', q: ref, aula: src.id, ctx: 'treino', sessao: s.id, n, ok, assist: false, v: e.v || null });
@@ -2807,7 +2853,7 @@ function mapaMemoriaHTML() {
   const soma = k => amb.reduce((n, a) => n + (a.contagem[k] || 0), 0), ap = soma('apagando');
   return P.treinosTela.mapaHTML(amb, ap ? `${ap === 1 ? '1 está desbotando' : `${ap} estão desbotando`}: revise para a cor voltar.` : 'Nada desbotando agora.');
 }
-const MAIS = [['palavras', 'Palavras', 'Palavras dos exemplos e dos vídeos'], ['sombra', 'Sombra', 'Ouça e repita as frases'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
+const MAIS = [['viagem', 'Vivere in Italia', 'Resolva situações de viagem em italiano'], ['acervo', 'Acervo', 'Busque aulas e organize suas listas'], ['offline', 'Estudar offline', 'Guarde o curso neste aparelho'], ['palavras', 'Palavras', 'Palavras dos exemplos e dos vídeos'], ['sombra', 'Sombra', 'Ouça e repita as frases'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
 function renderMais() {
   app.innerHTML = `<section class="band"><div class="wrap"><h1>Mais</h1><div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
 }
@@ -3364,6 +3410,8 @@ function render() {
   else if (h === 'estudo-fim') ESTUDAR.renderFim();
   else if (h === 'conversar-ia') renderConversaIa();
   else if (h === 'treino') renderTreino();
+  else if (h === 'viagem' || h === 'acervo' || h.startsWith('viagem-')) P.abrirViagem({ app, h, aulas: LESSONS, estado: () => ST, save, esc });
+  else if (h === 'offline') P.offline.tela(app);
   else if (h === 'palavras') renderPalavras();
   else if (h === 'palavras-treino' || h === 'palavras-livre') renderPalavrasTreino();
   else if (h === 'nivelamento') renderNivelamento();
@@ -3376,7 +3424,7 @@ function render() {
   renderMeta();
 }
 /* navegação sem recarregar: troca dias no lugar, mantém a rolagem e anima só o que mudou */
-const viewKind = h => /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'conversar-ia' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || /^palavras/.test(h) ? h : 'palacio';
+const viewKind = h => /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'conversar-ia' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || h.startsWith('viagem') || h === 'acervo' || h === 'offline' || /^palavras/.test(h) ? h : 'palacio';
 let lastHash = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
 window.addEventListener('hashchange', () => {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
