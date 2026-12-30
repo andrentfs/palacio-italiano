@@ -1803,7 +1803,7 @@ function renderReview() {
         ${atalhosPrompt('mentor',(nextLesson() || LESSONS[0]).id,'Mentor de Áudio')}</div>
       <div class="panel"><h3>Seu progresso</h3>
         <p class="muted small">Fica salvo neste navegador. Copie para levar a outro aparelho.</p>
-        <p class="small" id="exp-aviso" role="note">${esc(P.avaliacoesTela.avisoExportacao(Object.keys((ST.avaliacoes || {}).sessoes || {}).length))}${ST.fluencia?.notas || Object.keys(ST.fluencia?.diario || {}).length ? ' A cópia também inclui os textos do diário e as notas para conversas.' : ''}${ST.bolso?.notas.length ? ' A cópia inclui suas anotações do caderno.' : ''}</p>
+        <p class="small" id="exp-aviso" role="note">${esc(P.avaliacoesTela.avisoExportacao(Object.keys((ST.avaliacoes || {}).sessoes || {}).length))}${ST.fluencia?.notas || Object.keys(ST.fluencia?.diario || {}).length ? ' A cópia também inclui os textos do diário e as notas para conversas.' : ''}${ST.bolso?.notas.length ? ' A cópia inclui suas anotações do caderno.' : ''}${Object.keys(ST.percurso?.associacoes || {}).length ? ' A cópia inclui suas associações pessoais do percurso.' : ''}</p>
         <div class="row"><button class="btn ghost" data-act="export" aria-describedby="exp-aviso">Copiar progresso</button><button class="btn ghost" data-act="download" aria-describedby="exp-aviso">Baixar arquivo</button><button class="btn ghost" data-act="reset">Apagar progresso</button></div>
         ${copiasGuardadasHTML()}
         <details><summary>Comparar cópias do progresso</summary>
@@ -2874,13 +2874,23 @@ const CENTRAL = P.criarCentral({app,estado:()=>ST,curso:()=>DATA,save,esc,today,
 const LEXICO = P.criarLexico({app,curso:()=>DATA,esc,dicionario:carregarDicionario});
 const BOLSO = P.criarBolso({app,estado:()=>ST,save,esc,today,aulas:()=>LESSONS,trechos:trechosItalianos});
 window.addEventListener('pagehide', BOLSO.sair);
+const PERCURSO = P.criarPercurso({app,estado:()=>ST,curso:()=>DATA,save,esc,today,forcaDe,roomSVG});
+const DESAFIOS = P.criarDesafios({app,estado:()=>ST,curso:()=>DATA,esc,today});
+window.addEventListener('pagehide', PERCURSO.sair);
 const ferramentas = new Map([
+  ...['percurso','mapa'].map(h=>[h,PERCURSO]),
+  ...['desafios','conquistas'].map(h=>[h,DESAFIOS]),
   ...['central','professor','atalhos','continuar'].map(h=>[h,CENTRAL]),
   ...['ouvido','guia','caderno'].map(h=>[h,BOLSO])
 ]);
 const MAIS = [
   ['central','Central de estudos','Organize seu tempo e seu objetivo'],
   ['professor','Professor adaptativo','Escolha o que reforçar agora'],
+  ['percurso','Percurso mental','Reconstrua ambientes e móveis de memória'],
+  ['mapa','Mapa da memória','Encontre os pontos que pedem revisão'],
+  ['desafios','Desafios semanais','Acompanhe os últimos sete dias'],
+  ['conquistas','Conquistas','Crie um cartão com seu progresso'],
+  ['evolucao','Evolução mensal','Compare meses e descubra padrões de erro'],
   ['ouvido','Laboratório auditivo','Da legenda ao ditado'],
   ['dicionario','Dicionário','Consulte palavras e exemplos'],
   ['verbos','Conjugador','Pratique os tempos verbais'],
@@ -3250,7 +3260,7 @@ function renderProgresso() {
   app.innerHTML = P.aprendizagemTela.html(m, { ...painel, fonte, proxima: nextLesson()?.id,
     titulos: new Map(LESSONS.map(l => [l.id, l.titulo])) });
   const raiz = $('.ap');
-  raiz.querySelector('h1')?.insertAdjacentHTML('afterend', '<p><a href="#fluencia">Minha fluência · Meta semanal, diário e pronúncia</a></p>');
+  raiz.querySelector('h1')?.insertAdjacentHTML('afterend', '<p><a href="#fluencia">Minha fluência</a> · <a href="#evolucao">Evolução mensal</a> · <a href="#desafios">Desafios semanais</a> · <a href="#mapa">Mapa da memória</a></p>');
   raiz.insertAdjacentHTML('afterend', `<section class="band escuta-sec"><div class="wrap">${P.treinosTela.escutaHTML(P.escuta.resumo(ST, today()), P.escuta.texto)}</div></section>`);
   $('#escuta-form').onsubmit = async e => {
     e.preventDefault();
@@ -3427,7 +3437,7 @@ function render() {
   if (!/^passeio/.test(h)) PS.hash = null;       // sair e voltar começa um passeio novo
   if (h !== 'ditado') dvEncerrar();
   if (!/^aula-/.test(h)) memoriaAula = null;
-  SOMBRA.sair(); FALAR.sair(); FLUENCIA.sair(); BOLSO.sair();
+  SOMBRA.sair(); FALAR.sair(); FLUENCIA.sair(); BOLSO.sair(); PERCURSO.sair();
   if (h !== 'treino') TR.hash = null;
   if (!/^palavras-/.test(h)) PV.hash = null;
   if (h !== 'nivelamento') NV.hash = null;

@@ -62,6 +62,14 @@ Abra **Mais → Minha fluência** para definir uma meta semanal e comparar perí
 
 Em **Minha fluência → Simulados**, escolha uma das cinco práticas de A1 a C1. Cada uma traz duas questões de leitura e duas de escuta, um rascunho de escrita e uma proposta de fala. Confira as respostas e use os critérios para avaliar sua própria produção. O painel compara as primeiras pontuações por período e separa as tentativas com transcrição. O aplicativo não salva o rascunho nem grava a fala do simulado.
 
+## Memória e evolução
+
+Em **Mais → Percurso mental**, reconstrua a ordem dos ambientes, dos móveis de um dia ou a ligação entre móveis e aulas. As associações pessoais entram no backup. O **Mapa da memória** mostra o que precisa de revisão.
+
+Em **Evolução mensal**, compare os mesmos dias de dois meses e veja sugestões locais de portuliano. Em **Memória da IA**, escolha se quer incluir os resumos das últimas cinco avaliações importadas, erros recorrentes, métricas de dois períodos de 30 dias e palavras guardadas. Revise antes de copiar.
+
+**Desafios semanais** acompanha seis metas nos últimos sete dias. **Conquistas** permite baixar um cartão PNG. Após concluir todas as aulas, abra **Desafios semanais** para imprimir seu certificado pessoal, sem validade oficial.
+
 ## Rodar no computador
 
 ```bash
