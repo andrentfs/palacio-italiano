@@ -37,7 +37,7 @@ Em **Falar**, repita quantas vezes quiser. Repetir a mesma frase antes do vencim
 
 Em **Revisão**, abra o treino de erros. Uma questão do curso volta em outros dias até você acertar de primeira e sem ajuda em três dias distintos. Um erro válido reinicia essa contagem. Depois de completar uma lacuna, você pode reconstruir a frase inteira sem alterar o resultado ou a agenda de revisão.
 
-Em **Revisão → Vivere in Italia**, pratique uma viagem de trem em Roma, uma visita em Firenze, um pedido no café em Bologna e mais três missões em Milano, Napoli e Torino. As escolhas mudam o diálogo. Abra **Acervo** para buscar aulas e missões, criar listas e guardar favoritos.
+Em **Revisão → Vivere in Italia**, escolha entre 100 missões. Busque uma cidade ou situação e marque **Só por fazer** para ocultar as concluídas. As escolhas mudam o diálogo. Abra **Acervo** para buscar aulas, missões, histórias, personagens, leituras e simulados, criar listas e guardar favoritos.
 
 Em **Estudar offline**, baixe o material com conexão e aguarde a confirmação. Repita o download para atualizar a cópia. Os vídeos do YouTube continuam exigindo internet. O navegador pode remover os dados locais se faltar espaço.
 
@@ -56,11 +56,11 @@ Em **Mais → Central de estudos**, escolha seu objetivo e monte um roteiro de 1
 
 Abra **Mais → Minha fluência** para definir uma meta semanal e comparar períodos de 7 ou 30 dias. O painel separa dias de prática e acertos sem ajuda.
 
-- O diário oferece 365 propostas de escrita. O backup inclui os textos e as notas de conversa. Revise a prévia editável antes de copiar qualquer conteúdo para uma IA externa. Os 13 personagens e as histórias funcionam sem conta ou serviço de IA.
+- O diário oferece 365 propostas de escrita. O backup inclui os textos e as notas de conversa. Revise a prévia editável antes de copiar qualquer conteúdo para uma IA externa. Os 25 personagens e as histórias funcionam sem conta ou serviço de IA.
 - O laboratório tem 14 exercícios de pronúncia. Compare até duas gravações de 20 segundos cada. Ao sair do exercício, o navegador descarta os áudios. O backup guarda apenas a autoavaliação da pronúncia.
-- A biblioteca reúne cinco histórias com escolhas e 12 atividades de A1 a C1. Para ouvir os episódios, use uma voz sintética italiana local ou acompanhe a transcrição. O desafio mensal percorre as 12 atividades a partir de 2027 e guarda a primeira tentativa, indicando se você abriu a transcrição. As duas questões de compreensão servem para praticar e não certificam nível.
+- A biblioteca reúne 40 histórias com dois caminhos e 60 leituras acompanhadas de 60 episódios de A1 a C1. Filtre por nível e título. Para ouvir os episódios, use uma voz sintética italiana local ou acompanhe a transcrição. O desafio mensal percorre 60 atividades em cinco anos a partir de 2027 e guarda a primeira tentativa, indicando se você abriu a transcrição. As duas questões de compreensão servem para praticar e não certificam nível.
 
-Em **Minha fluência → Simulados**, escolha uma das cinco práticas de A1 a C1. Cada uma traz duas questões de leitura e duas de escuta, um rascunho de escrita e uma proposta de fala. Confira as respostas e use os critérios para avaliar sua própria produção. O painel compara as primeiras pontuações por período e separa as tentativas com transcrição. O aplicativo não salva o rascunho nem grava a fala do simulado.
+Em **Minha fluência → Simulados**, escolha uma das 30 práticas, seis por nível de A1 a C1. Cada uma traz duas questões de leitura e duas de escuta, um rascunho de escrita e uma proposta de fala. Confira as respostas e use os critérios para avaliar sua própria produção. O painel compara as primeiras pontuações por período e separa as tentativas com transcrição. O aplicativo não salva o rascunho nem grava a fala do simulado.
 
 ## Memória e evolução
 

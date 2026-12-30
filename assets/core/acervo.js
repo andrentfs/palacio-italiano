@@ -1,8 +1,8 @@
 /* Chaves permanentes independem da posição da aula no curso. */
 (function (raiz, criar) {
-  if (typeof module === 'object' && module.exports) module.exports = criar();
-  else (raiz.Palacio = raiz.Palacio || {}).acervo = criar();
-})(globalThis, function () {
+  if (typeof module === 'object' && module.exports) module.exports = criar(require('./missoes.js'),require('./fluencia.js'));
+  else (raiz.Palacio = raiz.Palacio || {}).acervo = criar(raiz.Palacio.missoes,raiz.Palacio.fluencia);
+})(globalThis, function (extras,F) {
   const missoes = [
     { id: 'roma', cidade: 'Roma', titulo: 'Compre uma passagem', aulas: [16, 17, 19],
       fala: 'Buongiorno! Preferisce il diretto o il regionale?',
@@ -41,9 +41,20 @@
         ['Sabato alle dieci?', 'Va bene sabato, ma arrivo con un quarto d’ora di ritardo.', 'A che ora arriva?', 'Alle dieci e un quarto.', 'Alle dieci meno un quarto.']
       ] }
   ];
+  missoes.push(...extras);
+  const praticas=[
+    ['biblioteca','Leitura e escuta',F.biblioteca],
+    ['historia','História',F.historias],
+    ['simulados','Simulado',F.simulados],
+    ['personagens','Personagem',F.pessoas]
+  ].flatMap(([rota,tipo,itens])=>itens.map(x=>{
+    const id=rota+'-'+x.id;
+    return {id,href:'#'+id,titulo:tipo+' · '+x.nivel+' · '+(x.titulo||x.nome+' · '+x.meta),assunto:x.papel||'',tipo:rota};
+  }));
+  const chaves=new Set([...missoes,...praticas].map(x=>x.id));
   const vazio = () => ({ v: 1, favoritos: [], recentes: [], listas: [], concluidas: [] });
   const ids = (xs, limite) => Array.isArray(xs) && xs.length <= limite && new Set(xs).size === xs.length &&
-    xs.every(x => typeof x === 'string' && (/^a[1-9]\d{0,6}$/.test(x) || missoes.some(m => m.id === x)));
+    xs.every(x => typeof x === 'string' && (/^a[1-9]\d{0,6}$/.test(x) || chaves.has(x)));
   const valido = a => !!a && a.v === 1 && ids(a.favoritos, 500) && ids(a.recentes, 30) &&
     ids(a.concluidas, missoes.length) && a.concluidas.every(id => missoes.some(m => m.id === id)) &&
     Array.isArray(a.listas) && a.listas.length <= 20 &&
@@ -54,5 +65,5 @@
     else lista.splice(i, 1);
   }
   const norm = x => x.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim();
-  return { missoes, vazio, valido, alternar, norm };
+  return { missoes, praticas, vazio, valido, alternar, norm };
 });

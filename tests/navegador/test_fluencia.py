@@ -120,7 +120,7 @@ def test_historia_dois_finais_no_mesmo_dia(pagina):
 def test_simulado_guarda_primeira_nota_sem_rascunho(pagina):
     pg = pagina(mobile=True)
     p = pg.abrir('simulados')
-    assert p.locator('.vj-lista a').count() == 5
+    assert p.locator('.vj-lista a').count() == 30
     for vez in range(2):
         p.click('a[href="#simulados-corso"]')
         p.fill('.fu textarea', 'Rascunho particular')

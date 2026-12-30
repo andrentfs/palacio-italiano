@@ -21,9 +21,22 @@ window.Palacio.abrirViagem = function ({ app, h, aulas, estado, save, esc }) {
     const feitas = ler().concluidas;
     tela.innerHTML = `<p>Escolha sua resposta em italiano. Você pode repetir cada caminho sem mudar a nota das aulas.</p>
       <p><b>${feitas.length} de ${A.missoes.length}</b> missões concluídas</p>
-      <div class="mais">${A.missoes.map(m => `<a href="#viagem-${m.id}" data-missao="${m.id}"><b>${m.cidade}</b>
+      <div class="row p7-filtros"><label>Cidade ou situação <input type="search" id="vj-buscar"></label>
+        <label><input type="checkbox" id="vj-pendentes"> Só por fazer</label></div>
+      <p role="status" id="vj-total"></p><div class="mais">${A.missoes.map(m => `<a href="#viagem-${m.id}" data-missao="${m.id}"><b>${m.cidade}</b>
         <span>${m.titulo}</span><span class="muted small">${feitas.includes(m.id) ? 'Concluída · Refazer' : 'Começar →'}</span></a>`).join('')}</div>`;
-    for (const link of tela.querySelectorAll('[data-missao]')) link.onclick = () => recente(link.dataset.missao);
+    const links=[...tela.querySelectorAll('[data-missao]')], busca=tela.querySelector('#vj-buscar'), pendentes=tela.querySelector('#vj-pendentes');
+    for (const link of links) link.onclick = () => recente(link.dataset.missao);
+    function filtrar(){
+      const termo=A.norm(busca.value);
+      let total=0;
+      for(const link of links){
+        link.hidden=(pendentes.checked && feitas.includes(link.dataset.missao)) || !A.norm(link.textContent).includes(termo);
+        if(!link.hidden) total++;
+      }
+      tela.querySelector('#vj-total').textContent=total+' de '+links.length+' missões';
+    }
+    busca.oninput=pendentes.onchange=filtrar;
   }
   function iniciar(m) {
     tela.innerHTML = `<div class="panel treino"><h2 tabindex="-1">${m.cidade} · ${m.titulo}</h2>
@@ -60,14 +73,17 @@ window.Palacio.abrirViagem = function ({ app, h, aulas, estado, save, esc }) {
     if (missao) iniciar(missao); else menu();
     return;
   }
-  const itens = [...A.missoes.map(m => ({ id: m.id, titulo: m.cidade + ' · ' + m.titulo, href: '#viagem-' + m.id })),
-    ...aulas.map(a => ({ id: 'a' + a.id, titulo: a.num + ' · ' + a.titulo, assunto: a.foco, href: '#aula-' + a.num }))];
-  tela.innerHTML = `<div class="panel"><label>Buscar por cidade, aula ou assunto
+  const itens = [...A.missoes.map(m => ({ tipo:'viagem', id: m.id, titulo: m.cidade + ' · ' + m.titulo, href: '#viagem-' + m.id })),
+    ...A.praticas, ...aulas.map(a => ({ tipo:'aula', id: 'a' + a.id, titulo: a.num + ' · ' + a.titulo, assunto: a.foco, href: '#aula-' + a.num }))];
+  tela.innerHTML = `<div class="panel"><label>Buscar por título, nível, cidade ou assunto
     <input type="search" id="buscar-acervo"></label>
+    <label>Tipo <select id="tipo-acervo"><option value="">Todos</option><option value="aula">Aulas</option>
+      <option value="viagem">Missões</option><option value="biblioteca">Leitura e escuta</option>
+      <option value="historia">Histórias</option><option value="simulados">Simulados</option><option value="personagens">Personagens</option></select></label>
     <label>Mostrar <select id="filtro-acervo"></select></label>
     <form class="row"><input maxlength="40" aria-label="Nome da lista" placeholder="Nome da lista" required>
     <button class="btn ghost">Criar lista</button></form></div><div id="resultados"></div>`;
-  const busca = tela.querySelector('input'), filtro = tela.querySelector('select'), form = tela.querySelector('form');
+  const busca = tela.querySelector('input'), filtro = tela.querySelector('#filtro-acervo'), tipo=tela.querySelector('#tipo-acervo'), form = tela.querySelector('form');
   const resultados = tela.querySelector('#resultados');
   function filtros() {
     filtro.innerHTML = '<option value="todos">Tudo</option><option value="favoritos">Favoritos</option><option value="recentes">Recentes</option>' +
@@ -77,12 +93,13 @@ window.Palacio.abrirViagem = function ({ app, h, aulas, estado, save, esc }) {
     const a = ler(), lista = a.listas[+filtro.value];
     const ids = lista ? lista.itens : a[filtro.value];
     const base = ids ? ids.map(id => itens.find(x => x.id === id)).filter(Boolean) : itens;
-    const visiveis = base.filter(x => A.norm(x.titulo + ' ' + (x.assunto || '')).includes(A.norm(busca.value)));
+    const visiveis = base.filter(x => (!tipo.value || tipo.value===x.tipo) && A.norm(x.titulo + ' ' + (x.assunto || '')).includes(A.norm(busca.value)));
     resultados.innerHTML = `<p>${visiveis.length} resultados</p>` + visiveis.map(x => `<div class="panel" data-item="${x.id}">
       <a href="${x.href}"><b>${esc(x.titulo)}</b></a>
       <div class="row"><button class="btn ghost small" aria-pressed="${a.favoritos.includes(x.id)}">${a.favoritos.includes(x.id) ? '★ Remover dos favoritos' : '☆ Favoritar'}</button>
       ${a.listas.length ? `<select aria-label="Alterar listas de ${esc(x.titulo)}"><option value="">Listas…</option>${a.listas.map((l, i) => `<option value="${i}">${l.itens.includes(x.id) ? 'Remover de' : 'Adicionar a'} ${esc(l.nome)}</option>`).join('')}</select>` : ''}</div></div>`).join('');
   }
+  tipo.onchange=mostrar;
   form.onsubmit = e => {
     e.preventDefault();
     const nome = form.querySelector('input').value.trim();

@@ -30,7 +30,7 @@ test('comparação inclui a virada do ano, sem duplicar dias ou contar ajuda com
 test('um ano de propostas, três turnos por personagem e desafios mensais estáveis',()=>{
   const dias = Array.from({length:365},(_,i)=>new Date(Date.UTC(2027,0,i+1)).toISOString().slice(0,10));
   assert.equal(new Set(dias.map(F.tema)).size,365);
-  assert.equal(new Set(F.pessoas.map(p=>p.id)).size,13);
+  assert.equal(new Set(F.pessoas.map(p=>p.id)).size,25);
   assert.ok(F.pessoas.every(p=>p.perguntas.length===3));
   assert.equal(F.doMes('2026-12-01'), F.doMes('2026-12-31'));
   assert.notEqual(F.doMes('2026-12-31'), F.doMes('2027-01-01'));
@@ -53,8 +53,8 @@ test('ciclo anual sem repetição e histórias e simulados de A1 a C1',()=>{
   assert.equal(F.doMes('2026-12-31').id,'isola');
   assert.equal(new Set(meses.map(m=>F.doMes(m).id)).size,12);
   for (const itens of [F.historias,F.simulados]) {
-    assert.deepEqual(itens.map(i=>i.nivel),['A1','A2','B1','B2','C1']);
-    assert.equal(new Set(itens.map(i=>i.id)).size,5);
+    assert.deepEqual([...new Set(itens.map(i=>i.nivel))],['A1','A2','B1','B2','C1']);
+    assert.equal(new Set(itens.map(i=>i.id)).size,itens.length);
   }
   for (const h of F.historias) {
     assert.equal(h.caminhos.length,2);

@@ -1,9 +1,10 @@
 (function(root, criar) {
   const node = typeof module === 'object' && module.exports;
-  const api = criar(node ? require('./tempo.js') : root.Palacio.tempo);
+  const dep = nome => node ? require('./'+nome+'.js') : root.Palacio[nome];
+  const api = criar(dep('tempo'),dep('narrativas'),dep('leituras'),dep('provas'));
   if (node) module.exports = api;
   else root.Palacio.fluencia = api;
-})(globalThis, function(tempo) {
+})(globalThis, function(tempo,narrativas,leituras,provas) {
   const pessoas = [
     ['lucia','Lucia','A1','Colega de curso em Roma','Combine um passeio',['Come ti chiami e di dove sei?','Che cosa ti piace fare il sabato?','Dove ci vediamo e a che ora?']],
     ['paolo','Paolo','A1','Barista em Bologna','Peça o café da manhã',['Buongiorno, che cosa prende?','Vuole anche un cornetto?','Paga in contanti o con la carta?']],
@@ -18,7 +19,7 @@
     ['aldo','Aldo','B2','Síndico em Trieste','Negocie o uso do pátio',['Quale modifica propone per il cortile?','Come risponderebbe a chi teme il rumore?','Su quali orari sarebbe disposto a trattare?']],
     ['eva','Eva','C1','Editora em Padova','Defenda uma decisão de tradução',['Quale sfumatura rischia di perdersi?','Che effetto avrebbe una resa letterale?','Come giustificherebbe la sua scelta al pubblico?']],
     ['enzo','Enzo','C1','Jornalista em Palermo','Discuta o turismo sustentável',['Quali effetti ha il turismo sugli affitti?','Come risponderebbe a chi teme di perdere il lavoro?','Quali dati potrebbero farle cambiare opinione?']]
-  ].map(([id,nome,nivel,papel,meta,perguntas])=>({id,nome,nivel,papel,meta,perguntas}));
+  ].concat(narrativas.pessoas).map(([id,nome,nivel,papel,meta,perguntas])=>({id,nome,nivel,papel,meta,perguntas}));
   const temas = [
     'Descrivi la tua giornata con tre verbi riflessivi.', 'Che cosa hai fatto ieri?', 'Confronta due città che conosci.',
     'Come passeresti un mese libero?', 'Invita un amico a cena.', 'Perché hai deciso di studiare italiano?',
@@ -193,10 +194,15 @@
         ['Incontri gli eredi','Gli eredi non si oppongono a citazioni concordate con i mittenti. Temono invece che, isolate dal contesto, sembrino confessioni scandalose.','Quale cautela risponde a entrambe le preoccupazioni?','Concordare i brani e accompagnarli con note esplicative.','Omettere le date e puntare sulle frasi più ambigue.','Due mittenti collaborano alle didascalie. La mostra diventa un dialogo fra generazioni.']
       ]},
   ];
-  // Preserva o ciclo original até dezembro de 2026, inclusive em backups antigos.
+  historias.push(...narrativas.historias);
+  biblioteca.push(...leituras);
+  simulados.push(...provas);
+  // Mantém o calendário publicado para 2026 e 2027. Depois, quatro anos de leituras novas.
   const doMes = dia => {
-    const mes=Number(dia.slice(5,7))-1;
-    return biblioteca[dia<'2027-01-01' ? (Number(dia.slice(0,4))*12+mes)%5 : (mes+4)%biblioteca.length];
+    const ano=Number(dia.slice(0,4)), mes=Number(dia.slice(5,7))-1;
+    if (ano<2027) return biblioteca[(ano*12+mes)%5];
+    const ciclo=(ano-2027)%5;
+    return biblioteca[ciclo===0 ? (mes+4)%12 : 12+(((ciclo-1)*12+mes)*11)%48];
   };
   const vazio = () => ({v:1, diario:{}, notas:'', meta:5, dias:[], cenas:{}, sons:{}, desafios:{}});
   const obj = x=>!!x && typeof x==='object' && !Array.isArray(x);
