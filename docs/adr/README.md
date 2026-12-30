@@ -57,6 +57,7 @@ substitui o anterior; o antigo fica, com o status "Substituído por NNNN".
 | [0049](0049-debate-e-evolucao-do-curso.md) | Debate entre modelos e critérios para evoluir o curso | Aceito |
 | [0050](0050-idioma-por-trecho.md) | Idioma por trecho em aulas bilíngues | Aceito |
 | [0051](0051-adaptacoes-do-espanhol.md) | Novidades do Espanhol para o Italiano | Proposto |
+| [0052](0052-estudo-personalizado.md) | Estudo personalizado, escuta e consulta offline | Aceito |
 
 Os ADRs 0001 a 0031 e 0035 a 0047 vieram do Palácio do Espanhol e do Palácio do Inglês, com adaptações locais. A decisão vale aqui;
-os exemplos, os números medidos e os links para relatórios de auditoria são dos projetos de origem. Os escritos para este curso são 0032, 0033, 0034, 0048, 0049, 0050 e 0051.
+os exemplos, os números medidos e os links para relatórios de auditoria são dos projetos de origem. Os escritos para este curso são 0032, 0033, 0034, 0048, 0049, 0050, 0051 e 0052.

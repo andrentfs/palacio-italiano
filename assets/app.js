@@ -1063,7 +1063,7 @@ function renderMeta() {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
   const secao = /^((dia|aula)-|estudo-fim)/.test(h) ? 'palacio' : /^(revisar|ditado|treino|passeio|palavras)/.test(h) ? 'revisao' : /^(falar|sombra|conversar)/.test(h) ? 'falar' : h;
   // celular: Palavras tem aba própria e o que não cabe na barra fica em Mais
-  const aba = FLUENCIA.rota(h) ? 'mais' : /^palavras/.test(h) ? 'palavras' : /^(plano|prompts|avaliacoes|nivelamento|viagem(-[a-z]+)?|acervo|offline)$/.test(h) ? 'mais' : secao;
+  const aba = ferramentas.has(h) || LEXICO.rota(h) || FLUENCIA.rota(h) ? 'mais' : /^palavras/.test(h) ? 'palavras' : /^(plano|prompts|avaliacoes|nivelamento|viagem(-[a-z]+)?|acervo|offline)$/.test(h) ? 'mais' : secao;
   const devidas = RV().resumo(ST, new Date(), aulaExiste).disponiveis + P.vocabulario.resumo(ST, new Date()).disponiveis;
   document.querySelectorAll('[data-selo]').forEach(x => { x.hidden = !devidas; x.textContent = devidas > 99 ? '99+' : devidas || ''; x.title = 'Para revisar agora'; });
   document.querySelectorAll('[data-nav]').forEach(a => {
@@ -1133,6 +1133,7 @@ function renderPalace(dia) {
       <div class="daybar" role="progressbar" aria-label="Aulas do dia" aria-valuemin="0" aria-valuemax="${ls.length}" aria-valuenow="${feitas}"><i style="transform:scaleX(${feitas / ls.length})"></i></div>
       <div class="daynums"><span>${feitas} de ${ls.length} aulas do dia</span><span>${pctTotal.toLocaleString('pt-BR')}% das ${DATA.total}</span></div>
       ${ESTUDAR.inicioHTML()}
+      ${CENTRAL.inicio()}
       ${ST.plano ? checkinsHTML() : ''}
     </div>
   </div></section>
@@ -1802,7 +1803,7 @@ function renderReview() {
         ${atalhosPrompt('mentor',(nextLesson() || LESSONS[0]).id,'Mentor de Áudio')}</div>
       <div class="panel"><h3>Seu progresso</h3>
         <p class="muted small">Fica salvo neste navegador. Copie para levar a outro aparelho.</p>
-        <p class="small" id="exp-aviso" role="note">${esc(P.avaliacoesTela.avisoExportacao(Object.keys((ST.avaliacoes || {}).sessoes || {}).length))}${ST.fluencia?.notas || Object.keys(ST.fluencia?.diario || {}).length ? ' A cópia também inclui os textos do diário e as notas para conversas.' : ''}</p>
+        <p class="small" id="exp-aviso" role="note">${esc(P.avaliacoesTela.avisoExportacao(Object.keys((ST.avaliacoes || {}).sessoes || {}).length))}${ST.fluencia?.notas || Object.keys(ST.fluencia?.diario || {}).length ? ' A cópia também inclui os textos do diário e as notas para conversas.' : ''}${ST.bolso?.notas.length ? ' A cópia inclui suas anotações do caderno.' : ''}</p>
         <div class="row"><button class="btn ghost" data-act="export" aria-describedby="exp-aviso">Copiar progresso</button><button class="btn ghost" data-act="download" aria-describedby="exp-aviso">Baixar arquivo</button><button class="btn ghost" data-act="reset">Apagar progresso</button></div>
         ${copiasGuardadasHTML()}
         <details><summary>Comparar cópias do progresso</summary>
@@ -2554,11 +2555,12 @@ function ditadoAcao(act, b) {
 
 /* ---------- sombra: repetir com o professor (ADR 0042); a tela fica em assets/sombra.js ---------- */
 const legendaDe = async l => { if (l.video.legenda && !(caps[l.video.id] || []).length) { try { const r = await fetch(P.versao.dado(`data/legendas/${l.video.id}.json`)); if (r.ok) caps[l.video.id] = await r.json(); } catch (e) { /* sem legenda: valem os exemplos */ } } return caps[l.video.id] || []; };
+const trechosItalianos = async l => { const [d, c] = await Promise.all([carregarDitados().catch(() => null), legendaDe(l)]); return P.sombra.trechos(l, d && d.aulas[l.id], c); };
 const SOMBRA = P.telaSombra({ $, esc, ICON, toast, app, anunciar: t => anunciar(t), ytPronto, voz: (t, taxa) => dvFalarVoz(t, taxa), noArtefato: () => inArtifact,
   aulas: () => LESSONS, grupo: a => `${envOf(a).n}. ${envOf(a).nome}`, hoje: () => P.fala.doDia(ST, today()).n,
   aulaPadrao: () => LESSONS.filter(l => P.passeio.jaEstudada(ST, l.id)).sort((a, b) => (S(a.id).data || '').localeCompare(S(b.id).data || '') || a.num - b.num).at(-1) || LESSONS[0],
   movelHTML: l => P.sala.movelSVG({ env: envOf(l), n: l.ponto, uid: 'sb', brilho: 1, simbolos: simbolosDe(l) }),
-  trechos: async l => { const [d, c] = await Promise.all([carregarDitados().catch(() => null), legendaDe(l)]); return P.sombra.trechos(l, d && d.aulas[l.id], c); },
+  trechos: trechosItalianos,
   registrar: (aula, score) => { P.sombra.registrar(ST, { dia: today(), aula, score }, agoraIso()); save(); renderMeta(); },
   traducao: async w => { if (!DIC) await carregarDicionario(); const x = P.vocabulario.procurar(DIC, w); return x ? x.traducao : ''; },
   ouviu: s => P.escuta.somar(ST, today(), s) });
@@ -2868,7 +2870,24 @@ function mapaMemoriaHTML() {
   const soma = k => amb.reduce((n, a) => n + (a.contagem[k] || 0), 0), ap = soma('apagando');
   return P.treinosTela.mapaHTML(amb, ap ? `${ap === 1 ? '1 está desbotando' : `${ap} estão desbotando`}: revise para a cor voltar.` : 'Nada desbotando agora.');
 }
-const MAIS = [['fluencia', 'Minha fluência', 'Evolução, diário, personagens e pronúncia'], ['memoria', 'Memória da IA', 'Prepare a próxima conversa'], ['viagem', 'Vivere in Italia', 'Resolva situações de viagem em italiano'], ['acervo', 'Acervo', 'Busque aulas e organize suas listas'], ['offline', 'Estudar offline', 'Guarde o curso neste aparelho'], ['palavras', 'Palavras', 'Palavras dos exemplos e dos vídeos'], ['sombra', 'Sombra', 'Ouça e repita as frases'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
+const CENTRAL = P.criarCentral({app,estado:()=>ST,curso:()=>DATA,save,esc,today,pendentes:trPendentes});
+const LEXICO = P.criarLexico({app,curso:()=>DATA,esc,dicionario:carregarDicionario});
+const BOLSO = P.criarBolso({app,estado:()=>ST,save,esc,today,aulas:()=>LESSONS,trechos:trechosItalianos});
+window.addEventListener('pagehide', BOLSO.sair);
+const ferramentas = new Map([
+  ...['central','professor','atalhos','continuar'].map(h=>[h,CENTRAL]),
+  ...['ouvido','guia','caderno'].map(h=>[h,BOLSO])
+]);
+const MAIS = [
+  ['central','Central de estudos','Organize seu tempo e seu objetivo'],
+  ['professor','Professor adaptativo','Escolha o que reforçar agora'],
+  ['ouvido','Laboratório auditivo','Da legenda ao ditado'],
+  ['dicionario','Dicionário','Consulte palavras e exemplos'],
+  ['verbos','Conjugador','Pratique os tempos verbais'],
+  ['caderno','Caderno','Guarde e imprima suas anotações'],
+  ['guia','Italiano de viagem','Frases úteis e favoritas offline'],
+  ['atalhos','Personalizar atalhos','Escolha até cinco atividades'],
+  ['fluencia', 'Minha fluência', 'Evolução, diário, personagens e pronúncia'], ['memoria', 'Memória da IA', 'Prepare a próxima conversa'], ['viagem', 'Vivere in Italia', 'Resolva situações de viagem em italiano'], ['acervo', 'Acervo', 'Busque aulas e organize suas listas'], ['offline', 'Estudar offline', 'Guarde o curso neste aparelho'], ['palavras', 'Palavras', 'Palavras dos exemplos e dos vídeos'], ['sombra', 'Sombra', 'Ouça e repita as frases'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
 function renderMais() {
   app.innerHTML = `<section class="band"><div class="wrap"><h1>Mais</h1><div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
 }
@@ -3408,7 +3427,7 @@ function render() {
   if (!/^passeio/.test(h)) PS.hash = null;       // sair e voltar começa um passeio novo
   if (h !== 'ditado') dvEncerrar();
   if (!/^aula-/.test(h)) memoriaAula = null;
-  SOMBRA.sair(); FALAR.sair(); FLUENCIA.sair();
+  SOMBRA.sair(); FALAR.sair(); FLUENCIA.sair(); BOLSO.sair();
   if (h !== 'treino') TR.hash = null;
   if (!/^palavras-/.test(h)) PV.hash = null;
   if (h !== 'nivelamento') NV.hash = null;
@@ -3427,6 +3446,8 @@ function render() {
   else if (h === 'conversar-ia') renderConversaIa();
   else if (h === 'treino') renderTreino();
   else if (h === 'viagem' || h === 'acervo' || h.startsWith('viagem-')) P.abrirViagem({ app, h, aulas: LESSONS, estado: () => ST, save, esc });
+  else if (LEXICO.rota(h)) LEXICO.tela(h);
+  else if (ferramentas.has(h)) ferramentas.get(h).tela(h);
   else if (FLUENCIA.rota(h)) FLUENCIA.tela(h);
   else if (h === 'offline') P.offline.tela(app);
   else if (h === 'palavras') renderPalavras();
@@ -3441,7 +3462,7 @@ function render() {
   renderMeta();
 }
 /* navegação sem recarregar: troca dias no lugar, mantém a rolagem e anima só o que mudou */
-const viewKind = h => FLUENCIA.rota(h) ? h : /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'conversar-ia' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || h.startsWith('viagem') || h === 'acervo' || h === 'offline' || /^palavras/.test(h) ? h : 'palacio';
+const viewKind = h => ferramentas.has(h) || LEXICO.rota(h) || FLUENCIA.rota(h) ? h : /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'conversar-ia' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || h.startsWith('viagem') || h === 'acervo' || h === 'offline' || /^palavras/.test(h) ? h : 'palacio';
 let lastHash = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
 window.addEventListener('hashchange', () => {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');

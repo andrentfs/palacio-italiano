@@ -28,3 +28,16 @@ def test_reabre_e_estuda_com_servidor_desligado(navegador):
         p.wait_for_selector('#escolhas')
         assert p.evaluate("fetch(Palacio.versao.dado('data/ditados.json')).then(r=>r.ok)")
         assert p.evaluate("Palacio.depuracao.salvo()")['acervo']['concluidas'] == ['roma']
+        p.evaluate("location.hash='guia'")
+        p.wait_for_selector('#bo-cartoes article')
+        assert p.locator('#bo-cartoes article').count() == 24
+        p.click('[data-fav="0"]')
+        p.wait_for_selector('[data-fav="0"][aria-pressed=true]')
+        p.reload()
+        p.wait_for_selector('[data-fav="0"][aria-pressed=true]')
+        p.evaluate("location.hash='ouvido'")
+        p.wait_for_selector('#bo-fonte')
+        p.select_option('#bo-fonte', '1')
+        p.wait_for_selector('#bo-avancar')
+        p.click('#bo-avancar')
+        p.wait_for_selector('#bo-pratica textarea')

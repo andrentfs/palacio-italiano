@@ -43,6 +43,15 @@ Em **Estudar offline**, baixe o material com conexão e aguarde a confirmação.
 
 Para guardar seu progresso fora do navegador, use **Revisão → Seu progresso → Baixar arquivo**. A opção **Comparar cópias do progresso** mostra até dois arquivos ao lado do progresso atual. A importação é separada e substitui o progresso inteiro.
 
+## Estudo personalizado
+
+Em **Mais → Central de estudos**, escolha seu objetivo e monte um roteiro de 10, 20 ou 40 minutos. A etapa atual fica salva até você avançar ou encerrar o roteiro. O **Professor adaptativo** sugere o que rever com base nas suas pendências. A página inicial permite retomar o estudo e escolher até cinco atalhos.
+
+- **Laboratório auditivo** usa episódios e trechos em italiano das aulas. Ajuste a velocidade e as repetições, complete a lacuna e escreva a frase. Até cem trechos com erros ficam disponíveis para repetir. O ditado correto retira o trecho dessa lista.
+- **Italiano de viagem** oferece 24 frases em seis situações. Marque favoritas e atualize o pacote em **Estudar offline** antes de viajar. Sem voz italiana instalada, use os textos.
+- **Dicionário** permite buscar em italiano e português e consultar exemplos das aulas. Fichas selecionadas incluem artigos, gênero, plural, sinônimos e antônimos. Abra **Conjugador** para consultar sete tempos e modos de verbos frequentes, com auxiliares e formas reflexivas.
+- **Caderno** guarda até 500 frases, regras ou anotações neste navegador. Use a busca e o filtro de tipo antes de imprimir ou salvar em PDF. O backup inclui todo o caderno, mesmo com filtros ativos. Guarde o arquivo em local privado.
+
 ## Minha fluência
 
 Abra **Mais → Minha fluência** para definir uma meta semanal e comparar períodos de 7 ou 30 dias. O painel separa dias de prática e acertos sem ajuda.

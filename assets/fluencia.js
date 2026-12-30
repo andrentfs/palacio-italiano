@@ -300,26 +300,29 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
       <h2>Fala</h2><p>Responda em voz alta.</p><p lang="it">${esc(item.fala)}</p>
       ${prova?`<fieldset><legend>Autoavaliação sem nota</legend>${item.criterios.map(c=>`<label><input type="checkbox"> ${esc(c)}</label>`).join('')}</fieldset>
       <a href="#simulados">Voltar aos simulados</a>`:'<a href="#biblioteca">Voltar à biblioteca</a>'}`);
-    let apoio=false, ouviu=false, falando=false;
-    limpar=()=>{ if (falando) window.speechSynthesis?.cancel(); };
+    let apoio=false, ouviu=false, atualVoz=null;
+    limpar=()=>{ if (atualVoz) { atualVoz=null; window.speechSynthesis?.cancel(); } };
     $('#fu-apoio').ontoggle=e=>{ if (e.target.open) apoio=true; };
     const aviso=$('#fu-audio');
     $('#fu-ouvir').onclick=()=>{
       const voz=window.speechSynthesis?.getVoices().find(v=>v.localService && /^it(?:[-_]|$)/i.test(v.lang));
       if (!voz) { aviso.textContent='Sem voz italiana local. Abra a transcrição para continuar.'; return; }
-      if (falando) speechSynthesis.cancel();
-      const u=new SpeechSynthesisUtterance(item.audio);
+      limpar();
+      const u=atualVoz=new SpeechSynthesisUtterance(item.audio);
       u.lang=voz.lang; u.voice=voz; u.rate=0.9;
-      u.onstart=()=>{ ouviu=true; aviso.textContent='Reproduzindo…'; };
-      u.onend=()=>{ falando=false; aviso.textContent='Fim do episódio.'; };
-      u.onerror=()=>{ aviso.textContent='Se a voz falhar, use a transcrição.'; };
-      falando=true; speechSynthesis.speak(u);
+      u.onstart=()=>{ if(atualVoz===u) aviso.textContent='Reproduzindo…'; };
+      u.onend=()=>{
+        if (atualVoz!==u) return;
+        atualVoz=null; ouviu=true; aviso.textContent='Fim do episódio.';
+      };
+      u.onerror=()=>{ if(atualVoz===u) { atualVoz=null; aviso.textContent='Se a voz falhar, use a transcrição.'; } };
+      speechSynthesis.speak(u);
     };
     $('#fu-prova').onsubmit=async ev=>{
       ev.preventDefault();
       apoio ||= $('#fu-apoio').open;
       const resultado=$('#fu-resultado');
-      if (!ouviu && !apoio) { resultado.textContent='Ouça o episódio ou abra a transcrição antes de conferir.'; return; }
+      if (!ouviu && !apoio) { resultado.textContent='Ouça o episódio até o fim ou abra a transcrição antes de conferir.'; return; }
       const form=ev.currentTarget, respostas=new FormData(form);
       const pontos={leitura:0,escuta:0};
       form.querySelector('button.honey').disabled=true;
