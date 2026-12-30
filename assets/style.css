@@ -88,8 +88,8 @@ button{cursor:pointer}
 .room .pulse{fill:var(--honey)}
 .room .n-apagando .pulse{fill:var(--coral)}
 .room .lbl{font:700 17px "Nunito Sans",sans-serif;fill:var(--ink);text-anchor:middle;dominant-baseline:auto;paint-order:stroke;stroke:var(--wall);stroke-width:5px}
-.pulse{animation:pulse 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.9)}}
+.pulse{animation:pulse 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center;transform:scale(1.38);pointer-events:none}
+@keyframes pulse{0%,100%{opacity:.1}50%{opacity:.6}}
 @media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}.daybar i{transition:none}}
 
 .lessons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:8px}
