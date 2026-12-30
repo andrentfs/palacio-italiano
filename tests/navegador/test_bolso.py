@@ -58,7 +58,7 @@ def test_escuta_incompleta_nao_conta_como_concluida(pagina):
         p.locator(f'input[name="{nome}"]').first.check()
     p.click('#fu-prova .honey')
     p.wait_for_selector('#fu-resultado:has-text("até o fim")')
-    assert 'bici' not in pg.estado().get('fluencia', {}).get('simulados', {})
+    assert 'bici' not in (pg.estado() or {}).get('fluencia', {}).get('simulados', {})
     p.evaluate('window.ultima.onend()')
     p.click('#fu-prova .honey')
     p.wait_for_selector('#fu-aviso:has-text("Salvo")')
